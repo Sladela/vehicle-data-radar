@@ -8,7 +8,7 @@ Free tools with official open data about vehicles. No account and no tracking.
 |---|---|---|
 | Vehicle recalls | Search a brand or model and see its official recalls in six regions | `recalls.html` |
 | Part recalls | Search recalls of tyres, child car seats, helmets, brakes, lights and other products | `parts.html` |
-| Part numbers | Write a part number and see the numbers of other manufacturers for the same part | `cross.html` |
+| Part numbers | Write a part number, see the numbers of other manufacturers for the same part, and search it in their official catalogues | `cross.html` |
 | New registrations | Compare new vehicles by country, year and type of energy | `registrations.html` |
 
 In preparation: real fuel use compared with the official figure.
@@ -47,6 +47,7 @@ For the part numbers, download PUB LOG from the US Defense Logistics Agency and 
 - Recalls: more recalls does not mean a worse brand.
 - Part recalls: the product groups are made for this project with word rules. Japan covers only tyres and child seats.
 - Part numbers: strong in trucks, engines, filters and bearings, with few parts of European and Asian cars. "Same part" does not say that the part fits your vehicle. Always check with the manufacturer.
+- Part numbers: the links to the catalogues of the manufacturers only open their public search pages. We copy no data from them, and we do not know which ones have your part.
 - Part numbers: the list of manufacturers by country was written by hand and is not complete.
 - Registrations: some countries do not send every year or every type of energy. The page shows what is missing.
 - Registrations: the source has no brands or models.
