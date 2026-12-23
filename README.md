@@ -1,2 +1,60 @@
-# vehicle-data-radar
-Free tools with official open data about vehicles: recalls of vehicles and parts, and new registrations by country.
+# Vehicle Data Radar
+
+Free tools with official open data about vehicles. No account and no tracking.
+
+**Open the website:** https://sladela.github.io/vehicle-data-radar/
+
+| Tool | What it does | Page |
+|---|---|---|
+| Vehicle recalls | Search a brand or model and see its official recalls in six regions | `recalls.html` |
+| Part recalls | Search recalls of tyres, child car seats, helmets, brakes, lights and other products | `parts.html` |
+| New registrations | Compare new vehicles by country, year and type of energy | `registrations.html` |
+
+In preparation: real fuel use compared with the official figure.
+
+## Sources
+
+| Data | Source | Since |
+|---|---|---|
+| Recalls, Europe | Safety Gate, European Commission | 2005 |
+| Recalls, United States | NHTSA | 1966 |
+| Recalls, Canada | Transport Canada | 1975 |
+| Recalls, United Kingdom | DVSA | 1992 |
+| Recalls, Japan | MLIT (2025 is missing) | 2012 |
+| Recalls, Israel | Ministry of Transport | 2000 |
+| Part recalls | NHTSA, Transport Canada, Safety Gate, DVSA, MLIT | 1969 |
+| New registrations, Europe | Eurostat | 2012 or 2013 |
+
+## How it works
+
+1. The notebooks in `notebooks` download the official files, clean them and make the files in `data`. Every step is explained inside.
+2. The pages have no server. They read the small files in `data`.
+
+## Update the data
+
+1. Open a notebook in Google Colab and choose **Runtime > Run all**.
+2. Download the zip file from the `output` folder: `recalls_data.zip`, `parts_data.zip` or `registrations_data.zip`.
+3. Unzip it and replace the folder `data/recalls`, `data/parts` or `data/registrations` of this project.
+
+## Limits
+
+- Recalls: only the manufacturer can confirm if one vehicle is affected, using its VIN.
+- Recalls: do not add the countries together. The same defect is often recalled in several places.
+- Recalls: more recalls does not mean a worse brand.
+- Part recalls: the product groups are made for this project with word rules. Japan covers only tyres and child seats.
+- Registrations: some countries do not send every year or every type of energy. The page shows what is missing.
+- Registrations: the source has no brands or models.
+
+## Licence
+
+The code is under the MIT licence (see `LICENSE`). The data keeps the licence of each source:
+
+- Safety Gate, the EU rapid alert system for dangerous non-food products, European Commission.
+- NHTSA, United States.
+- Contains information licensed under the Open Government Licence – Canada. Source: Transport Canada.
+- Contains public sector information licensed under the Open Government Licence v3.0. Source: DVSA, United Kingdom.
+- MLIT, Japan. Edited and cleaned for this project.
+- Ministry of Transport and Road Safety, Israel (data.gov.il), Creative Commons Attribution. Categories translated.
+- Eurostat, European Union. Energy groups calculated for this project.
+
+This project is independent and is not endorsed by any of these organisations.

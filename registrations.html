@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New vehicle registrations · Vehicle Data Radar</title>
+<meta name="description" content="New cars, vans, trucks, buses, motorcycles and trailers registered each year in more than 40 European countries, by type of energy. Compare countries and years.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='4' fill='%230a4fa3'/%3E%3Cg fill='none' stroke='%23ffd400' stroke-width='2'%3E%3Ccircle cx='10' cy='10' r='6'/%3E%3Cpath d='M10 10l4-4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Tools"><div><a href="index.html">Vehicle Data Radar</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="registrations.html" aria-current="page">Registrations</a></div></nav>
+<style>
+.kinds{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.kinds button{border:1.5px solid #ffffffa0;background:none;color:#fff;border-radius:8px;min-height:44px;padding:0 14px;font-weight:500}
+.kinds button:hover{border-color:#fff}.kinds button[aria-pressed=true]{background:var(--plate);border-color:var(--plate);color:#111}
+</style>
+<header class="band hero"><div class="in">
+  <h1 id="h">New vehicles in Europe</h1>
+  <p id="find" aria-live="polite">Loading the data…</p>
+  <div class="kinds" id="kinds" role="group" aria-label="Vehicle type"></div>
+</div></header>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;margin-top:30px;align-items:start}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr);gap:40px}}
+.two h2{font-size:28px}.two h2+p{color:var(--soft);margin-top:4px}
+#rank{list-style:none;margin:14px 0 0;padding:0}
+#rank button{width:100%;border:0;background:none;text-align:start;display:grid;grid-template-columns:128px minmax(0,1fr) 78px;gap:10px;align-items:center;min-height:36px;padding:2px 4px;border-radius:6px}
+#rank button:hover{background:light-dark(#eef2f8,#17233a)}
+#rank i{display:block;height:20px;background:var(--c,light-dark(#b9c4d3,#3a4b66));width:var(--w);min-width:2px}
+#rank b{font-weight:600;text-align:end;font-variant-numeric:tabular-nums}
+#rank button[aria-pressed=true] span{font-weight:600}
+#line{display:block;width:100%;height:300px;margin-top:14px}
+#line text{font:14px Barlow,Arial,sans-serif;fill:var(--soft)}
+.mix{margin-top:14px;display:grid;gap:12px}
+.mix div{display:flex;height:38px;overflow:hidden;border-radius:4px;margin-top:3px;background:light-dark(#e6e9ee,#223049)}
+.mix span{display:grid;place-items:center;font-size:14px;font-weight:600;width:var(--w);background:var(--c);color:var(--t)}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:14px}.key i{display:inline-block;width:14px;height:14px;border-radius:3px;background:var(--c);margin-inline-end:6px;vertical-align:-2px}
+details{margin-top:18px}summary{cursor:pointer;color:var(--link);min-height:44px;display:flex;align-items:center}
+.scroll{overflow-x:auto}table{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}th,td{text-align:end;padding:7px 12px;border-bottom:1px solid var(--line);white-space:nowrap}th:first-child{text-align:start}
+.gap{margin-top:44px}.read ul{margin:18px 0 0;padding-inline-start:20px;max-width:75ch}.read li{margin-top:8px}.read{border-top:1px solid var(--line)}
+</style>
+<main class="band"><div class="in">
+  <div class="tools">
+    <label>Show<select id="metric"><option value="share">Battery electric share</option><option value="total">Number of vehicles</option><option value="rate">Per 1,000 people</option><option value="change">Change in one year</option></select></label>
+    <label>Year<select id="year"></select></label>
+  </div>
+  <div class="two">
+    <section><h2 id="rh">Countries</h2><p>Press a country to compare it. You can choose up to four.</p>
+      <ol id="rank"></ol><button class="ghost" id="all" hidden>Show all countries</button><p class="note" id="none" hidden></p></section>
+    <div>
+      <section><h2 id="lh">Over the years</h2><p id="ls"></p><svg id="line" role="img" aria-label="Line chart. The same numbers are in the table below."></svg>
+        <details><summary>See the numbers</summary><div class="scroll"><table id="tab"></table></div></details></section>
+      <section class="gap" id="mixbox"><h2>Type of energy</h2><p id="ms"></p><div class="mix" id="mix"></div><div class="key" id="key"></div></section>
+    </div>
+  </div>
+</div></main>
+<section class="band read"><div class="in">
+  <h2>How to read these numbers</h2>
+  <ul>
+    <li>A registration is a new vehicle that enters the official register of a country. It is close to sales, but not the same.</li>
+    <li>“Battery electric” does not include hybrids or plug-in hybrids. For motorcycles and mopeds it means zero emission.</li>
+    <li>“Road tractor” is the front part of an articulated truck. Farm tractors are not in this source.</li>
+    <li>“Not detailed” is what the country did not explain, or other fuels. In some countries hybrids are counted inside petrol or diesel.</li>
+    <li>Small countries can change a lot from one year to the next. The source has no brands or models.</li>
+  </ul>
+</div></section>
+<footer class="band"><div class="in">
+  <p>Vehicle Data Radar is an independent, free and open project. It is not an official service and is not endorsed by Eurostat.</p>
+  <p>Source: Eurostat, <a href="https://ec.europa.eu/eurostat/databrowser/explore/all/transp?subtheme=road.road_eqr">new registration of road vehicles</a> and <a href="https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table">population</a>. Energy groups calculated for this project. Eurostat updated the data on <span id="upd">–</span>.</p>
+</div></footer>
+<script>
+{
+const $ = id => document.getElementById(id), esc = s => String(s).replace(/[&<>"']/g, c => "&#"+c.charCodeAt()+";");
+const KINDS = {car:["Cars","cars"], van:["Vans","vans"], truck:["Trucks","trucks over 3.5 tonnes"], tractor:["Road tractors","road tractors"], bus:["Buses","buses and coaches"],
+  motorcycle:["Motorcycles","motorcycles"], moped:["Mopeds","mopeds"], semitrailer:["Semi-trailers","semi-trailers"], trailer:["Trailers","trailers"]};
+// Position of each energy in the list of values: total first
+const FUEL = [["electric",5,"Battery electric","#1f9d62","#fff"],["plugin",4,"Plug-in hybrid","#8fd3a8","#111"],["hybrid",3,"Hybrid","#ffd400","#111"],["petrol",1,"Petrol","#e0702a","#111"],
+  ["diesel",2,"Diesel","#5b6472","#fff"],["fossil",8,"Petrol or diesel","#a2602f","#fff"],["gas",7,"Gas","#7aa7e0","#111"],["hydrogen",6,"Hydrogen","#2b59a8","#fff"],["other",9,"Not detailed","var(--n)","var(--ink)"]];
+const COLOR = ["light-dark(#0a4fa3,#6fb0ff)","light-dark(#d1382a,#ff8a7a)","light-dark(#0b8069,#4fd0b2)","light-dark(#8a3fb0,#d19bf0)"];
+const METRIC = {share:"Battery electric share", total:"Number of vehicles", rate:"Per 1,000 people", change:"Change in one year"};
+const nf = new Intl.NumberFormat("en"), short = new Intl.NumberFormat("en",{notation:"compact",maximumFractionDigits:1});
+const show = (v, m, full) => v == null ? "–" : m === "share" ? v.toFixed(1)+"%" : m === "change" ? (v > 0 ? "+" : "")+v.toFixed(1)+"%" : m === "rate" ? (v >= 10 ? v.toFixed(1) : v.toFixed(2)) : full || v < 1e4 ? nf.format(v) : short.format(v);
+let data = {}, names = {}, people = {}, kind = "car", chosen = ["EU27_2020","DE","FR","ES"], open = false;
+const row = (g, y, k = kind) => data[k]?.[g]?.[y];
+function value(g, y, m) {
+  const r = row(g, y); if (!r) return null; const t = r.v[0];
+  if (m === "total") return t;
+  if (m === "share") return r.v[5] == null || !t ? null : r.v[5]/t*100;
+  if (m === "rate") { const p = people[g]?.[y]; return p ? t/p*1000 : null; }
+  const b = row(g, y-1); return b && b.v[0] ? (t/b.v[0]-1)*100 : null;
+}
+const years = () => [...new Set(Object.values(data[kind]).flatMap(o => Object.keys(o).map(Number)))].sort();
+function setKind(k, push) {
+  kind = k; open = false; const plain = /trailer/.test(k), ys = years(), old = +$("year").value;
+  for (const b of $("kinds").children) b.setAttribute("aria-pressed", b.dataset.k === k);
+  $("metric").options[0].disabled = plain; if (plain && $("metric").value === "share") $("metric").value = "total";
+  $("year").replaceChildren(...ys.slice().reverse().map(y => new Option(y, y))); if (ys.includes(old)) $("year").value = old;
+  if (push) history.replaceState(null, "", "#"+k); draw();
+}
+function draw() {
+  const m = $("metric").value, y = +$("year").value;
+  // headline: a fact from the data on screen
+  const e = value("EU27_2020", y, "share"), eu = row("EU27_2020", y), ch = value("EU27_2020", y, "change"), what = KINDS[kind][1];
+  $("h").textContent = "New "+what.replace(/ over.*/,"")+" in Europe";
+  $("find").textContent = eu ? `The European Union registered ${nf.format(eu.v[0])} new ${what} in ${y}`+(ch == null ? "" : `, ${Math.abs(ch).toFixed(1)}% ${ch < 0 ? "fewer" : "more"} than in ${y-1}`)+"."+(e == null ? "" : ` ${e.toFixed(1)}% were battery electric.`)
+    : `New ${what} by country in ${y}. There is no total for the European Union.`;
+  // ranking
+  const all = Object.keys(data[kind]).filter(g => m !== "total" || g !== "EU27_2020").map(g => [g, value(g, y, m)]), list = all.filter(a => a[1] != null).sort((a,b) => b[1]-a[1]);
+  const top = Math.max(...list.map(a => Math.abs(a[1])), 1e-9), cut = open ? list : list.filter((a, i) => i < 12 || chosen.includes(a[0]));
+  $("rh").textContent = `${METRIC[m]}, ${y}`;
+  $("rank").innerHTML = cut.map(([g, v]) => { const c = chosen.indexOf(g); return `<li><button type="button" data-g="${esc(g)}" aria-pressed="${c >= 0}" style="--w:${Math.abs(v)/top*100}%${c >= 0 ? ";--c:"+COLOR[c] : ""}"><span>${esc(names[g])}</span><i></i><b>${show(v, m)}</b></button></li>`; }).join("");
+  $("all").hidden = list.length <= cut.length && !open; $("all").textContent = open ? "Show fewer countries" : `Show all ${list.length} countries`;
+  const no = all.filter(a => a[1] == null).map(a => names[a[0]]); $("none").hidden = !no.length; $("none").textContent = "No data for "+y+": "+no.sort().join(", ")+".";
+  lines(m); mix(y);
+}
+function lines(m) {
+  const svg = $("line"), W = svg.clientWidth || 340, H = 300, ys = years(), use = chosen.filter(g => ys.some(y => value(g, y, m) != null));
+  $("ls").textContent = METRIC[m]+", new "+KINDS[kind][1]+"."; const L = m === "total" ? 50 : 46, R = Math.min(118, W*.3), T = 14, B = 28;
+  const pts = use.map(g => ys.map(y => [y, value(g, y, m)])), vals = pts.flat().map(p => p[1]).filter(v => v != null);
+  if (!vals.length) { svg.innerHTML = `<text x="0" y="30">No data for the countries you chose.</text>`; $("tab").replaceChildren(); return; }
+  let lo = Math.min(0, ...vals), hi = Math.max(...vals, 0); const raw = (hi-lo || 1)/4, p10 = 10**Math.floor(Math.log10(raw)), step = [1,2,2.5,5,10].map(k => k*p10).find(k => k >= raw);
+  lo = Math.floor(lo/step)*step; hi = Math.ceil(hi/step)*step || step;
+  const X = y => L+(y-ys[0])/((ys.at(-1)-ys[0]) || 1)*(W-L-R), Y = v => T+(hi-v)/(hi-lo)*(H-T-B); let out = "";
+  for (let v = lo; v <= hi+step/2; v += step) out += `<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" ${Math.abs(v) < step/9 ? 'stroke-width="2"' : ""}/><text x="${L-8}" y="${Y(v)+5}" text-anchor="end">${m === "share" || m === "change" ? +v.toFixed(1)+"%" : v >= 1e3 ? short.format(v) : +v.toFixed(2)}</text>`;
+  ys.forEach((y, i) => { if ((ys.length-1-i) % (W < 420 ? 4 : 3) === 0) out += `<text x="${X(y)}" y="${H-6}" text-anchor="middle">${y}</text>`; });
+  const ends = [];
+  use.forEach((g, i) => { const c = COLOR[chosen.indexOf(g)]; let d = "", pen = false; for (const [y, v] of pts[i]) { if (v == null) { pen = false; continue; } d += (pen ? "L" : "M")+X(y).toFixed(1)+" "+Y(v).toFixed(1); pen = true; }
+    out += `<path d="${d}" fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round"/>`; const last = pts[i].findLast(p => p[1] != null);
+    out += `<circle cx="${X(last[0])}" cy="${Y(last[1])}" r="4.500" fill="${c}"/>`; ends.push({g, c, y:Y(last[1])}); });
+  ends.sort((a,b) => a.y-b.y); ends.forEach((e, i) => { if (i) e.y = Math.max(e.y, ends[i-1].y+18); }); const over = ends.at(-1).y-(H-B); if (over > 0) ends.forEach((e, i) => e.y -= over*(i+1)/ends.length);
+  for (const e of ends) out += `<text x="${W-R+10}" y="${e.y+5}" style="fill:${e.c};font-weight:600">${esc(e.g === "EU27_2020" ? "EU" : names[e.g].length > 13 ? names[e.g].slice(0,12)+"…" : names[e.g])}</text>`;
+  svg.innerHTML = out;
+  $("tab").innerHTML = `<thead><tr><th>Country</th>${ys.map(y => `<th>${y}</th>`).join("")}</tr></thead><tbody>${use.map((g, i) => `<tr><th>${esc(names[g])}</th>${pts[i].map(p => `<td>${show(p[1], m, true)}</td>`).join("")}</tr>`).join("")}</tbody>`;
+}
+function mix(y) {
+  const plain = /trailer/.test(kind); $("mixbox").hidden = plain; if (plain) return; $("ms").textContent = `Share of new ${KINDS[kind][1]} in ${y}.`; const seen = new Set();
+  $("mix").innerHTML = chosen.map(g => { const r = row(g, y); if (!r) return `<section>${esc(names[g])}: no data for ${y}</section>`;
+    const parts = FUEL.map(f => [f, Math.max(0, r.v[f[1]] ?? 0)]), sum = parts.reduce((n, p) => n+p[1], 0) || 1;
+    return `<section>${esc(names[g])}<div>${parts.filter(p => p[1]/sum > .001).map(([f, v]) => { seen.add(f[0]); const s = v/sum*100; return `<span title="${f[2]}: ${s.toFixed(1)}%" style="--w:${s}%;--c:${f[3]};--t:${f[4]};--n:light-dark(#d3d8df,#33435e)">${s >= 9 ? Math.round(s)+"%" : ""}</span>`; }).join("")}</div></section>`; }).join("");
+  $("key").innerHTML = FUEL.filter(f => seen.has(f[0])).map(f => `<span><i style="--c:${f[3]};--n:light-dark(#d3d8df,#33435e)"></i>${f[2]}</span>`).join("");
+}
+$("rank").onclick = ev => { const g = ev.target.closest("button")?.dataset.g; if (!g) return; if (chosen.includes(g)) { if (chosen.length > 1) chosen = chosen.filter(x => x !== g); } else { if (chosen.length > 3) chosen.shift(); chosen.push(g); } draw(); $("rank").querySelector(`[data-g="${g}"]`)?.focus(); };
+$("all").onclick = () => { open = !open; draw(); }; $("metric").onchange = $("year").onchange = draw;
+const get = f => fetch("data/registrations/"+f+".json").then(r => { if (!r.ok) throw Error(r.status); return r.json(); });
+Promise.all([get("registrations"), get("countries"), get("about")]).then(([r, c, a]) => {
+  for (const [k, g, y, f, v] of r) ((data[k] ??= {})[g] ??= {})[y] = {v, f}; for (const [g, n, p] of c) { names[g] = n; people[g] = p; }
+  $("upd").textContent = new Date(Object.fromEntries(a).updated+"T12:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+  $("kinds").replaceChildren(...Object.entries(KINDS).map(([k, n]) => { const b = document.createElement("button"); b.type = "button"; b.dataset.k = k; b.textContent = n[0]; b.onclick = () => setKind(k, true); return b; }));
+  const start = () => setKind(KINDS[location.hash.slice(1)] ? location.hash.slice(1) : "car"); start(); addEventListener("hashchange", start);
+  let w = 0; const ro = new ResizeObserver(() => { const n = $("line").clientWidth; if (n !== w) { w = n; lines($("metric").value); } }); ro.observe($("line"));
+}).catch(() => { $("find").textContent = "The data could not be loaded. Check your connection and reload the page."; });
+}
+</script>
+</body>
+</html>

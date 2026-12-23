@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vehicle recalls · Vehicle Data Radar</title>
+<meta name="description" content="Search official safety recalls for cars, vans, trucks, buses, motorcycles and tractors from Europe, the United States, Canada, the United Kingdom, Japan and Israel. Free, no account.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='4' fill='%230a4fa3'/%3E%3Cg fill='none' stroke='%23ffd400' stroke-width='2'%3E%3Ccircle cx='10' cy='10' r='6'/%3E%3Cpath d='M10 10l4-4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Tools"><div><a href="index.html">Vehicle Data Radar</a><a href="recalls.html" aria-current="page">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="registrations.html">Registrations</a></div></nav>
+
+<style>
+.plate{position:relative;margin-top:26px;max-width:760px}
+.plate form{display:flex;background:#fff;color:#111;border:4px solid #111;border-radius:12px;box-shadow:0 0 0 3px #fff;overflow:hidden}
+.plate form:focus-within{box-shadow:0 0 0 5px var(--plate)}
+.plate i{flex:none;width:34px;background:#003399;display:grid;place-items:end center;padding-bottom:8px}
+.plate i svg{width:20px;height:20px}
+.plate input{flex:1;border:0;background:none;padding:10px 14px;font:700 clamp(28px,6.4vw,48px)/1.2 "Barlow Condensed","Arial Narrow",Arial,sans-serif;letter-spacing:.03em;color:#111;outline:0}
+.plate input::placeholder{color:#767c86;opacity:1}
+.plate button{flex:none;border:0;background:var(--plate);color:#111;font-weight:600;padding:0 20px;min-width:64px}
+#list{position:absolute;z-index:5;left:0;right:0;top:calc(100% + 8px);margin:0;padding:6px;list-style:none;background:var(--field);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 34px #0005;max-height:min(380px,60vh);overflow:auto}
+#list li{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border-radius:8px;cursor:pointer}
+#list li[aria-selected=true],#list li:hover{background:var(--sign);color:#fff}
+#list span{font-variant-numeric:tabular-nums;opacity:.8;flex:none}
+.pop{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.pop button{border:1.5px solid #ffffffa0;background:none;color:#fff;border-radius:8px;min-height:44px;padding:0 14px;font-weight:500}
+.pop button:hover{background:#fff;color:#0a3a78}
+</style>
+<header class="band hero"><div class="in">
+  <h1>Has your vehicle been recalled?</h1>
+  <p><span id="total">More than 66,000</span> official safety recalls for cars, vans, trucks, buses, motorcycles and tractors. Six sources, one search.</p>
+  <div class="plate">
+    <form id="search" role="search">
+      <i aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="#ffd400" stroke-width="2"><circle cx="10" cy="10" r="8"/><circle cx="10" cy="10" r="4"/><path d="M10 10 16 4.500"/></svg></i>
+      <input id="q" type="text" placeholder="Brand or model" aria-label="Brand or model" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="list" aria-autocomplete="list">
+      <button>Search</button>
+    </form>
+    <ul id="list" role="listbox" aria-label="Suggestions" hidden></ul>
+  </div>
+  <div class="pop" id="pop" aria-label="Popular brands"></div>
+</div></header>
+
+<style>
+.head{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:end;justify-content:space-between}
+.head p{color:var(--soft);margin-top:6px}
+.bars{display:flex;align-items:end;gap:2px;height:120px;margin-top:22px;border-bottom:2px solid var(--ink)}
+.bars button{flex:1;height:100%;padding:0;border:0;background:none;display:flex;align-items:end}
+.bars button::before{content:"";width:100%;height:var(--h);background:var(--bar)}
+.bars button:hover::before,.bars button[aria-pressed=true]::before{background:var(--plate)!important}
+.axis{display:flex;justify-content:space-between;color:var(--soft);font-size:14px;margin-top:4px}
+.regions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.regions button{border:1.5px solid var(--line);background:none;border-radius:8px;min-height:44px;padding:0 14px}
+.regions button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.regions b{font-weight:600;font-variant-numeric:tabular-nums}
+#out{list-style:none;margin:22px 0 0;padding:0;border-top:2px solid var(--ink)}
+#out li{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:18px 0;display:grid;grid-template-columns:150px minmax(0,1fr) 24px;gap:4px 20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";grid-column:3;grid-row:1;font:600 28px/1 Barlow,sans-serif;color:var(--link);text-align:center}
+details[open] summary::after{content:"–"}
+.when{color:var(--soft);font-variant-numeric:tabular-nums}.when b{display:block;color:var(--ink);font-weight:600}
+summary h3{font-size:24px;overflow-wrap:anywhere}
+.kind{color:var(--soft);margin-top:4px;overflow-wrap:anywhere}
+.short{margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+details[open] .short{display:none}
+.alarm{display:inline-block;margin-top:8px;background:var(--warnbg);color:var(--warn);font-weight:600;padding:4px 10px;border-radius:6px}
+.more{padding:0 44px 22px 170px}.more p{max-width:72ch;white-space:pre-line;overflow-wrap:anywhere}
+.more dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 18px;margin:14px 0}
+.more dt{color:var(--soft)}.more dd{margin:0;overflow-wrap:anywhere}
+@media(max-width:640px){summary{grid-template-columns:minmax(0,1fr) 24px}summary::after{grid-column:2}.when b{display:inline;margin-inline-end:8px}.more{padding:0 0 20px}}
+.center{text-align:center;margin-top:22px}
+.wait{padding:32px 0;color:var(--soft)}
+</style>
+<main class="band"><div class="in">
+  <div class="head">
+    <div><h2 id="title">Latest recalls</h2><p id="sub" aria-live="polite">Loading the last 12 months…</p></div>
+    <button class="ghost" id="back" hidden>Back to latest recalls</button>
+  </div>
+  <div id="chart" hidden><div class="bars" id="bars" role="group" aria-label="Recalls per year. Press a bar to see only that year."></div><div class="axis"><span id="y0"></span><span id="y1"></span></div></div>
+  <div class="tools">
+    <label>Model or word<input id="word" type="text" placeholder="e.g. brake, Golf" autocomplete="off"></label>
+    <label>Vehicle type<select id="type"><option value="">All types</option></select></label>
+    <label>Year<select id="year"><option value="">All years</option></select></label>
+    <label>Order<select id="order"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="big">Most vehicles first</option></select></label>
+  </div>
+  <div class="regions" id="regions" role="group" aria-label="Country or region"></div>
+  <p class="note" id="note" hidden></p>
+  <ul id="out"></ul>
+  <div class="center"><button class="ghost" id="next" hidden>Show more</button></div>
+</div></main>
+
+
+<style>
+.about table{width:100%;border-collapse:collapse;margin-top:20px}
+.about th,.about td{text-align:start;padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.about th{color:var(--soft);font-weight:500}
+.about ul{margin:22px 0 0;padding-inline-start:20px;max-width:75ch}.about li{margin-top:8px}
+@media(max-width:700px){.about thead{display:none}.about tr{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:12px 0;border-bottom:1px solid var(--line)}.about td{border:0;padding:2px 0}.about td:nth-child(2){text-align:end;padding-inline-start:12px}.about td:nth-child(n+3){grid-column:1/-1;color:var(--soft)}}
+</style>
+<section class="band about"><div class="in">
+  <h2>Where the data comes from</h2>
+  <table><thead><tr><th>Source</th><th>Recalls</th><th>Period</th><th>Good to know</th></tr></thead><tbody id="src"></tbody></table>
+  <ul>
+    <li>A recall can affect only some units of a model. A dealer of the brand can confirm it with the VIN (vehicle identification number).</li>
+    <li>Do not add the countries together. The same defect is often recalled in several places.</li>
+    <li>More recalls does not mean a worse brand. Big brands sell more vehicles, and some countries report more than others.</li>
+    <li>No result does not mean that a vehicle is safe. Some recalls are missing, and other countries are not covered.</li>
+    <li>Tyres, child seats, spare parts and accessories are in <a href="parts.html">part recalls</a>.</li>
+  </ul>
+</div></section>
+<footer class="band"><div class="in">
+  <p>Vehicle Data Radar is an independent, free and open project. It is not an official service and is not endorsed by any government or brand. Always confirm with the manufacturer.</p>
+  <p>Safety Gate, European Commission. NHTSA, United States. Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a> (DVSA). Ministry of Land, Infrastructure, Transport and Tourism, Japan (edited). Ministry of Transport and Road Safety, Israel, <a href="https://data.gov.il/dataset/recall">data.gov.il</a>, Creative Commons Attribution (categories translated).</p>
+  <p>Data prepared on <span id="made">–</span>.</p>
+</div></footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const REGION = {EU:"Europe", US:"United States", CA:"Canada", UK:"United Kingdom", JP:"Japan", IL:"Israel"};
+const SOURCE = {
+  EU:["Safety Gate, European Commission","https://ec.europa.eu/safety-gate-alerts/","Alerts sent by national authorities. No number of vehicles."],
+  US:["NHTSA","https://www.nhtsa.gov/recalls","The type of vehicle is not stated."],
+  CA:["Transport Canada","https://open.canada.ca/data/en/dataset/1ec92326-47ef-4110-b7ca-959fab03f96d","Complete: type, system and number of vehicles."],
+  UK:["DVSA","https://www.check-vehicle-recalls.service.gov.uk/","The type is stated only for some recalls."],
+  JP:["MLIT","https://www.mlit.go.jp/en/jidosha/vehicle_recall.html","2025 is missing. The defect is in the official PDF."],
+  IL:["Ministry of Transport","https://data.gov.il/dataset/recall","Only the year is given. The defect text is in Hebrew. Some vehicle types may be wrong."]};
+// Order of the fields in each recall
+const [ID,REG,DATE,TYPES,BRANDS,MODEL,PART,DEFECT,RISK,UNITS,BUILT,WARN,BY,LINK] = Array(14).keys();
+const PAGE = 25;
+const ALIAS = {vw:"volkswagen", merc:"mercedes-benz", mercedes:"mercedes-benz", chevy:"chevrolet", vauxhall:"opel / vauxhall", opel:"opel / vauxhall",
+  "harley":"harley-davidson", beemer:"bmw", "rolls royce":"rolls-royce", "ud":"ud trucks"};
+const nf = new Intl.NumberFormat("en"), plain = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const key = s => plain(s).replace(/[^a-z0-9]/g,"");
+const slug = s => plain(s).replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+const cache = {};
+const load = name => cache[name] ??= fetch("data/recalls/"+name+".json").then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).catch(e => { delete cache[name]; throw e; });
+const day = d => d.length < 5 ? d : new Date(d+"T12:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+
+let brands = [], rows = [], found = [], shown = 0, brand = null, off = new Set(), pick = -1, turn = 0;
+
+/* ---------- search box ---------- */
+function suggest(text) {
+  const t = plain(text).trim(), k = key(t); if (!k) return [];
+  const result = [], seen = new Set();
+  const add = (b, model, score) => { const id = b[0]+"|"+model; if (!seen.has(id)) { seen.add(id); result.push({b, model, score}); } };
+  // "vw golf" -> brand + model
+  for (const [short, full] of Object.entries(ALIAS)) if (t === short || t.startsWith(short+" ")) {
+    const b = brands.find(b => plain(b[0]) === full); if (b) add(b, t.slice(short.length).trim(), 1e6);
+  }
+  for (const b of brands) {
+    const name = plain(b[0]), nk = b.k;
+    if (nk.startsWith(k)) add(b, "", 5e4 + b[1] + (nk === k ? 1e6 : 0));
+    else if (t.startsWith(name+" ")) add(b, t.slice(name.length).trim(), 1e6 + name.length);
+    else if (k.length > 2 && nk.includes(k)) add(b, "", b[1]);
+    if (k.length > 1) b[3].forEach((m, i) => { const mk = key(m); if (mk === k) add(b, m, 9e4 + b[1] / (i+1)); else if (k.length > 2 && mk.startsWith(k)) add(b, m, b[1] / (i+1)); });
+  }
+  return result.sort((a, b) => b.score - a.score).slice(0, 8);
+}
+let options = [];
+function drawList() {
+  options = suggest($("q").value); pick = -1;
+  $("list").replaceChildren(...options.map((o, i) => {
+    const li = el("li"); li.id = "o"+i; li.role = "option"; li.setAttribute("aria-selected","false");
+    li.append(el("div", o.model ? o.b[0]+" "+o.model.toUpperCase() : o.b[0]), el("span", o.model ? "model" : nf.format(o.b[1])));
+    li.onmousedown = e => e.preventDefault(); li.onclick = () => go(o); return li;
+  }));
+  $("list").hidden = !options.length; $("q").setAttribute("aria-expanded", !!options.length); $("q").removeAttribute("aria-activedescendant");
+}
+const close = () => { $("list").hidden = true; $("q").setAttribute("aria-expanded","false"); $("q").removeAttribute("aria-activedescendant"); };
+function go(o) {
+  close(); $("q").value = o.model ? o.b[0]+" "+o.model.toUpperCase() : o.b[0]; $("q").blur();
+  openBrand(o.b, o.model);
+}
+$("q").oninput = drawList; $("q").onfocus = () => { if ($("q").value) drawList(); $("q").select(); }; $("q").onblur = close;
+$("q").onkeydown = e => {
+  if (e.key === "Escape") return close();
+  if (!/^Arrow(Up|Down)$/.test(e.key) || !options.length) return;
+  e.preventDefault(); const all = $("list").children;
+  all[pick]?.setAttribute("aria-selected","false");
+  pick = (pick + (e.key === "ArrowDown" ? 1 : -1) + options.length) % options.length;
+  all[pick].setAttribute("aria-selected","true"); all[pick].scrollIntoView({block:"nearest"}); $("q").setAttribute("aria-activedescendant","o"+pick);
+};
+$("search").onsubmit = e => {
+  e.preventDefault(); const text = $("q").value.trim(); if (!text) return openLatest();
+  const o = options[pick] || suggest(text)[0]; if (o) return go(o);
+  close(); openLatest(text);
+};
+
+/* ---------- loading ---------- */
+const say = text => { $("out").replaceChildren(); const li = el("li", text, "wait"); $("out").append(li); $("next").hidden = true; };
+function reset(word) { off.clear(); $("word").value = word || ""; $("type").value = $("year").value = ""; }
+async function openBrand(b, model, quiet) {
+  const mine = ++turn; brand = b; reset(model ? model.toUpperCase() : "");
+  $("title").textContent = b[0]; $("back").hidden = false; $("sub").textContent = "Loading…"; $("chart").hidden = true; $("note").hidden = true; say("Loading "+b[0]+" recalls…");
+  if (!quiet) { if (location.hash !== "#"+b.s) history.pushState(null, "", "#"+b.s); $("title").scrollIntoView({block:"start", behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth"}); }
+  try { const part = await load("part-"+String(b[2]).padStart(2,"0")); if (mine !== turn) return; rows = part.filter(r => r[BRANDS].includes(b[0])); start(); }
+  catch { if (mine === turn) { $("sub").textContent = ""; say("The recalls could not be loaded. Check your connection and search again."); } }
+}
+async function openLatest(word) {
+  const mine = ++turn; brand = null; reset(word); $("title").textContent = "Latest recalls"; $("back").hidden = true; $("chart").hidden = true;
+  if (location.hash) history.pushState(null, "", location.pathname + location.search);
+  try { const recent = await load("recent"); if (mine !== turn) return; rows = recent; start(); }
+  catch { if (mine === turn) { $("sub").textContent = ""; say("The recalls could not be loaded. Check your connection and reload the page."); } }
+}
+function start() {
+  for (const r of rows) if (!r.code) r.text = plain([r[MODEL], r[PART], r[DEFECT], r[RISK], r[BRANDS].join(" ")].join(" ")), r.code = r[ID].toLowerCase();
+  const types = {}, years = {};
+  for (const r of rows) { for (const t of r[TYPES]) types[t] = (types[t]||0)+1; const y = r[DATE].slice(0,4); years[y] = (years[y]||0)+1; }
+  const last = t => /^(Not stated|Type not clear)$/.test(t);
+  fill("type", "All types", Object.entries(types).sort((a,b) => last(a[0])-last(b[0]) || b[1]-a[1]).map(([t,n]) => [t, `${t} (${nf.format(n)})`]));
+  fill("year", "All years", Object.keys(years).sort().reverse().map(y => [y, `${y} (${nf.format(years[y])})`]));
+  drawChart(years); update();
+}
+function fill(id, all, list) { $(id).replaceChildren(new Option(all, ""), ...list.map(([v,t]) => new Option(t, v))); }
+function drawChart(years) {
+  const list = Object.keys(years).map(Number), a = Math.min(...list), b = Math.max(...list), top = Math.max(...Object.values(years));
+  $("chart").hidden = !brand || b - a < 3; if ($("chart").hidden) return;
+  $("bars").replaceChildren(...Array.from({length: b-a+1}, (_, i) => {
+    const y = a+i, n = years[y]||0, bar = el("button"); bar.type = "button"; bar.dataset.y = y; bar.style.setProperty("--h", n ? Math.max(3, n/top*100)+"%" : "0");
+    bar.title = `${y}: ${nf.format(n)}`; bar.setAttribute("aria-label", `${y}: ${n} recalls`); bar.disabled = !n;
+    bar.onclick = () => { $("year").value = $("year").value == y ? "" : y; update(); }; return bar;
+  }));
+  $("y0").textContent = a; $("y1").textContent = b;
+}
+
+/* ---------- filters and results ---------- */
+function update() {
+  const words = plain($("word").value).split(/\s+/).filter(Boolean), type = $("type").value, year = $("year").value, order = $("order").value;
+  // Words match from their start ("208" does not match "1208" or "2085"); long codes such as a recall number match anywhere
+  const flat = w => w.replace(/-/g,""), safe = w => w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+  const tests = words.map(w => { const e = new RegExp("(^|[^a-z0-9])"+safe(w)+(/^\d+$/.test(w) ? "(?!\\d)" : "")), f = /\d/.test(w) && /[a-z]/.test(w) ? new RegExp("(^|[^a-z0-9])"+safe(flat(w))) : null;
+    return r => e.test(r.text) || (f && f.test(flat(r.text))) || (w.length > 5 && r.code.includes(w)); });
+  const base = rows.filter(r => (!type || r[TYPES].includes(type)) && (!year || r[DATE].startsWith(year)) && tests.every(t => t(r)));
+  const per = {}; for (const r of base) per[r[REG]] = (per[r[REG]]||0)+1;
+  found = base.filter(r => !off.has(r[REG]));
+  const cmp = {new:(a,b) => a[DATE] < b[DATE] ? 1 : a[DATE] > b[DATE] ? -1 : 0, old:(a,b) => a[DATE] > b[DATE] ? 1 : a[DATE] < b[DATE] ? -1 : 0, big:(a,b) => b[UNITS]-a[UNITS]};
+  found.sort(cmp[order]);
+  $("regions").replaceChildren(...Object.keys(REGION).filter(g => per[g] || rows.some(r => r[REG] === g)).map(g => {
+    const b = el("button", REGION[g]+" "); b.type = "button"; b.id = "r-"+g; b.append(el("b", nf.format(per[g]||0))); b.setAttribute("aria-pressed", !off.has(g));
+    b.onclick = () => { off.has(g) ? off.delete(g) : off.add(g); update(); $("r-"+g)?.focus(); }; return b;
+  }));
+  for (const b of $("bars").children) b.setAttribute("aria-pressed", b.dataset.y === year);
+  const filtered = found.length !== rows.length;
+  $("sub").textContent = brand ? `${nf.format(found.length)}${filtered ? " of "+nf.format(rows.length) : ""} recalls, all years`
+    : `${nf.format(found.length)}${filtered ? " of "+nf.format(rows.length) : ""} recalls in the last 12 months. Search a brand to see its full history.`;
+  const hiddenTypes = type && type !== "Not stated" ? rows.filter(r => r[TYPES][0] === "Not stated").length : 0;
+  $("note").hidden = !hiddenTypes;
+  $("note").textContent = `${nf.format(hiddenTypes)} recalls without a stated vehicle type are not shown, for example all from the United States and Japan.`;
+  shown = 0; $("out").replaceChildren(); more();
+  if (!found.length) say(brand ? `No ${brand[0]} recalls match these filters. Try another word, or remove a filter.` : "No recalls match in the last 12 months. Search a brand to look at all years.");
+}
+function more() {
+  $("out").append(...found.slice(shown, shown+PAGE).map(card)); shown += PAGE;
+  $("next").hidden = shown >= found.length;
+}
+$("next").onclick = () => { const i = shown; more(); $("out").children[i]?.querySelector("summary").focus(); };
+const link = r => r[LINK] || {US:"https://www.nhtsa.gov/recalls?nhtsaId="+r[ID], CA:"https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn="+r[ID].slice(3)}[r[REG]] || SOURCE[r[REG]][1];
+const system = s => { s = s.split(":").slice(0,2).join(", ").toLowerCase(); return s && !/^(other|not entered)$/.test(s) ? s[0].toUpperCase()+s.slice(1) : ""; };
+function card(r) {
+  const li = el("li"), d = el("details"), s = el("summary"), when = el("div", null, "when"), main = el("div");
+  when.append(el("b", REGION[r[REG]]), document.createTextNode(day(r[DATE])));
+  const models = r[MODEL].length > 90 ? r[MODEL].slice(0,90).replace(/,?\s\S*$/,"")+"…" : r[MODEL], names = r[BRANDS].slice(0,3).join(", ")+(r[BRANDS].length > 3 ? "…" : "");
+  main.append(el("h3", names === "Not stated" ? models || "Brand not stated" : names+" "+models));
+  const kind = [r[TYPES].filter(t => t !== "Not stated").join(" / "), system(r[PART])].filter(Boolean).join(" · "); if (kind) main.append(el("p", kind, "kind"));
+  if (r[WARN]) main.append(el("p", [r[WARN].includes("drive") && "Do not use until repaired", r[WARN].includes("park") && "Park outside, away from buildings"].filter(Boolean).join(". "), "alarm"));
+  const he = r[REG] === "IL", short = el("p", r[DEFECT], "short"); if (he) { short.lang = "he"; short.dir = "rtl"; } main.append(short);
+  s.append(when, main); d.append(s);
+  d.ontoggle = () => { if (!d.open || d.querySelector(".more")) return;           // details are drawn only when opened
+    const box = el("div", null, "more"), text = el("p", r[DEFECT]); if (he) { text.lang = "he"; text.dir = "rtl"; }
+    box.append(text); const dl = el("dl"), add = (t, v) => { if (v) dl.append(el("dt", t), el("dd", v)); };
+    add(r[REG] === "UK" ? "Concern" : "Risk", r[RISK]); add("Models", r[MODEL].length > 90 ? r[MODEL] : ""); add("Brands", r[BRANDS].length > 3 ? r[BRANDS].join(", ") : "");
+    add("Vehicles affected", r[UNITS] ? nf.format(r[UNITS])+" in "+(r[REG] === "US" || r[REG] === "UK" ? "the " : "")+REGION[r[REG]] : ""); add("Built", r[BUILT]);
+    add("Reported by", r[BY]); add("Reference", r[ID].replace(/^(CA|UK|IL)-/,"")); box.append(dl);
+    const a = el("a", r[REG] === "JP" ? "Open the official PDF" : /UK|IL/.test(r[REG]) ? "Open the official website" : "Open the official notice"); a.href = link(r); a.target = "_blank"; a.rel = "noopener"; box.append(a); d.append(box);
+  };
+  li.append(d); return li;
+}
+let timer; $("word").oninput = () => { clearTimeout(timer); timer = setTimeout(update, 180); };
+for (const id of ["type","year","order"]) $(id).onchange = update;
+$("back").onclick = () => { $("q").value = ""; openLatest(); };
+function route() { const b = brands.find(b => b.s === location.hash.slice(1)); if (b) { $("q").value = b[0]; openBrand(b, "", true); } else { $("q").value = ""; openLatest(); } }
+addEventListener("popstate", route);
+
+/* ---------- start ---------- */
+load("about").then(about => {
+  const get = Object.fromEntries(about.map(a => [a[0], a]));
+  $("total").textContent = nf.format(Object.keys(REGION).reduce((n, g) => n + get[g][1], 0)); $("made").textContent = day(get.made[1]);
+  $("src").replaceChildren(...Object.keys(REGION).map(g => {
+    const tr = el("tr"), name = el("td"), a = el("a", SOURCE[g][0]); a.href = SOURCE[g][1]; name.append(el("b", REGION[g]), el("br"), a);
+    tr.append(name, el("td", nf.format(get[g][1]), "num"), el("td", `${get[g][2]} to ${day(get[g][3])}`), el("td", SOURCE[g][2])); return tr;
+  }));
+}).catch(() => {});
+load("brands").then(list => {
+  brands = list; const used = new Set();
+  for (const b of brands) { b.k = key(b[0]); let s = slug(b[0]) || "brand", n = 2; while (used.has(s)) s = slug(b[0])+"-"+n++; used.add(s); b.s = s; }
+  $("pop").replaceChildren(...["Toyota","Volkswagen","Ford","Mercedes-Benz","Volvo Trucks","Scania","Yamaha","New Holland"].map(n => brands.find(b => b[0] === n)).filter(Boolean).map(b => { const x = el("button", b[0]); x.type = "button"; x.onclick = () => go({b, model:""}); return x; }));
+  route();
+}).catch(() => openLatest());
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vehicle Data Radar</title>
+<meta name="description" content="Free tools with official open data about vehicles: recalls of vehicles, parts and accessories, and new registrations by country.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='4' fill='%230a4fa3'/%3E%3Cg fill='none' stroke='%23ffd400' stroke-width='2'%3E%3Ccircle cx='10' cy='10' r='6'/%3E%3Cpath d='M10 10l4-4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Tools"><div><a href="index.html" aria-current="page">Vehicle Data Radar</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="registrations.html">Registrations</a></div></nav>
+<style>
+.home h1{max-width:14ch}
+.signs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+@media(max-width:980px){.signs{grid-template-columns:minmax(0,1fr)}}
+.signs a{display:flex;flex-direction:column;gap:10px;padding:clamp(28px,4vw,48px) max(3.500vw,20px);text-decoration:none;color:#111;background:var(--plate);min-height:340px}
+.signs a+a{background:light-dark(#11151c,#060a11);color:#fff}.signs a+a+a{background:light-dark(#e9f0fa,#16243b);color:var(--ink)}
+.signs h2{font-size:clamp(34px,5vw,48px)}.signs a:hover h2{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.signs p{max-width:44ch;font-size:18px}.signs svg{width:100%;max-width:420px;height:auto;margin-top:auto;padding-top:18px}
+.signs text{font:700 30px "Barlow Condensed","Arial Narrow",Arial,sans-serif}
+.facts ul{margin:18px 0 0;padding-inline-start:20px;max-width:70ch}.facts li{margin-top:8px}
+</style>
+<header class="band hero home"><div class="in">
+  <h1>Official vehicle data, easy to search</h1>
+  <p>Governments publish a lot of data about vehicles, but it is hard to find and hard to read. These free tools put it in one place.</p>
+</div></header>
+<main>
+  <div class="signs">
+    <a href="recalls.html"><h2>Vehicle recalls</h2><p>Search a brand or model and see its official recalls in Europe, the United States, Canada, the United Kingdom, Japan and Israel.</p>
+      <svg viewBox="0 0 420 96" aria-hidden="true"><rect x="4" y="8" width="412" height="80" rx="10" fill="#fff" stroke="#111" stroke-width="5"/><path d="M6.500 18a8 8 0 0 1 8-8H48v76H14.500a8 8 0 0 1-8-8z" fill="#003399"/><g fill="none" stroke="#ffd400" stroke-width="3"><circle cx="27" cy="64" r="11"/><path d="m27 64 8-8"/></g><text x="68" y="60" fill="#111" style="font-size:40px;letter-spacing:.04em">BRAND OR MODEL</text></svg></a>
+    <a href="parts.html"><h2>Part recalls</h2><p>Check tyres, child car seats, motorcycle helmets, brakes, lights and accessories, by brand, product or part number.</p>
+      <svg viewBox="0 0 420 150" aria-hidden="true"><g fill="none" stroke="#fff"><circle cx="75" cy="78" r="58" stroke-width="22"/><circle cx="75" cy="78" r="34" stroke="#ffd400" stroke-width="6"/><g stroke="#ffd400" stroke-width="6"><path d="M75 46v64M47 62l56 32M47 94l56-32"/></g><g stroke="#111" stroke-width="4"><path d="M75 8v12M75 136v12M5 78h12M133 78h12M25 28l9 9M116 119l9 9M125 28l-9 9M34 119l-9 9"/></g></g><g transform="translate(190 0)"><path d="M12 92C6 40 40 18 88 20c48 2 72 34 72 70v26c0 8-6 12-14 12H84c-10 0-16-6-20-14L52 92z" fill="#fff"/><path d="M12 92C8 62 22 44 40 36l52 6c8 1 12 6 12 14v26c0 6-4 10-10 10z" fill="#ffd400" stroke="#111" stroke-width="5"/></g></svg></a>
+    <a href="registrations.html"><h2>New registrations</h2><p>Compare how many new cars, vans, trucks, buses and motorcycles each European country registers, and how many are electric.</p>
+      <svg viewBox="0 0 420 150" id="mini" role="img" aria-label="Battery electric share of new cars"></svg></a>
+  </div>
+  <section class="band facts"><div class="in"><h2>What you can expect</h2>
+    <ul><li>Only official and open sources, always named and linked.</li><li>No account, no cookies and no advertising.</li><li>The limits of the data are explained on each page.</li><li>The code and the notebooks that prepare the data are open.</li></ul>
+    <p class="note">In preparation: real fuel use compared with the official figure.</p></div></section>
+</main>
+<footer class="band"><div class="in"><p>Vehicle Data Radar is an independent, free and open project. It is not an official service and is not endorsed by any government or brand.</p></div></footer>
+<script>
+{
+// Small chart with the newest numbers from the registrations file
+const pick = [["NO","Norway"],["EU27_2020","EU"],["ES","Spain"]];
+fetch("data/registrations/registrations.json").then(r => r.json()).then(rows => {
+  const last = Math.max(...rows.map(r => r[2])), cars = rows.filter(r => r[0] === "car" && r[2] === last);
+  document.getElementById("mini").innerHTML = pick.map(([g, n], i) => { const r = cars.find(c => c[1] === g); if (!r) return ""; const s = r[4][5]/r[4][0]*100, y = 14+i*46;
+    return `<text x="0" y="${y+27}" fill="currentColor">${n}</text><rect x="92" y="${y}" width="${s*2.4}" height="34" fill="var(--bar)"/><text x="${100+s*2.4}" y="${y+27}" fill="currentColor">${Math.round(s)}%</text>`; }).join("");
+  document.getElementById("mini").setAttribute("aria-label", "Battery electric share of new cars in "+last);
+}).catch(() => {});
+}
+</script>
+</body>
+</html>
