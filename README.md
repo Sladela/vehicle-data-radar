@@ -8,6 +8,7 @@ Free tools with official open data about vehicles. No account and no tracking.
 |---|---|---|
 | Vehicle recalls | Search a brand or model and see its official recalls in six regions | `recalls.html` |
 | Part recalls | Search recalls of tyres, child car seats, helmets, brakes, lights and other products | `parts.html` |
+| Part numbers | Write a part number and see the numbers of other manufacturers for the same part | `cross.html` |
 | New registrations | Compare new vehicles by country, year and type of energy | `registrations.html` |
 
 In preparation: real fuel use compared with the official figure.
@@ -23,6 +24,7 @@ In preparation: real fuel use compared with the official figure.
 | Recalls, Japan | MLIT (2025 is missing) | 2012 |
 | Recalls, Israel | Ministry of Transport | 2000 |
 | Part recalls | NHTSA, Transport Canada, Safety Gate, DVSA, MLIT | 1969 |
+| Part numbers | PUB LOG, US Defense Logistics Agency | Edition of November 2026 |
 | New registrations, Europe | Eurostat | 2012 or 2013 |
 
 ## How it works
@@ -36,12 +38,16 @@ In preparation: real fuel use compared with the official figure.
 2. Download the zip file from the `output` folder: `recalls_data.zip`, `parts_data.zip` or `registrations_data.zip`.
 3. Unzip it and replace the folder `data/recalls`, `data/parts` or `data/registrations` of this project.
 
+For the part numbers, download PUB LOG from the US Defense Logistics Agency and run the scripts in `tools/cross`.
+
 ## Limits
 
 - Recalls: only the manufacturer can confirm if one vehicle is affected, using its VIN.
 - Recalls: do not add the countries together. The same defect is often recalled in several places.
 - Recalls: more recalls does not mean a worse brand.
 - Part recalls: the product groups are made for this project with word rules. Japan covers only tyres and child seats.
+- Part numbers: strong in trucks, engines, filters and bearings, with few parts of European and Asian cars. "Same part" does not say that the part fits your vehicle. Always check with the manufacturer.
+- Part numbers: the list of manufacturers by country was written by hand and is not complete.
 - Registrations: some countries do not send every year or every type of energy. The page shows what is missing.
 - Registrations: the source has no brands or models.
 
@@ -56,5 +62,6 @@ The code is under the MIT licence (see `LICENSE`). The data keeps the licence of
 - MLIT, Japan. Edited and cleaned for this project.
 - Ministry of Transport and Road Safety, Israel (data.gov.il), Creative Commons Attribution. Categories translated.
 - Eurostat, European Union. Energy groups calculated for this project.
+- PUB LOG, public catalogue of the US Defense Logistics Agency. Brand names belong to their owners.
 
 This project is independent and is not endorsed by any of these organisations.
