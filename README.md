@@ -1,6 +1,6 @@
 # Vehicle Data Radar
 
-Free tools with official open data about vehicles. No account and no tracking.
+Free tools with official open data about vehicles. No account and no cookies. Visits are counted without knowing who you are, with [GoatCounter](https://www.goatcounter.com/).
 
 **Open the website:** https://sladela.github.io/vehicle-data-radar/
 
