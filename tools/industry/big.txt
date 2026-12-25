@@ -78,11 +78,11 @@ DEU|Gigant|https://www.gigant.com|P|trailer|axles
 DEU|Diesel Technic (DT Spare Parts)|https://www.dieseltechnic.com|P|truck,bus,trailer|spare parts
 DEU|febi bilstein|https://www.bilsteingroup.com|P|car,truck|spare parts
 DEU|Meyle|https://www.meyle.com|P|car,van|spare parts
-DEU|Winkler|https://www.winkler.com|O|truck,trailer,bus,agri|distributor of spare parts
-DEU|Europart|https://www.europart.net|O|truck,trailer,bus|distributor of spare parts
-DEU|Granit Parts|https://www.granit-parts.com|O|agri,off|distributor of spare parts
-DEU|Kramp (Germany)|https://www.kramp.com|O|agri|distributor of spare parts
-DEU|LKQ Europe (Stahlgruber)|https://www.stahlgruber.de|O|car,van|distributor of spare parts
+DEU|Winkler|https://www.winkler.com|D|truck,trailer,bus,agri|distributor of spare parts
+DEU|Europart|https://www.europart.net|D|truck,trailer,bus|distributor of spare parts
+DEU|Granit Parts|https://www.granit-parts.com|D|agri,off|distributor of spare parts
+DEU|Kramp (Germany)|https://www.kramp.com|D|agri|distributor of spare parts
+DEU|LKQ Europe (Stahlgruber)|https://www.stahlgruber.de|D|car,van|distributor of spare parts
 DEU|Motorservice|https://www.ms-motorservice.com|P|car,truck,agri,off|engine parts
 DEU|Schaeffler Vehicle Lifetime Solutions|https://vehiclelifetimesolutions.schaeffler.com|P|car,truck,agri|clutches,bearings
 DEU|Bosch Mobility|https://www.bosch-mobility.com|P|car,truck,off,moto|electronics,brakes
@@ -257,8 +257,8 @@ FRA|Facom|https://www.facom.fr|W|car,truck|tools
 FRA|Capelec|https://www.capelec.fr|W|car,truck|workshop equipment and tools
 FRA|GYS|https://www.gys.fr|W|car,truck|battery chargers,welding
 FRA|Clas|https://www.clas.com|W|car,truck|workshop equipment and tools
-FRA|Autodistribution|https://www.autodistribution.fr|O|car,van,truck|distributor of spare parts
-FRA|Groupauto France|https://www.groupauto.fr|O|car,truck|distributor of spare parts
+FRA|Autodistribution|https://www.autodistribution.fr|D|car,van,truck|distributor of spare parts
+FRA|Groupauto France|https://www.groupauto.fr|D|car,truck|distributor of spare parts
 FRA|Masternaut|https://www.masternaut.com|O|truck,van|fleet telematics
 FRA|Volvo Trucks (France)|https://www.volvotrucks.fr|I|truck|trucks
 FRA|Scania (France)|https://www.scania.com/fr|I|truck,bus|trucks

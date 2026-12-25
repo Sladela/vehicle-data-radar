@@ -1,7 +1,7 @@
 """Germany, Italy and France: the member lists of the associations. Uses add() of join.py."""
 import json,re
 def lists(add):
-    D=json.load(open('raw/dirs2.json')); R=json.load(open('raw/dirs3.json')); KD=dict(V='Vehicle maker',B='Body and trailer maker',P='Parts and systems maker',W='Workshop tools and diagnostics',I='Importer or national branch',O='Other company of the industry')
+    D=json.load(open('raw/dirs2.json')); R=json.load(open('raw/dirs3.json')); KD=dict(V='Vehicle maker',B='Body and trailer maker',P='Parts and systems maker',W='Workshop tools and diagnostics',I='Importer or national branch',O='Other company of the industry',D='Distributor or dealer')
     ok=lambda w:w and 'localhost' not in w and '@' not in w and '.' in w
     for l in open('big.txt'):
         cc,n,w,k,c,h=l.rstrip('\n').split('|'); add(cc,n,w,KD[k],c.split(','),'Company website',h.split(','))
@@ -76,3 +76,33 @@ def lists(add):
     except FileNotFoundError: E=[]
     for x in E:
         if not re.search('DIAMANTES|EMAG|CDE E|HENNIG|COUP ECO|ELHYTE|POWERCHARGE|LIEBHERR|GH FRANCE|AMCS|LEMAN',x['n']): add('FRA',x['n'],x['w'],KD['V'] if x['v'] else KD['P'],['off'],'Evolis',['construction and handling machines'] if x['v'] else ['parts for construction machines'])
+
+def germany2(add):
+    """Distributors, dealers of machines, workshop equipment, caravans and tuning of Germany."""
+    O=json.load(open('raw/de2.json')); D_='Distributor or dealer'; W_='Workshop tools and diagnostics'; P_='Parts and systems maker'
+    TR=re.compile(r'winkler|besko|europart|hofmei|leven|lkw-teile|nart24|ntec|wpk|schirmbeck|heil-und|hattingen|pe\.de|profi-parts|federn-oss|brechmann|templin'); NM={'topran.de':'Topran (Hans Pries)','allianceautomotive.de':'Alliance Automotive Group Germany','weltderautoteile.de':'Wacker + Döbler','goehrum.de':'Göhrum Fahrzeugteile','emmy-klooss.de':'Emmy Klooss Fahrzeugteile','ft-hattingen.de':'Fahrzeugtechnik Hattingen','nart24.de':'Nart Nutzfahrzeugtechnik','mafi-kfz.de':'MAFI Kfz-Teile','dasis.de':'Dasis','wm.de':'WM SE'}
+    for x in O['gva']:
+        d=re.sub(r'^https?://(www\.)?','',x['w']).split('/')[0]
+        if len(x['n'])<3 or 'carglass' in d or d in('hartje.de','matthies.de','winkler.de','europart.net','stahlgruber.de'): continue
+        w='' if d.endswith(':') or not d else x['w']; t=['truck','trailer','bus'] if TR.search(d) else ['bus'] if 'hattingen' in d else ['car','van']
+        mk=d in('topran.de','diederichs.com','pe.de','paul-schmidt.de','menbaa.de','heinzmann-autotechnik.de'); add('DEU',NM.get(d,x['n']),w,P_ if d in('diederichs.com','pe.de','topran.de') else D_,t,'GVA',['spare parts'] if mk else ['distributor of spare parts'])
+    G={'Baumaschinen und Baugeräte':'construction machines','Arbeitsbühnen':'access platforms','Flurförderzeuge':'forklifts','Bauaufzüge':'building hoists'}; MK=re.compile(r'^(Bergmann Masch|BOMAG|Böcker|CLARK|GEDA|Haulotte|Kässbohrer Gel|PALFINGER PL|RUTHMANN|Wacker Neuson|SENNEBOGEN|Zeppelin R|MOOG|HEMATEC|Jungheinrich|STILL|Linde M|Atlas Masch|WEYCOR|Schäffer|Teupen|Paus|Hermann Paus)',re.I); NAT=re.compile(r'Ahern|Alimak|EP Equip|Epiroc|Infracore|Hyster|JCB|Jekko|JLG|LGMG|MANITOU D|Merlo|Loxam|Boels|KILOUTOU|C\.M\.C|Liebherr|Toyota|Volvo|Komatsu|Kubota|Yanmar|Takeuchi|Bobcat|Doosan|Genie|Terex|Dingli|Sinoboom|Zoomlion|XCMG|SANY|Logisnext|Mecalac|Combilift|Crown|Hangcha|Magni|Snorkel|Skyjack|Hinowa|Socage|Develon',re.I)
+    for x in O['bbi']:
+        g=[G[z] for z in x['g'] if z in G]
+        if not g or re.search(r'Messe|Interim|Lotsen|Eternity|E/D/E|NORDWEST|Galabau|Akademie|Greener|MODULE|Elektro Seeger|Gebr\.? Driss',x['n']) or g==['building hoists'] and 'GEDA' not in x['n']: continue
+        add('DEU',x['n'],x['w'],'Vehicle maker' if MK.search(x['n']) else 'Importer or national branch' if NAT.search(x['n']) else D_,['off'],'bbi',g if MK.search(x['n']) else ['sales and rental of '+' and '.join(g)])
+    NO=re.compile(r'Verlag|Zeitung|Messe|Werbe|Assekur|Presse|Fachmedien|Media |Marketing GmbH|Marktplatz|Software|Kennzeichen|GoodYear Retail',re.I); MP=dict(Leichtmetall='wheels',Schmieder='wheels',Räder='wheels',Sportauspuff='exhaust systems',Sportschall='exhaust systems',Katalys='exhaust systems',Fahrwerk='suspension',Reifenherst='tyres',Bremsen='brakes',Brems='brakes',Zusatzsteuer='engine electronics',Chiptuning='engine electronics',Lichttechnik='lighting',Turbo='turbochargers',Carbon='body parts',Karosserie='body parts',Pflege='car care',Folie='films')
+    for x in O['vdat']:
+        if NO.search(x['n']+' '+x['g']): continue
+        h=list(dict.fromkeys(v for k,v in MP.items() if k.lower() in x['g'].lower())); add('DEU',re.sub(r',? Inh\..*| – .*| NDL .*','',x['n']),x['w'],P_,['car'],'VDAT',h or ['tuning and accessories'])
+    AN={'igema.com':'Igema','rsu.de':'RSU','werkstattservice.gmbh':'WS WerkstattService','eurodft.com':'EuroDFT','xn--ahs-prftechnik-lsb.de':'AHS Prüftechnik','woszidlo.com':'Woszidlo','ath-heinl.de':'ATH-Heinl','avlditest.com':'AVL DiTEST (Germany)','bartecautoid.de':'Bartec Auto ID','balzer-mm.de':'Balzer','autopstenhoj.com':'Autopstenhoj','betz-werkstatttechnik.de':'Betz Werkstatttechnik','bodi-data.de':'Bodi-Data','bmtest.dk':'BM Test Equipment','boxenteam.com':'Boxenteam','cartesy.de':'Cartesy','cemb.com':'Cemb (Germany)','consul-gmbh.com':'Consul','coonrapids.de':'Coon Rapids','cosber.de':'Cosber Europe','flaco.de':'Flaco','haweka.com':'Haweka','haweka-glauchau.de':'Haweka Glauchau','herrmann-lifts.com':'Herrmann lifts','heka-online.de':'Heka','hedson.com':'Hedson','hofmann-megaplan.com':'Hofmann Megaplan','hunter.com':'Hunter Engineering (Germany)','jab-becker.de':'J.A. Becker & Söhne','katec.de':'Katec','knestel.de':'Knestel','landerer-werkstatt-technik.de':'Landerer','longus.de':'Longus','omerlift.de':'Omer Deutschland','rapid-group.de':'Rapid Group','hebebuehne24.de':'Hebebuehne24','rotarylift.com':'Rotary','ryme.com':'Ryme (Germany)','saxon-junkalor.de':'Saxon Junkalor','tachocontrol.de':'Tachocontrol','s-tec-germany.de':'s.tec Germany','sensors-inc.com':'Sensors','saxon.de':'','sherpa.de':'Sherpa Autodiagnostik','sintron.net':'Sintron','snapon-totalshopsolutions.com':'Snap-on Total Shop Solutions','tauchnitz.de':'Tauchnitz','tecservice360.com':'TecService360','tecalliance.net':'TecAlliance','twinbusch.de':'Twin Busch','truckcon.de':'Truckcon','vsgdover.com':'Vehicle Service Group','waeco.com':'Waeco','wmswagner.de':'WMS Wagner','wow-portal.com':'WOW! Würth Online World','haynespro.com':'HaynesPro','herthundbuss.com':'Herth+Buss','heil-kfzteile.de':'Heil Kfz-Teile','infinitytechworks.com':'Infinity TechWorks'}
+    TK={'igema.com','truckcon.de','heka-online.de','katec.de','consul-gmbh.com','herrmann-lifts.com','flaco.de','eurodft.com'}
+    for x in O['asa']:
+        d=re.sub(r'^https?://(www\.)?','',x['w']).split('/')[0].lower(); n=AN.get(d)
+        if n: add('DEU',n,x['w'],P_ if d=='herthundbuss.com' else D_ if d=='heil-kfzteile.de' else W_,['car']+(['truck'] if d in TK else []),'ASA',['electrical parts'] if d=='herthundbuss.com' else ['workshop equipment and tools'])
+    CN={'bimobil':'Bimobil','concorde':'Concorde','cs-reise':'CS Reisemobile','euramobil':'Eura Mobil','frankia':'Frankia','hobby':'Hobby','knaus':'Knaus','la-strada':'La Strada','lmc':'LMC','morelo':'Morelo','niesmann':'Niesmann+Bischoff','phoenix':'Phoenix Reisemobile','poessl':'Pössl','robeta':'Robeta','sunlight':'Sunlight','tabbert':'Tabbert','weinsberg':'Weinsberg','westfalia':'Westfalia','wingamm':'','woelcke':'Woelcke','hymer':'Hymer','reimo':'Reimo','forster':'Forster','carado':'Carado','laika':'','volkner':'Volkner Mobil','vario':'Variomobil'}
+    for x in O['civd']:
+        n=next((v for k,v in CN.items() if k in x['w'].lower()),None)
+        if n: add('DEU',n,x['w'],'Vehicle maker',['car','trailer'] if n in('Hobby','Knaus','LMC','Hymer','Tabbert','Weinsberg') else ['car'],'CIVD',['motorhomes','caravans'] if n in('Hobby','Knaus','LMC','Hymer','Tabbert','Weinsberg') else ['motorhomes'])
+    for l in open('de3.txt'):
+        n,w,k,c,h=l.rstrip('\n').split('|'); add('DEU',n,w,dict(D=D_,P=P_,W=W_,V='Vehicle maker',B='Body and trailer maker',I='Importer or national branch')[k],c.split(','),'Company website',h.split(','))

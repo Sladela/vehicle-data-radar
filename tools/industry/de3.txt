@@ -1,0 +1,98 @@
+Auger|https://www.auger-autotechnik.de|P|truck,bus,trailer|spare parts for trucks
+Trucktec Automotive|https://www.trucktec.de|P|truck,car,van|spare parts for trucks
+Peters Fahrzeugteile|https://www.peters-fahrzeugteile.de|P|truck,trailer|wheel hub and axle parts
+Dr. Motor Automotive|https://www.dr-motor.eu|P|car|gaskets
+Textar|https://www.textar.com|P|car,truck|brakes
+Jurid|https://www.jurid.com|P|car,truck|brakes
+Bilstein|https://www.bilstein.com|P|car,van|suspension
+Sachs Performance|https://www.zf.com/products/en/aftermarket|P|car,truck|clutches,suspension
+Lemförder|https://aftermarket.zf.com/en/lemfoerder/|P|car,truck|steering and suspension
+Pierburg|https://www.pierburg.com|P|car,truck|engine parts
+Elring|https://www.elring.com|P|car,truck,agri|gaskets
+Victor Reinz|https://www.reinz.com|P|car,truck,agri|gaskets
+Banner Batterien Deutschland|https://www.bannerbatterien.com/de-de|I|car,truck,agri|batteries
+Varta Automotive|https://www.varta-automotive.com|P|car,truck,agri,off,moto|batteries
+Osram Automotive|https://www.osram.de/ecat|P|car,truck|lighting
+Hoppecke|https://www.hoppecke.com|P|off|batteries for forklifts
+Kongsberg Automotive Germany|https://www.kongsbergautomotive.com|P|truck|gear shift systems
+Haldex Germany|https://www.haldex.com|P|truck,trailer,bus|brakes and compressed air
+Wabco|https://www.wabco-customercentre.com|P|truck,trailer,bus|brakes and compressed air
+Rockinger|https://www.rockinger.com|P|truck,trailer,agri|coupling parts
+Tridec|https://www.tridec.com|P|trailer|steering systems for trailers
+Aspöck Systems Germany|https://www.aspoeck.com|P|trailer,truck,agri|lighting
+Dhollandia Deutschland|https://www.dhollandia.com|I|truck,van,trailer|tail lifts
+Palfinger Deutschland|https://www.palfinger.com/de-de|I|truck|loader cranes
+Hiab Germany|https://www.hiab.com/de|I|truck|loader cranes
+Hyva Germany|https://www.hyva.com|I|truck,trailer|tipping hydraulics
+Thermo King Deutschland|https://www.thermoking.com|I|truck,trailer,bus,van|refrigeration units
+Carrier Transicold Deutschland|https://www.carrier.com/truck-trailer/de/eu/|I|truck,trailer|refrigeration units
+Valeo Thermal Bus Systems|https://www.valeo-thermalbus.com|P|bus|air conditioning
+Konvekta|https://www.konvekta.de|P|bus,truck,agri,off|air conditioning
+Voss Automotive|https://www.voss-automotive.net|P|truck,car|connectors and lines
+Continental Automotive Aftermarket (VDO)|https://www.vdo.com|P|truck,bus,car|tachographs,electronics
+Stoneridge Electronics Germany|https://www.stoneridgeelectronics.com|P|truck,bus|tachographs
+Kienzle Automotive|https://www.kienzle-automotive.com|D|truck,bus|tachographs and telematics
+Isringhausen|https://www.isri.de|P|truck,bus,agri|seats
+Kiesel|https://www.kiesel.net|D|off|construction machines
+Schlüter Baumaschinen|https://www.schlueter-baumaschinen.de|D|off|construction machines
+BayWa Technik|https://www.baywa.de|D|agri|farm machines
+Agravis Technik|https://www.agravis-technik.de|D|agri|farm machines
+LVD Krone|https://www.lvd-krone.de|D|agri|farm machines
+Wilhelm Fricke|https://www.fricke.de|D|agri|farm machines and spare parts
+TVH Germany|https://www.tvh.com|D|off,agri|spare parts for forklifts
+Prillinger Germany|https://www.prillinger.com|D|agri|spare parts for farm machines
+Carat|https://www.carat-automotive.de|D|car,van,truck|group of parts distributors
+ATR|https://www.atr.de|D|car,van|group of parts distributors
+Coparts|https://www.coparts.de|D|car,truck|group of parts distributors
+Temot International|https://www.temot.com|D|car,van,truck|group of parts distributors
+Autodoc|https://www.autodoc.de|D|car,van,truck,moto|online shop of spare parts
+A.T.U|https://www.atu.de|D|car,van|spare parts and workshops
+Inter Cars Deutschland|https://www.intercars.de|D|car,truck|distributor of spare parts
+Tip Trailer Services Germany|https://www.tip-group.com|D|trailer|rental and service of trailers
+BPW Aftermarket Group|https://www.bpw-aftermarket-group.com|D|trailer,truck|distributor of spare parts
+Schwarzmüller Germany|https://www.schwarzmueller.com|I|trailer|semi-trailers
+Wielton Germany|https://www.wielton.com.pl/de/|I|trailer|semi-trailers
+Kempf|https://www.kempf.de|B|trailer|tippers
+Berger Fahrzeugtechnik (Germany)|https://www.berger-ecotrail.com|I|trailer|light semi-trailers
+WECON|https://www.wecon.de|B|truck,trailer|swap bodies
+Ackermann Fahrzeugbau|https://www.ackermann-fahrzeugbau.de|B|truck,trailer|bodies for trucks
+Junge Fahrzeugbau|https://www.junge-fahrzeugbau.de|B|truck,trailer|bodies for trucks
+Saxas|https://www.saxas.de|B|truck,trailer|bodies for trucks
+Schutz Fahrzeugbau|https://www.schutz-fahrzeugbau.de|B|truck|bodies for vans
+Hüffermann|https://www.hueffermann.de|B|trailer,truck|trailers for containers
+Ellermann|https://www.ellermann.de|B|trailer|swap body trailers
+Trailer Dynamics|https://www.trailerdynamics.de|B|trailer|electric trailers
+Schörling|https://www.buchermunicipal.com|V|truck,off|sweepers
+Hako Multicar|https://www.hako.com|V|truck,off|municipal vehicles
+Schmidt (Aebi Schmidt)|https://www.aebi-schmidt.com/de|V|truck,off,agri|municipal vehicles
+Tuchel Technik|https://www.tuchel.com|V|off,agri|sweepers
+Mercedes-Benz Special Trucks Unimog|https://special.mercedes-benz-trucks.com|V|truck,agri|Unimog
+Ford Trucks Germany|https://www.fordtrucks.de|I|truck|trucks
+BYD Trucks Germany|https://www.bydeurope.com|I|truck,bus|electric trucks and buses
+Ebusco Germany|https://www.ebusco.com|I|bus|electric buses
+Solaris Germany|https://www.solarisbus.com/de|I|bus|buses
+VDL Bus & Coach Germany|https://www.vdlbuscoach.com/de|I|bus|buses
+Temsa Germany|https://www.temsa.com/de|I|bus|coaches
+Otokar Germany|https://www.otokar.com|I|bus|buses
+Karsan Germany|https://www.karsan.com/de|I|bus|buses
+Auwärter|https://www.auwaerter-busse.de|B|bus|buses
+K-Bus|https://www.k-bus.de|D|bus|buses
+Case IH Germany|https://www.caseih.com/de-de/deutschland|I|agri|tractors
+New Holland Germany|https://agriculture.newholland.com/de-de/europe|I|agri|tractors
+Massey Ferguson Germany|https://www.masseyferguson.com/de_de.html|I|agri|tractors
+Valtra Germany|https://www.valtra.de|I|agri|tractors
+Steyr Germany|https://www.steyr-traktoren.com/de-de/agriculture|I|agri|tractors
+SDF Germany (Same)|https://www.sdfgroup.com|V|agri|tractors
+Zetor Germany|https://www.zetor.de|I|agri|tractors
+Kuhn Germany|https://www.kuhn.de|I|agri|farm machines
+Väderstad Germany|https://www.vaderstad.com/de/|I|agri|farm machines
+Kverneland Germany|https://de.kverneland.com|I|agri|farm machines
+Fella|https://www.fella.eu|V|agri|hay machines
+Müthing|https://www.muething.com|V|agri|mulchers
+Dammann|https://www.dammann-technik.de|V|agri|sprayers
+Joskin Germany|https://www.joskin.com/de|I|agri|farm trailers
+Pfanzelt|https://www.pfanzelt.com|V|agri|forestry machines
+HSM|https://www.hsm-forest.net|V|agri|forestry machines
+Ponsse Germany|https://www.ponsse.com/de|I|agri|forestry machines
+Müller-Elektronik|https://www.mueller-elektronik.de|P|agri|electronics,ISOBUS
+Anedo|https://www.anedo.de|P|agri,off|electronics,ISOBUS

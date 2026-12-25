@@ -73,7 +73,7 @@ for x in D['anfac']:
     if m: add('ESP',m+('' if m in('SEAT','Cupra','Ebro','Hispano Suiza') else ' (Spain)'),x['w'],'Vehicle maker' if m in('SEAT','Cupra','Ebro','Hispano Suiza') else 'Importer or national branch',T_.get(m,['car']),'ANFAC')
 add('ESP','Volvo Trucks (Spain)','https://www.volvotrucks.es','Importer or national branch',['truck'],'ANFAC')
 # ---- Germany, Italy, France
-from join_big import lists; lists(add)
+from join_big import lists,germany2; lists(add); germany2(add)
 # ---- Wikidata, all countries
 WC=dict(car=['car'],truck=['truck'],bus=['bus'],coach=['bus'],minibus=['bus'],trolleybus=['bus'],motorcycle=['moto'],moped=['moped'],scooter=['moped'],bicycle=['bike'],ebike=['bike'],tractor=['agri'],agri=['agri'],agri2=['agri'],combine=['agri'],heavy=['off'],excavator=['off'],forklift=['off'],loader=['off'],crane=['off'],mcrane=['off'],trailer=['trailer'],trailer2=['trailer'],semi=['trailer'],caravan=['trailer'],van=['van'],lcv=['van'],fire=['truck'],cv=['truck'],microcar=['quad'],quad=['quad'],atv=['quad'],rv=['car'],ambulance=['van'],**{'i:agri':['agri'],'i:bicycle':['bike']})
 SK=re.compile(r'transport company|dealer|rental|racing team|museum|insurance|car wash|elefante|taxi|sharing|ammunition|motorsport|formula|operator|retailer|magazine|driving school|bank|leasing|person|racing',re.I)
