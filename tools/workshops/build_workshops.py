@@ -53,11 +53,58 @@ def one(e,k):
     if not y or (sh in('car_repair','truck_repair','motorcycle_repair') and not y-{1}) or y=={1}: y.add(0)
     if not v: v={0}
     return nm,v,y,br
+# ---- networks with an open licence (All the Places, CC0). Cars and vans 0, trucks 1
+NW={'scania':([1],[0,1],'Scania'),'man_truck_and_bus':([1],[0,1],'MAN'),'tructyre_gb':([1],[2],'Tructyre'),'ford':([0],[0,1],'Ford'),'renault':([0],[0,1],''),'mercedes_benz_group':([0],[0,1],''),'volvo':([0],[0,1],'Volvo'),
+'motrio':([0],[0],'Motrio'),'ad_fr':([0],[0],'AD'),'top_garage_fr':([0],[0],'Top Garage'),'midas':([0],[0,6,9],'Midas'),'speedy_fr_ma':([0],[6,9],'Speedy'),'norauto_fr':([0],[0,2,9],'Norauto'),'feu_vert_fr':([0],[0,2,9],'Feu Vert'),
+'euromaster_es':([0],[2],'Euromaster'),'euromaster_fr':([0],[2],'Euromaster'),'euromaster_nl':([0],[2],'Euromaster'),'first_stop':([0],[2],'First Stop'),'kwik_fit_gb':([0],[2],'Kwik Fit'),'kwik_fit_nl':([0],[2],'Kwik Fit'),'protyre_gb':([0],[2],'Protyre'),'national_tyres_and_autocare_gb':([0],[2],'National Tyres and Autocare'),
+'glassdrive_es':([0],[4],'Glassdrive'),'carglass_fr':([0],[4],'Carglass'),'carglass_be':([0],[4],'Carglass'),'a_plus_glass_fr':([0],[4],'A+Glass'),'tuev_nord_de':([0],[10],'TÜV Nord'),'dekra_fr':([0],[10],'DEKRA'),'dekra_automotive_fr':([0],[10],'')}
+AT=C.defaultdict(list)
+for sp,(v_,y_,n_) in NW.items():
+    f=f'{RAW}/atp/{sp}.geojson'
+    if not os.path.exists(f): continue
+    for l in open(f,encoding='utf8'):
+        l=l.strip().rstrip(',')
+        if not l.startswith('{"type": "Feature"'): continue
+        try: x=json.loads(l)
+        except ValueError: continue
+        q=x['properties']; g=(x.get('geometry') or {}).get('coordinates'); k=I2.get(q.get('addr:country') or '')
+        if not k or M[k]['reg']!='Europe' or not g or q.get('shop') not in('car_repair','truck_repair','tyres',None) or not isinstance(g[0],(int,float)): continue
+        nm=(q.get('name') or q.get('branch') or '').strip(); br=n_ or q.get('brand') or ''; nm=nm if nm and nm!=br else (br+' '+(q.get('branch') or '')).strip()
+        if len(nm)<2 or '\u200b' in nm: continue
+        y=set(y_)|({2} if q.get('service:vehicle:tyres_repair')=='yes' else set()); c=(q.get('addr:city') or '').strip(); up=lambda z:z.title() if z.isupper() and len(z)>4 else z
+        w=q.get('website') or ''; AT[k].append((up(nm)[:80],up(c),g[1],g[0],set(v_),y,br,w if w.startswith('http') and len(w)<140 and 'facebook' not in w else ''))
+def toks(z): return {t for t in re.findall(r'[a-zà-ž0-9]{3,}',z.lower())}-{'gmbh','auto','autohaus','garage','service','talleres','taller','srl','spa','ltd','limited','sarl','the','car','cars','motors','und','centre'}
+def merge(k,O,P,N,XY):
+    G=C.defaultdict(list)
+    for i,(a,b) in enumerate(XY):
+        if a is not None: G[int(a*200),int(b*200)].append(i)
+    add=mer=0
+    for nm,c,a,b,v,y,br,w in AT.get(k,()):
+        best=None; t=toks(nm); lb=br.lower()
+        for i_ in(-1,0,1):
+            for j_ in(-1,0,1):
+                for i in G.get((int(a*200)+i_,int(b*200)+j_),()):
+                    o=O[i]; d=math.hypot((XY[i][0]-a)*111000,(XY[i][1]-b)*111000*math.cos(math.radians(a)))
+                    ob=(NI(N,o[5]) if o[5]>=0 else '').lower(); same=lb and (ob==lb or lb in o[0].lower()) or t&toks(o[0])
+                    if d<(300 if same and t&toks(o[0]) else 150 if same else 0) and (not br or not ob or ob==lb or t&toks(o[0])) and (best is None or d<best[0]): best=(d,i)
+        if best:
+            o=O[best[1]]; o[3]=sorted(v if o[3]==[0] and v=={1} else set(o[3])|v) if 8 not in o[3] else o[3]; o[4]=sorted(set(o[4])|y) if 12 not in o[4] else o[4]
+            if o[5]<0 and br: o[5]=N.setdefault(br,len(N))
+            o[6]=o[6] or w; mer+=1; continue
+        nr=0
+        if not c: c=near(k,a,b); nr=1 if c else 0
+        G[int(a*200),int(b*200)].append(len(O)); XY.append((a,b)); O.append([nm,P.setdefault(c,len(P)),nr,sorted(v),sorted(y),N.setdefault(br,len(N)) if br else -1,w,f'p{a:.5f},{b:.5f}']); add+=1
+    return add,mer
+NI=lambda N,i:next(z for z,j in N.items() if j==i) if len(N)<1 else NL(N)[i]
+_nl={}
+def NL(N):
+    if _nl.get('id')!=id(N) or len(_nl['l'])!=len(N): _nl.update(id=id(N),l=list(N))
+    return _nl['l']
 TOT={}; VEH=[x for x in VEH if x!='Vans']; mv=lambda S:{0 if i<2 else i-1 for i in S}
 for k in sorted(M):
     f=f'{RAW}/ws2/{k}.json'
     if not os.path.exists(f): continue
-    P={};N={};O=[];seen=set()
+    P={};N={};O=[];seen=set();XY=[]
     for e in json.load(open(f)):
         x=one(e,k)
         if not x: continue
@@ -67,11 +114,12 @@ for k in sorted(M):
         if q in seen: continue
         seen.add(q); w=(t.get('website') or t.get('contact:website') or '').split(';')[0].strip(); w=w if w.startswith('http') else 'https://'+w if '.' in w and ' ' not in w else ''; w='' if len(w)>140 or re.search(r'facebook|instagram',w) else w
         br='' if br.lower() in('all','taller','multimarca','itv','yes','no','various','autoservis') else br
-        O.append([nm[:80],P.setdefault(town,len(P)),nr,sorted(v),sorted(y),N.setdefault(br,len(N)) if br else -1,w,e['type'][0]+str(e['id'])])
+        XY.append((a,b)); O.append([nm[:80],P.setdefault(town,len(P)),nr,sorted(v),sorted(y),N.setdefault(br,len(N)) if br else -1,w,e['type'][0]+str(e['id'])])
+    am=merge(k,O,P,N,XY)
     O.sort(key=lambda o:(o[0].lower())); json.dump(dict(p=list(P),n=list(N),w=O),open(OUT+k+'.json','w'),ensure_ascii=False,separators=(',',':'))
     if not O: os.remove(OUT+k+'.json'); continue
     TOT[k]=[len(O),[sum(i in o[3] for o in O) for i in range(len(VEH))],[sum(i in o[4] for o in O) for i in range(len(TYP))]]
-    print(k,len(O),'town',sum(bool(o[1] or 1) and list(P)[o[1]]!='' for o in O),'web',sum(bool(o[6]) for o in O),os.path.getsize(OUT+k+'.json')//1024,'KB',dict(zip(VEH,TOT[k][1])),dict(zip(TYP,TOT[k][2])))
+    print(k,len(O),'new, joined',am,'town',sum(bool(o[1] or 1) and list(P)[o[1]]!='' for o in O),'web',sum(bool(o[6]) for o in O),os.path.getsize(OUT+k+'.json')//1024,'KB',dict(zip(VEH,TOT[k][1])),dict(zip(TYP,TOT[k][2])))
 import datetime
 CN=[[k,m['n'],m['reg'] or 'Other'] for k,m in sorted(M.items(),key=lambda z:z[1]['n'].replace('Å','A'))]
 json.dump(dict(cn=CN,u=str(datetime.date.today()),v=VEH,t=TYP,c=TOT),open(OUT+'index.json','w'),ensure_ascii=False,separators=(',',':'))

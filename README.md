@@ -12,6 +12,7 @@ Free tools with official open data about vehicles. No account and no cookies. Vi
 | New registrations | Compare new vehicles by country, year and type of energy | `registrations.html` |
 | Industry news | What the makers of vehicles and parts publish on their own pages, and what the press writes. Follow only the companies you choose | `news.html` |
 | Industry directory | Companies by country and by official type of vehicle, with associations, trade fairs and news with a short summary | `industry.html` |
+| Workshops | Workshops of Europe by country, type of vehicle, type of work, town and network | `workshops.html` |
 
 In preparation: real fuel use compared with the official figure.
 
@@ -30,6 +31,7 @@ In preparation: real fuel use compared with the official figure.
 | New registrations, Europe | Eurostat | 2012 or 2013 |
 | Industry news | The page of each company, trade magazines and the GDELT Project | Last 13 months |
 | Industry directory | United Nations (M49 and R.E.3), public lists of members of the associations, Wikidata, and the page of each company | December 2026 |
+| Workshops | © OpenStreetMap contributors (ODbL), All the Places (CC0), GeoNames (CC BY 4.0). The files of `data/workshops` are under the ODbL | December 2026 |
 
 ## How it works
 
