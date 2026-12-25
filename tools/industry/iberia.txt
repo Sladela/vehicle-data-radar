@@ -1,0 +1,452 @@
+ESP|Grupo Barreiro|https://grupobarreiro.com/|D|truck,trailer,bus|spare parts
+ESP|Montcada|https://www.montcada.com|D|truck,trailer,bus|spare parts
+ESP|Diessa|https://www.diessa.com|D|truck,trailer,bus|spare parts
+ESP|Diesel Technic Iberia|https://www.dieseltechnic.com|I|truck,trailer,bus|spare parts
+ESP|A92 Parts|https://www.a92parts.es|D|truck,agri|lights and electrical parts
+ESP|TOP TRUCK|https://www.top-truck.com|O|truck,trailer|network of truck workshops
+ESP|Visoparts|https://www.visoparts.com|D|truck,bus|spare parts
+ESP|Recambios Frain|https://recambiosfrain.com/web|D|truck,trailer|spare parts
+ESP|Grupo Silvestre|https://www.gruposilvestre.com|D|truck,car|spare parts
+ESP|RS Turia|https://www.rsturia.com|D|truck,car|spare parts
+ESP|Roeirasa|https://www.roeirasa.es|D|car,van|spare parts
+ESP|Pemebla|https://www.pemebla.com|D|car,van|parts for Asian vehicles
+ESP|Recalvi|https://www.recalvi.es|D|car,van,truck|spare parts
+ESP|Recambios Eguzkilore|https://www.eguzkilore.com|D|truck|spare parts
+ESP|Bus Center|https://www.buscenter.es|D|bus|buses and spare parts
+ESP|Monedero|https://www.acmonedero.com|P|truck,car,van|engine parts
+ESP|Exclusivas BCN|https://www.exclusivasbcn.com|D|car|parts for 4x4 and cars
+ESP|TRP Parts Spain|https://www.trpparts.com|I|truck,trailer|spare parts
+ESP|Europart (Spain)|https://www.europart.net/es|I|truck,trailer,bus|spare parts
+ESP|Winkler (Spain)|https://www.winkler.com|I|truck,trailer,bus|spare parts
+ESP|Febi Truck (Spain)|https://www.febi.com|I|truck|spare parts
+ESP|PCEX Automotive|https://www.pcexautomotive.com|D|truck,car|spare parts for export
+ESP|Sampa (Spain)|https://www.sampa.com|I|truck,trailer|spare parts
+ESP|Fras-le Europe|https://www.fras-le.com|I|truck,car|brakes
+ESP|AD Parts|https://www.adparts.com|D|car,van,truck|spare parts
+ESP|AD Bosch Recanvis|https://adbosch.com/|D|car,van|spare parts
+ESP|AD Regueira|https://www.regueira.com|D|car,van|spare parts
+ESP|AD Levante|https://www.adlevante.es|D|car,van|spare parts
+ESP|Gómez Pleguezuelos|http://admalaga.es/|D|car,van|spare parts
+ESP|AD Marina|https://www.admarina.com|D|car,van|spare parts
+ESP|AD Masanés|https://www.admasanes.es|D|car,van|spare parts
+ESP|AD Pariente|https://www.adpariente.com|D|car,van|spare parts
+ESP|AD Salas|https://www.adsalas.es|D|car,van|spare parts
+ESP|Transcose|https://www.transcose.com|D|car,van,truck|spare parts
+ESP|Auteide|https://www.auteide.com|D|car,van|spare parts
+ESP|Repuestos Basconia|https://www.basconia.com|D|car,van|spare parts
+ESP|AD Peñalver|https://www.adpenalver.com|D|car,van|spare parts
+ESP|AD Vicente|https://www.advicente.com|D|car,van|spare parts
+ESP|AD Vilber|https://www.advilber.com|D|car,van|spare parts
+ESP|AD Bosch Lozano|https://www.boschlozano.com|D|car,van|spare parts
+ESP|AD Egido|https://www.ad-egido.com|D|car,van|spare parts
+ESP|AD Eivissa|https://www.adeivissa.com|D|car,van|spare parts
+ESP|AD Grupo Jiménez Maña|https://www.jimenezmana.es|D|car,van|spare parts
+ESP|AD Regenauto|https://www.regenauto.com|D|car,van,truck|spare parts
+ESP|Vemare|https://www.grupovemare.com|D|car,van|spare parts
+ESP|Dipart|https://dipart.es|D|car,van|purchasing group of parts distributors
+ESP|Grupo Serca|https://www.serca.es|D|car,van|purchasing group of parts distributors
+ESP|Grupo Eina|https://www.grupeina.com|D|car,van|purchasing group of parts distributors
+ESP|CGA|https://www.cga.es|D|car,van|purchasing group of parts distributors
+ESP|Recambios Arín|https://recambiosarin.es|D|car,van|spare parts
+ESP|Recambios Varona|http://www.recambiosvarona.com|D|car,van|spare parts
+ESP|Accesorios Taco|http://www.accesoriostaco.com|D|car,van|spare parts
+ESP|Recambios del Segura|http://recambiosdelsegura.com|D|car,van|spare parts
+ESP|Repuestos Menéndez|https://repuestosmenendez.es|D|car,van|spare parts
+ESP|Recorauto|https://recorauto.es|D|car,van|spare parts
+ESP|Masmiquel|https://masmiquel.com|D|car,van|spare parts
+ESP|Recambios Llíria|https://recambioslliria.com|D|car,van|spare parts
+ESP|Repuestos Posada|https://repuestosposada.com|D|car,van|spare parts
+ESP|Ceapi Automoción|https://ceapi.es|D|car,van|spare parts
+ESP|Recambios Gran Vía|https://rgranvia.es|D|car,van|spare parts
+ESP|García Argüelles|https://garciaarguelles.com|D|car,van|spare parts
+ESP|Recambios Gandía|https://recambiosgandia.com|D|car,van|spare parts
+ESP|Frenos Fuentes|https://frenosfuentes.com|D|car,van|spare parts
+ESP|Autocentro Elektra|https://auto-elektra.com|D|car,van|spare parts
+ESP|DP Recambios|https://dprecambios.es|D|car,van|spare parts
+ESP|Recanvis Dacor|https://recanvisdacor.es|D|car,van|spare parts
+ESP|Albea Carrera|https://albeacarrera.com|D|car,van|spare parts
+ESP|Recambios Joesa|https://recambiosjoesa.com/|D|car,van|spare parts
+ESP|ARS Automoción|https://arsautomocion.com|D|car,van|spare parts
+ESP|Recambios Arrosam|https://recambiosarrosam.com|D|car,van|spare parts
+ESP|Alamosa|https://alamosa.es|D|car,van|spare parts
+ESP|Area 8|https://area8.es|D|car,van|spare parts
+ESP|Autorecambios Alborán|https://autorecambiosalboran.com|D|car,van|spare parts
+ESP|Rodegalia|https://rodegalia.es|D|car,van,truck|bearings and spare parts
+ESP|Autorecambios Colón|https://autorecambioscolon.es|D|car,van|spare parts
+ESP|Recanvis Enric|https://rcenric.com|D|car,van|spare parts
+ESP|ARAVI|http://www.aravi.es|D|car,van,truck|spare parts
+ESP|Recambios Los Juanes|https://recambioslosjuanes.com|D|car,van|spare parts
+ESP|Recanvis Vendrell|https://arv2.com|D|car,van|spare parts
+ESP|Auto Recambios Gijón|https://autorecambiosgijon.com|D|car,van|spare parts
+ESP|Auto Recambios Jiménez|https://gimcor.es|D|car,van|spare parts
+ESP|Auto Recambios Lomeña|https://lomena.es|D|car,van|spare parts
+ESP|Auto Recambios Segorbe|https://rsegorbe.com|D|car,van|spare parts
+ESP|Auto Recambios Vera|https://arvera.es|D|car,van|spare parts
+ESP|Auto Recambios Villa|https://autorecambiosvilla.es|D|car,van|spare parts
+ESP|Cobesa|https://cobesa.com|D|car,van|spare parts
+ESP|Comercial de Recambios Sánchez|http://www.comercialderecambiossanchez.com/tienda/|D|car,van|spare parts
+ESP|Comercial Dinamic's|https://dinamics.es|D|car,van|spare parts
+ESP|Recambios Disgómez|https://recambiosdisgomez.com|D|car,van|spare parts
+ESP|Edaye|https://edaye.es|D|car,van|spare parts
+ESP|Industrias Roes|https://industriasroes.com|D|car,van|spare parts
+ESP|Lomimar|http://www.lomimar.com/tienda/|D|car,van|spare parts
+ESP|Multirecambios|https://multirecambios.eu|D|car,van|spare parts
+ESP|Oliva Hermanos|https://olivahermanos.com|D|car,van|spare parts
+ESP|Radiadores Palacios|https://radiadorespalacios.com|D|car,truck|radiators
+ESP|Recambios Aicrag|https://aicrag.com|D|car,van|spare parts
+ESP|Recambios Arce|http://www.recambiosarce.es/|D|car,van|spare parts
+ESP|Recambios del Olmo|https://recambiosdelolmo.com|D|car,van|spare parts
+ESP|Recambios Lubse|https://lubse.es|D|car,van|spare parts
+ESP|Recambios Paco|https://recambiospaco.es|D|car,van|spare parts
+ESP|Recambios Paco de Soria|https://pacorecambios.es|D|car,van|spare parts
+ESP|Recambios Portaló|https://recambiosportalo.com|D|car,van|spare parts
+ESP|Recambios Reymo|https://www.recambiosreymo.es/|D|car,van|spare parts
+ESP|Recambios Sewen|https://sewen.es|D|car,van|spare parts
+ESP|Siroco Autorecambios|https://sirocorecambios.com|D|car,van|spare parts
+ESP|Recambios Urbano|https://recambiosurbano.es|D|car,van|spare parts
+ESP|Recanvis Sant Feliu|https://recanvissantfeliu.cat|D|car,van|spare parts
+ESP|Recanvis Sentís|https://sentis.cat|D|car,van|spare parts
+ESP|Repuestos Hubri|https://repuestoshubri.com|D|car,van|spare parts
+ESP|Repuestos Roma|https://repuestosroma.com|D|car,van|spare parts
+ESP|Grupo San Cristóbal|https://gruposancristobal.net/|D|car,van|spare parts
+ESP|Reynasa|https://reynasa.es|D|car,van|spare parts
+ESP|Soto Recambios|https://sotorecambios.es|D|car,van|spare parts
+ESP|Suministros Beral|https://suministrosberal.es|D|car,van|spare parts
+ESP|Z.I. Recambios|https://recambioszi.com|D|car,van|spare parts
+ESP|LKQ España|https://www.lkqeurope.com|D|car,van|spare parts
+ESP|Lausan|https://www.lausan.es|D|car,van|spare parts
+ESP|Recambios Ochoa|https://www.recambiosochoa.com|D|car,van|spare parts
+ESP|Recambios Colón|https://www.recambioscolon.com|D|car,van|spare parts
+ESP|Repuestos Doral|https://www.repuestosdoral.com|D|car,van|spare parts
+ESP|Oscaro (Spain)|https://www.oscaro.es|D|car|online shop of parts
+ESP|Norauto (Spain)|https://www.norauto.es|D|car,van|parts shops and workshops
+ESP|Aurgi|https://www.aurgi.com|D|car,van|parts shops and workshops
+ESP|Feu Vert (Spain)|https://www.feuvert.es|D|car,van|parts shops and workshops
+ESP|Davasa|http://www.davasa.es/|D|car,van|spare parts
+ESP|Berner (Spain)|https://www.berner.es|D|car,truck|workshop supplies
+ESP|Würth (Spain)|https://www.wurth.es|D|car,truck|workshop supplies
+ESP|Grupo Soledad|https://www.gruposoledad.com|D|car,truck,agri|tyres
+ESP|Tiresur|https://www.tiresur.com|D|car,truck|tyres
+ESP|Neumáticos Andrés|https://www.grupoandres.com|D|car,truck,agri|tyres
+ESP|Rodi Motor Services|https://www.rodi.es|D|car,van,truck|tyres and workshops
+ESP|Insa Turbo|https://www.insaturbo.com|P|car,van|retread tyres
+ESP|Lecitrailer|https://www.lecitrailer.es|B|trailer|semi-trailers
+ESP|Schmitz Cargobull Ibérica|https://www.cargobull.com/es|B|trailer|semi-trailers
+ESP|Chereau Ibérica|https://www.chereau.com|I|trailer|refrigerated semi-trailers
+ESP|Parcisa|https://www.parcisa.com|B|trailer|tank semi-trailers
+ESP|Ros Roca|https://www.rosroca.com|B|truck|refuse trucks
+ESP|Farcinox|https://www.farcinox.com|B|truck,trailer|tankers
+ESP|Granalu|https://www.granalu.com|B|trailer|tipping and bulk semi-trailers
+ESP|Benalu Ibérica|https://www.benalu.com|I|trailer|tipping semi-trailers
+ESP|Tisvol|https://www.tisvol.com|B|trailer|semi-trailers
+ESP|Montenegro|https://www.montenegro.es|B|trailer|semi-trailers
+ESP|Guillén Group|https://guillengroup.com/|B|trailer|container and special semi-trailers
+ESP|Fruehauf España|https://www.fruehauf.com|I|trailer|semi-trailers
+ESP|Rojo Trailer|https://www.rojotrailer.com|B|trailer|semi-trailers
+ESP|Liderkit|https://www.liderkit.com|B|truck,van,trailer|box bodies
+ESP|Incado|https://www.incado.es|B|van,truck|refrigerated bodies
+ESP|Ziegler España (Incipresa)|https://www.incipresa.com|B|truck|fire trucks
+ESP|Palfinger Ibérica|https://www.palfinger.com/es-es|I|truck,off|loader cranes
+ESP|Transgrúas|https://www.transgruas.com|D|truck,off|truck cranes and platforms
+ESP|Tecnove|https://www.tecnove.com|B|truck,trailer|special bodies
+ESP|Surtruck|https://www.surtruck.com|B|truck|special trucks
+ESP|Bergadana|https://www.bergadana.com|B|van|ambulances
+ESP|Rosenbauer Española|https://www.rosenbauer.com|I|truck|fire trucks
+ESP|FT Carrocerías|https://ftcarrocerias.es/|B|truck|bodies for trucks
+ESP|Carrocerías Vallejo|https://www.carroceriasvallejo.es/|B|truck|bodies for trucks
+ESP|Carrocerías Yagüe|https://www.carroceriasyague.com|B|truck|bodies for trucks
+ESP|Basculantes Alonso|https://www.basculantesalonso.com|B|truck|tipping bodies
+ESP|Cayvol|https://www.cayvol.com|B|truck,trailer|tipping bodies
+ESP|Equipdraulic|https://equipdraulic.com/|B|truck|hydraulic equipment for trucks
+ESP|Gicalla|https://www.gicalla.com|B|truck|refuse and special bodies
+ESP|Hidromayoral|https://www.hidromayoral.com|B|truck|special bodies
+ESP|Recapol|https://www.recapol.com|B|truck,van|box bodies
+ESP|Astiz|https://talleresastiz.com/|B|van,truck|bodies for vans
+ESP|TT Sur|https://ttsur.com/|B|truck|bodies for trucks
+ESP|Talleres Aguinaga|https://www.talleresaguinaga.com|B|truck|tipping bodies
+ESP|MRF Solutions|https://mrfsolutions.com/es|P|truck,van|parts for bodies
+ESP|Pommier (Spain)|https://www.pommier.eu/es|I|truck,trailer|parts for bodies
+ESP|Forankra España|https://forankra.es|P|truck,trailer|load securing
+ESP|TAC (Técnicas Auxiliares de Carrocerías)|https://www.auxiliardecarrocerias.com|P|truck,trailer|parts for bodies
+ESP|Mycsa Mulder (Hiab)|https://www.mycsamulder.com|D|truck,off|loader cranes and lifts
+ESP|Frigicoll|https://www.frigicoll.es|D|truck,trailer,bus|refrigeration for transport
+ESP|Petit Forestier (Spain)|https://www.petitforestier.com|O|truck,van|rental of refrigerated vehicles
+ESP|Webasto (Spain)|https://www.webasto.com/es|I|truck,bus,car|heating and cooling
+ESP|Hwasung Europe|https://www.hwasungeu.com|I|truck,van|refrigeration for transport
+ESP|Enganches Aragón|https://www.enganchesaragon.com|P|car,van|tow bars
+ESP|Remolques Tanis|https://www.remolquestanis.com|B|trailer|light trailers
+ESP|Benimar|https://www.benimar.es|V|car|motorhomes
+ESP|Furgocasa|https://www.furgocasa.com|V|car|camper vans
+ESP|Tinkervan|https://www.tinkervan.com|V|car|camper vans
+ESP|Caravanas Cruz|https://www.caravanascruz.es/es/|D|car,trailer|caravans and motorhomes
+ESP|Hidalgo Caravaning|http://www.autocaravanashidalgo.com|D|car,trailer|caravans and motorhomes
+ESP|Autocaravanas Montaño|https://acmontano.com|D|car,trailer|caravans and motorhomes
+ESP|Autocaravanas Norte|https://www.autocaravanasnorte.com|D|car|motorhomes
+ESP|Hispavan|https://hispavan.com|D|car,trailer|caravans and motorhomes
+ESP|Karavan Line|https://karavan.es|D|car,trailer|caravans and motorhomes
+ESP|People Camper|https://peoplecamper.es|D|car|camper vans
+ESP|Caravaning K2|http://www.caravaningk2.es/|D|car,trailer|caravans and motorhomes
+ESP|Caravanas Erandio|https://caravanaserandio.com|D|car,trailer|caravans and motorhomes
+ESP|Luxe Caravaning|https://luxecaravaning.com|D|car,trailer|caravans and motorhomes
+ESP|Proforce Expedition|https://proforceexpedition.com|B|truck,car|camper cells
+ESP|Quadis|https://www.quadis.es|D|car,van,moto|vehicle dealer group
+ESP|Domingo Alonso Group|https://www.domingoalonsogroup.com|D|car,van,truck|vehicle dealer group
+ESP|Astara|https://www.astara.com|I|car,van|importer of vehicles
+ESP|Marcos Automoción|https://www.marcosautomocion.es|D|car,van|vehicle dealer group
+ESP|Grupo Gamboa|https://www.grupogamboa.com/|D|car|vehicle dealer group
+ESP|Grupo Itra|https://www.mobilitycentro.com/|D|car,truck|vehicle dealer group
+ESP|Hernández Truck|https://www.hernandeztruck.com|D|truck|truck dealer
+ESP|Aurteneche|https://www.aurteneche.com|D|off|construction machines
+ESP|MAN Truck & Bus Iberia|https://www.man.eu/es|I|truck,bus|trucks and buses
+ESP|Volvo Trucks España|https://www.volvotrucks.es|I|truck|trucks
+ESP|Renault Trucks España|https://www.renault-trucks.es|I|truck,van|trucks
+ESP|DAF Vehículos Industriales|https://www.daf.es|I|truck|trucks
+ESP|Iveco España|https://www.iveco.com/spain|V|truck,van|trucks and vans
+ESP|Ford Trucks España (Onetruck)|https://fordtrucks.es/|I|truck|trucks
+ESP|Finanzauto|https://www.finanzauto.es|D|off|Caterpillar dealer
+ESP|Alcorta Forging Group|https://alcortagroup.com|P||forged parts
+ESP|Arteca|https://arteca.net|P||rubber and metal parts
+ESP|Astar|https://astar.es|P||rubber parts
+ESP|Azol-Gas|https://azolgas.com|P||gas springs
+ESP|BST Rods|https://bstrods.com|P|car|steering and damper rods
+ESP|Cauchopren|https://cauchopren.com|P||rubber parts
+ESP|Cikautxo|https://cikautxo.com|P|car|rubber and plastic parts
+ESP|Deba Cold Forming|https://tornilleriadeba.com|P||cold-formed parts
+ESP|Draxton|https://draxton.com|P|car|cast iron parts
+ESP|Ecenarro|https://ecenarro.com|P||fasteners
+ESP|Eibar Precision Casting|https://eibarprecisioncasting.com|P||precision castings
+ESP|Elay|https://elay.eus|P||stamped parts
+ESP|Erreka Plastics|https://plastics.erreka.com|P||plastic parts
+ESP|EGUI|https://www.egui.com/|P||stamped parts
+ESP|Federtek|https://muellesfedertek.com|P||springs
+ESP|Funvisa|https://funvisa.es|P||cast iron parts
+ESP|Garita Automotive|https://garitaautomotive.com|P|car|plastic parts
+ESP|Goialde|https://goialde.com|P||machined parts
+ESP|Azpiaran|https://azpiaran.com|P||stamped parts
+ESP|Launik|https://launik.com|P||stamped parts
+ESP|Larreno|https://larreno.com|P||machined parts
+ESP|Maier|https://maier.es|P|car|plastic parts
+ESP|Metagra|https://metagra.com|P||cold-formed parts
+ESP|Panelfisa|https://panelfisa.com|P||fasteners
+ESP|Rinder|https://rinder.com|P|moto,truck,agri|lights
+ESP|Baskep|https://baskep.es|P|truck,agri|plastic tanks
+ESP|RPK|https://rpk.es|P||springs
+ESP|Satuerca|https://satuerca.com|P||fasteners
+ESP|Teknia|https://tekniagroup.com|P|car|metal and plastic parts
+ESP|Walter Pack|https://www.walterpack.com/|P|car|decorated plastic parts
+ESP|Tajo|https://tajo.coop|P||plastic and aluminium parts
+ESP|Aludec|https://www.aludec.com|P|car|badges and emblems
+ESP|CIE Galfor|https://www.galfor.com|P|car,truck|forged crankshafts
+ESP|Carrocerías Dafer|https://www.dafer.es|B|truck|bodies for trucks
+ESP|GT Motive|https://www.gtmotive.com|W|car,truck|repair estimate software
+ESP|Lingotes Especiales|https://www.lingotes.com|P|car,truck|brake discs
+ESP|Mecanizados Aranda|http://www.mecanizadosaranda.com|P||machined parts
+ESP|Vulcanizados Álvarez|http://www.vulcanizadosalvarez.com|P||rubber parts
+ESP|Infamol|https://www.infamol.com|P|car|seat parts
+ESP|KAMAX (Spain)|https://www.kamax.com|P|car|fasteners
+ESP|Muelles Castellano|https://www.muellescastellano.com|P||springs
+ESP|Tera Batteries|https://www.terabatteries.com|P|truck,off|batteries
+ESP|Gates (Spain)|https://www.gates.com|I|car,truck|belts and hoses
+ESP|Asysum|https://www.asysum.com|P|car,truck|sensors and electrical parts
+ESP|Aspöck Ibérica|https://www.aspock.com|I|trailer,truck,agri|lights
+ESP|Vignal (Spain)|https://www.vignal-group.com|I|truck,off|lights
+ESP|Cautex|https://www.cautex.com|P|car|rubber parts
+ESP|Metalcaucho|https://www.metalcaucho.com|P|car,van|rubber and metal parts
+ESP|Ilunion Automotive|https://www.ilunion.com|O|car|industrial services
+ESP|Turbos Motor Service|https://www.turbos.com|P|truck,car|turbochargers
+ESP|Bombas Hidráulicas Bezares|https://www.bezares.com|P|truck|power take-offs
+ESP|OMFB Ibérica|https://www.omfb.com|I|truck|hydraulics for trucks
+ESP|Bezares|https://www.bezares.com|P|truck|power take-offs
+ESP|Pedro Roquet|https://www.pedro-roquet.com|P|agri,truck,off|hydraulics
+ESP|Masats|https://www.masats.es|P|bus|doors for buses
+ESP|Fainsa|https://www.fainsa.com|P|bus|seats
+ESP|Hispacold|https://www.hispacold.es|P|bus|air conditioning for buses
+ESP|Hanover Displays (Spain)|https://www.hanoverdisplays.com|I|bus|displays for buses
+ESP|Etra|https://www.grupoetra.com|P|bus|electronics for public transport
+ESP|Cojali|https://www.cojali.com|P|truck,bus,trailer,agri,off|spare parts,electronics
+ESP|Jaltest|https://www.jaltest.com|W|truck,bus,trailer,agri,off,van|multi-brand diagnostics
+ESP|Texa Ibérica|https://www.texaiberica.com|I|car,truck,moto,agri|diagnostics
+ESP|Hella Gutmann (Spain)|https://www.hella-gutmann.com|I|car|diagnostics
+ESP|Autel Ibérica|https://www.autel.com|I|car,truck|diagnostics
+ESP|Launch Ibérica|https://www.launchiberica.com|I|car,truck|diagnostics
+ESP|Ryme Worldwide|https://www.ryme.com|W|car,truck,moto|vehicle test equipment
+ESP|VTEQ|https://www.vteq.es|W|car,truck|vehicle test equipment
+ESP|Istobal|https://www.istobal.com|W|car,truck,bus|vehicle washing
+ESP|Bahco (SNA Europe)|https://www.bahco.com|W|car,truck|tools
+ESP|Sagola|https://www.sagola.com|W|car|paint equipment
+ESP|Velyen|https://www.velyen.com|W|car,truck|lifts
+ESP|Cascos|https://www.cascos.es|W|car,truck|lifts
+ESP|Samoa|https://www.samoaindustrial.com|W|car,truck,agri|lubrication equipment
+ESP|JBM|https://www.jbmcamp.com|W|car,truck|tools
+ESP|Larwind|https://www.larwind.com|W|car|tools and accessories
+ESP|Infopro Digital Automotive (Spain)|https://www.infopro-digital-automotive.com|W|car,truck|technical data
+ESP|Bilstein Group (Spain)|https://www.bilsteingroup.com|I|car,truck|spare parts
+ESP|Itevelesa|http://www.itevelesa.com|O|car,truck,bus|vehicle inspection
+ESP|Applus Iteuve|https://www.applusiteuve.com|O|car,truck,bus|vehicle inspection
+ESP|SGS ITV|https://www.serviciositv.es|O|car,truck,bus|vehicle inspection
+ESP|DEKRA ITV España|https://www.dekraitv.es|O|car,truck,bus|vehicle inspection
+ESP|TÜV Rheinland ITV|https://www.itv-tuvrheinland.es|O|car,truck,bus|vehicle inspection
+ESP|Meiller Ibérica|https://www.meiller.com|I|truck,trailer|tipping bodies
+ESP|Aslak|https://www.aslak.es|D|car,truck|tools
+ESP|Dhollandia (Spain)|https://www.dhollandia.com|I|truck,van|tail lifts
+ESP|ETAI Ibérica|https://www.etai.es|W|car,truck|technical data
+PRT|CaetanoBus|https://caetanobus.pt|V|bus|buses
+PRT|Toyota Caetano Portugal|https://www.toyotacaetano.pt|V|van,car|vehicles
+PRT|Mitsubishi Fuso Truck Europe|https://www.fuso-trucks.com|V|truck|light trucks
+PRT|Stellantis Mangualde|https://www.stellantis.com|V|van,car|vans
+PRT|MobiPeople|https://www.mobipeople.pt|V|bus|minibuses and buses
+PRT|Irmãos Mota (Atomic)|https://www.irmaosmota.pt|B|bus|bus bodies
+PRT|Galucho|https://www.galucho.com|B|trailer,agri|trailers and farm machinery
+PRT|Reta|https://www.reta.pt|D|trailer,truck|trailers, service and rental
+PRT|Krone Portugal|https://www.krone-trailer.com|I|trailer|semi-trailers
+PRT|Joper|https://www.joper.pt|V|agri|tankers and farm machinery
+PRT|Herculano|https://www.herculano.pt|V|agri|farm trailers and machinery
+PRT|Tomix|https://www.tomix.pt|V|agri|crop sprayers
+PRT|Rocha|https://www.rocha.pt|V|agri|crop sprayers
+PRT|Fravizel|https://www.fravizel.com|V|off|machines for quarries and forestry
+PRT|Almovi|https://www.almovi.pt|D|off,truck|lifting equipment
+PRT|Auto Ribeiro|https://www.autoribeiro.com|B|van|ambulances and special vehicles
+PRT|AJP Motos|https://www.ajpmotos.com|V|moto|motorcycles
+PRT|RTE Bikes|https://www.rte.pt|V|bike|bicycles
+PRT|Miranda Bike Parts|https://www.mirandabikeparts.com|P|bike|bicycle parts
+PRT|Polisport|https://www.polisport.com|P|bike,moto|parts and child seats
+PRT|Nexx Helmets|https://www.nexx-helmets.com|P|moto|helmets
+PRT|CMS Helmets|https://www.cms-helmets.com|P|moto|helmets
+PRT|Tractomoz|https://www.tractomoz.com|D|agri|tractors
+PRT|Vicauto|https://www.vicauto.pt|D|truck,trailer,bus|spare parts
+PRT|Europart Portugal|https://www.europart.net/pt|I|truck,trailer,bus|spare parts
+PRT|Visoparts|https://www.visoparts.com|D|truck,trailer,bus|spare parts
+PRT|Motorbus|https://www.motorbus.pt|D|truck,bus|spare parts
+PRT|Alves Bandeira|https://www.alvesbandeira.pt|D|truck,car|tyres, fuels and lubricants
+PRT|Turboclinic|https://www.turboclinic.com|W|car,truck|machines for turbochargers
+PRT|Auto Delta|https://www.autodelta.pt|D|car,van|spare parts
+PRT|Autozitânia|https://www.autozitania.pt|D|car,van|spare parts
+PRT|bilstein group Portugal|https://www.bilsteingroup.com|I|car,truck|spare parts
+PRT|Krautli Portugal|https://www.krautli.pt|D|car,truck|spare parts
+PRT|MCoutinho Peças|https://www.mcoutinhopecas.pt|D|car,van|spare parts
+PRT|MCoutinho|https://www.mcoutinho.pt|D|car,van|vehicle dealer group
+PRT|Bragalis|https://www.bragalis.pt|D|car,van|spare parts
+PRT|Mondegopeças|https://mondegopecas.pt|D|car,van|spare parts
+PRT|PD Auto|https://pdauto.pt|D|car,van|spare parts
+PRT|RPA (Rui & Paulo Almeida)|https://rpa-lda.pt|D|car,van|spare parts
+PRT|CYR|https://cyr.pt|D|car,van|spare parts
+PRT|Alecarpeças|https://www.alecarpecas.pt|D|car,van|spare parts
+PRT|Auto Silva Acessórios|https://www.autosilva.pt|D|car,van|spare parts
+PRT|Orcopeças|https://www.orcopecas.pt|D|car,van|spare parts
+PRT|Humberpeças|https://www.humberpecas.pt|D|car,van|spare parts
+PRT|Japopeças|http://www.japopecas.pt/|D|car,van|parts for Asian vehicles
+PRT|Filourém|https://www.filourem.com|D|car,truck|filters and spare parts
+PRT|Jorge Morais|https://www.jorgemorais.com/|D|car|spare parts
+PRT|Vieira & Freitas|https://www.vieirafreitas.pt|D|car,van|spare parts
+PRT|Soulima|https://www.soulima.pt|D|car,van|spare parts
+PRT|Nors|https://www.nors.com|D|truck,bus,off,agri|trucks, machines and parts
+PRT|Auto Sueco|https://www.autosueco.pt|D|truck,bus|Volvo Trucks and Renault Trucks dealer
+PRT|Polibaterias|https://www.polibaterias.com|D|car,truck|batteries
+PRT|Fedima Tyres|https://www.fedimatyres.com|P|truck,car|retread tyres
+PRT|Dispnal Pneus|https://www.dispnal.pt|D|car,truck|tyres
+PRT|S. José Pneus|https://www.sjosepneus.com|D|car,truck,agri|tyres
+PRT|Norauto Portugal|https://www.norauto.pt|D|car,van|parts shops and workshops
+PRT|Roady|https://www.roady.pt|D|car,van|parts shops and workshops
+PRT|Würth Portugal|https://www.wurth.pt|D|car,truck|workshop supplies
+PRT|Berner Portugal|https://www.berner.pt|D|car,truck|workshop supplies
+PRT|SIVA|https://www.siva.pt|I|car,van|importer of vehicles
+PRT|Salvador Caetano|https://www.gruposalvadorcaetano.pt|D|car,van,bus,truck|vehicle dealer group
+PRT|Caetano Auto|https://www.caetanoauto.pt|D|car,van|vehicle dealer group
+PRT|Santogal|https://www.santogal.pt|D|car,van|vehicle dealer group
+PRT|Carclasse|https://www.carclasse.pt|D|car,van,truck|Mercedes-Benz dealer
+PRT|Benecar|https://www.benecar.pt|D|car|vehicle dealer
+PRT|Astara Portugal|https://www.astara.com|I|car,van|importer of vehicles
+PRT|MAN Truck & Bus Portugal|https://www.man.eu/pt|I|truck,bus|trucks and buses
+PRT|Scania Portugal|https://www.scania.com/pt|I|truck,bus|trucks and buses
+PRT|Iveco Portugal|https://www.iveco.com/portugal|I|truck,van|trucks and vans
+PRT|Renault Trucks Portugal|https://www.renault-trucks.pt|I|truck,van|trucks
+PRT|Auto Industrial|https://www.grupoautoindustrial.pt/|D|car,van|vehicle dealer group
+PRT|Moteo Portugal|https://www.moteo.pt|I|moto|motorcycles
+PRT|Honda Motor Portugal|https://www.honda.pt|I|moto,car|motorcycles and cars
+PRT|Entreposto Máquinas|https://www.entrepostomaquinas.pt|D|off,agri|machines
+PRT|Ascendum|https://www.ascendum.pt|D|off|construction machines
+PRT|Stet|https://www.stet.pt|D|off|Caterpillar dealer
+PRT|Cimertex|https://www.cimertex.pt|D|off|Komatsu dealer
+PRT|Moviter|https://www.moviter.pt|D|off|construction machines
+PRT|Tractorave|https://www.tractorave.pt|D|agri|tractors
+PRT|A. Henriques|https://www.ahenriques.pt|P||rubber parts
+PRT|Aspöck Portugal|https://www.aspock.com|P|trailer,truck,agri|lights and wiring
+PRT|Astemo Abrantes|https://www.astemo.com|P|car,moto|brakes and suspension
+PRT|BorgWarner Portugal|https://www.borgwarner.com|P|car|emission systems
+PRT|Bosch Car Multimedia Portugal|https://www.bosch.pt|P|car|electronics
+PRT|Bramp|https://www.bramp.pt|P|car|metal and polymer parts
+PRT|Caetano Coatings|https://www.caetanocoatings.pt|P|car|paint and coatings
+PRT|Catraport|http://catraport.pt/|P|car|stamped parts
+PRT|Celoplás|https://www.celoplas.pt|P|car|plastic parts
+PRT|Coficab Portugal|https://www.coficab.com|P|car|cables
+PRT|Coindu|https://www.coindu.com|P|car|seat covers
+PRT|Copefi|https://www.copefi.com|P|car|plastic parts
+PRT|Copo Têxtil Portugal|https://www.grupocopo.com|P|car|foam and textile parts
+PRT|Couro Azul|https://www.couroazul.pt|P|car|leather for interiors
+PRT|Delfingen Portugal|https://www.delfingen.com|P|car|protection of cables
+PRT|Borgstena|https://www.borgstena.com|P|car|textiles for interiors
+PRT|Edaetech|https://www.edaetech.pt|P|car|stamped parts
+PRT|Epedal|https://www.epedal.pt|P|car|stamped parts and pedals
+PRT|ETMA|https://etmametalparts.com/pt/inicio/|P|car|machined parts
+PRT|Eurospuma|https://www.eurospuma.com|P|car|foam
+PRT|Eurostyle Systems Portugal|https://www.eurostyle-systems.com|P|car|plastic parts
+PRT|Fabor|https://www.fabor.pt|P||rubber parts
+PRT|Fundínio|https://www.fundinio.pt|P||cast parts
+PRT|Gestamp Cerveira|https://www.gestamp.com|P|car|stamped parts
+PRT|Howa Tramico|https://www.howa-tramico.com|P|car|foam
+PRT|Huf Portuguesa|https://www.huf-group.com|P|car|locks and keys
+PRT|Inapal Metal|https://www.inapalmetal.pt|P|car|stamped parts
+PRT|Incompol|https://www.incompol.pt|P|car|metal parts
+PRT|Indasa|https://www.indasa.pt|W|car|abrasives for repair
+PRT|Veneporte|https://www.veneporte.pt|P|car,van,truck|exhaust systems
+PRT|J. Prior|https://www.jprior.pt|P|car|plastic parts
+PRT|Kirchhoff Automotive Portugal|https://www.kirchhoff-automotive.com|P|car|stamped parts
+PRT|Leoni Portugal|https://www.leoni.com|P|car|cables
+PRT|Mahle Portugal|https://www.mahle.com|P|car,truck|engine parts
+PRT|Maxiplás|https://maxiplas.pt/|P|car|plastic parts
+PRT|MCG|https://www.mcg.pt|P|car,bus|stamped parts
+PRT|Microplásticos|https://www.microplasticos.pt|P|car|plastic parts
+PRT|Moldoeste|https://www.moldoeste.pt|P|car|plastic parts and moulds
+PRT|Monteiro Ribas|https://www.monteiroribas.pt|P|car|rubber parts and leather
+PRT|Optimal Structural Solutions|https://www.optimal.pt|P|car|composite parts
+PRT|Pecol Automotive|https://www.pecolautomotive.pt|P|car|fasteners
+PRT|Preh Portugal|https://www.preh.com|P|car|electronics and controls
+PRT|Prifer|https://www.prifer.pt|P|car|moulds
+PRT|Simoldes Plásticos|https://www.simoldes.com|P|car|plastic parts and moulds
+PRT|Sodecia|https://www.sodecia.com|P|car|stamped parts
+PRT|Sunviauto|https://www.sunviauto.com|P|car,bus|seats and seat parts
+PRT|Tecniforja|https://www.tecniforja.pt|P||forged parts
+PRT|TMG Automotive|https://www.tmgautomotive.pt|P|car|materials for interiors
+PRT|Utilcorte|https://www.utilcorte.pt|P||cutting tools and parts
+PRT|Yazaki Saltano|https://www.yazaki-europe.com|P|car|cables
+PRT|Zincral|https://www.zincral.pt|P||coatings
+PRT|Camac|https://www.camac.pt|P|car|tyres
+PRT|Autosil|https://www.autosil.pt|P|car,truck|batteries
+PRT|Exide Portugal|https://www.exidegroup.com|P|car,truck|batteries
+PRT|Fico Cables|https://www.ficosa.com|P|car|control cables
+PRT|Brose Portugal|https://www.brose.com|P|car|seat and door systems
+PRT|Aptiv Portugal|https://www.aptiv.com|P|car|electronics
+PRT|Visteon Portugal|https://www.visteon.com|P|car|electronics
+PRT|Motofil|https://www.motofil.com|O|car|welding robots
+PRT|Efacec Electric Mobility|https://www.efacec.pt|O|car,truck,bus|chargers for electric vehicles
+PRT|Critical TechWorks|https://www.criticaltechworks.com|O|car|vehicle software
+PRT|CEiiA|https://www.ceiia.com|O|car|engineering centre
+PRT|Cometil Portugal|https://www.cometil.pt|D|car,truck|workshop equipment
+PRT|Lusilectra|https://www.lusilectra.com|D|car,truck|workshop equipment
+PRT|Iberequipe|https://www.iberequipe.com|D|car,truck|diagnostics
+PRT|Domingos & Morgado|https://www.domingos-morgado.pt|D|car,truck|workshop equipment
+PRT|Kroftools|https://www.kroftools.com|W|car,truck|tools
+PRT|Altaroda|https://www.altaroda.pt|D|car,truck|workshop equipment
+PRT|Portepim|https://www.portepim.pt|D|car|paint products
+PRT|Controlauto|https://www.controlauto.pt|O|car,truck|vehicle inspection
+PRT|Dekra Portugal|https://www.dekra.pt|O|car,truck|vehicle inspection
+PRT|Aksel|https://aksel.pt/|D|car,van,truck,trailer,bus|spare parts
+ESP|Cisternas Cobo|http://www.cisternascobo.com/|B|trailer,truck|tankers
+ESP|SOR Ibérica|https://www.soriberica.com/|B|trailer,truck,van|refrigerated semi-trailers and bodies
+PRT|Jacinto|https://www.jacinto-lda.com/pt/|B|truck|fire trucks
+PRT|Bompiso|https://bompiso.com/|D|car,truck|tyres
+PRT|Evicar|https://www.evicar.com/|D|truck|DAF dealer
+PRT|C. Santos VP|https://csantos.pt/|D|car,van|Mercedes-Benz dealer
+PRT|VianaPlásticos|https://vianaplasticos.com/|P|car|plastic parts
+PRT|Iber-Oleff|https://www.iber-oleff.pt/|P|car|plastic parts
+PRT|Continental Mabor|https://www.continental-pneus.pt|P|car,van,agri|tyres

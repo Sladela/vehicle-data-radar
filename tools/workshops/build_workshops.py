@@ -1,5 +1,6 @@
 """data/workshops/<country>.json from OpenStreetMap: name, town, vehicles, type of workshop, network, website."""
 import json,re,sys,os,zipfile,math,collections as C
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from networks import net,same,GROUP,PLAIN
 RAW=sys.argv[1]; HERE=os.path.dirname(os.path.abspath(__file__)); OUT=HERE+'/../../data/workshops/'; os.makedirs(OUT,exist_ok=True); M=json.load(open(RAW+'/raw/m49.json'))
 VEH=['Cars and vans','Vans','Trucks','Buses and coaches','Trailers','Caravans and motorhomes','Agricultural vehicles','Construction machines and forklifts','Motorcycles and mopeds','Bicycles']
 TYP=['General repair','Official dealer','Tyres and wheels','Body and paint','Glass','Electrical and diagnostics','Brakes, exhaust and suspension','Engine and gearbox','Air conditioning','Oil and quick service','Vehicle inspection','Gas, electric and hybrid','Bicycle repair']
@@ -114,7 +115,8 @@ for k in sorted(M):
         if q in seen: continue
         seen.add(q); w=(t.get('website') or t.get('contact:website') or '').split(';')[0].strip(); w=w if w.startswith('http') else 'https://'+w if '.' in w and ' ' not in w else ''; w='' if len(w)>140 or re.search(r'facebook|instagram',w) else w
         br='' if br.lower() in('all','taller','multimarca','itv','yes','no','various','autoservis') else br
-        XY.append((a,b)); O.append([nm[:80],P.setdefault(town,len(P)),nr,sorted(v),sorted(y),N.setdefault(br,len(N)) if br else -1,w,e['type'][0]+str(e['id'])])
+        g=net(nm,k); br=same(br) if br else g; ex=[g] if g and br!=g else []
+        XY.append((a,b)); O.append([nm[:80],P.setdefault(town,len(P)),nr,sorted(v),sorted(y),N.setdefault(br,len(N)) if br else -1,w,e['type'][0]+str(e['id'])]+([ex] if ex else []))
     am=merge(k,O,P,N,XY)
     O.sort(key=lambda o:(o[0].lower())); json.dump(dict(p=list(P),n=list(N),w=O),open(OUT+k+'.json','w'),ensure_ascii=False,separators=(',',':'))
     if not O: os.remove(OUT+k+'.json'); continue
@@ -122,5 +124,5 @@ for k in sorted(M):
     print(k,len(O),'new, joined',am,'town',sum(bool(o[1] or 1) and list(P)[o[1]]!='' for o in O),'web',sum(bool(o[6]) for o in O),os.path.getsize(OUT+k+'.json')//1024,'KB',dict(zip(VEH,TOT[k][1])),dict(zip(TYP,TOT[k][2])))
 import datetime
 CN=[[k,m['n'],m['reg'] or 'Other'] for k,m in sorted(M.items(),key=lambda z:z[1]['n'].replace('Å','A'))]
-json.dump(dict(cn=CN,u=str(datetime.date.today()),v=VEH,t=TYP,c=TOT),open(OUT+'index.json','w'),ensure_ascii=False,separators=(',',':'))
-print(sum(x[0] for x in TOT.values()),'in',len(TOT))
+json.dump(dict(cn=CN,u=str(datetime.date.today()),v=VEH,t=TYP,g=GROUP,c=TOT),open(OUT+'index.json','w'),ensure_ascii=False,separators=(',',':'))
+print('run registers.py now');print(sum(x[0] for x in TOT.values()),'in',len(TOT))

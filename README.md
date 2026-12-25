@@ -32,6 +32,7 @@ In preparation: real fuel use compared with the official figure.
 | Industry news | The page of each company, trade magazines and the GDELT Project | Last 13 months |
 | Industry directory | United Nations (M49 and R.E.3), public lists of members of the associations, Wikidata, and the page of each company | December 2026 |
 | Workshops | © OpenStreetMap contributors (ODbL), All the Places (CC0), GeoNames (CC BY 4.0). The files of `data/workshops` are under the ODbL | December 2026 |
+| Workshop registers of Spain (`data/workshops/r`) | Government of Catalonia, open licence with attribution; Junta de Castilla y León, CC BY 4.0. Only companies | December 2026 |
 
 ## How it works
 
