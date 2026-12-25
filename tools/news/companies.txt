@@ -1,0 +1,78 @@
+# name | country | group | website | page or feed that we read (- = we may not read it) | words in the press (;), * = also a normal word
+AB Volvo (Volvo Trucks)|Sweden|Trucks and buses|https://www.volvogroup.com/en/|https://news.cision.com/ab-volvo/ListItems?format=rss|Volvo Trucks;Volvo Group;AB Volvo
+Scania|Sweden|Trucks and buses|https://www.scania.com/group/en/home.html|https://www.scania.com/group/en/home/newsroom/news.html|Scania
+MAN Truck & Bus|Germany|Trucks and buses|https://www.man.eu/|https://press.mantruckandbus.com/corporate/feed/en|MAN Truck;MAN trucks;MAN Lion's
+Daimler Truck|Germany|Trucks and buses|https://www.daimlertruck.com/en|https://www.daimlertruck.com/en/newsroom|Daimler Truck;Daimler Trucks;Freightliner;Daimler Buses;Mercedes-Benz Trucks
+Traton|Germany|Trucks and buses|https://www.traton.com/en.html|https://www.traton.com/en/newsroom/press-releases.html|Traton
+DAF Trucks|Netherlands|Trucks and buses|https://www.daf.com/en|https://www.daf.com/en/news-and-media/news-articles|DAF Trucks;DAF truck
+Iveco Group|Italy|Trucks and buses|https://www.ivecogroup.com/|https://www.ivecogroup.com/media/corporate_press_releases|Iveco
+Renault Trucks|France|Trucks and buses|https://www.renault-trucks.com/en|https://www.renault-trucks.com/en/newsroom/news|Renault Trucks
+Solaris Bus|Poland|Trucks and buses|https://www.solarisbus.com/en|https://www.solarisbus.com/en/press|Solaris Bus;Solaris Urbino
+PACCAR|United States|Trucks and buses|https://www.paccar.com/|-|Paccar;PACCAR
+Kenworth|United States|Trucks and buses|https://www.kenworth.com/|-|Kenworth
+Peterbilt|United States|Trucks and buses|https://www.peterbilt.com/|https://www.peterbilt.com/news-and-events|Peterbilt
+International (Navistar)|United States|Trucks and buses|https://www.international.com/|-|Navistar;International Trucks;International Motors
+Wabash|United States|Trucks and buses|https://www.onewabash.com/|https://www.onewabash.com/resources/newsroom|Wabash National
+Volkswagen|Germany|Cars|https://www.volkswagen-newsroom.com/en|https://www.volkswagen-newsroom.com/en/feeds/press-releases|Volkswagen;VW
+Mercedes-Benz|Germany|Cars|https://group.mercedes-benz.com/en/|https://media.mercedes-benz.com/en|Mercedes-Benz;Mercedes*
+BMW|Germany|Cars|https://www.bmwgroup.com/en.html|https://newsroom.bmwgroup.com/feed/en|BMW
+Renault|France|Cars|https://www.renaultgroup.com/en/|https://media.renaultgroup.com/?lang=eng|Renault
+Stellantis|Netherlands|Cars|https://www.stellantis.com/en|https://www.stellantis.com/en/news/press-releases|Stellantis;Jeep;Peugeot;Citroen;Citroën;Opel
+Ferrari|Italy|Cars|https://www.ferrari.com/en-EN|-|Ferrari*
+Tesla|United States|Cars|https://www.tesla.com/|-|Tesla
+General Motors|United States|Cars|https://www.gm.com/|-|General Motors;Chevrolet;GM*
+Ford|United States|Cars|https://www.ford.com/|https://www.fromtheroad.ford.com|Ford*
+Rivian|United States|Cars|https://rivian.com/|https://rivian.com/newsroom|Rivian
+Toyota|Japan|Cars|https://global.toyota/en/|https://global.toyota/en/newsroom/;https://pressroom.toyota.com/feed/|Toyota
+Honda|Japan|Cars|https://global.honda/en/|https://global.honda/en/newsroom/|Honda
+Nissan|Japan|Cars|https://www.nissan-global.com/EN/|https://global.nissannews.com/en/releases|Nissan
+Hyundai|Korea|Cars|https://www.hyundai.com/worldwide/en|https://www.hyundai.com/worldwide/en/newsroom;https://www.hyundai.news/eu/|Hyundai
+BYD|China|Cars|https://www.byd.com/en|-|BYD
+NIO|China|Cars|https://www.nio.com/|https://www.nio.com/news|NIO
+Tata Motors|India|Cars|https://www.tatamotors.com/|-|Tata Motors
+John Deere|United States|Farm and building machines|https://www.deere.com/en/|-|John Deere;Deere
+Caterpillar|United States|Farm and building machines|https://www.caterpillar.com/|-|Caterpillar*
+CNH|United Kingdom|Farm and building machines|https://www.cnh.com/|-|CNH;New Holland;Case IH
+AGCO|United States|Farm and building machines|https://www.agcocorp.com/|-|AGCO;Fendt;Massey Ferguson
+Bosch|Germany|Parts and systems|https://www.bosch.com/|https://www.bosch-press.com|Bosch
+ZF|Germany|Parts and systems|https://www.zf.com/|-|ZF;ZF Aftermarket;WABCO
+Continental|Germany|Parts and systems|https://www.continental.com/en/|https://www.continental.com/en/press/press-releases/|Continental AG;Continental tires;Continental tyres
+Knorr-Bremse|Germany|Parts and systems|https://www.knorr-bremse.com/en/|https://newsroom.knorr-bremse.com/feed/en|Knorr-Bremse
+Bendix|United States|Parts and systems|https://www.bendix.com/en/|-|Bendix Commercial;Bendix
+Schaeffler|Germany|Parts and systems|https://www.schaeffler.com/en/|https://www.schaeffler.com/en/_global/rss/rss-feed-press.jsp;https://www.schaeffler.com/en/|Schaeffler
+MAHLE|Germany|Parts and systems|https://www.mahle.com/en/|https://newsroom.mahle.com/press/en/press-releases/;https://www.mahle.com/en/investor-relations/financial-news/|Mahle;MAHLE
+MANN+HUMMEL|Germany|Parts and systems|https://www.mann-hummel.com/en.html|-|MANN+HUMMEL;Mann+Hummel;Mann-Filter
+Hengst|Germany|Parts and systems|https://www.hengst.com/en|https://www.hengst.com/en/company/news|Hengst Filtration;Hengst SE
+Filtron|Poland|Parts and systems|https://filtron.eu/en/|https://filtron.eu/en/about-us/news.html|Filtron
+Forvia Hella|Germany|Parts and systems|https://www.hella.com/en/|https://www.hella.com/en/Newsroom/News-search-274/?presstype=pr|Forvia;FORVIA;Hella;Faurecia
+Valeo|France|Parts and systems|https://www.valeo.com/en/|https://www.valeo.com/en/press-releases/|Valeo
+bilstein group (febi, SWAG, Blue Print)|Germany|Parts and systems|https://www.bilsteingroup.com/en/|https://www.bilsteingroup.com/en/sustainability/news/|bilstein group;febi bilstein
+Meyle|Germany|Parts and systems|https://www.meyle.com/en|-|Meyle AG;MEYLE
+Nissens|Denmark|Parts and systems|https://nissens.com/|-|Nissens
+FAE|Spain|Parts and systems|https://www.fae.es/en|https://www.fae.es/en/feed|-
+AJUSA|Spain|Parts and systems|https://www.ajusa.es/|-|Ajusa
+Teknorot|Türkiye|Parts and systems|https://www.teknorot.com/en|https://www.teknorot.com/en/news|Teknorot
+Sakura Filters|Indonesia|Parts and systems|https://www.sakurafilter.com/|https://www.sakurafilter.com/info/news|Sakura Filter
+Timken|United States|Parts and systems|https://www.timken.com/|-|Timken
+SKF|Sweden|Parts and systems|https://www.skf.com/group|https://news.cision.com/skf/ListItems?format=rss|SKF
+Vignal Group|France|Parts and systems|https://www.vignal-group.com/en/|https://www.vignal-group.com/en/news/|Vignal Group
+SAF-Holland|Germany|Parts and systems|https://safholland.com/de/en|-|SAF-Holland;Haldex
+BPW|Germany|Parts and systems|https://www.bpw.de/en|https://newsroom-en.bpw.de/|BPW Bergische
+Dayco|United States|Parts and systems|https://www.dayco.com/|https://www.dayco.com/news|Dayco
+Gates|United States|Parts and systems|https://www.gates.com/us/en.html|https://www.gates.com/us/en/about-us/news.html|Gates Industrial;Gates Corp
+PHINIA (Delphi)|United States|Parts and systems|https://www.phinia.com/|https://www.phinia.com/newsroom|Phinia;PHINIA
+BorgWarner|United States|Parts and systems|https://www.borgwarner.com/|https://www.borgwarner.com/newsroom|BorgWarner
+Dana|United States|Parts and systems|https://www.dana.com/|https://www.dana.com/newsroom/|Dana Inc;Dana Incorporated
+Cummins|United States|Parts and systems|https://www.cummins.com/|-|Cummins*
+Brembo|Italy|Parts and systems|https://www.brembogroup.com/en|-|Brembo
+Marelli|Italy|Parts and systems|https://www.marelli.com/en/|https://www.marelli.com/en/news.html|Marelli
+Aisin|Japan|Parts and systems|https://www.aisin.com/en/|https://www.aisin.com/en/news/|Aisin
+Denso|Japan|Parts and systems|https://www.denso.com/global/en/|-|Denso;DENSO
+Magna|Canada|Parts and systems|https://www.magna.com/|https://www.magna.com/stories/news-press-release|Magna International;Magna Steyr
+Bridgestone|Japan|Tyres|https://www.bridgestone.com/|https://www.bridgestone.com/corporate/news/|Bridgestone
+Michelin|France|Tyres|https://www.michelin.com/en|-|Michelin*
+Goodyear|United States|Tyres|https://corporate.goodyear.com/|-|Goodyear*
+TEXA|Italy|Workshop tools|https://www.texa.com/|https://www.texa.com/news|TEXA diagnostics
+Autel|China|Workshop tools|https://www.autel.com/|-|Autel
+Cojali|Spain|Parts and systems|https://www.cojali.com/en/|-|Cojali
+Jaltest|Spain|Workshop tools|https://www.jaltest.com/en/|https://www.jaltest.com/en/news/|Jaltest

@@ -1,0 +1,25 @@
+name: Update the industry news
+on:
+  schedule:
+    - cron: "23 5,14 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: news
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install lxml
+      - run: python3 tools/news/make_news.py 16
+      - run: |
+          git config user.name "Vehicle Data Radar"
+          git config user.email "vehicle-data-radar@users.noreply.github.com"
+          git add data/news
+          git diff --cached --quiet || git commit -m "Update the industry news"
+          git pull --rebase -q
+          git push

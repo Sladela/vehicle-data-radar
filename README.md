@@ -10,6 +10,8 @@ Free tools with official open data about vehicles. No account and no cookies. Vi
 | Part recalls | Search recalls of tyres, child car seats, helmets, brakes, lights and other products | `parts.html` |
 | Part numbers | Write a part number, see the numbers of other manufacturers for the same part, and search it in their official catalogues | `cross.html` |
 | New registrations | Compare new vehicles by country, year and type of energy | `registrations.html` |
+| Industry news | What the makers of vehicles and parts publish on their own pages, and what the press writes. Follow only the companies you choose | `news.html` |
+| Industry directory | Companies by country and by official type of vehicle, with associations, trade fairs and news with a short summary | `industry.html` |
 
 In preparation: real fuel use compared with the official figure.
 
@@ -26,6 +28,8 @@ In preparation: real fuel use compared with the official figure.
 | Part recalls | NHTSA, Transport Canada, Safety Gate, DVSA, MLIT | 1969 |
 | Part numbers | PUB LOG, US Defense Logistics Agency | Edition of November 2026 |
 | New registrations, Europe | Eurostat | 2012 or 2013 |
+| Industry news | The page of each company, trade magazines and the GDELT Project | Last 13 months |
+| Industry directory | United Nations (M49 and R.E.3), public lists of members of the associations, Wikidata, and the page of each company | December 2026 |
 
 ## How it works
 
@@ -40,7 +44,15 @@ In preparation: real fuel use compared with the official figure.
 
 For the part numbers, download PUB LOG from the US Defense Logistics Agency and run the scripts in `tools/cross`.
 
+## Industry news and directory
+
+- The news is updated twice a day by `.github/workflows/news.yml`. We follow the rules of each site (`robots.txt`) and keep only the headline, the date and the link.
+- The directory is prepared by hand, country by country. Countries that say "First list" have only data from Wikidata and are not reviewed.
+- The summaries of the directory are written for this project. They are not updated by themselves.
+
 ## Limits
+
+- Industry directory: it is not complete. The type of vehicle comes from the association, or from the words on the page of the company.
 
 - Recalls: only the manufacturer can confirm if one vehicle is affected, using its VIN.
 - Recalls: do not add the countries together. The same defect is often recalled in several places.

@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="style.css?v=d810c864">
 </head>
 <body>
-<nav aria-label="Tools"><div><a href="index.html" aria-current="page">Vehicle Data Radar</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="cross.html">Part numbers</a><a href="registrations.html">Registrations</a></div></nav>
+<nav aria-label="Tools"><div><a href="index.html" aria-current="page">Vehicle Data Radar</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="cross.html">Part numbers</a><a href="registrations.html">Registrations</a><a href="news.html">Industry news</a><a href="industry.html">Industry directory</a></div></nav>
 <style>
 .home h1{max-width:14ch}
 .signs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
@@ -21,6 +21,8 @@
 .signs a+a{background:light-dark(#11151c,#060a11);color:#fff}.signs a+a+a{background:#0a4fa3;color:#fff}.signs a+a+a+a{background:light-dark(#e9f0fa,#16243b);color:var(--ink)}
 .signs h2{font-size:clamp(34px,5vw,48px)}.signs a:hover h2{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
 .signs p{max-width:44ch;font-size:18px}.signs svg{width:100%;max-width:420px;height:auto;margin-top:auto;padding-top:18px}
+.signs a.wide{grid-column:1/-1;min-height:0;background:light-dark(#fff,#0d1522);color:var(--ink);border-bottom:1px solid var(--line)}
+.signs a.wide{grid-column:1/-1;min-height:0;background:light-dark(#fff,#0d1522);color:var(--ink);border-bottom:1px solid var(--line)}
 .signs text{font:700 30px "Barlow Condensed","Arial Narrow",Arial,sans-serif}
 .facts ul{margin:18px 0 0;padding-inline-start:20px;max-width:70ch}.facts li{margin-top:8px}
 </style>
@@ -38,9 +40,12 @@
       <svg viewBox="0 0 420 150" aria-hidden="true"><path d="M154 40h42M242 30h-46v100h46M196 82h46" fill="none" stroke="#ffd400" stroke-width="5"/><g fill="#fff" stroke="#111" stroke-width="4"><rect x="4" y="14" width="150" height="52" rx="8"/><rect x="240" y="8" width="172" height="44" rx="8"/><rect x="240" y="60" width="172" height="44" rx="8"/><rect x="240" y="112" width="172" height="36" rx="8"/></g><g fill="#111"><text x="22" y="51">FF5052</text><text x="258" y="41" style="font-size:26px">BOSCH</text><text x="258" y="93" style="font-size:26px">MANN-FILTER</text><text x="258" y="139" style="font-size:26px">MAHLE</text></g></svg></a>
     <a href="registrations.html"><h2>New registrations</h2><p>Compare how many new cars, vans, trucks, buses and motorcycles each European country registers, and how many are electric.</p>
       <svg viewBox="0 0 420 150" id="mini" role="img" aria-label="Battery electric share of new cars"></svg></a>
+    <a href="news.html" class="wide"><h2>Industry news</h2><p>What the makers of trucks, buses, cars, machines and parts publish on their own pages, and what the press writes. Follow only the companies you choose.</p></a>
+    <a href="industry.html" class="wide"><h2>Industry directory</h2><p>Who makes vehicles and parts in each country, sorted by the official types of vehicle. With associations, trade fairs and news.</p></a>
+    <a href="news.html" class="wide"><h2>Industry news</h2><p>What the makers of trucks, buses, cars, machines and parts publish on their own pages, and what the press writes. Follow only the companies you choose.</p></a>
   </div>
   <section class="band facts"><div class="in"><h2>What you can expect</h2>
-    <ul><li>Only official and open sources, always named and linked.</li><li>No account, no cookies and no advertising. Visits are counted without knowing who you are.</li><li>The limits of the data are explained on each page.</li><li>The code and the notebooks that prepare the data are open.</li></ul>
+    <ul><li>Official and open sources, always named and linked. The news also comes from the companies and the press.</li><li>No account, no cookies and no advertising. Visits are counted without knowing who you are.</li><li>The limits of the data are explained on each page.</li><li>The code and the notebooks that prepare the data are open.</li></ul>
     <p class="note">In preparation: real fuel use compared with the official figure.</p></div></section>
 </main>
 <footer class="band"><div class="in"><p>Vehicle Data Radar is an independent, free and open project. It is not an official service and is not endorsed by any government or brand.</p></div></footer>

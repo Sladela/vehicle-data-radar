@@ -1,0 +1,480 @@
+[
+[
+"ESP",
+"Cojali",
+"https://www.cojali.com",
+"Parts and systems maker",
+[],
+"Company website",
+[
+"electronics",
+"brakes and compressed air",
+"cooling",
+"diagnostics"
+]
+],
+[
+"ESP",
+"Jaltest (Cojali)",
+"https://www.jaltest.com",
+"Workshop tools and diagnostics",
+[],
+"Company website",
+[
+"diagnostics",
+"fleet telematics"
+]
+],
+[
+"ESP",
+"Lecitrailer",
+"https://www.lecitrailer.es",
+"Body and trailer maker",
+[
+"trailer"
+],
+"Company website",
+[
+"semi-trailers"
+]
+],
+[
+"ESP",
+"Leciñena",
+"https://www.lecinena.com",
+"Body and trailer maker",
+[
+"trailer"
+],
+"Company website",
+[
+"semi-trailers"
+]
+],
+[
+"ESP",
+"Parcisa",
+"https://www.parcisa.com",
+"Body and trailer maker",
+[
+"trailer"
+],
+"Company website",
+[
+"tank semi-trailers"
+]
+],
+[
+"ESP",
+"Tisvol",
+"https://www.tisvol.es",
+"Body and trailer maker",
+[
+"trailer"
+],
+"Company website",
+[
+"tippers and semi-trailers"
+]
+],
+[
+"ESP",
+"SOR Ibérica",
+"https://www.soriberica.com",
+"Body and trailer maker",
+[
+"trailer"
+],
+"Company website",
+[
+"refrigerated semi-trailers"
+]
+],
+[
+"ESP",
+"Santana Motors",
+"https://www.santanamotors.com",
+"Vehicle maker",
+[
+"car"
+],
+"Company website",
+[]
+],
+[
+"BEL",
+"Van Hool",
+"https://www.vanhool.com",
+"Body and trailer maker",
+[
+"trailer"
+],
+"Company website",
+[
+"trailers and tank containers"
+]
+],
+[
+"BEL",
+"VDL Bus Roeselare",
+"https://www.vdlbuscoach.com",
+"Vehicle maker",
+[
+"bus"
+],
+"Company website",
+[
+"buses"
+]
+],
+[
+"BEL",
+"Volvo Trucks Ghent",
+"https://www.volvogroup.com/be/en/",
+"Vehicle maker",
+[
+"truck"
+],
+"Company website",
+[
+"trucks"
+]
+],
+[
+"BEL",
+"Volvo Cars Gent",
+"https://www.volvocargent.be",
+"Vehicle maker",
+[
+"car"
+],
+"Company website",
+[
+"cars"
+]
+],
+[
+"BEL",
+"Dewulf",
+"https://www.dewulfgroup.com",
+"Vehicle maker",
+[
+"agri"
+],
+"Company website",
+[
+"potato and vegetable machines"
+]
+],
+[
+"BEL",
+"AVR",
+"https://avr.be",
+"Vehicle maker",
+[
+"agri"
+],
+"Company website",
+[
+"potato machines"
+]
+],
+[
+"BEL",
+"Joskin",
+"https://www.joskin.com",
+"Vehicle maker",
+[
+"agri"
+],
+"Company website",
+[
+"agricultural trailers and slurry tankers"
+]
+],
+[
+"BEL",
+"CNH Belgium (New Holland)",
+"https://www.cnh.com",
+"Vehicle maker",
+[
+"agri"
+],
+"Company website",
+[
+"combines and balers"
+]
+],
+[
+"BEL",
+"Turbo's Hoet",
+"https://www.turbos-hoet.com",
+"Body and trailer maker",
+[
+"trailer",
+"truck"
+],
+"Company website",
+[
+"trailers"
+]
+],
+[
+"BEL",
+"Stas",
+"https://www.stas.be",
+"Body and trailer maker",
+[
+"trailer"
+],
+"Company website",
+[
+"tipping and walking-floor trailers"
+]
+],
+[
+"BEL",
+"Faymonville",
+"https://www.faymonville.com",
+"Body and trailer maker",
+[
+"trailer"
+],
+"Company website",
+[
+"low-loader trailers"
+]
+],
+[
+"BEL",
+"MOL CY",
+"https://www.molcy.com",
+"Vehicle maker",
+[
+"truck",
+"trailer",
+"off"
+],
+"Company website",
+[
+"special trucks and trailers"
+]
+],
+[
+"BEL",
+"Renders",
+"https://www.renders.be",
+"Body and trailer maker",
+[
+"trailer"
+],
+"Company website",
+[
+"trailers"
+]
+],
+[
+"BEL",
+"Tenneco Automotive Europe",
+"https://www.tenneco.com",
+"Parts and systems maker",
+[],
+"Company website",
+[
+"shock absorbers and exhaust systems"
+]
+],
+[
+"BEL",
+"BPW Benelux",
+"https://bpw-benelux.be",
+"Parts and systems maker",
+[
+"trailer"
+],
+"CLEPA",
+[
+"trailer axles"
+]
+],
+[
+"BEL",
+"Punch Powertrain",
+"https://www.punchpowertrain.com",
+"Parts and systems maker",
+[],
+"Company website",
+[
+"transmissions"
+]
+],
+[
+"BEL",
+"Ridley",
+"https://www.ridley-bikes.com",
+"Vehicle maker",
+[
+"bike"
+],
+"Company website",
+[
+"bicycles"
+]
+],
+[
+"BEL",
+"Thompson Bikes",
+"https://www.thompson.be",
+"Vehicle maker",
+[
+"bike"
+],
+"Company website",
+[
+"bicycles"
+]
+],
+[
+"BEL",
+"Melexis",
+"https://www.melexis.com",
+"Parts and systems maker",
+[],
+"Company website",
+[
+"chips and sensors for vehicles"
+]
+],
+[
+"BEL",
+"Umicore",
+"https://www.umicore.com",
+"Parts and systems maker",
+[],
+"Company website",
+[
+"catalysts and battery materials"
+]
+],
+[
+"AUT",
+"Schwarzmüller",
+"https://www.schwarzmueller.com",
+"Body and trailer maker",
+[
+"trailer",
+"truck"
+],
+"Company website",
+[
+"trailers and bodies"
+]
+],
+[
+"AUT",
+"Pöttinger",
+"https://www.poettinger.at",
+"Vehicle maker",
+[
+"agri"
+],
+"Company website",
+[
+"farm machines"
+]
+],
+[
+"AUT",
+"Liebherr-Werk Bischofshofen",
+"https://www.liebherr.com",
+"Vehicle maker",
+[
+"off"
+],
+"Company website",
+[
+"wheel loaders"
+]
+],
+[
+"AUT",
+"Wacker Neuson Linz",
+"https://www.wackerneuson.at",
+"Vehicle maker",
+[
+"off"
+],
+"Company website",
+[
+"excavators and dumpers"
+]
+],
+[
+"AUT",
+"Kreisel Electric",
+"https://www.kreiselelectric.com",
+"Parts and systems maker",
+[],
+"Company website",
+[
+"batteries"
+]
+],
+[
+"AUT",
+"Kahlbacher",
+"https://www.kahlbacher.com",
+"Vehicle maker",
+[
+"off"
+],
+"Company website",
+[
+"winter service machines"
+]
+],
+[
+"ALB",
+"Yura Corporation Albania",
+"https://www.yuracorp.com",
+"Parts and systems maker",
+[],
+"AIDA",
+[
+"wire harnesses"
+]
+],
+[
+"ALB",
+"Forschner Albania",
+"https://www.forschner.com",
+"Parts and systems maker",
+[],
+"AIDA",
+[
+"wire harnesses"
+]
+],
+[
+"ALB",
+"PSZ Albania",
+"https://www.psz-electronic.com",
+"Parts and systems maker",
+[],
+"AIDA",
+[
+"wire harnesses"
+]
+],
+[
+"ALB",
+"Giobert Albania",
+"https://www.giobert.com",
+"Parts and systems maker",
+[],
+"AIDA",
+[
+"locks and keys"
+]
+]
+]
