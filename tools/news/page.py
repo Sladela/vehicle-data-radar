@@ -22,7 +22,7 @@ B=r'''
 .news a.t{font-size:18px;font-weight:500;line-height:1.35;color:var(--ink);text-decoration-color:var(--line);text-underline-offset:4px;overflow-wrap:anywhere}.news a.t:hover{color:var(--link);text-decoration-color:currentColor}.news a.t:visited{color:var(--soft)}
 .tags{margin-top:6px;color:var(--soft);font-size:14px}
 .star{border:0;background:none;width:44px;height:44px;margin-top:-9px;display:grid;place-items:center;border-radius:8px}.star:hover{background:light-dark(#eef2f8,#1b2942)}
-.star svg{width:24px;height:24px;fill:none;stroke:var(--soft);stroke-width:1.8;stroke-linejoin:round}.star[aria-pressed=true] svg{fill:var(--plate);stroke:light-dark(#7a6500,#ffd400)}
+.star svg{width:24px;height:24px;fill:none;stroke:var(--soft);stroke-width:1.8;stroke-linejoin:round}.star[aria-pressed=true] svg{fill:var(--plate);stroke:light-dark(#0a6b4e,#12a87b)}
 .center{text-align:center;margin-top:24px}.wait{padding:32px 0;color:var(--soft);max-width:60ch}.wait button{margin-top:14px}
 .cos{background:light-dark(#f2f5fa,#0a111c)}
 .cos h3{font-size:26px;margin:32px 0 0;padding-bottom:8px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between;align-items:end;gap:12px}.cos h3 button{font:500 15px/1.2 Barlow,sans-serif}

@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Workshops by country, vehicle and type · Vehicle Data Radar</title>
 <meta name="description" content="Find workshops by country, by type of vehicle and by type of work: cars, trucks, farm machines, motorcycles and bicycles. Free, no account.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='4' fill='%230a4fa3'/%3E%3Cg fill='none' stroke='%23ffd400' stroke-width='2'%3E%3Ccircle cx='10' cy='10' r='6'/%3E%3Cpath d='M10 10l4-4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='4' fill='%2314213d'/%3E%3Cg fill='none' stroke='%2312a87b' stroke-width='2'%3E%3Ccircle cx='10' cy='10' r='6'/%3E%3Cpath d='M10 10l4-4'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=d810c864">
+<link rel="stylesheet" href="style.css?v=b4f7ee5e">
 </head>
 <body>
-<nav aria-label="Tools"><div><a href="index.html">Vehicle Data Radar</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="cross.html">Part numbers</a><a href="registrations.html">Registrations</a><a href="news.html">Industry news</a><a href="industry.html">Industry directory</a><a href="workshops.html" aria-current="page">Workshops</a></div></nav>
+<nav aria-label="Tools"><div><a href="index.html">Vehicle Data Radar</a><a class="home" href="index.html">Home</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="cross.html">Part numbers</a><a href="registrations.html">Registrations</a><a href="news.html">Industry news</a><a href="industry.html">Industry directory</a><a href="workshops.html" aria-current="page">Workshops</a></div></nav>
 <style>
 .pick{margin-top:24px;max-width:560px}.pick label{display:block;font-weight:600;margin-bottom:6px}
 .pick select{width:100%;min-height:62px;border:4px solid #111;border-radius:12px;box-shadow:0 0 0 3px #fff;background:#fff;color:#111;padding:0 14px;font:700 clamp(22px,5vw,32px)/1.2 "Barlow Condensed","Arial Narrow",Arial,sans-serif}
@@ -26,7 +26,7 @@ details.cat>summary{list-style:none;cursor:pointer;padding:18px 0;display:grid;g
 details.cat>summary::-webkit-details-marker{display:none}
 details.cat>summary::after{content:"+";font:600 30px/1 Barlow,sans-serif;color:var(--link);text-align:center;grid-column:3;grid-row:1}details.cat[open]>summary::after{content:"–"}
 details.cat h3{font-size:clamp(23px,4vw,28px)}details.cat summary p{grid-column:1/-1;color:var(--soft);font-size:15px}details.cat summary b{font:700 24px/1 "Barlow Condensed","Arial Narrow",Arial,sans-serif;font-variant-numeric:tabular-nums}
-.code{display:inline-block;background:light-dark(#11151c,#eef2f8);color:var(--bg);border-radius:5px;padding:1px 7px;font-weight:600;font-size:14px;margin-inline-end:8px}
+.code{display:inline-block;background:light-dark(#14213d,#eef1f5);color:var(--bg);border-radius:5px;padding:1px 7px;font-weight:600;font-size:14px;margin-inline-end:8px}
 .kd{font-size:19px;margin:18px 0 0;color:var(--soft);font-family:Barlow,"Segoe UI",sans-serif;font-weight:600}
 .list{list-style:none;margin:0;padding:0}
 .list li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 8px;padding:12px 0;border-top:1px solid var(--line)}
@@ -34,7 +34,7 @@ details.cat h3{font-size:clamp(23px,4vw,28px)}details.cat summary p{grid-column:
 .list .t{font-size:18px;font-weight:600;overflow-wrap:anywhere}.list time{color:var(--soft);font-variant-numeric:tabular-nums}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
 .star{border:0;background:none;width:44px;height:44px;margin-top:-8px;display:grid;place-items:center;border-radius:8px}.star:hover{background:light-dark(#eef2f8,#1b2942)}
-.star svg{width:24px;height:24px;fill:none;stroke:var(--soft);stroke-width:1.8;stroke-linejoin:round}.star[aria-pressed=true] svg{fill:var(--plate);stroke:light-dark(#7a6500,#ffd400)}
+.star svg{width:24px;height:24px;fill:none;stroke:var(--soft);stroke-width:1.8;stroke-linejoin:round}.star[aria-pressed=true] svg{fill:var(--plate);stroke:light-dark(#0a6b4e,#12a87b)}
 .wait{padding:26px 0;color:var(--soft);max-width:62ch}.wait button,.wait a{margin-top:12px}
 .state{display:inline-block;border-radius:6px;padding:2px 9px;font-weight:600;font-size:14px;background:light-dark(#fff3b0,#4a3f00);color:light-dark(#4a3d00,#ffe978)}.state.ok{background:light-dark(#d9f2e3,#0f3d25);color:light-dark(#0b5a2f,#9be8bb)}
 .ctry{list-style:none;margin:10px 0 0;padding:0;columns:3;column-gap:32px}@media(max-width:900px){.ctry{columns:2}}@media(max-width:520px){.ctry{columns:1}}

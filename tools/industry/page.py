@@ -23,7 +23,7 @@ details.cat>summary{list-style:none;cursor:pointer;padding:18px 0;display:grid;g
 details.cat>summary::-webkit-details-marker{display:none}
 details.cat>summary::after{content:"+";font:600 30px/1 Barlow,sans-serif;color:var(--link);text-align:center;grid-column:3;grid-row:1}details.cat[open]>summary::after{content:"–"}
 details.cat h3{font-size:clamp(23px,4vw,28px)}details.cat summary p{grid-column:1/-1;color:var(--soft);font-size:15px}details.cat summary b{font:700 24px/1 "Barlow Condensed","Arial Narrow",Arial,sans-serif;font-variant-numeric:tabular-nums}
-.code{display:inline-block;background:light-dark(#11151c,#eef2f8);color:var(--bg);border-radius:5px;padding:1px 7px;font-weight:600;font-size:14px;margin-inline-end:8px}
+.code{display:inline-block;background:light-dark(#14213d,#eef1f5);color:var(--bg);border-radius:5px;padding:1px 7px;font-weight:600;font-size:14px;margin-inline-end:8px}
 .kd{font-size:19px;margin:18px 0 0;color:var(--soft);font-family:Barlow,"Segoe UI",sans-serif;font-weight:600}
 .list{list-style:none;margin:0;padding:0}
 .list li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 8px;padding:12px 0;border-top:1px solid var(--line)}
@@ -31,7 +31,7 @@ details.cat h3{font-size:clamp(23px,4vw,28px)}details.cat summary p{grid-column:
 .list .t{font-size:18px;font-weight:600;overflow-wrap:anywhere}.list time{color:var(--soft);font-variant-numeric:tabular-nums}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
 .star{border:0;background:none;width:44px;height:44px;margin-top:-8px;display:grid;place-items:center;border-radius:8px}.star:hover{background:light-dark(#eef2f8,#1b2942)}
-.star svg{width:24px;height:24px;fill:none;stroke:var(--soft);stroke-width:1.8;stroke-linejoin:round}.star[aria-pressed=true] svg{fill:var(--plate);stroke:light-dark(#7a6500,#ffd400)}
+.star svg{width:24px;height:24px;fill:none;stroke:var(--soft);stroke-width:1.8;stroke-linejoin:round}.star[aria-pressed=true] svg{fill:var(--plate);stroke:light-dark(#0a6b4e,#12a87b)}
 .wait{padding:26px 0;color:var(--soft);max-width:62ch}.wait button,.wait a{margin-top:12px}
 .state{display:inline-block;border-radius:6px;padding:2px 9px;font-weight:600;font-size:14px;background:light-dark(#fff3b0,#4a3f00);color:light-dark(#4a3d00,#ffe978)}.state.ok{background:light-dark(#d9f2e3,#0f3d25);color:light-dark(#0b5a2f,#9be8bb)}
 .ctry{list-style:none;margin:10px 0 0;padding:0;columns:3;column-gap:32px}@media(max-width:900px){.ctry{columns:2}}@media(max-width:520px){.ctry{columns:1}}
