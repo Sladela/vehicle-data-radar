@@ -44,16 +44,9 @@ In preparation: real fuel use compared with the official figure.
 
 For the part numbers, download PUB LOG from the US Defense Logistics Agency and run the scripts in `tools/cross`.
 
-## Industry news and directory
-
-- The news is updated twice a day by `.github/workflows/news.yml`. We follow the rules of each site (`robots.txt`) and keep only the headline, the date and the link.
-- The directory is prepared by hand, country by country. Countries that say "First list" have only data from Wikidata and are not reviewed.
-- The summaries of the directory are written for this project. They are not updated by themselves.
-
 ## Limits
 
-- Industry directory: it is not complete. The type of vehicle comes from the association, or from the words on the page of the company.
-
+- Industry directory: it is not complete.
 - Recalls: only the manufacturer can confirm if one vehicle is affected, using its VIN.
 - Recalls: do not add the countries together. The same defect is often recalled in several places.
 - Recalls: more recalls does not mean a worse brand.

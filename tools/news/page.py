@@ -55,10 +55,8 @@ B=r'''
   <p class="note">Press the star to add a company to your list. The list stays in this browser: nobody else sees it, and it needs no account.</p>
   <div id="cos"></div>
 </div></section>
-<section class="band"><div class="in"><h2>How it works</h2>
-  <p class="note">Twice a day we read the news page of each company, only where its rules let us. We keep the headline, the date and the link: to read the news you go to the page of the company or of the newspaper.</p>
-  <p class="note">Some companies do not let programs read their page. For them you see the news of the press and the links to their own pages. Social networks do not allow automatic reading either, so we give you the link.</p>
-  <p class="note">News of the companies: the last 13 months. News of the press: the last 45 days, from trade magazines and from the open GDELT index of newspapers. Topics are found by the words of the headline, so a few can be wrong or missing.</p>
+<section class="band"><div class="in"><h2>Dates</h2>
+  <p class="note">News of the companies: the last 13 months. News of the press: the last 45 days.</p>
 </div></section></main>
 <footer class="band"><div class="in">
   <p>Vehicle Data Radar is an independent, free and open project. It is not endorsed by any company named here. The headlines and the brands belong to their owners.</p>
@@ -85,7 +83,7 @@ function draw(keep){if(!D)return;if(!keep)shown=60;
   $('sub').textContent=kind==='m'&&!mine.size?'':`${nf(L.length)} ${L.length===1?'headline':'headlines'}${kind==='m'?` from ${mine.size} ${mine.size===1?'company':'companies'}, from their pages and from the press`:''}`;
   let h='',day='';for(const r of L.slice(0,shown)){if(r[0]!==day){h+=(day?'</ul>':'')+`<h3 class="day">${long(day=r[0])}</h3><ul class="news">`}h+=row(r)}
   if(h)h+='</ul>';else if(kind==='m'&&!mine.size)h='<div class="wait"><p>Your list is empty. Press the star of the companies you want to follow, and their news will be here.</p><a class="ghost" href="#companies" style="display:inline-grid;place-items:center;margin-top:14px;text-decoration:none;color:inherit">Choose companies</a></div>';
-  else{const no=co!==''&&!D.c[co][4]&&kind==='0';h=`<div class="wait"><p>${no?E(D.c[co][0])+' does not let programs read its news page.':'No news with these filters.'}</p>${no?'<button class="ghost" type="button" id="press">See it in the press</button>':''}</div>`}
+  else{const no=co!==''&&!D.c[co][4]&&kind==='0';h=`<div class="wait"><p>${no?E(D.c[co][0])+': see its news in the press.':'No news with these filters.'}</p>${no?'<button class="ghost" type="button" id="press">See it in the press</button>':''}</div>`}
   $('out').innerHTML=h;$('next').hidden=L.length<=shown;const b=$('press');if(b)b.onclick=()=>pick('1')}
 function pick(k){kind=k;document.querySelectorAll('#which button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));draw()}
 function list(){const n=mine.size;document.querySelector('[data-k=m]').textContent=n?`My list (${n})`:'My list';
@@ -108,7 +106,7 @@ fetch('data/news/news.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=
 '''
 open('news.html','w',encoding='utf8').write(head+nav+B+count+'</body>\n</html>\n')
 s=open('index.html',encoding='utf8').read()
-if 'href="news.html"><h2>' not in s:
+if 'href="news.html" class' not in s:
     tile='''    <a href="news.html" class="wide"><h2>Industry news</h2><p>What the makers of trucks, buses, cars, machines and parts publish on their own pages, and what the press writes. Follow only the companies you choose.</p></a>\n  </div>\n  <section class="band facts">'''
     s=s.replace('  </div>\n  <section class="band facts">',tile,1); s=s.replace('.signs text{','.signs a.wide{grid-column:1/-1;min-height:0;background:light-dark(#fff,#0d1522);color:var(--ink);border-bottom:1px solid var(--line)}\n.signs text{',1)
     s=s.replace('<li>Only official and open sources, always named and linked.</li>','<li>Official and open sources, always named and linked. The news also comes from the companies and the press.</li>')
