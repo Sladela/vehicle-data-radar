@@ -74,5 +74,5 @@ Michelin|France|Tyres|https://www.michelin.com/en|-|Michelin*
 Goodyear|United States|Tyres|https://corporate.goodyear.com/|-|Goodyear*
 TEXA|Italy|Workshop tools|https://www.texa.com/|https://www.texa.com/news|TEXA diagnostics
 Autel|China|Workshop tools|https://www.autel.com/|-|Autel
-Cojali|Spain|Parts and systems|https://www.cojali.com/en/|-|Cojali
+Cojali|Spain|Parts and systems|https://www.cojali.com/en/|https://www.cojaliparts.com/en/news-events/|Cojali
 Jaltest|Spain|Workshop tools|https://www.jaltest.com/en/|https://www.jaltest.com/en/news/|Jaltest

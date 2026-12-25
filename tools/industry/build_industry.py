@@ -1,29 +1,33 @@
 """Build data/industry/industry.json and the Excel: countries, companies by vehicle type, news, associations and fairs."""
 import json,re,collections,sys,os,datetime as D
 HERE=os.path.dirname(os.path.abspath(__file__)); RAW=sys.argv[1]; OUT=os.path.join(HERE,'../../data/industry'); os.makedirs(OUT,exist_ok=True); sys.path.insert(0,HERE)
-from summaries import S,DROP; from extra import A,F,MI
-M=json.load(open(RAW+'/m49.json')); L=json.load(open(RAW+'/all.json')); C={tuple(r['k']):r for r in json.load(open(RAW+'/crawl_one.json'))}; CAND=json.load(open(RAW+'/cand.json')); DIRS=json.load(open(RAW+'/dirs.json')); TODAY=str(D.date.today())
-DONE=['ALA','ALB','AND','AUT','BLR','BEL','ESP']
+from summaries import S,DROP; from summaries_big import S2,X2; from extra import A,F,MI
+M=json.load(open(RAW+'/m49.json')); L=json.load(open(RAW+'/all.json')); C={tuple(r['k']):r for f in('crawl_one','crawl_big') for r in json.load(open(f'{RAW}/{f}.json'))}; CAND2=json.load(open(RAW+'/cand2.json')); DEAD={tuple(o[0]) for o in json.load(open(RAW+'/dead.json')) if o[2]=='000' and any(z in o[3] for z in('resolve host','subject name','self-signed','unrecognized name','0A000','Bad hostname'))}; CAND=json.load(open(RAW+'/cand.json')); DIRS=json.load(open(RAW+'/dirs.json')); TODAY=str(D.date.today())
+DONE=['ALA','ALB','AND','AUT','BLR','BEL','ESP','DEU','ITA','FRA']
 CATS=[('car','Cars','M1','Vehicles for people, up to 8 seats and the driver'),('van','Vans and light commercial vehicles','N1','Vehicles for goods, up to 3.5 tonnes'),('truck','Trucks and heavy commercial vehicles','N2, N3','Vehicles for goods, more than 3.5 tonnes'),('bus','Buses and coaches','M2, M3','Vehicles for people, more than 8 seats and the driver'),('trailer','Trailers and semi-trailers','O1 to O4','Vehicles without engine, pulled by another vehicle'),('agri','Agricultural and forestry vehicles','T, R, S','Tractors, farm trailers and pulled farm machines'),('off','Off-highway and construction machines','Non-road mobile machinery','Machines with engine that are not made to carry people or goods on the road'),('moto','Motorcycles','L3, L4','More than 50 cm³ or 50 km/h, two wheels or with sidecar'),('moped','Mopeds and light scooters','L1, L2','Up to 50 cm³ and 50 km/h, two or three wheels'),('quad','Three-wheelers and quadricycles','L5 to L7','Vehicles with three equal wheels, and light four-wheel vehicles'),('bike','Bicycles','Cycle','Moved by the person. This word is in the Vienna Convention, not in the list of motor vehicles')]
-CI={c[0]:i for i,c in enumerate(CATS)}; OFF={'Austrian Vehicle Industry Association','ANSEMAT','ANMOPYC','ASCABUS','ANESDOR','AMBE','ANFAC'}
-LEG=re.compile(r"[,\s]+(s\.?\s?a\.?\s?u?\.?|s\.?\s?l\.?\s?u?\.?|s\.?\s?a\.?\s?t\.?|sau|slu|spa|nv/sa|unipersonal|gmbh( & co\.?( kg| og)?)?|ges\.?\s?m\.?\s?b\.?\s?h\.?.*|gesellschaft m\.?\s?b\.?\s?h\.?|gesmbh|aktiengesellschaft|nfg\. gmbh.*|kg|ag|& co\.?)\.?$",re.I)
+CI={c[0]:i for i,c in enumerate(CATS)}; OFF={'Austrian Vehicle Industry Association','ANSEMAT','ANMOPYC','ASCABUS','ANESDOR','AMBE','ANFAC','VDIK','IVM','ZIV','FederUnacoma','ANCMA','AXEMA','Evolis'}
+LEG=re.compile(r"[,\s]+(s\.?\s?r\.?\s?l\.?\s?u?\.?s?|s\.?\s?p\.?\s?a\.?|s\.?\s?n\.?\s?c\.?|s\.?\s?a\.?\s?s\.?|sasu|sarl|surl|ohg|kgaa|se( & co\.?( kg)?)?|gmbh.*|a socio unico|societa.? .*|unipersonale|inh\..*|e\.? ?k\.?|b\.?v\.?a?|n\.v\.|s\.l\.u\.|bvba|llc|ltd\.?|s\.?\s?a\.?\s?u?\.?|s\.?\s?l\.?\s?u?\.?|s\.?\s?a\.?\s?t\.?|sau|slu|spa|nv/sa|unipersonal|gmbh( & co\.?( kg| og)?)?|ges\.?\s?m\.?\s?b\.?\s?h\.?.*|gesellschaft m\.?\s?b\.?\s?h\.?|gesmbh|aktiengesellschaft|nfg\. gmbh.*|kg|ag|& co\.?)\.?$",re.I)
 FIX={'Tornillos automoción':'CELO','Torniplasa: piezas de fijación para automoción':'Torniplasa','TSF proveedor global':'TSF','Union DE Industrias (unica)':'Unión de Industrias (Única)','Torrot Electric':'Torrot','VALEO':'Valeo (Spain)','Ingenieria y Montajes Monzon, S.L. (Tatoma)':'Tatoma','Agsun Europe, S.L. (Ag-Group)':'AG-Group','Arandelas automoción | DOISTUA fabricante europeo':'Doistua','Baterías automoción | Banner fabricante internacional':'Banner','Baterías automoción | JP Battery fabricante industrial en Hungría':'JP Battery','ElringKlinger España | Automoción y baterías':'ElringKlinger España','Fabricación sostenible automoción | TERREPOWER':'TERREPOWER','Fijaciones automoción | Industrias LOTU':'Industrias Lotu','Inyección plásticos automoción | Inplasor Galicia':'Inplasor Galicia','ITW Automotive | Global Fasteners':'ITW Automotive','Materiales reciclados automoción | Rexelian soluciones circulares':'Rexelian','No tejidos automoción | Pont Aurell y Armengol (PAA)':'Pont Aurell y Armengol','PowerCo: baterías para impulsar la movilidad eléctrica':'PowerCo','Remaches automoción | BRALO fabricante multinacional':'Bralo','Fae-francisco Albero':'FAE','FAE - Francisco Albero':'FAE','Global Steel Wire (gsw)':'Global Steel Wire','Knauf Industries (knauf Miret)':'Knauf Industries','S.a. Metalografica':'Metalográfica','Hjm':'HJM','MOL Trucks':'MOL CY','ITT International trucks tractors':'ITT','Maqunaria Agricola León':'Maquinaria Agrícola León','Iruña Recambios DE Frenos':'Iruña Recambios de Frenos','Ausa Center':'AUSA','CNH Belgium (New Holland)':'CNH Belgium (New Holland)'}
 OVER={'Elektromodul':[],'BelAZ':['truck','off'],'Macbor':['moto'],'Jotagas':['moto'],'Beta Trueba':['moto'],'Scutum Logistic':['moto'],'Aixam (Spain)':['quad'],'Driveplanet (Ligier, Microcar)':['quad'],'Polaris (Spain)':['quad','agri'],'BRP Can-Am (Spain)':['quad'],'Segway-Ninebot (Spain)':['quad','moped'],'Honda Motorcycles (Spain)':['moto'],'Gas Gas':['moto'],'FN Herstal':None,'Samsung SDI Battery Systems':['car'],'Quazzartech':None,'Bridgestone Europe':['agri'],'JOTAGAS':['moto'],'Piaggio (Spain)':['moto','moped'],'Peugeot Motocycles (Spain)':['moto','moped'],'Human Mobility (Kymco, Yadea)':['moto','moped'],'NUUK':['moto','moped']}
 KIND={**{x:4 for x in('Kobelco','Komatsu Kesa','Bomag','Liebherr Ibérica','Manitowoc','Sany','Hidromek','Putzmeister','Ascendum','Atlas Copco','Deutz','HJM')},'Palfinger':1,'Samsung SDI Battery Systems':2,'AUSA':0}
+BIG={'DEU','ITA','FRA'}
+NOT={'Miele','Ford Motor Credit Company','Association of International Motor Vehicle Manufacturers (VDIK)','Identica','Motorworld Region Stuttgart','BMW Startup Garage','Ionity','VGRDD','Flottweg','Boge Kompressoren','GEA Westfalia Separator','Everllence','Fiat India','Bologna Motor Show','Poltrona Frau','Atlante','TOM TOM Sales','A posto','BANQUE POPULAIRE Groupe BPCE','Smart Reuse','Itakashop','Total Energies Marketing France','Manufrance','Club-Auto','JCB Conseil Homologation','Maschinenfabrik Bernard Krone','AMAZONEN-WERKE H. Dreyer','KUBOTA Baumaschinen','Kubota Deutschland','AGCO Deutschland','Robert Bosch','TM Moto','Fiamm Energy Technology','Dayco Europe','Rolfo Evolution','Faurecia Emission Control Technologies Italy','Fresia Group','Volvo (Germany)','Mercedes-Benz Group','Electricfil Automotive','Haulotte France','AIR TOP Italia','Jetta','CMF Groupe','Wolfsburg','Dürr Technik','Seeburger Informatica','Luxoft Italy','CTS Fahrzeug-Dachsysteme X'}
+FIX.update({'AGCO':'Fendt (AGCO)','Deutz Italy':'Deutz (Italy)','BENTELER Automobiltechnik Eisenach':'Benteler (Eisenach plant)','Iko Sportartikel Handels':'iko (Corratec)','Cannondale Europe A division of Pon.Bike Sports':'Cannondale Europe','Mann+hummel':'MANN+HUMMEL','Mann-filter':'MANN-FILTER','DSPACE':'dSPACE','ABG Allgemeine Baumaschinen-Ges mbH':'ABG Allgemeine Baumaschinen','CLAAS Vertriebsgesellschaft mbH':'Claas (sales, Germany)','Dipl.-Ing. Georg Kersten Maschinenfabrik':'Georg Kersten','C2g-engineering':'Schindelhauer','MDMA Solutions':'Super73 (MDMA Solutions)' if 0 else 'MDMA Solutions','Marwi Europe B. V':'Marwi Europe','Colnago Ernesto e C':'Colnago','De Rosa Ugo e Figli':'De Rosa','Harley- Davidson Italia':'Harley-Davidson Italia','Honda Motor Europe Ltd.italia':'Honda Motor Europe (Italy)','Kawasaki Motors Europe N.v. Filiale Italiana':'Kawasaki (Italy)','KUBOTA EUROPE Sas Filiale Italiana':'Kubota (Italy)','ATS - Automobili Italia S.r.l. (dm9 Automobili)':'ATS Automobili','FENDT (AGCO ITALIA Spa)':'Fendt (Italy)','MASSEY FERGUSON (AGCO ITALIA SpA)':'Massey Ferguson (Italy)','VALTRA (AGCO ITALIA Spa)':'Valtra (Italy)','PTx Trimble (AGCO Italia Spa)':'PTx Trimble (Italy)','AUTOTRASPORTI CAVALLO GIORDANO & VALLAURI SpA - Divisione Macchine Agricole':'Cavallo Giordano & Vallauri','DAMILANO GROUP Srl - Divisione Riberi/Terra implements':'Damilano Group','NOBILI SpA Costruzioni Macchine per l\'Agricoltura':'Nobili','PEZZOLATO SpA Off.Costruz.Meccaniche':'Pezzolato','LOMBARDINI Srl-REHLKO Engines':'Lombardini (Rehlko)','ZAPPETTIFICIO MUZZI Soc.Coop.arl':'Zappettificio Muzzi','GREENKAR INNOVATION SRL Omologazioni e Servizi':'Greenkar Innovation','FOLLOW ME RESEARCH TECHNOLOGY SRL Start Up Innovativa':'Follow Me Research Technology','Peugeot Motocycles Italia SAS Italian Branch':'Peugeot Motocycles Italia','Tyco Electronics France SAS (TE Connectivity Ltd)':'TE Connectivity (France)','CNH Industrial France Case IH France':'Case IH (France)','CNH Industrial France NEW Holland France':'New Holland (France)','CNH Industrial France New Holland France':'New Holland (France)',"SOCIETE D'EQUIPEMENTS POUR L'ENVIRONNEMENT Division SAELEN":'Saelen','Grupo Tatoma - Ingenieria y Montajes Monzon':'Tatoma (France)','VOIT Automative':'Voit Automotive','A Raymond Italiana':'A. Raymond Italiana','Tosi di Tosi Alessandro, Matteoni Sonia & C':'Tosi','Dell’orto':"Dell'Orto",'Usine EvoBus de Ligny':'EvoBus Ligny plant (Daimler Buses)'})
+URL={('FRA','Peugeot'):'https://www.peugeot.fr/',('FRA','Michelin'):'https://www.michelin.com/',('FRA','Citroën'):'https://www.citroen.fr/'}
 def tidy(n):
     if '|' in n and n not in FIX: a,b=[z.strip() for z in n.split('|')[:2]]; n=b if re.search('automoci',a,re.I) else a
     return FIX.get(n,n)
 def nice(n):
     for _ in range(3): n=LEG.sub('',n).strip(' ,.-&')
-    if n.isupper() and len(n)>5: n=' '.join(w if len(w)<=3 and w not in('SAN','LOS','DEL') else w.capitalize() for w in n.split())
-    n=re.sub(r'\b(De|Del|Y|La|Los|E)\b',lambda m:m[1].lower(),n) if ' ' in n else n
+    if n.isupper() and len(n)>5: n=' '.join(w if len(w)<=3 and w not in('SAN','LOS','DEL','DI','DE','DAL','LA','LE','ET','DU','GRU','VAL','DR','AND','NEW','CAR','PRO','ONE','TWO','JIM','WAY','OFF','LTD','EN') else w.capitalize() for w in n.split())
+    n=re.sub(r'\b(De|Del|Y|La|Los|E|Di|Du|Et|Dal|And|En|Le)(?=\s)',lambda m:m[1].lower(),n) if ' ' in n else n
     return n[:1].upper()+n[1:]
 K=['Vehicle maker','Body and trailer maker','Parts and systems maker','Workshop tools and diagnostics','Importer or national branch','Other company of the industry']
 R={}; url2=collections.defaultdict(list)
 for x in L:
     cc=x['cc'] if x['cc'] in M else 'XXX' if x['cc'] in('TWN','XKX') else None
     if not cc or not x['w']: continue
-    n=x['n']; w=x['w']; c=C.get((x['cc'],n)); key=None
+    n=x['n']; w=x['w']; c=C.get((x['cc'],n)); n0=n
     if n.startswith('ia Laboreo'): continue
     if 'ANESDOR' in x['src'] and x['kind'].startswith('Imp'): n=next((v for a,v in MI.items() if a in w),n)
     n=tidy(nice(n)); cats=dict(x['cats']); ev='dir' if set(x['src'])&OFF else 'wd' if x['src']==['Wikidata'] else 'web'
@@ -31,12 +35,14 @@ for x in L:
         for k,h in (c or {}).get('hits',{}).items():
             if sum(h.values())>=(4 if k in('bike','quad','moped') else 2): cats.setdefault(k,'web')
     st=1 if c and c['st'].startswith('200') else 0 if c else None
-    if n in OVER and OVER[n] is None: continue
-    if c and c['st'] in('000','404') and x['cc']!='BLR' and x['src'] in(['Wikidata'],['Company website']) : continue   # its page does not open: we do not show it
+    if n in OVER and OVER[n] is None or n in NOT and cc in BIG: continue
+    if c and c['st']=='404' and cc in BIG: w='/'.join(w.split('/')[:3])+'/'   # the page of the list is gone: we link to the home page
+    w=URL.get((cc,n),w); c=dict(c,eff='') if c and (cc,n) in URL else c
+    if c and c['st'] in('000','404') and x['cc']!='BLR' and (x['src'] in(['Wikidata'],['Company website']) if x['cc'] not in('DEU','ITA','FRA') else (c['st']=='404' or c['st']=='000' and (x['cc'],n0) in DEAD) and x['src'] in(['Wikidata'],['Company website'])): continue   # its page does not open: we do not show it
     if n in OVER: cats=dict.fromkeys(OVER[n],'dir')
     k=(cc,re.sub(r'[^a-z0-9]','',n.lower())); r=R.get(k)
     if r: r['c']|=set(cats); r['s']|=set(x['src']); r['m']=list(dict.fromkeys(r['m']+x['what'])); continue
-    R[k]=dict(cc=cc,n=n,k=KIND.get(n,K.index(x['kind'])),c=set(cats),m=list(x['what']),w=(c or {}).get('eff') if c and c['st'].startswith('200') and len((c or {}).get('eff') or '')<len(w)+12 else w,s=set(x['src']),nu=(c or {}).get('nu') or '',cat=((c or {}).get('cat') or [''])[0],st=st,o=(x['cc'],x['n']))
+    R[k]=dict(cc=cc,n=n,k=K.index(x['kind']) if cc in BIG else KIND.get(n,K.index(x['kind'])),c=set(cats),m=list(x['what']),w=w if (cc,n) in URL else '' if (x['cc'],n0) in DEAD else (c or {}).get('eff') if c and c['st'].startswith('200') and len((c or {}).get('eff') or '')<len(w)+12 else w,s=set(x['src']),nu=(c or {}).get('nu') or '',cat=((c or {}).get('cat') or [''])[0],st=st,o=(x['cc'],x['n']))
 rows=sorted(R.values(),key=lambda r:(r['cc'],r['n'].lower())); idx={}
 SR=[]; 
 for i,r in enumerate(rows): idx[r['o']]=i
@@ -48,6 +54,11 @@ news=[]
 for i,(d,cc,n,t,u) in enumerate(CAND):
     if i in DROP or i not in S or (cc,n) not in idx: continue   # only news with a summary
     news.append([d,idx[cc,n],re.sub(r'^Nota de prensa ','',t)[:200],u,S.get(i,'')])
+for i,t2 in S2.items():
+    d,cc,n,t,u,_=CAND2[i]
+    if (cc,n) not in idx: print('no company',i,cc,n); continue
+    news=[z for z in news if z[2].lower()!=t.lower()[:200] and z[3]!=u]+[[d,idx[cc,n],t[:200],u,t2]]
+for d,cc,n,t,u,t2 in X2: news.append([d,idx[cc,n],t,u,t2])
 print('summaries without news',[i for i in S if i in DROP or (CAND[i][1],CAND[i][2]) not in idx])
 iso2={m['iso2']:k for k,m in M.items()}; asc=[list(a) for a in A]
 for x in DIRS['oica']:

@@ -53,5 +53,5 @@ if __name__=='__main__':
         with lock:
             R.append(r)
             if len(R)%25==0: json.dump(R,open(f,'w'),ensure_ascii=False); print(len(R),flush=True)
-    with ThreadPoolExecutor(20) as p: list(p.map(go,todo))
+    with ThreadPoolExecutor(int(sys.argv[3]) if len(sys.argv)>3 else 20) as p: list(p.map(go,todo))
     json.dump(R,open(f,'w'),ensure_ascii=False); print('done',len(R),collections.Counter(r['st'] for r in R).most_common(12),'news',sum(bool(r['news']) for r in R),'catalogue',sum(bool(r['cat']) for r in R))

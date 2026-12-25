@@ -1,0 +1,290 @@
+DEU|Daimler Truck|https://www.daimlertruck.com|V|truck,bus|trucks,buses
+DEU|Mercedes-Benz Trucks|https://www.mercedes-benz-trucks.com|V|truck|trucks
+DEU|Quantron|https://www.quantron.net|V|truck,bus|electric trucks
+DEU|StreetScooter|https://www.streetscooter.com|V|van|electric vans
+DEU|Krone (trailers)|https://www.krone-trailer.com|B|trailer|semi-trailers
+DEU|Krone (farm machinery)|https://www.krone-agriculture.com|V|agri|harvesting machines
+DEU|Fliegl Trailer|https://www.fliegl-fahrzeugbau.de|B|trailer|semi-trailers
+DEU|Fliegl Agrartechnik|https://www.fliegl-agrartechnik.de|V|agri,trailer|farm trailers
+DEU|Langendorf|https://www.langendorf.de|B|trailer|semi-trailers
+DEU|Goldhofer|https://www.goldhofer.com|B|trailer,off|heavy transport trailers
+DEU|Humbaur|https://www.humbaur.com|B|trailer|trailers
+DEU|Böckmann|https://www.boeckmann.com|B|trailer|trailers
+DEU|Unsinn|https://www.unsinn.de|B|trailer|trailers
+DEU|Feldbinder|https://www.feldbinder.com|B|trailer|tank semi-trailers
+DEU|Doll|https://www.doll.eu|B|trailer,truck|heavy transport trailers
+DEU|ES-GE|https://www.es-ge.de|B|trailer|semi-trailers
+DEU|Orten|https://www.orten.com|B|truck,trailer|bodies for trucks
+DEU|Spier|https://www.spier.de|B|van,truck,trailer|bodies for trucks
+DEU|Sommer|https://www.sommer-online.com|B|truck,trailer|bodies for trucks
+DEU|Meiller|https://www.meiller.com|B|truck,trailer|tippers
+DEU|Carnehl|https://www.carnehl.de|B|trailer|tippers and semi-trailers
+DEU|Reisch|https://www.reisch-fahrzeugbau.de|B|trailer|semi-trailers
+DEU|Kässbohrer|https://www.kaessbohrer.com|B|trailer|semi-trailers
+DEU|Müller Mitteltal|https://www.mueller-mitteltal.de|B|trailer|heavy transport trailers
+DEU|Bär Cargolift|https://www.baer-cargolift.com|P|truck,van,trailer|tail lifts
+DEU|Dautel|https://www.dautel.com|P|truck,van,trailer|tail lifts,tippers
+DEU|Ziegler|https://www.ziegler.de|B|truck|fire engines
+DEU|Schlingmann|https://www.schlingmann-feuerwehr.de|B|truck|fire engines
+DEU|Rosenbauer Deutschland|https://www.rosenbauer.com/de/de|B|truck|fire engines
+DEU|Faun Umwelttechnik|https://www.faun.com|B|truck|refuse trucks,sweepers
+DEU|Zöller|https://www.zoeller-kipper.de|B|truck|refuse trucks
+DEU|WAS Ambulance|https://www.was-vehicles.com|B|van|ambulances
+DEU|Horsch|https://www.horsch.com|V|agri|tillage and sowing machines
+DEU|Lemken|https://lemken.com|V|agri|tillage and sowing machines
+DEU|Amazone|https://amazone.net|V|agri|spreaders,sprayers
+DEU|Köckerling|https://www.koeckerling.de|V|agri|tillage and sowing machines
+DEU|Holmer|https://www.holmer-maschinenbau.com|V|agri|beet harvesters
+DEU|Ropa|https://www.ropa-maschinenbau.de|V|agri|beet and potato harvesters
+DEU|Stoll|https://www.stoll-germany.com|P|agri|front loaders
+DEU|Rauch|https://www.rauch.de|V|agri|spreaders
+DEU|Strautmann|https://www.strautmann.com|V|agri|farm trailers
+DEU|Bergmann|https://www.l-bergmann.de|V|agri|farm trailers
+DEU|Kotte Landtechnik|https://www.kotte-landtechnik.de|V|agri|slurry tankers
+DEU|Zunhammer|https://www.zunhammer.de|V|agri|slurry tankers
+DEU|HAWE|https://www.hawe-wester.de|V|agri|farm trailers
+DEU|Brantner|https://www.brantner.com|V|agri|farm trailers
+DEU|Weidemann|https://www.weidemann.de|V|agri,off|wheel loaders
+DEU|Schäffer|https://www.schaeffer-lader.de|V|agri,off|wheel loaders
+DEU|John Deere (Germany)|https://www.deere.de|V|agri,off|tractors
+DEU|Kubota (Germany)|https://kdg.kubota-eu.com|I|agri,off|tractors
+DEU|Stihl|https://www.stihl.de|V|agri|garden and forestry machines
+DEU|Liebherr|https://www.liebherr.com|V|off|construction machines,cranes
+DEU|Wirtgen Group|https://www.wirtgen-group.com|V|off|road machines
+DEU|Bomag|https://www.bomag.com|V|off|road machines
+DEU|Wacker Neuson|https://www.wackerneuson.com|V|off|construction machines
+DEU|Kramer|https://www.kramer-online.com|V|off,agri|wheel loaders
+DEU|Sennebogen|https://www.sennebogen.com|V|off|excavators,cranes
+DEU|Atlas Maschinen|https://www.atlasgmbh.com|V|off|excavators
+DEU|Fuchs (Terex)|https://www.terex.com/fuchs/|V|off|excavators
+DEU|Zeppelin|https://www.zeppelin.com|I|off|construction machines
+DEU|Putzmeister|https://www.putzmeister.com|V|off,truck|concrete pumps
+DEU|Schwing|https://www.schwing.de|V|off,truck|concrete pumps
+DEU|Linde Material Handling|https://www.linde-mh.com|V|off|forklifts
+DEU|Still|https://www.still.de|V|off|forklifts
+DEU|Hubtex|https://www.hubtex.com|V|off|forklifts
+DEU|Combilift (Germany)|https://combilift.com/de/|I|off|forklifts
+DEU|Kärcher Municipal|https://www.kaercher-municipal.com|V|off|sweepers
+DEU|Ruthmann|https://www.ruthmann.de|V|truck,off|access platforms
+DEU|Volvo Trucks (Germany)|https://www.volvotrucks.de|I|truck|trucks
+DEU|DAF (Germany)|https://www.daftrucks.de|I|truck|trucks
+DEU|Iveco (Germany)|https://www.iveco.com/germany|I|van,truck|trucks
+DEU|Knorr-Bremse|https://www.knorr-bremse.com|P|truck,bus,trailer|brakes and compressed air
+DEU|BPW Bergische Achsen|https://www.bpw.de|P|trailer,truck|axles
+DEU|SAF-Holland|https://www.safholland.com|P|trailer,truck|axles,fifth wheels
+DEU|JOST Werke|https://www.jost-world.com|P|trailer,truck,agri|fifth wheels
+DEU|Ringfeder VBG|https://www.ringfeder.com|P|truck,trailer|coupling parts
+DEU|Gigant|https://www.gigant.com|P|trailer|axles
+DEU|Diesel Technic (DT Spare Parts)|https://www.dieseltechnic.com|P|truck,bus,trailer|spare parts
+DEU|febi bilstein|https://www.bilsteingroup.com|P|car,truck|spare parts
+DEU|Meyle|https://www.meyle.com|P|car,van|spare parts
+DEU|Winkler|https://www.winkler.com|O|truck,trailer,bus,agri|distributor of spare parts
+DEU|Europart|https://www.europart.net|O|truck,trailer,bus|distributor of spare parts
+DEU|Granit Parts|https://www.granit-parts.com|O|agri,off|distributor of spare parts
+DEU|Kramp (Germany)|https://www.kramp.com|O|agri|distributor of spare parts
+DEU|LKQ Europe (Stahlgruber)|https://www.stahlgruber.de|O|car,van|distributor of spare parts
+DEU|Motorservice|https://www.ms-motorservice.com|P|car,truck,agri,off|engine parts
+DEU|Schaeffler Vehicle Lifetime Solutions|https://vehiclelifetimesolutions.schaeffler.com|P|car,truck,agri|clutches,bearings
+DEU|Bosch Mobility|https://www.bosch-mobility.com|P|car,truck,off,moto|electronics,brakes
+DEU|Vibracoustic|https://www.vibracoustic.com|P|car,truck|suspension
+DEU|ContiTech|https://www.continental-industry.com|P|truck|rubber parts
+DEU|Airtech|https://www.airtech-airsprings.com|P|truck|air springs
+DEU|Hella Gutmann|https://www.hella-gutmann.com|W|car,van,moto,truck|diagnostics
+DEU|MAHA|https://www.maha.de|W|car,truck|workshop equipment and tools
+DEU|Beissbarth|https://www.beissbarth.com|W|car,truck|workshop equipment and tools
+DEU|Nussbaum|https://www.nussbaumlifts.com|W|car,van|lifts
+DEU|Finkbeiner|https://www.finkbeiner.eu|W|truck,bus|lifts
+DEU|Hazet|https://www.hazet.de|W|car|tools
+DEU|Gedore|https://www.gedore.com|W|car,truck|tools
+DEU|KS Tools|https://www.kstools.com|W|car|tools
+DEU|Würth|https://www.wuerth.de|W|car,truck|tools
+DEU|Wabcowürth|https://www.wabcowuerth.com|W|truck,trailer,bus|diagnostics
+DEU|Launch Europe|https://www.launch-europe.de|W|car,truck|diagnostics
+DEU|Texa (Germany)|https://www.texadeutschland.com|W|car,truck,agri,off,moto|diagnostics
+DEU|Autel Europe|https://www.autel.eu|W|car|diagnostics
+DEU|Horex|https://www.horex.com|V|moto|motorcycles
+DEU|Kreidler|https://www.kreidler.com|V|moped,bike|bicycles
+DEU|unu|https://unumotors.com|V|moped|electric scooters
+DEU|Haibike|https://www.haibike.com|V|bike|bicycles
+DEU|Focus Bikes|https://www.focus-bikes.com|V|bike|bicycles
+DEU|Ghost Bikes|https://www.ghost-bikes.com|V|bike|bicycles
+DEU|Westfalia-Automotive|https://www.westfalia-automotive.com|P|car,van|tow bars
+DEU|Westfalia Mobil|https://www.westfalia-mobil.net|V|van|camper vans
+DEU|Hymer|https://www.hymer.com|V|car,trailer|motorhomes
+DEU|Truma|https://www.truma.com|P|trailer|heating and gas for caravans
+ITA|Iveco Bus|https://www.iveco.com/ivecobus|V|bus|buses
+ITA|Menarinibus|https://www.menarinibus.com|V|bus|buses
+ITA|Rampini|https://www.rampini.it|V|bus|buses
+ITA|Merlo|https://www.merlo.com|V|off,agri|telehandlers
+ITA|Dieci|https://www.dieci.com|V|off,agri|telehandlers
+ITA|Magni Telescopic Handlers|https://www.magnith.com|V|off|telehandlers
+ITA|Faresin|https://www.faresindustries.com|V|off,agri|telehandlers
+ITA|Venieri|https://www.vf-venieri.com|V|off|wheel loaders
+ITA|Fiori Group|https://www.fiorigroup.com|V|off|concrete mixers
+ITA|Cifa|https://www.cifa.com|V|off,truck|concrete pumps
+ITA|Hinowa|https://www.hinowa.com|V|off|access platforms
+ITA|JLG Italia|https://www.jlg.com/it-it|I|off|access platforms
+ITA|Komatsu Italia|https://www.komatsuitalia.it|V|off|construction machines
+ITA|CGT Caterpillar|https://www.cgt.it|I|off|construction machines
+ITA|JCB Italia|https://www.jcb.com/it-it|I|off,agri|construction machines
+ITA|Toyota Material Handling Italia|https://www.toyota-forklifts.it|V|off|forklifts
+ITA|OM Still|https://www.still.it|V|off|forklifts
+ITA|Fassi|https://www.fassi.com|B|truck|loader cranes
+ITA|Ferrari Cranes|https://www.ferrariinternational.com|B|truck|loader cranes
+ITA|Cormach|https://www.cormach.com|B|truck|loader cranes
+ITA|Effer|https://www.effer.com|B|truck|loader cranes
+ITA|Socage|https://www.socage.it|B|truck,van|access platforms
+ITA|V.Orlandi|https://www.vorlandi.it|P|trailer,truck,agri|coupling parts
+ITA|Rolfo|https://www.rolfo.com|B|trailer,truck|car transporters
+ITA|Bartoletti|https://www.bartoletti.it|B|trailer|semi-trailers
+ITA|Zorzi|https://www.zorzi.com|B|trailer|semi-trailers
+ITA|Piacenza Rimorchi|https://www.piacenzarimorchi.it|B|trailer|semi-trailers
+ITA|Merker|https://www.merker.it|B|trailer|tank semi-trailers
+ITA|Cardi|https://www.cardi.it|B|trailer|semi-trailers
+ITA|Ellebi|https://www.ellebi.com|B|trailer|trailers
+ITA|Umbra Rimorchi|https://www.umbrarimorchi.it|B|trailer|trailers
+ITA|Dulevo|https://www.dulevo.com|V|off|sweepers
+ITA|New Holland Agriculture|https://agriculture.newholland.com/it-it/europe|V|agri|tractors
+ITA|Case IH (Italy)|https://www.caseih.com/it-it/europe|I|agri|tractors
+ITA|BCS Group|https://www.bcsagri.it|V|agri|tractors
+ITA|Antonio Carraro|https://www.antoniocarraro.it|V|agri|tractors
+ITA|Carraro Group|https://www.carraro.com|P|agri,off|axles,gearbox parts
+ITA|Comer Industries|https://www.comerindustries.com|P|agri,off|gearbox parts
+ITA|Bonfiglioli|https://www.bonfiglioli.com|P|off|gearbox parts
+ITA|Bondioli & Pavesi|https://www.bondioli-pavesi.com|P|agri|drive shafts
+ITA|Marelli|https://www.marelli.com|P|car,truck,moto|electronics,lighting
+ITA|Marelli Aftermarket|https://www.marelliaftermarket.com|P|car,truck|spare parts
+ITA|UFI Filters|https://www.ufifilters.com|P|car,truck,agri,off,moto|filters
+ITA|Sogefi|https://www.sogefigroup.com|P|car,truck|filters,suspension
+ITA|Dayco|https://www.daycoaftermarket.com|P|car,truck|belts
+ITA|Metelli|https://www.metelligroup.it|P|car,van|spare parts
+ITA|Raicam|https://www.raicam.com|P|car,truck,moto|brakes,clutches
+ITA|Japanparts|https://www.japanparts.com|P|car,van|spare parts
+ITA|Meat & Doria|https://www.meat-doria.com|P|car,truck|electronics
+ITA|ERA|https://www.eraspares.it|P|car,truck|electronics
+ITA|Euroricambi|https://www.euroricambigroup.com|P|truck,bus|gearbox parts
+ITA|Emmerre|https://www.emmerre.com|P|truck,trailer|suspension
+ITA|Brecav|https://www.brecav.it|P|car|ignition parts
+ITA|Cobo|https://www.cobogroup.net|P|agri,off,truck|electronics
+ITA|FIAMM|https://www.fiammspa.com|P|car,truck|batteries
+ITA|Texa|https://www.texa.com|W|car,truck,bus,agri,off,moto|diagnostics
+ITA|Corghi|https://www.corghi.com|W|car,truck|workshop equipment and tools
+ITA|Ravaglioli|https://www.ravaglioli.com|W|car,truck,bus|lifts
+ITA|Space|https://www.spacetest.com|W|car,truck|workshop equipment and tools
+ITA|Omcn|https://www.omcn.it|W|car,truck,bus|lifts
+ITA|Werther International|https://www.wertherint.com|W|car,truck|workshop equipment and tools
+ITA|Beta Utensili|https://www.beta-tools.com|W|car,truck,moto|tools
+ITA|Usag|https://www.usag.it|W|car|tools
+ITA|Tazzari EV|https://www.tazzari-zero.com|V|quad|quadricycles
+ITA|Birò (Estrima)|https://www.estrima.com|V|quad|quadricycles
+ITA|XEV|https://www.xevcars.com|V|quad|quadricycles
+ITA|MV Agusta|https://www.mvagusta.com|V|moto|motorcycles
+ITA|SWM|https://www.swm-motorcycles.it|V|moto|motorcycles
+ITA|TM Racing|https://www.tmracing.it|V|moto|motorcycles
+ITA|Energica|https://www.energicamotor.com|V|moto|electric motorcycles
+ITA|Volvo Trucks (Italy)|https://www.volvotrucks.it|I|truck|trucks
+ITA|Scania (Italy)|https://www.scania.com/it|I|truck,bus|trucks
+ITA|MAN (Italy)|https://www.man.eu/it|I|van,truck,bus|trucks
+ITA|DAF (Italy)|https://www.daf.it|I|truck|trucks
+ITA|Renault Trucks (Italy)|https://www.renault-trucks.it|I|van,truck|trucks
+ITA|Mercedes-Benz Trucks (Italy)|https://www.mercedes-benz-trucks.com/it_IT|I|truck|trucks
+ITA|Isuzu Truck Italia|https://www.isuzu.it|I|truck,van|trucks
+FRA|Stellantis (France)|https://www.media.stellantis.com/fr-fr|V|car,van|cars,vans
+FRA|Heuliez Bus|https://www.heuliezbus.com|V|bus|buses
+FRA|Iveco Bus (France)|https://www.ivecobus.com|V|bus|buses
+FRA|Bluebus|https://www.bluebus.fr|V|bus|electric buses
+FRA|Safra|https://www.safra.fr|V|bus|buses
+FRA|Gruau|https://www.gruau.com|B|van,truck|bodies for vans
+FRA|Lamberet|https://www.lamberet.com|B|trailer,truck,van|refrigerated semi-trailers
+FRA|Chereau|https://www.chereau.com|B|trailer|refrigerated semi-trailers
+FRA|Benalu|https://www.benalu.com|B|trailer|tippers and semi-trailers
+FRA|Fruehauf|https://www.fruehauf.com|B|trailer|semi-trailers
+FRA|Samro|https://www.samro.fr|B|trailer|semi-trailers
+FRA|ACTM|https://www.actm.fr|B|trailer|heavy transport trailers
+FRA|Kaiser|https://www.kaiser-ag.com|B|trailer|heavy transport trailers
+FRA|Magyar|https://www.magyar.fr|B|trailer|tank semi-trailers
+FRA|Maisonneuve|https://www.maisonneuve.fr|B|trailer|tank semi-trailers
+FRA|Louault|https://www.louault.fr|B|trailer|semi-trailers
+FRA|Asca|https://www.asca-remorques.com|B|trailer|semi-trailers
+FRA|Legras|https://www.legras.fr|B|trailer|moving-floor semi-trailers
+FRA|Frappa|https://www.frappa.com|B|trailer,truck|refrigerated semi-trailers
+FRA|Lohr|https://www.lohr.fr|B|trailer,truck|car transporters
+FRA|Libner|https://www.libner.com|B|truck,trailer|bodies for trucks
+FRA|Labbé|https://www.labbe.com|B|truck|bodies for trucks
+FRA|Marrel|https://www.marrel.com|B|truck|hook lifts
+FRA|Guima Palfinger|https://www.palfinger.com/fr-fr|B|truck|hook lifts
+FRA|Ifor Williams (France)|https://www.iforwilliams.fr|I|trailer|trailers
+FRA|Trigano|https://www.trigano.fr|V|trailer,car|caravans,motorhomes
+FRA|Lider Remorques|https://www.lider-remorques.com|B|trailer|trailers
+FRA|Haulotte|https://www.haulotte.com|V|off|access platforms
+FRA|Mecalac|https://www.mecalac.com|V|off|construction machines
+FRA|Poclain Hydraulics|https://www.poclain-hydraulics.com|P|off,agri|hydraulic parts
+FRA|Potain|https://www.manitowoc.com/potain|V|off|cranes
+FRA|Liebherr France|https://www.liebherr.com/fr-fr|V|off|excavators
+FRA|Caterpillar France|https://www.bm-cat.com|I|off|construction machines
+FRA|Komatsu France|https://www.komatsu.fr|I|off|construction machines
+FRA|Toyota Material Handling France|https://www.toyota-forklifts.fr|V|off|forklifts
+FRA|Charlatte Manutention|https://www.charlattemanutention.fayat.com|V|off|airport tractors
+FRA|TLD Group|https://www.tld-group.com|V|off|airport machines
+FRA|Bobard|https://www.bobard.com|V|agri|vineyard tractors
+FRA|Kuhn|https://www.kuhn.com|V|agri|farm machines
+FRA|Massey Ferguson|https://www.masseyferguson.com|V|agri|tractors
+FRA|Sulky Burel|https://www.sulky-burel.com|V|agri|spreaders,sowing machines
+FRA|Joskin (France)|https://www.joskin.com|I|agri|farm trailers
+FRA|Goupil|https://www.goupil-ev.com|V|quad,van|electric utility vehicles
+FRA|Bellier|https://www.bellier.fr|V|quad|quadricycles
+FRA|Chatenet|https://www.automobiles-chatenet.com|V|quad|quadricycles
+FRA|Sherco|https://www.sherco.com|V|moto|motorcycles
+FRA|Mash|https://www.mash-motors.fr|V|moto|motorcycles
+FRA|Brough Superior|https://www.brough-superior-motorcycles.com|V|moto|motorcycles
+FRA|DAB Motors|https://www.dabmotors.com|V|moto|electric motorcycles
+FRA|Decathlon (bicycles)|https://www.decathlon.fr|V|bike|bicycles
+FRA|Look Cycle|https://www.lookcycle.com|V|bike|bicycles
+FRA|Mavic|https://www.mavic.com|P|bike|wheels
+FRA|Moustache Bikes|https://www.moustachebikes.com|V|bike|electric bicycles
+FRA|O2feel|https://www.o2feel.com|V|bike|electric bicycles
+FRA|Arcade Cycles|https://www.arcadecycles.fr|V|bike|bicycles
+FRA|Manufacture Française du Cycle|https://www.mfc-cycles.com|V|bike|bicycles
+FRA|Sunn|https://www.sunn.fr|V|bike|bicycles
+FRA|Cyfac|https://www.cyfac.fr|V|bike|bicycles
+FRA|Douze Cycles|https://www.douze-cycles.com|V|bike|cargo bicycles
+FRA|Zéfal|https://www.zefal.com|P|bike|bicycle parts and equipment
+FRA|Forvia|https://www.forvia.com|P|car,truck|interior parts,lighting
+FRA|Valeo Service|https://www.valeoservice.com|P|car,truck|spare parts
+FRA|Exxotest|https://www.exxotest.com|W|car,truck|diagnostics
+FRA|Actia|https://www.actia.com|W|car,truck,bus,agri,off|diagnostics,electronics
+FRA|Facom|https://www.facom.fr|W|car,truck|tools
+FRA|Capelec|https://www.capelec.fr|W|car,truck|workshop equipment and tools
+FRA|GYS|https://www.gys.fr|W|car,truck|battery chargers,welding
+FRA|Clas|https://www.clas.com|W|car,truck|workshop equipment and tools
+FRA|Autodistribution|https://www.autodistribution.fr|O|car,van,truck|distributor of spare parts
+FRA|Groupauto France|https://www.groupauto.fr|O|car,truck|distributor of spare parts
+FRA|Masternaut|https://www.masternaut.com|O|truck,van|fleet telematics
+FRA|Volvo Trucks (France)|https://www.volvotrucks.fr|I|truck|trucks
+FRA|Scania (France)|https://www.scania.com/fr|I|truck,bus|trucks
+FRA|MAN (France)|https://www.man.eu/fr|I|van,truck,bus|trucks
+FRA|DAF (France)|https://www.daf.fr|I|truck|trucks
+FRA|Iveco (France)|https://www.iveco.com/france|I|van,truck|trucks
+FRA|Mercedes-Benz Trucks (France)|https://www.mercedes-benz-trucks.com/fr_FR|I|truck|trucks
+FRA|Volkswagen Group France|https://www.volkswagengroup.fr|I|car,van|cars
+FRA|Toyota (France)|https://www.toyota.fr|I|car,van|cars
+FRA|Hyundai (France)|https://www.hyundai.com/fr/fr.html|I|car|cars
+FRA|Kia (France)|https://www.kia.com/fr/|I|car|cars
+FRA|Ford (France)|https://www.ford.fr|I|car,van|cars
+FRA|BMW (France)|https://www.bmw.fr|I|car|cars
+FRA|Nissan (France)|https://www.nissan.fr|I|car,van|cars
+FRA|Volvo Cars (France)|https://www.volvocars.com/fr/|I|car|cars
+FRA|Suzuki (France)|https://www.suzuki.fr|I|car|cars
+FRA|Honda (France)|https://www.honda.fr|I|car,moto|cars,motorcycles
+FRA|Yamaha (France)|https://www.yamaha-motor.eu/fr/fr/|I|moto,moped,quad|motorcycles
+ITA|Volkswagen Group Italia|https://www.volkswagengroup.it|I|car,van|cars
+ITA|Toyota (Italy)|https://www.toyota.it|I|car,van|cars
+ITA|Ford (Italy)|https://www.ford.it|I|car,van|cars
+ITA|Renault (Italy)|https://www.renault.it|I|car,van|cars
+ITA|Peugeot (Italy)|https://www.peugeot.it|I|car,van|cars
+ITA|Hyundai (Italy)|https://www.hyundai.com/it/it.html|I|car|cars
+ITA|Kia (Italy)|https://www.kia.com/it/|I|car|cars
+ITA|BMW (Italy)|https://www.bmw.it|I|car|cars
+ITA|Mercedes-Benz (Italy)|https://www.mercedes-benz.it|I|car,van|cars
+ITA|Nissan (Italy)|https://www.nissan.it|I|car,van|cars
+ITA|Suzuki (Italy)|https://auto.suzuki.it|I|car|cars

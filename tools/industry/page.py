@@ -56,7 +56,7 @@ details.cat h3{font-size:clamp(23px,4vw,28px)}details.cat summary p{grid-column:
 </div></div>
 <section class="band alt"><div class="in"><h2>All countries</h2>
   <p class="note">The list of countries and areas is the standard M49 of the United Nations. We work country by country, and we start with Europe.</p>
-  <p class="note"><span class="state ok">Reviewed</span> we read the lists of the national associations and the page of each company. <span class="state">First list</span> only the open data of Wikidata, not reviewed yet.</p>
+  <p class="note"><span class="state ok">Reviewed</span> we read the lists of the national associations and opened the page of each company that lets us read it. <span class="state">First list</span> only the open data of Wikidata, not reviewed yet.</p>
   <div id="all"></div></div></section>
 <section class="band"><div class="in"><h2>How we sort the vehicles</h2>
   <p class="note">We use the official categories of the United Nations: the Consolidated Resolution on the Construction of Vehicles (R.E.3), which the European Union also uses. A company that works for several types of vehicle appears in each one of them.</p>
@@ -66,7 +66,7 @@ details.cat h3{font-size:clamp(23px,4vw,28px)}details.cat summary p{grid-column:
 </div></section></main>
 <footer class="band"><div class="in">
   <p>Vehicle Data Radar is an independent, free and open project. It is not endorsed by any company or association named here. The brands and the headlines belong to their owners.</p>
-  <p>Sources: <a href="https://unstats.un.org/unsd/methodology/m49/">United Nations, standard M49</a>. <a href="https://unece.org/transport/vehicle-regulations">UNECE, R.E.3</a>. <a href="https://www.wikidata.org/">Wikidata</a> (CC0). Public lists of members of SERNAUTO, ANFAC, ANSEMAT, ANESDOR, AMBE, ASCABUS, ANMOPYC, the Association of the Austrian Vehicle Industry, OICA, CLEPA, CLCCR and CEMA. The page of each company. Prepared on <span id="made">–</span>.</p>
+  <p>Sources: <a href="https://unstats.un.org/unsd/methodology/m49/">United Nations, standard M49</a>. <a href="https://unece.org/transport/vehicle-regulations">UNECE, R.E.3</a>. <a href="https://www.wikidata.org/">Wikidata</a> (CC0). Public lists of members of SERNAUTO, ANFAC, ANSEMAT, ANESDOR, AMBE, ASCABUS, ANMOPYC, the Association of the Austrian Vehicle Industry, VDIK, VDMA, ZIV, IVM, automotive thüringen, ANFIA, ANCMA, FederUnacoma, FIEV, AXEMA, Evolis, OICA, CLEPA, CLCCR and CEMA. The page of each company. Prepared on <span id="made">–</span>.</p>
 </div></footer>
 <script>
 {
@@ -78,7 +78,7 @@ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...mine]))}catch(e)
 const cname=k=>k==='EUR'?'Europe':k==='WLD'?'World':k==='XXX'?'Other places, not in the UN list':NAME[k]||k;
 const day=d=>d.length<8?d:new Date(d+'T12:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
 const star=i=>{const c=D.co[i],on=mine.has(id(c));return`<button class="star" type="button" data-s="${i}" aria-pressed="${on}" aria-label="${on?'Remove from my list':'Add to my list'}: ${E(c[0])}" title="${on?'Remove from my list':'Add to my list'}">${STAR}</button>`};
-function item(i){const c=D.co[i],cc=$('country').value;return`<li>${star(i)}<div><b>${E(c[0])}</b>${cc?'':` <span class="m">${E(cname(c[1]))}</span>`}<div class="m">${E([D.k[c[2]],...c[4]].join(' · '))}</div><div class="ln"><a href="${E(SAFE(c[5]))}" ${ext}>Website</a>${c[7]?`<a href="${E(SAFE(c[7]))}" ${ext}>Its news</a>`:''}${c[8]?`<a href="${E(SAFE(c[8]))}" ${ext}>Catalogue</a>`:''}</div></div></li>`}
+function item(i){const c=D.co[i],cc=$('country').value;return`<li>${star(i)}<div><b>${E(c[0])}</b>${cc?'':` <span class="m">${E(cname(c[1]))}</span>`}<div class="m">${E([D.k[c[2]],...c[4]].join(' · '))}</div><div class="ln">${c[5]?`<a href="${E(SAFE(c[5]))}" ${ext}>Website</a>`:''}${c[7]?`<a href="${E(SAFE(c[7]))}" ${ext}>Its news</a>`:''}${c[8]?`<a href="${E(SAFE(c[8]))}" ${ext}>Catalogue</a>`:''}</div></div></li>`}
 const words=()=>$('word').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
 function pickCo(my){const cc=$('country').value,k=$('kind').value,w=words();return D.co.map((c,i)=>i).filter(i=>{const c=D.co[i];return(!cc||c[1]===cc)&&(k===''||c[2]==k)&&(!my||mine.has(id(c)))&&w.every(x=>(c[0]+' '+c[4].join(' ')+' '+D.k[c[2]]+' '+cname(c[1])).toLowerCase().includes(x))})}
 function cats(L){const ct=$('cat').value,G=[...D.cats.map((c,j)=>[j,L.filter(i=>D.co[i][3].includes(j))]),[-1,L.filter(i=>!D.co[i][3].length)]].filter(g=>g[1].length&&(ct===''||g[0]==ct));

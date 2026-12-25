@@ -29,7 +29,7 @@ def dates(t,us=None):
     return o
 _c={}
 def get(u,t=30):
-    r=subprocess.run(['curl','-sL','--compressed','-m',str(t),'--retry','1','-A',UA,'-w','\n@@%{http_code} %{url_effective}',u],capture_output=True).stdout.decode('utf8','ignore'); b,_,m=r.rpartition('\n@@'); c,_,e=m.partition(' '); return c,b,e
+    r=subprocess.run(['curl','-sL','--compressed','-m',str(t),'--retry','1','--retry-max-time','40','-A',UA,'-w','\n@@%{http_code} %{url_effective}',u],capture_output=True).stdout.decode('utf8','ignore'); b,_,m=r.rpartition('\n@@'); c,_,e=m.partition(' '); return c,b,e
 def allowed(u):
     """Does robots.txt let us read this page?"""
     p=U.urlsplit(u); k=p.scheme+'://'+p.netloc
