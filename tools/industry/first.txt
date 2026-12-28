@@ -260,3 +260,136 @@ AUT|Wohnwagensalon Syrovatka|https://www.camping.holiday/|D|trailer,van|caravans
 AUT|Pfaff Camping|https://www.pfaff-camping.at/|D|trailer,van|caravans and motorhomes
 AUT|Caravan Prattes|https://www.caravan-prattes.at/|D|trailer|caravans
 AUT|Steininger|https://www.steininger.co.at/|D|trailer,van|trailers,Hymer motorhomes
+BLR|Minsk Motor Plant (MMZ)|https://mmz-motor.by/|P|truck,agri,off,bus|diesel engines,generator sets,compressors
+BLR|BAAZ|https://baaz.by/|P|truck,bus,agri|suspension,steering,brake and clutch parts,shock absorbers
+BLR|Lidselmash|https://lidselmash.by/|V|agri|farm machines
+BLR|Amkodor-Pinsk|https://amkodor-pinsk.by/|V|off,agri|road and snow clearing machines
+BLR|Amkodor-Unikab|https://www.unikab.by/|V|off|forklifts,electric carts,cabs
+BLR|Amkodor-Belvar|https://amkodor-belvar.by/|P|truck,agri|lights for vehicles
+BLR|Amkodor-Semash|https://amkodor-semash.by/|V|agri|farm machines
+BLR|Amkodor-Unimod|https://amkodor-unimod.by/|P|off,bus|transmissions
+BLR|Izmeritel|https://izmeritel.by/|P|truck,agri,off|vehicle electronics,instrument clusters,control systems
+BLR|SALEO-Gomel|https://gidroprivod.by/|P|agri,off|hydraulics
+BLR|Minsk Bearing Plant|https://mpz.com.by/|P|truck,agri|bearings
+BLR|Motovelo (AIST)|https://motovelo.by/|V|bike,moto|bicycles,motorcycles
+BLR|Kuzlitmash|https://www.kuzlitmash.by/|O|truck|presses and castings
+BLR|Motex|https://motex.by/|D|car|wholesale of spare parts
+BLR|Forward Motors|https://forward-motors.com/|D|car,truck,trailer|wholesale of spare parts
+BLR|L-Auto|https://www.l-auto.by/|D|car|spare parts,oils
+BLR|Avtovar|https://avtovar.by/|D|car,truck|spare parts for MAZ / UAZ / GAZ
+BLR|BelAvtoMazServis|https://bams.by/|D|truck|MAZ and YaMZ dealer,spare parts,workshops
+BLR|BER-AVTO|https://ber-auto.by/|D|truck,trailer,bus|spare parts,radiators
+BLR|Armtek Belarus|https://armtek.by/|D|car,truck|spare parts,tyres,oils
+BLR|Autostrong-M|https://autostrong-m.by/|O|car|used parts
+BLR|Atlant-M|https://atlantm.by/|D|car|car dealer group,workshops
+BLR|Autoidea|https://autoidea.by/|D|car|BMW dealer
+BLR|Renault Belarus|https://www.renault.by/|I|car,van|Renault
+BLR|Toyota Centre Minsk|https://toyota.by/|D|car|Toyota dealer,workshop
+BLR|Hyundai Belarus|https://hyundai.by/|I|car|Hyundai
+BLR|Geely (Luxury Motors)|https://geely.by/|D|car|Geely dealer
+BEL|LAG Trailers|https://www.lag.eu/|B|trailer,truck|fuel / tank and bulk semi-trailers,container chassis
+BEL|Stokota|https://stokota.com/|B|trailer,truck|tankers for gas and fuel,vacuum tankers,airport refuellers
+BEL|Somati Vehicles|https://www.somati-vehicles.com/|B|van,truck|ambulances,fire engines,hearses
+BEL|E-Trucks Europe|https://e-truckseurope.com/|V|truck|electric and hydrogen trucks
+BEL|Saroléa|https://www.sarolea.com/|V|moto,bike|electric motorcycles
+BEL|Edran|https://www.edran.be/|V|car|sports cars
+BEL|Eddy Merckx|https://www.eddymerckx.com/en_US|V|bike|bicycles
+BEL|Achielle|https://achielle.be/|V|bike|bicycles,electric and cargo bikes
+BEL|Norta|https://www.norta.be/nl|V|bike|electric bicycles
+BEL|Oxford Bikes|https://www.oxfordbikes.be/|V|bike|bicycles
+BEL|Veloci|https://veloci.be/|V|bike|electric bicycles
+BEL|Trenergy|https://www.trenergy.be/|V|bike|electric bicycles
+BEL|Delvano|https://delvano.com/|V|agri|crop sprayers
+BEL|Beyne|https://www.beyne.com/nl|V|agri|crop sprayers
+BEL|Depoortere|https://www.depoortere.be/|V|agri|flax harvesting machines
+BEL|Steeno|https://www.steeno.be/nl/splash-1.htm|V|agri|farm machines
+BEL|Van Der Spek|https://www.vanderspek.be/|D|off|construction machines,spare parts
+BEL|SIDEM|https://www.sidem.be/|P|car,van|steering and suspension parts
+BEL|Van Wezel Autoparts|https://www.vanwezel.be/index.html|D|car|body parts,mirrors,radiators
+BEL|VCST|https://vcst.com/|P|car|gears and brake camshafts
+BEL|Bosal|https://www.bosal.com/en|P|car,truck|exhaust systems,towbars
+BEL|Recticel|https://www.recticel.com/|P|car|foams
+BEL|Bekaert|https://www.bekaert.com/|P|car,truck|steel cord for tyres
+BEL|AGC Automotive Europe|https://www.agc-automotive.com/|P|car|vehicle glass
+BEL|Borit|https://www.borit.be/|P|truck,bus|plates for fuel cells
+BEL|Sioen|https://sioen.com/en|P|truck,trailer|technical textiles and tarpaulins
+BEL|TVH|https://www.tvh.com/|D|off,agri|spare parts for forklifts / industrial and farm machines
+BEL|Doyen Auto|https://doyen-auto.com/fr|D|car,truck|spare parts
+BEL|Autodistribution Belgium|https://autodistribution.be/fr/|D|car|spare parts,workshop networks
+BEL|HELLA Benelux|https://www.hella.com/en/benelux-nl.html|I|car,truck|lighting and electronics
+BEL|Beneparts-Remco|https://benepartsremco.be/|D|truck,trailer,bus,van|spare parts
+BEL|ICT Truck & Trailer Parts|https://www.ictparts.be/en/|D|truck,trailer,bus|spare parts (10 branches)
+BEL|Sanders Parts|https://www.sandersparts.be/nl|D|truck,trailer,bus|spare parts,diagnostics
+BEL|Deldo|https://www.deldo.com/|D|car,truck,agri|wholesale of tyres
+BEL|Escos|https://www.escos.be/|D|truck|export of spare parts
+BEL|Autoparts Stekelorum|https://www.autoparts.be/|D|car|spare parts
+BEL|Intertruck|https://www.intertruck.com/nl|D|truck,trailer|spare parts
+BEL|TH Trucks (Turbo's Hoet)|https://trucks.th-group.eu/be/|D|truck,trailer|DAF dealer,truck and trailer parts,workshops
+BEL|TruckXL|https://truckxl.eu/|D|truck,trailer|workshop for trucks and trailers
+BEL|ATL Renting|https://www.atlrenting.be/nl|D|truck,trailer,van|sale and rental
+BEL|D'Ieteren|https://www.dieteren.be/|I|car,van|Volkswagen,Audi,SEAT,Škoda,Porsche
+BEL|Alcopa|https://alcopa.be/|D|car,moto|importer group
+BEL|Huet by Car Avenue|https://huet.be/|D|car,van,truck|Mercedes-Benz dealer
+BEL|Valckenier|https://valckenier.be/nl|D|car|car dealer group
+BEL|De Groote|https://www.de-groote.be/nl-be|D|agri,car|farm machines and vehicles
+BEL|Cofabel|https://cofabel.be/|D|agri|John Deere dealer
+BEL|Euro-Agri|https://www.claas.be/|D|agri|CLAAS dealer
+BEL|Matermaco|https://www.matermaco.be/nl/|I|agri,off|Massey Ferguson,Kubota engines
+BEL|De Lille|https://www.delille.be/nl|I|agri,off|Merlo,Cingo
+BEL|BIA Group|https://biagroup.com/international/en|D|off,truck|mining and construction machines
+BEL|SMT|https://smt.eu/fr/|D|off,truck|construction machines
+BEL|Luyckx|https://www.luyckx.be/nl|D|off|excavators,attachments
+BEL|Verhelst Machines|https://www.verhelstmachines.com/nl|D|off|construction machines
+BEL|Vangaever|https://www.vangaever.be/|D|off|compact machines
+BEL|Boels Belgium|https://www.boels.com/nl-be|D|off|machine rental
+BEL|Hyundai Construction Equipment Europe|https://www.hyundai-ce.eu/|I|off|construction machines,forklifts
+BEL|Wacker Neuson Belgium|https://www.wackerneuson.be/|I|off|construction machines
+BEL|Jungheinrich Belgium|https://www.jungheinrich.be/|I|off|forklifts
+BEL|STILL Belgium|https://www.still.be/|I|off|forklifts
+BEL|Motrac|https://www.motrac.be/|D|off|forklifts
+BEL|Toyota Material Handling Belgium|https://toyota-forklifts.be/|I|off|forklifts
+BEL|Volkswagen Belgium|https://www.volkswagen.be/nl.html|I|car,van|Volkswagen
+BEL|SEAT Belgium|https://www.seat.be/fr|I|car|SEAT
+BEL|Škoda Belgium|https://nl.skoda.be/|I|car|Škoda
+BEL|Renault Belgium|https://fr.renault.be/|I|car,van|Renault
+BEL|Dacia Belgium|https://fr.dacia.be/|I|car|Dacia
+BEL|Hyundai Belgium|https://www.hyundai.com/be/nl.html|I|car|Hyundai
+BEL|Kia Belgium|https://www.kia.com/be/nl/|I|car|Kia
+BEL|Toyota Belgium|https://nl.toyota.be/|I|car,van|Toyota
+BEL|Lexus Belgium|https://nl.lexus.be/|I|car|Lexus
+BEL|Mazda Belux|https://nl.mazda.be/|I|car|Mazda
+BEL|Suzuki Belgium|https://www.suzuki.be/nl|I|car|Suzuki
+BEL|Honda Belgium|https://www.fr.honda.be/|I|car,moto|Honda
+BEL|Nissan Belgium|https://nl.nissan.be/|I|car,van|Nissan
+BEL|MG Motor Belgium|https://www.mgmotor.be/fr|I|car|MG
+BEL|Subaru Belgium|https://www.subaru.be/|I|car|Subaru
+BEL|Mitsubishi Motors Belgium|https://www.mitsubishi-motors.be/nl|I|car|Mitsubishi
+BEL|KGM Belgium|https://www.kgm.be/nl|I|car|KGM
+BEL|Land Rover Belgium|https://www.landrover.be/index.html|I|car|Land Rover
+BEL|Isuzu Belgium|https://www.isuzu.be/nl|I|van,truck|Isuzu
+BEL|Mercedes-Benz Trucks Belgium|https://www.mercedes-benz-trucks.com/be/nl/home.html|I|truck|Mercedes-Benz Trucks
+BEL|DAF Belgium|https://www.daf.be/nl-be|I|truck|DAF
+BEL|IVECO Belgium|https://www.iveco.com/belgium-nl|I|truck,van,bus|IVECO
+BEL|Renault Trucks Belgium|https://www.renault-trucks.be/fr-be|I|truck,van|Renault Trucks
+BEL|Volvo Trucks Belgium|https://www.volvotrucks.be/be/|I|truck|Volvo Trucks
+BEL|Kawasaki Belgium|https://www.kawasaki.be/|I|moto|Kawasaki
+BEL|Triumph Belgium|https://www.triumphmotorcycles.be/|I|moto|Triumph
+BEL|Point S Belgium|https://www.point-s.be/|D|car|tyres,workshops
+BEL|Q-Team|https://www.qteam.be/fr|D|car,truck|tyres,workshops
+BEL|Profile|https://www.profile.be/|D|car|tyres,workshops
+BEL|Facom|https://facom.be/|W|car,truck|hand tools
+BLR|Avtogidrousilitel|https://agu.by/|P|truck,bus,agri|steering gears,power steering pumps and cylinders
+BLR|Remiz|http://remiz.by/|P|truck,agri|air filters
+BLR|VZEP|https://www.vzep.vitebsk.by/|P|truck,bus,agri|instrument panels,speedometers,tachometers
+BLR|Ekran|http://www.ekranbel.com/ru/|P|truck,bus|anti-lock braking systems,sensors,switches
+BLR|Prema|https://prema.by/|P|truck,bus,agri|heaters,fans,electric motors
+BLR|Pruzhany Radio Parts Plant|http://pzrd.by/index.php/ru/|P|truck,car|wire harnesses,seals,connectors
+BLR|Rudensk|http://rudensk.com/|P|truck,car,agri|headlights,lights,reflectors
+BLR|Avtoprovod|https://www.avtoprovod.com/|P|car,truck,agri|cables and wire harnesses
+BLR|Radiotekhnika|https://www.rto.by/|P|truck,agri|lights,sensors,switches,connectors
+BLR|Amkodor-Lesmash|https://amkodor-lesmash.by/|V|agri|forestry machines
+BLR|Amkodor-Komponent|https://amkodor-komponent.by/|P|off|components for machines
+BLR|Amkodor-Udarnik|https://amkodor-udarnik.by/|V|off|road machines
+BLR|Amkodor-KEZ|https://amkodor-kez.by/|V|off|machines and equipment
+BLR|Amkodor-Mozha|https://amkodor-mozha.by/|V|agri|farm equipment
+BLR|Amkodor-DOMZ|https://amkodor-domz.by/|V|off|machines and equipment

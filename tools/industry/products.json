@@ -540,5 +540,190 @@
 "Silk 365 :eLight"
 ]
 ]
+],
+"BEL|Stokota": [
+[
+"Gas tankers",
+[
+"Semi-trailers",
+"Rigid trucks",
+"Trailers",
+"BDF bodies"
+]
+],
+[
+"Fuel tankers",
+[
+"Semi-trailers",
+"Rigid trucks",
+"Trailers"
+]
+],
+[
+"Vacuum tankers",
+[
+"Semi-trailers",
+"Rigid trucks",
+"Small service vehicles"
+]
+],
+[
+"Airport",
+[
+"Refuelling semi-trailers",
+"Refuelling rigid trucks",
+"Dispensers",
+"Hydrant pit cleaning vehicles"
+]
+]
+],
+"BEL|LAG Trailers": [
+[
+"Semi-trailers",
+[
+"Fuel semi-trailers",
+"Tank semi-trailers",
+"Tipping bulk semi-trailers",
+"Bottom-discharge bulk semi-trailers"
+]
+],
+[
+"Containers and chassis",
+[
+"Pressure containers",
+"Low-pressure containers",
+"Box containers",
+"Tank container chassis",
+"Sea container chassis",
+"Tipping container chassis"
+]
+]
+],
+"BEL|Joskin": [
+[
+"Farm trailers and machines",
+[
+"Slurry tankers",
+"Spreading implements",
+"Muck spreaders",
+"Tipping trailers",
+"Multipurpose trailers",
+"Silage trailers",
+"Bale trailers",
+"Low loaders",
+"Livestock trailers",
+"Water bowsers",
+"Slurry mixers"
+]
+]
+],
+"BEL|AVR": [
+[
+"Potato machines",
+[
+"Soil cultivators",
+"Potato planters",
+"Haulm toppers",
+"Harvesters",
+"Crop handling"
+]
+]
+],
+"BEL|Stas": [
+[
+"Semi-trailers",
+[
+"Tippers",
+"Walking floor trailers"
+]
+]
+],
+"BEL|Norta": [
+[
+"Electric bicycles",
+[
+"B-2000",
+"B-3000",
+"B-4000"
+]
+]
+],
+"BLR|Gomselmash": [
+[
+"Harvesters",
+[
+"Combine harvesters",
+"Forage harvesters",
+"Corn harvesters",
+"Potato harvesters"
+]
+],
+[
+"Other",
+[
+"Self-propelled mowers",
+"Headers",
+"Trailed machines"
+]
+]
+],
+"BLR|BAAZ": [
+[
+"Vehicle parts",
+[
+"Suspension",
+"Steering",
+"Brakes",
+"Clutch",
+"Engine and transmission",
+"Electrical system",
+"Body parts",
+"Hoses",
+"Shock absorbers"
+]
+]
+],
+"BLR|Amkodor": [
+[
+"Machines",
+[
+"Loaders",
+"Rollers",
+"Motor graders",
+"Excavators",
+"Milling machines",
+"Snow clearing machines",
+"Bulldozers",
+"Harvesters",
+"Forwarders"
+]
+]
+],
+"BLR|Izmeritel": [
+[
+"Electronics",
+[
+"Implement control systems",
+"Hydraulic valve control systems",
+"Transmission control systems",
+"Logic controllers",
+"Instrument clusters"
+]
+]
+],
+"BLR|Amkodor-Unikab": [
+[
+"Handling machines",
+[
+[
+"451A",
+"Forklift"
+],
+"Electric forklifts",
+"Electric carts",
+"Hydraulic carts",
+"Cabs"
+]
+]
 ]
 }
