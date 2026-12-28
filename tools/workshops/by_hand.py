@@ -14,13 +14,44 @@ W=[['ALA','Bildoktorn','Jomala',[0],[0,8],'Mekonomen','https://www.mekonomen.fi/
 ['ALB','RED Albania','Vorë',[1,2,3],[0,6],'','https://redalbania.al/service',[]],
 ['ALB','TOP Auto Servis','Tirana',[0],[0],'','https://topautoparts.al/',[]],
 ['ALB','Italia Diesel','Tirana',[0],[7],'','https://italiadiesel.al/',['Italia Diesel']],
-['ALB','Autovizion','Tirana',[1,2],[0,1],'Iveco','https://www.iveco.com/albania',[]],
+['ALB','Autovision','Tirana',[1,2],[0,1],'Iveco','https://autovision.com.al/en/',['Autovizion']],
 ['ALB','Auto Master','Vorë',[0],[0,1],'Mazda','https://www.mazda.al/home',[]],
 ['ALB','Bushi Servis','Tirana',[0],[0,5],'Bosch Car Service','https://bushiservis.setmore.com/',['Bushi Servis']],
 ['ALB','Albascan Trucks & Buses sh.p.k.','Vorë',[1,2,3],[0,1],'Scania','https://albascan.al/en/',['Albascan Trucks & Buses sh.p.k.']]]
+W+=[['ALA', 'Bilservice Åland', 'Mariehamn', [0], [0, 5], 'Bosch Car Service', 'https://www.bilservice.ax/', []],
+['ALA', 'Sigges Verkstad', 'Mariehamn', [1, 3, 5, 6], [0], '', 'https://sigges.ax/', []],
+['ALA', 'Håwe-Bil', 'Jomala', [0], [0, 1], '', 'https://hawe.ax/', []],
+['ALA', 'J-S Däck', 'Mariehamn', [0, 1, 5, 6], [2, 0], '', 'https://jsdack.ax/', []],
+['ALA', 'Rollic', 'Mariehamn', [0], [2, 0], 'Point S', 'https://www.rollic.ax/', []],
+['ALA', 'Bil o Delar', 'Jomala', [0, 4], [0, 3, 4], '', 'https://bilodelar.ax/', []],
+['ALA', 'Primabil Åland', 'Jomala', [0], [0], '', 'https://www.primabil.ax/', []],
+['ALA', 'Ålands Bil & Plåt', 'Mariehamn', [0], [0, 3], '', 'https://tietopalvelu.ytj.fi/yritys/0205092-5', []],
+['ALA', 'Ålands Bil & Maskin', 'Mariehamn', [0], [0], '', 'https://tietopalvelu.ytj.fi/yritys/0686477-4', []],
+['ALA', 'Bilverkstan i Mariehamn', 'Mariehamn', [0], [0], '', 'https://tietopalvelu.ytj.fi/yritys/2759513-9', []],
+['ALA', 'AE Bilverkstad', 'Mariehamn', [0], [0], '', 'https://tietopalvelu.ytj.fi/yritys/2877529-7', []],
+['ALA', 'Motax', 'Mariehamn', [0], [0], '', 'https://tietopalvelu.ytj.fi/yritys/3149293-3', []],
+['ALA', 'NiXTec', 'Jomala', [0], [0], '', 'https://tietopalvelu.ytj.fi/yritys/3573579-5', []],
+['ALA', 'Ålands Billack', 'Jomala', [0], [3], '', 'https://tietopalvelu.ytj.fi/yritys/0529950-7', []],
+['ALA', 'Ålands Fordonsskadecenter', 'Jomala', [0], [3], '', 'https://tietopalvelu.ytj.fi/yritys/3088047-5', []],
+['ALA', 'Ronnys-Mek', 'Saltvik', [0], [0], '', 'https://tietopalvelu.ytj.fi/yritys/2768065-9', []],
+['ALA', 'Jomala Bil & Lackservice', 'Hammarland', [0], [0, 3], '', 'https://tietopalvelu.ytj.fi/yritys/2510957-1', []],
+['ALA', 'Dieselfabriken Eckerö', 'Eckerö', [0], [0], '', 'https://tietopalvelu.ytj.fi/yritys/2659987-5', []],
+['ALA', 'Anderssons Bil och Service', 'Eckerö', [0], [0], '', 'https://tietopalvelu.ytj.fi/yritys/3508405-6', []],
+['ALA', 'WL - Åland', 'Mariehamn', [0], [0], '', 'https://tietopalvelu.ytj.fi/yritys/2905515-2', []],
+['ALA', 'GrundTech', 'Vårdö', [5], [0], '', 'https://tietopalvelu.ytj.fi/yritys/3628609-8', []],
+['ALA', 'Auto-Service AX', 'Mariehamn', [0], [0], '', 'https://tietopalvelu.ytj.fi/yritys/3671354-7', ['Auto-Service']],
+['ALB', 'Auto Mera', 'Durrës', [0, 1, 2, 3, 6], [0, 6], '', 'https://automera.al/', []],
+['ALB', 'Grand Auto Center', 'Durrës', [0], [0], '', 'https://grandautocenter.al/sq/', []],
+['ALB', 'Mektrin Motors', 'Durrës', [0, 1], [0, 1], '', 'https://mektrin.al/al', []],
+['ALB', 'Toyota Albania', 'Kashar', [0], [0, 1], 'Toyota', 'https://toyotaalbania.al/', []],
+['ALB', 'Tyremaster', 'Kashar', [0], [2], '', 'https://tyremaster.al/', []]]
+W+=[['ALA','Fordonsmyndigheten','Mariehamn',[0,1],[10],'','https://www.fma.ax/',['Fordons myndigheten']]]
+TOWN={'ALB':{'Tiranë':'Tirana','Tirane':'Tirana','Kamez':'Kamëz','Gjirokaster':'Gjirokastër','Vore-Tirana':'Vorë'}}   # the same town written in two ways
 I=json.load(open(D+'index.json'))
 for cc in sorted({w[0] for w in W}):
     J=json.load(open(D+cc+'.json')); P,N,L=J['p'],J['n'],J['w']; add=upd=0
+    P[:]=[TOWN.get(cc,{}).get(x,x) for x in P]
+    for o in L: o[1]=P.index(P[o[1]]) if 0<=o[1]<len(P) else o[1]
     ix=lambda A,x:A.index(x) if x in A else (A.append(x) or len(A)-1)
     for _,nm,town,v,t,net,web,old in (w for w in W if w[0]==cc):
         o=next((o for o in L if o[0] in old+[nm]),None)

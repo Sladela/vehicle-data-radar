@@ -26,7 +26,7 @@ K=['Vehicle maker','Body and trailer maker','Parts and systems maker','Workshop 
 R={}; url2=collections.defaultdict(list)
 for x in L:
     cc=x['cc'] if x['cc'] in M else 'XXX' if x['cc'] in('TWN','XKX') else None
-    if not cc or not x['w']: continue
+    if not cc or (not x['w'] and 'NHTSA register' not in x['src']): continue
     n=x['n']; w=x['w']; c=C.get((x['cc'],n)); n0=n
     if n.startswith('ia Laboreo'): continue
     if 'ANESDOR' in x['src'] and x['kind'].startswith('Imp'): n=next((v for a,v in MI.items() if a in w),n)

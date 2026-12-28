@@ -15,9 +15,9 @@ ALB|Alba Parts|https://albaparts.al/|D|truck,bus,trailer|spare parts
 ALB|GoMax|https://gomax.al/|D|car,truck|tyres
 ALB|Auto Star Albania|https://www.mercedes-benz.al/|D|car,van,truck|Mercedes-Benz dealer,workshop
 ALB|Albascan Trucks & Buses|https://albascan.al/en/|D|truck,bus,trailer|Scania dealer,workshop,spare parts
-ALB|Autovizion|https://www.iveco.com/albania|D|truck,van,bus|Iveco dealer
+ALB|Autovision|https://autovision.com.al/en/|D|truck,van,bus|Iveco dealer,workshop,spare parts
 ALB|Volvo Trucks (Albania)|https://www.volvotrucks.al/sq-al/|I|truck|
-ALB|Albanian Motor Company|https://www.hyundai.al/|D|car,van|Hyundai dealer
+ALB|Albanian Motor Company|https://www.hyundai.al/|D|car,van|Hyundai and Chery dealer
 ALB|Auto Master|https://www.mazda.al/home|D|car|Mazda dealer,workshop
 ALB|AVEL|https://www.peugeot.al/|D|car,van|Peugeot dealer
 ALB|Porsche Albania|https://www.volkswagen.al/|I|car,van|Volkswagen,Audi,SEAT,Škoda
@@ -25,3 +25,55 @@ ALB|Italia Diesel|https://italiadiesel.al/|O|car|diesel injection workshop
 ALB|Auto-Trak 93|https://www.merrjep.al/auto-trak|D|agri|tractors and farm machines
 ALB|Forschner Albania|https://www.forschner.com/|P|car,truck,bus|wire harnesses
 ALB|Yura Corporation Albania|https://www.yuracorp.com|P|car|wire harnesses
+ALA|Håwe-Bil|https://hawe.ax/|D|car,van|car dealer,workshop
+ALA|ErBil|https://erbil.ax/|D|car|used cars,import service
+ALA|Primabil Åland|https://www.primabil.ax/|D|car|used cars,workshop
+ALA|Zebrabil|https://tietopalvelu.ytj.fi/yritys/3019608-3|D|car|car dealer
+ALA|Ålands Motorcompany|https://tietopalvelu.ytj.fi/yritys/0762143-2|D|car|car dealer
+ALA|Premium Car Care|https://tietopalvelu.ytj.fi/yritys/3610693-1|D|car|car dealer
+ALA|Sigges Verkstad|https://sigges.ax/|D|agri,off,truck|New Holland,Case,JCB,GIANT,workshop for heavy vehicles,spare parts
+ALA|Lantbruk Åland|https://www.lantbruk.ax/|D|agri|shop for farming and forestry
+ALA|Maskin & Produkt|https://tietopalvelu.ytj.fi/yritys/0300175-4|D|off|construction machines
+ALA|AXrent|https://axrent.ax/|D|off|rental of lifts and construction machines
+ALA|Jomala Skyservice|https://tietopalvelu.ytj.fi/yritys/2553036-6|D|off|rental of construction machines
+ALA|J-S Däck|https://jsdack.ax/|D|car,truck,agri,off|tyres and rims,workshop
+ALA|Rollic|https://www.rollic.ax/|D|car|tyres and rims (Point S),workshop
+ALA|Bil o Delar|https://bilodelar.ax/|D|car|new and used spare parts,body workshop,parts for motorhomes
+ALA|Dax Agenturer|https://tietopalvelu.ytj.fi/yritys/0251522-7|D|car|wholesale of vehicle parts
+ALA|DAX Trading|https://tietopalvelu.ytj.fi/yritys/2634837-1|D|car|wholesale of vehicle parts
+ALA|Marin och motorshoppen|https://tietopalvelu.ytj.fi/yritys/3351513-1|D|car|vehicle parts and accessories
+ALA|Jägerströms Bilskrot|https://tietopalvelu.ytj.fi/yritys/0591175-1|O|car|car recycling
+ALA|Saltviks bilskrot|https://tietopalvelu.ytj.fi/yritys/2030589-9|O|car|car recycling,used parts
+ALA|Gripenberg Performance|https://tietopalvelu.ytj.fi/yritys/3438121-9|P|car|vehicle parts and accessories
+ALA|Ålands Servicecenter|https://www.servicecenter.ax/|D|quad|service of quads and small machines
+ALA|Cykelstället|https://www.cykelstallet.fi/|D|bike|bicycles,parts and accessories
+ALA|Bike|https://bike.ax/|D|bike|bicycles,accessories,rental
+ALB|Everest Automotive|https://everestautomotive.al/|P|car,van,truck|aluminium profiles and structural parts
+ALB|Balkan Automotive Products||P|car,truck|brake hoses
+ALB|Mektrin Motors|https://mektrin.al/al|D|car,truck,off|cars,trucks,Volvo construction machines,workshop,spare parts
+ALB|Toyota Albania|https://toyotaalbania.al/|D|car,van|Toyota dealer,workshop,spare parts
+ALB|Toyota Tirana Albania|https://www.toyota.com.al/|D|car|Toyota dealer,workshop
+ALB|MG Motor Albania|https://www.mgmotor.al/|I|car|MG
+ALB|EVA Auto|https://www.evaauto.al/|D|car|electric cars,workshop
+ALB|Flux Fusion|https://www.fluxfusionalbania.com/|D|car|electric cars,ZEEKR
+ALB|ECA Electric Cars Albania|https://eca.al/|D|car|electric cars,chargers,workshop
+ALB|Panda Electric Motors|https://pe-motors.com/|D|car|electric and hybrid cars
+ALB|Grand Auto Center|https://grandautocenter.al/sq/|D|car|BMW workshop,car dealer
+ALB|TOP SEVEN Luxury Cars|https://topsevenluxurycars.al/|D|car|car dealer
+ALB|Kadiu Group|https://kadiu.al/|D|car|spare parts (more than 35 shops),workshops,workshop equipment
+ALB|Auto Start Group|https://asg-al.com/|D|car|spare parts,batteries,oils
+ALB|LirediAuto|https://lirediauto.al/|D|car|wholesale of spare parts
+ALB|AutoPjese Partner|https://autopjesepartner.com/|D|car|spare parts,oils,batteries
+ALB|Autopjese.al|https://autopjese.al/|D|car|online shop of spare parts
+ALB|FEAR Auto|https://fear.al/|D|car|spare parts
+ALB|Auto Mera|https://automera.al/|D|truck,bus,trailer,off,van|spare parts,workshop for heavy vehicles
+ALB|EBS|https://www.ebsystem.eu/|D|truck,bus,trailer|brake and suspension parts,WABCO service partner
+ALB|Tase Group|https://tasegroup.al/|D|car,truck,off|bearings and seals
+ALB|Tyremaster|https://tyremaster.al/|D|car|tyres
+ALB|MaB Albania|https://mabalbania.com/|D|agri|farm machines,tractor parts
+ALB|Big Machinery Albania|https://bigmachinery.al/|D|off,truck|used construction machines
+ALB|ESKO|https://esko.al/|D|off|mining and construction machines,spare parts
+ALB|Albania Moto Technic (AMT)|https://amt.al/|D|moto,moped,van,quad|Piaggio,Vespa,Aprilia,Moto Guzzi,Voge,DFSK vans,spare parts
+ALB|Moto Albania (Jodena)|https://motoalbania.com/new/|D|moto,moped,agri,bike|motorcycles,Solis tractors,tyres,bicycle parts
+ALB|Troy Motor Albania|https://troymotoralbania.com/|D|moto|motorcycles,equipment and parts
+ALB|E Power|https://www.epoweral.com/|D|bike,moped|electric bicycles and scooters,batteries
