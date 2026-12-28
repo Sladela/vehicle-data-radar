@@ -46,10 +46,20 @@ W+=[['ALA', 'Bilservice Åland', 'Mariehamn', [0], [0, 5], 'Bosch Car Service', 
 ['ALB', 'Toyota Albania', 'Kashar', [0], [0, 1], 'Toyota', 'https://toyotaalbania.al/', []],
 ['ALB', 'Tyremaster', 'Kashar', [0], [2], '', 'https://tyremaster.al/', []]]
 W+=[['ALA','Fordonsmyndigheten','Mariehamn',[0,1],[10],'','https://www.fma.ax/',['Fordons myndigheten']]]
+W+=[['AND', 'Pyrénées Motors', 'Sant Julià de Lòria', [0, 7], [0, 1], '', 'https://pyreneesmotors.ad/', []],
+['AND', 'Becier Vehicles', 'Santa Coloma', [0], [0, 1], 'Renault', 'https://www.beciervehicles.ad/', []],
+['AND', 'Garatge Nogreda', 'Andorra la Vella', [0], [0, 1], 'Nissan', 'https://nissan.garatgenogreda.ad/', ['Garatge Nogreda']],
+['AND', 'Motors Andorra (Toyota, Lexus, Subaru)', 'les Escaldes', [0], [0, 1], 'Toyota', 'https://motorsandorra.com/', ['TOYOTA MOTORS']],
+['AND', 'SEAT Andorra', 'les Escaldes', [0], [0, 1], 'Seat', 'https://www.seat.ad/', ['SEAT']],
+['AND', 'Auto Muntatges KM0', 'les Escaldes', [0], [2, 5], '', 'https://www.automuntatgeskm0.com/', ['Auto Muntatges KM0']],
+['AUT', 'Truck-Center Katzinger', 'Altenfelden', [1, 2], [0], '', 'https://www.truckcenter.at/de/', []],
+['AUT', 'Gratz Fahrzeugbau', 'Gössendorf', [1, 6], [0, 3], '', 'https://www.gratz-fahrzeugbau.at/', []],
+['AUT', 'Tachodienst', 'Linz', [1, 2], [5], '', 'https://www.tachodienst.at/home', []]]
 TOWN={'ALB':{'Tiranë':'Tirana','Tirane':'Tirana','Kamez':'Kamëz','Gjirokaster':'Gjirokastër','Vore-Tirana':'Vorë'}}   # the same town written in two ways
 I=json.load(open(D+'index.json'))
 for cc in sorted({w[0] for w in W}):
     J=json.load(open(D+cc+'.json')); P,N,L=J['p'],J['n'],J['w']; add=upd=0
+    L[:]=[o for o in L if (cc,o[0]) not in {('AND','local'),('AND','tires'),('AND','Serralleria Puy')}]   # not the name of a workshop
     P[:]=[TOWN.get(cc,{}).get(x,x) for x in P]
     for o in L: o[1]=P.index(P[o[1]]) if 0<=o[1]<len(P) else o[1]
     ix=lambda A,x:A.index(x) if x in A else (A.append(x) or len(A)-1)

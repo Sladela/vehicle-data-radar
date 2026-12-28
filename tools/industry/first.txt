@@ -77,3 +77,186 @@ ALB|Albania Moto Technic (AMT)|https://amt.al/|D|moto,moped,van,quad|Piaggio,Ves
 ALB|Moto Albania (Jodena)|https://motoalbania.com/new/|D|moto,moped,agri,bike|motorcycles,Solis tractors,tyres,bicycle parts
 ALB|Troy Motor Albania|https://troymotoralbania.com/|D|moto|motorcycles,equipment and parts
 ALB|E Power|https://www.epoweral.com/|D|bike,moped|electric bicycles and scooters,batteries
+AND|COMMENCAL|https://www.commencal.com/|V|bike|mountain bikes and electric bikes,frames and parts
+AND|Centre Prestigi Automòbils|https://centreprestigiautomobils.ad/|D|car,van|Audi,Porsche,Volkswagen,Peugeot,used cars
+AND|Pyrénées Motors|https://pyreneesmotors.ad/|D|car,van,moto|new and used cars,vans,motorcycles
+AND|Becier Vehicles|https://www.beciervehicles.ad/|D|car,van|Renault and Dacia dealer,used cars,workshop
+AND|Cimex Auto|https://www.cimexauto.com/|D|car,van|Fiat,Fiat Professional,Jeep
+AND|Motors Andorra|https://motorsandorra.com/|D|car|Toyota,Lexus,Subaru
+AND|Garatge Nogreda|https://nissan.garatgenogreda.ad/|D|car,van|Nissan dealer,workshop
+AND|SEAT Andorra|https://www.seat.ad/|D|car|SEAT dealer,workshop
+AND|KARS|https://www.kars.ad/|D|car|new and used cars
+AND|Seuwagen|https://seuwagen.com/|D|car,van|new and used cars
+AND|Ted Automobil|https://tedautomobil.com/|D|car|used cars,wrapping and detailing
+AND|Fortior Automòbils|https://www.fortiauto.ad/|D|car|new cars,import and export
+AND|Multimoto|https://www.multimoto.ad/es/|D|moto|trial and enduro motorcycles,spare parts
+AND|Motosprint|https://motosprint.com/|D|moto|equipment and parts for motorcycles
+AND|Andorra Campers|https://www.andorracampers.com/es/|D|van,trailer|accessories for campers and caravans,workshop
+AND|Automuntatges KM0|https://www.automuntatgeskm0.com/|D|car|vehicle electronics,car audio,tyres
+AND|Auto-Recanvis March|https://www.auto-recanvismarch.com/|O|car|vehicle recycling,used parts and engines
+AUT|EMPL Fahrzeugwerk|https://www.empl.at/|B|truck,trailer|fire engines,truck bodies and trailers,defence vehicles
+AUT|Humer|https://www.humer.com/de|B|trailer|trailers,low loaders,sales vehicles
+AUT|TiMA|https://www.tima.at/|B|trailer,truck|aluminium trailers and semi-trailers,truck bodies
+AUT|Hangler Fahrzeugbau|https://hangler.at/|B|trailer,truck|trailers,semi-trailers,truck bodies
+AUT|Feitzinger|https://www.feitzinger.com/|B|truck,trailer|tippers,truck bodies,trailers
+AUT|Gögl Fahrzeugbau|https://www.goegl-fahrzeugbau.at/|B|trailer,truck|trailers and bodies made to order
+AUT|Scheuwimmer Fahrzeugbau|https://www.scheuwimmer.at/|B|truck,trailer|vehicle bodies
+AUT|Fahrzeugbau Messerer|https://www.messerer.at/|B|truck,van|platforms,box and refrigerated bodies,tippers
+AUT|Steinhauser Fahrzeugbau|https://www.steinhauser-fahrzeugbau.at/|B|truck,van|bodies for commercial vehicles
+AUT|KALS Fahrzeugbau|https://www.kals-fahrzeugbau.at/|B|truck,van|platforms,box and refrigerated bodies,crane bodies
+AUT|Fahrzeugbau Flucher|https://www.anhaenger-flucher.at/|B|trailer|trailers
+AUT|EHR Fahrzeugtechnik|https://ehr-fahrzeugtechnik.at/de/|V|truck|cleaning vehicles for roads and airports
+AUT|Fahrzeugbau Nairz|https://www.fahrzeugbau-nairz.at/|B|trailer|sleighs,carriages and special vehicles
+AUT|QUBIQ|https://qubiq.at/|B|van|camping modules for vans
+AUT|Farmtech|https://www.farmtech.eu/|V|agri|tippers,push-off trailers,manure spreaders,slurry tankers
+AUT|Vakutec|https://www.vakutec.at/|V|agri|slurry tankers
+AUT|Perwolf|https://www.perwolf.at/|P|agri|slurry technology
+AUT|GÖWEIL|https://www.goeweil.com/|V|agri|bale wrappers and balers
+AUT|Einböck|https://www.einboeck.at/|V|agri|weeders,hoes and cultivators
+AUT|APV|https://www.apv-world.com/|V|agri|seeders and spreaders
+AUT|HYDRAC|https://www.hydrac.com/|V|agri,truck|front loaders,snow ploughs,salt spreaders
+AUT|MUS-MAX|https://www.mus-max.at/|V|agri|wood chippers
+AUT|Binderberger|https://binderberger.com/|V|agri|forestry machines and log splitters
+AUT|POSCH|https://www.posch.com/de|V|agri|log splitters and firewood machines
+AUT|Compost Systems|https://www.compost-systems.com/de|V|off|compost turning machines
+AUT|Aebi Schmidt Austria|https://www.aebi-schmidt.com/de-at/oesterreich/|I|truck,agri|municipal vehicles
+AUT|Penz Crane|https://www.penz-crane.com/|B|truck|timber and recycling cranes for trucks
+AUT|Rubble Master|https://www.rubblemaster.com/en/|V|off|mobile crushers and screens
+AUT|Komptech|https://www.komptech.com/|V|off|mobile shredders and screens
+AUT|Winkelbauer|https://www.winkelbauer.com/|P|off|quick couplers and buckets for construction machines
+AUT|SIMPLON|https://www.simplon.com/en|V|bike|bicycles and electric bicycles
+AUT|woom|https://woom.com/en_US/|V|bike|bicycles for children
+AUT|Pankl Racing Systems|https://pankl.com/de/|P|car,moto|engine and drivetrain parts for racing and sports vehicles
+AUT|Banner|https://www.bannerbatterien.com/de/Home|P|car,truck,moto|batteries
+AUT|TCG Unitech|https://www.tcgunitech.com/|P|car|die-cast and plastic parts,oil and coolant pumps
+AUT|Steyr Motors|https://www.steyr-motors.com/|P|truck,off|diesel engines M12 / M14 / M16,auxiliary power units
+AUT|ELDISY|https://eldisy.com/|P|car|sealing systems
+AUT|iSi Automotive|https://isi.com/en-GB/group|P|car|gas generators for airbags
+AUT|Best Seating Systems|https://www.bestseating.at/|P|truck,bus,off|driver seats
+AUT|MG BikeTec|https://www.mg-biketec.com/de|P|moto|brake and clutch levers,footrests
+AUT|GG Group (Gebauer & Griller)|https://www.gg-group.com/de/|P|car,truck|cables and wire harnesses
+AUT|Melecs|https://www.melecs.com/|P|car|electronics
+AUT|hofer technology|https://hofer-technology.com/|P|car|drivetrain systems
+AUT|tectos|https://tectos.at/|W|car,truck|test benches for drivetrains
+AUT|Big Bang Injection|https://www.bigbanginjection.com/|P|car,truck|common rail injectors
+AUT|ALPIN tuning|https://alpin-tuning.com/|P|car|tuning modules
+AUT|AVL DiTEST|https://www.avlditest.com/de/|W|car,truck|diagnostics,emission testing,measuring equipment
+AUT|AVILOO|https://aviloo.com/de/|W|car|battery tests for electric cars
+AUT|Siems & Klein|https://siems-klein.at/|W|car,truck|workshop equipment,wheel alignment,brake testers,lifts
+AUT|G. Fasching Werkstatt-Technik|https://www.fasching-wt.at/|W|car,truck,bus|workshop lifts and equipment
+AUT|ATS|https://www.ats.at/|W|car,truck|workshop equipment and tools
+AUT|Hella Gutmann Austria|https://www.hella-gutmann.at/|W|car|diagnostics
+AUT|Auto Kastner|https://auto-kastner.at/|W|car,truck|workshop equipment,spare parts
+AUT|Birner|https://www.birner.at/|D|car,truck,moto|spare parts and accessories,workshop concepts
+AUT|LKQ STAHLGRUBER|https://www.stahlgruber.at/|D|car,truck|spare parts,workshop equipment
+AUT|WM Fahrzeugteile Austria|https://www.wm-fahrzeugteile.at/|D|car,truck|spare parts,workshop concepts
+AUT|Wütschner Fahrzeugteile|https://www.wuetschner.com/start.html|D|car|spare parts
+AUT|Truck & Trailer Group Austria|https://www.ttga.at/|O|truck,trailer,off,agri|group of dealers of truck parts,member of TEMOT
+AUT|BAAR|https://www.baar.co.at/|D|truck,trailer,off|spare parts for trucks and construction machines
+AUT|Brandstätter|https://www.wb-brandstaetter.at/|D|car,truck|spare parts and components
+AUT|Schneebichler|https://www.schneebichler.com/shop/de|D|truck,trailer|parts for car transporters
+AUT|FAIE|https://www.faie.at/|D|agri|spare parts for farm and forestry vehicles
+AUT|PowerLine|https://power-line.at/|D|truck|truck components
+AUT|SÜDO Fahrzeugteile Austria|https://suedo.at/|D|truck|vehicle electrics,lighting,mirrors
+AUT|winkler|https://winkler.com/de/|D|truck,trailer,bus|spare parts for commercial vehicles
+AUT|EUROPART|https://www.europart.net/|D|truck,trailer,bus|spare parts for commercial vehicles,workshop supplies
+AUT|FAMOT|https://www.famot.at/de/|D|car,truck|vehicle and engine parts
+AUT|Exmanco|https://www.exmanco.at/|D|car|spare parts,accessories,workshop
+AUT|Klein Autoteile|https://www.klein-autoteile.at/|D|car|spare parts
+AUT|Autec|https://www.autec.at/|D|car|spare parts
+AUT|autop|https://autop.at/|D|car|spare parts for workshops
+AUT|BKT Autoteile|https://bkt.at/|D|car|spare parts,brake and friction linings
+AUT|Van Wezel Autoparts|https://vanwezel.at/|D|car|body parts,mirrors,radiators
+AUT|Autoteile Jedinger|https://www.autoteile-jedinger.at/|D|car|spare parts
+AUT|S+S Autoteile|https://www.autoteile-austria.at/|D|car|spare parts
+AUT|Vortex|https://www.teile.at/|D|car|spare parts,Land Rover parts
+AUT|Moto-Z Zankl|https://www.moto-z-autoteile.com/|D|car|parts for Jeep and Dodge
+AUT|Motoparts|https://www.motoparts.co.at/|D|car|spare parts
+AUT|DD Auto|https://ddauto.at/|D|car,truck|spare parts
+AUT|Autobedarf Samonig|https://www.samonig.at/|D|car|spare parts,tyres,accessories
+AUT|Autobedarf Türtscher|https://www.autobedarf-tuertscher.at/|D|car|spare parts
+AUT|W&G Autobedarf|https://www.wg-autobedarf.at/|D|car|spare parts,workshop
+AUT|Forstinger|https://www.forstinger.com/|D|car,moto,bike|accessories,spare parts,workshops
+AUT|AUTOPLUS|https://autoplus.at/|D|van|accessories for pick-ups
+AUT|WODOIL|https://wodoil.at/|D|car,truck|lubricants
+AUT|Tachodienst|https://www.tachodienst.at/home|D|truck,bus|tachographs,taxi equipment
+AUT|Weichberger|https://weichberger.at/|D|car|tyres,workshop
+AUT|BestDrive Austria|https://www.bestdrive.at/|D|car,truck|tyres,workshops
+AUT|Euromaster Austria|https://www.euromaster.at/|D|car,truck|tyres,workshops
+AUT|point S Austria|https://www.point-s.at/|D|car|tyres,workshops
+AUT|Achleitner Reifenzentrum|https://www.achleitner.com/|D|car,truck|tyres
+AUT|Porsche Holding|https://www.porsche-holding.com/de|D|car,van|car importer and dealer group
+AUT|Porsche Inter Auto|https://www.porscheinterauto.at/|D|car,van|car dealer group
+AUT|DENZEL|https://www.denzel.at/|D|car,van|car importer and dealer group
+AUT|Pappas|https://www.pappas.at/|D|car,van,truck,bus|Mercedes-Benz dealer group
+AUT|Volkswagen Austria|https://www.volkswagen.at/|I|car,van|Volkswagen
+AUT|Audi Austria|https://www.audi.at/|I|car|Audi
+AUT|SEAT Austria|https://www.seat.at/|I|car|SEAT
+AUT|Škoda Austria|https://www.skoda.at/|I|car|Škoda
+AUT|Hyundai Austria|https://www.hyundai.at/|I|car,van|Hyundai
+AUT|Toyota Austria|https://www.toyota.at/|I|car,van|Toyota
+AUT|Lexus Austria|https://www.lexus.at/|I|car|Lexus
+AUT|Mazda Austria|https://www.mazda.at/|I|car|Mazda
+AUT|Suzuki Austria|https://www.suzuki.at/|I|car,moto|Suzuki
+AUT|Honda Austria|https://www.honda.at/|I|car,moto|Honda
+AUT|Nissan Austria|https://www.nissan.at/|I|car,van|Nissan
+AUT|Renault Austria|https://www.renault.at/|I|car,van|Renault
+AUT|Dacia Austria|https://www.dacia.at/|I|car|Dacia
+AUT|MG Motor Austria|https://www.mgmotor.at/|I|car|MG
+AUT|Subaru Austria|https://www.subaru.at/|I|car|Subaru
+AUT|Mitsubishi Motors Austria|https://www.mitsubishi-motors.at/|I|car|Mitsubishi
+AUT|Isuzu Austria|https://www.isuzu.at/|I|van|Isuzu pick-ups
+AUT|Land Rover Austria|https://www.landrover.at/index.html|I|car|Land Rover
+AUT|Widhalm|https://www.widhalm-handel.at/|D|car|BAIC and BAW dealer
+AUT|Mercedes-Benz Trucks Austria|https://www.mercedes-benz-trucks.com/at/de/home.html|I|truck|Mercedes-Benz Trucks
+AUT|EvoBus Austria|https://www.evobus.at/|I|bus|Mercedes-Benz and Setra buses
+AUT|MAN Austria|https://www.man.eu/at/de/homepage.html|I|truck,bus,van|MAN,NEOPLAN
+AUT|Scania Austria|https://www.scania.com/at/de/home.html|I|truck,bus|Scania
+AUT|Volvo Trucks Austria|https://www.volvotrucks.at/de-at/|I|truck|Volvo Trucks
+AUT|Renault Trucks Austria|https://www.renault-trucks.at/|I|truck,van|Renault Trucks
+AUT|IVECO Austria|https://www.iveco.com/austria|I|truck,van,bus|IVECO
+AUT|DAF Austria|https://www.daf.at/de-at|I|truck|DAF
+AUT|F-Trucks Austria|https://fordtrucks.at/|I|truck|Ford Trucks
+AUT|Tschann|https://www.tschann.biz/|D|truck|DAF dealer,workshop
+AUT|Kaposi Nutzfahrzeuge|https://mercedes-trucks.kaposi.at/|D|truck|Mercedes-Benz Trucks dealer,workshop
+AUT|Truck-Center Katzinger|https://www.truckcenter.at/de/|D|truck,bus|workshop for trucks / cranes and buses,spare parts
+AUT|Zeppelin Austria|https://www.zeppelin-cat.at/|D|off|Caterpillar dealer,spare parts,workshop
+AUT|Ascendum Austria|https://ascendum.at/|D|off|construction machines
+AUT|KUHN|https://www.kuhn.at/en|D|off,truck|construction machines,truck cranes
+AUT|Huppenkothen|https://www.huppenkothen.com/|D|off|mini and compact construction machines
+AUT|BOMAG Austria|https://www.bomag.com/at-de/|I|off|rollers and compaction machines
+AUT|Delta Services|https://deltaservices.at/|D|off|SANY dealer,workshop
+AUT|Strobl Austria|https://www.strobl-austria.at/|D|off,agri|Avant loaders,access platforms
+AUT|Bobcat Variowelt|https://bobcat.variowelt.at/|D|off|Bobcat dealer
+AUT|Jungheinrich Austria|https://www.jungheinrich.at/|I|off|forklifts
+AUT|Linde Material Handling Austria|https://www.linde-mh.at/de_at/|I|off|forklifts
+AUT|STILL Austria|https://www.still.at/|I|off|forklifts
+AUT|Toyota Material Handling Austria|https://toyota-forklifts.at/|I|off|forklifts
+AUT|Prangl|https://www.prangl.at/|D|off|rental of cranes and access platforms
+AUT|Mauch|https://mauch.at/|D|off,agri|construction and farm machines
+AUT|Austro Diesel|https://austrodiesel.com/|I|agri|Massey Ferguson
+AUT|DF Austria|https://deutz-fahr.at/|I|agri|DEUTZ-FAHR
+AUT|CLAAS Austria|https://www.claas.com/de-at|I|agri|CLAAS
+AUT|RWA|https://www.rwa.at/|D|agri|farm machines and supplies
+AUT|New Holland Wohlmuth|https://newholland.at/|D|agri|New Holland dealer
+AUT|Prillinger|https://www.prillinger.at/de|D|agri|spare parts for farm machines
+AUT|Kammerhuber|https://www.kammerhuber.com/|D|agri|spare parts for Steyr tractors
+AUT|Tech-Trade|https://www.foton-traktor.com/|D|agri|Foton tractors
+AUT|Söllinger Landtechnik|https://soellinger-lt.at/|D|agri|farm machines
+AUT|Flixeder Landtechnik|https://flixeder.at/|D|agri,off|farm and construction machines
+AUT|Deschberger Landtechnik|https://www.deschberger.com/|D|agri|farm machines
+AUT|LT-Profi|https://www.lt-profi.at/|D|agri|farm machines
+AUT|Vonblon Maschinen|https://www.vonblon.cc/|I|quad,agri,trailer|Polaris quads,forestry and garden machines
+AUT|Faber|https://www.faber.at/|D|moto,moped,bike|scooters and motorcycles
+AUT|KSR Group|https://ksr-group.com/|D|moto,moped|importer and maker of motorcycles and scooters
+AUT|Kawasaki Austria|https://www.kawasaki.at/|I|moto|Kawasaki
+AUT|Ducati Austria|https://www.ducati.at/news|I|moto|Ducati
+AUT|Triumph Austria|https://www.triumphmotorcycles.at/|I|moto|Triumph
+AUT|Indian Motorcycle Austria|https://www.indianmotorcycleaustria.at/|I|moto|Indian Motorcycle
+AUT|Ural Austria|https://www.ural.at/|I|moto|Ural sidecar motorcycles
+AUT|E.F.O Elektroroller|https://www.efo-elektroroller.at/|D|moped|electric scooters
+AUT|Paul Lange Austria|https://www.paul-lange.at/|D|bike|bicycle parts
+AUT|Wohnwagensalon Syrovatka|https://www.camping.holiday/|D|trailer,van|caravans and motorhomes
+AUT|Pfaff Camping|https://www.pfaff-camping.at/|D|trailer,van|caravans and motorhomes
+AUT|Caravan Prattes|https://www.caravan-prattes.at/|D|trailer|caravans
+AUT|Steininger|https://www.steininger.co.at/|D|trailer,van|trailers,Hymer motorhomes

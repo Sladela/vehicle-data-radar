@@ -214,5 +214,331 @@
 "Brake hoses"
 ]
 ]
+],
+"AUT|EHR Fahrzeugtechnik": [
+[
+"Cleaning vehicles",
+[
+[
+"CSC",
+"Compact units"
+],
+[
+"VRM",
+"High-performance multi-purpose cleaner"
+],
+[
+"GEM",
+"Ultra-high-pressure cleaner"
+],
+[
+"FFK",
+"Sweeper for large areas"
+],
+[
+"GLM",
+"Glycol recovery vehicle"
+]
+]
+]
+],
+"AUT|Humer": [
+[
+"Trailers",
+[
+"Lowering trailers",
+"General purpose trailers",
+"Car transporters",
+"Construction machine trailers",
+"Flatbed trailers",
+"Tippers",
+"Box trailers",
+"Refrigerated trailers",
+"Motorcycle trailers",
+"Horse trailers",
+"Livestock trailers",
+"Advertising trailers",
+"Toilet trailers"
+]
+],
+[
+"Low loaders",
+[
+[
+"HTT",
+"Wheels under the platform"
+],
+[
+"TT",
+"Wheels beside the platform"
+]
+]
+],
+[
+"Sales vehicles",
+[
+"Retroliner",
+"Market stand"
+]
+]
+],
+"AUT|TiMA": [
+[
+"Aluminium trailers",
+[
+"Low loader",
+"Flatbed trailer",
+"Long goods trailer",
+"Bicycle trailer",
+"Roll-off trailer",
+"Semi-trailer"
+]
+],
+[
+"Other",
+[
+"Truck bodies",
+"Tractor units",
+"Special vehicles"
+]
+]
+],
+"AUT|Steyr Motors": [
+[
+"Vehicle engines",
+[
+[
+"M16",
+"6-cylinder diesel engine"
+],
+[
+"M14",
+"4-cylinder diesel engine"
+],
+[
+"M12",
+"2-cylinder diesel engine"
+]
+]
+],
+[
+"Marine engines",
+[
+"SE6",
+"SE4"
+]
+],
+[
+"Power units",
+[
+"Auxiliary power units",
+"Mobile power generators"
+]
+]
+],
+"AUT|Traktorenwerk Lindner": [
+[
+"Tractors",
+[
+"Lintrac 95 LS",
+"Lintrac 115 LS",
+"Lintrac 130 PRO",
+"Lintrac 160 LDrive"
+]
+],
+[
+"Transporters",
+[
+"Unitrac 122 LDrive PRO"
+]
+]
+],
+"AUT|Reform-Werke Bauer": [
+[
+"Vehicles",
+[
+"Metrac",
+"Muli",
+"Boki",
+"Boki mini",
+"Motech",
+"Boki excavator"
+]
+]
+],
+"AUT|Penz Crane": [
+[
+"Timber cranes",
+[
+"Z crane",
+"L crane"
+]
+],
+[
+"Recycling cranes",
+[
+"ZR crane",
+"LR crane",
+"LFR crane"
+]
+],
+[
+"Off-road cranes",
+[
+"L-Offroad",
+"LF-Offroad"
+]
+],
+[
+"Attachments",
+[
+"Timber grab HeavyGrip",
+"Multi-shell grab",
+"Clamshell bucket"
+]
+]
+],
+"AUT|Einböck": [
+[
+"Weeders",
+[
+"AEROSTAR-FUSION",
+"AEROSTAR-EVO",
+"AEROSTAR-CLASSIC",
+"AEROSTAR-CLASSIC XXL",
+"AEROSTAR-ROTATION",
+"PNEUMATICSTAR-STI",
+"ROTARYSTAR"
+]
+],
+[
+"Hoes",
+[
+"CHOPSTAR-ONE",
+"CHOPSTAR-PRIME",
+"CHOPSTAR-MINI",
+"CHOPSTAR-FRONT",
+"CHOPSTAR-TWIN",
+"CHOPSTAR-VERSO",
+"CHOPSTAR-TITAN",
+"CHOPSTAR-ROLL",
+"CHOPSTAR-HILL",
+"INVERA"
+]
+],
+[
+"Cultivators",
+[
+"VIBROSTAR",
+"RAZOR",
+"TAIFUN",
+"TAIFUN XXL",
+"HURRICANE",
+"EXTREM"
+]
+],
+[
+"Tanks and seeders",
+[
+"JUMBO-STREAM",
+"JUMBO-SEED",
+"P-BOX-STI"
+]
+]
+],
+"AUT|Farmtech": [
+[
+"Farm trailers",
+[
+"Tippers",
+"Push-off trailers",
+"Platform trailers",
+"Manure spreaders",
+"Slurry tankers"
+]
+],
+[
+"Other",
+[
+"Spreading systems",
+"Separation"
+]
+]
+],
+"AUT|Vakutec": [
+[
+"Slurry tankers",
+[
+"1,700 to 4,000 L Alpin",
+"4,600 to 17,000 L",
+"12,500 to 18,500 L light"
+]
+],
+[
+"Equipment",
+[
+"Distributors",
+"Mixers",
+"Pumps"
+]
+]
+],
+"AUT|KALS Fahrzeugbau": [
+[
+"Vehicle bodies",
+[
+"Platforms",
+"Box bodies",
+"Refrigerated bodies",
+"Crane bodies",
+"Folding-wall bodies",
+"Special bodies"
+]
+]
+],
+"AUT|Simplon": [
+[
+"Road and gravel bikes",
+[
+"Kiaro",
+"Pavo",
+"Pride",
+"ARRAY",
+"Grid",
+"Grid :eLight"
+]
+],
+[
+"Mountain bikes",
+[
+"Razorblade",
+"Cirex",
+"Rapcon"
+]
+],
+[
+"Electric mountain bikes",
+[
+"RAPCON :e",
+"RIFT :e",
+"RAPCON :ePinion",
+"RAPCON :eTQ",
+"CURE :e",
+"RAPCON AL:e",
+"RIFT AL:e"
+]
+],
+[
+"SUV, trekking and city bikes",
+[
+"STOMP :e",
+"STOMP AL:e",
+"Sengo :e",
+"Chenoa :e",
+"Kagu :e",
+"Kagu :ePinion",
+"Silk 365 :eLight"
+]
+]
 ]
 }
