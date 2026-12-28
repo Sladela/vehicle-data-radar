@@ -68,6 +68,8 @@ for x in DIRS['oica']:
 have=set(); asc=[a for a in asc if not(a[3] in have or have.add(a[3]))]
 cn=[[k,'China' if 0 else m['n'],m['reg'] or 'Other',m['sub'] or ''] for k,m in sorted(M.items(),key=lambda z:z[1]['n'].replace('Å','A'))]; n=collections.Counter(r['cc'] for r in rows)
 J=dict(u=TODAY,done=DONE,cn=cn,cats=CATS,k=K,s=SR,co=co,news=sorted(news,reverse=True),a=asc,f=[list(f) for f in F])
+import add_news
+if os.path.exists(add_news.KEEP): add_news.apply(J,json.load(open(add_news.KEEP,encoding='utf8')))
 json.dump(J,open(OUT+'/industry.json','w'),ensure_ascii=False,separators=(',',':'))
 print('countries',len(cn),'companies',len(co),{c:n[c] for c in DONE},'others',len(co)-sum(n[c] for c in DONE),'in',len([c for c in n if c not in DONE]),'news',len(news),'with summary',sum(bool(x[4]) for x in news),'associations',len(asc),'fairs',len(F),os.path.getsize(OUT+'/industry.json')//1024,'KB')
 for cc in DONE:
