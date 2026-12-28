@@ -393,3 +393,109 @@ BLR|Amkodor-Udarnik|https://amkodor-udarnik.by/|V|off|road machines
 BLR|Amkodor-KEZ|https://amkodor-kez.by/|V|off|machines and equipment
 BLR|Amkodor-Mozha|https://amkodor-mozha.by/|V|agri|farm equipment
 BLR|Amkodor-DOMZ|https://amkodor-domz.by/|V|off|machines and equipment
+BIH|Pobjeda Tešanj|https://www.pobjeda-tesanj.ba|P|truck,bus,agri|water pumps,oil pumps,pump repair kits,castings
+BIH|Enker|https://www.enker.ba/|P|car,moto|spark plugs,glow plugs / igniters,technical ceramics
+BIH|Jajce Alloy Wheels|https://jaw.ba/|P|car|aluminium wheels
+BIH|TMD Group|https://tmd-group.ba/|P|car,truck|hubs and flanges,rotors,rings,toothed rings,pulleys,rollers
+BIH|Saraj-Komerc|https://saraj-komerc.com/|P|car|fuel filter caps,connecting pipes,turned parts,springs
+BIH|Unis Tok|https://unistok.ba/|P|car,truck|forged rings for bearings
+BIH|GS-TMT|https://gs-tmt.com/|P|car,truck|metal parts for transport vehicles,electric delivery vehicle EVO
+BIH|Selzer Automotive Bosnia|https://www.selzergroup.com/en/|P|car|gearbox parts,engine parts,brake parts
+BIH|Bekto Precisa|https://www.bekto.com|P|car|plastic and metal parts,sensors,moulds
+BIH|Prevent Group|https://www.preventgroup.com|P|car|seat covers,textiles,brake parts
+BIH|Prevent FAD|https://komorabih.ba/registar-kompanija/#prevent-fad|P|car|brake parts
+BIH|MANN+HUMMEL BA|https://komorabih.ba/registar-kompanija/#mann-hummel-ba|P|car,truck|air filters,oil filters,fuel filters,cabin filters
+BIH|TMD Ai|https://komorabih.ba/registar-kompanija/#tmd-ai|P|car|vehicle parts
+BIH|Soko Tvornica transmisija|https://komorabih.ba/registar-kompanija/#soko-tvornica-transmisija|P|car,truck|drive shafts,half shafts,reduction gears
+BIH|Mahle Električni pogoni Bosna|https://komorabih.ba/registar-kompanija/#mahle-elektricni-pogoni-bosna|P|car,truck|electrical equipment for engines and vehicles
+BIH|Tesla Brčko|https://komorabih.ba/registar-kompanija/#tesla-brcko|P|car,truck|batteries
+BIH|PCI Bosna|https://komorabih.ba/registar-kompanija/#pci-bosna|P||vehicle parts
+BIH|Metalmerc|https://komorabih.ba/registar-kompanija/#metalmerc|P||vehicle parts
+BIH|GAT|https://komorabih.ba/registar-kompanija/#gat|P||vehicle parts
+BIH|ACM Sanski Most|https://komorabih.ba/registar-kompanija/#acm-sanski-most|P||vehicle parts
+BIH|VMS Posušje|https://komorabih.ba/registar-kompanija/#vms-posusje|P||vehicle parts
+BIH|MN-Flex|https://mn-flex.com/|P|off|hydraulic hoses,hydraulic cylinders,pneumatics
+BIH|Mehanika Derventa|https://komorabih.ba/registar-kompanija/#mehanika-derventa|P||vehicle parts
+BIH|PASS Bijeljina|https://komorabih.ba/registar-kompanija/#pass-bijeljina|P||vehicle parts
+BIH|Prevent Srebrenica|https://komorabih.ba/registar-kompanija/#prevent-srebrenica|P||vehicle parts
+BIH|SCAI-Adapter|https://komorabih.ba/registar-kompanija/#scai-adapter|P||vehicle parts
+BIH|Svjetlosno signalna oprema|https://komorabih.ba/registar-kompanija/#svjetlosno-signalna-oprema|P||vehicle lights
+BIH|Novi autodijelovi Rudo|https://komorabih.ba/registar-kompanija/#novi-autodijelovi-rudo|P||vehicle parts
+BIH|ELF Tešanj|https://komorabih.ba/registar-kompanija/#elf-tesanj|P||vehicle parts
+BIH|KGL Novi Travnik|https://komorabih.ba/registar-kompanija/#kgl-novi-travnik|P||vehicle parts
+BIH|Duž-Commerce|https://komorabih.ba/registar-kompanija/#duz-commerce|P||vehicle parts
+BIH|BRG-Electronic|https://komorabih.ba/registar-kompanija/#brg-electronic|P||electrical equipment for engines and vehicles
+BIH|Krupa Kabine|https://komorabih.ba/registar-kompanija/#krupa-kabine|B|off,agri,truck|cabs for construction machines / farm machines / industrial vehicles
+BIH|Bosancar|https://komorabih.ba/registar-kompanija/#bosancar|B|off,agri|cabs for machines
+BIH|Strolit|https://komorabih.ba/registar-kompanija/#strolit|B|truck,trailer|bodies and trailers
+BIH|Novi Most|https://komorabih.ba/registar-kompanija/#novi-most|B|truck,trailer|bodies and trailers
+BIH|Steinsberger Orašje|https://komorabih.ba/registar-kompanija/#steinsberger-orasje|B|truck,trailer|bodies and trailers
+BIH|Balkan Hidraulik|https://www.balkanhidraulik.ba|B|truck,trailer|hydraulics for tippers
+BIH|SU-AD|https://su-ad.ba/|B|truck|fire engines,aluminium bodies
+BIH|Sliško|https://slisko.info/en/index.php|B|trailer|tank semi-trailers
+BIH|International Ljubuški|https://international.ba/|B|trailer,off|trailers and semi-trailers,buckets,stone crushers
+BIH|Derubis Caravans|https://derubiscaravans.eu/|B|trailer|caravans
+BIH|Soling Group|http://www.ax-soling.com|B|trailer|special trailers
+BIH|ITC Zenica|https://itc.ba/|B|trailer,agri|trailers,farm machines
+BIH|Promet-Mehanika|https://www.isbih.gov.ba/uploads/dokumenti/vin/registar-proizvodaca-vozila.pdf#promet-mehanika|B|trailer|trailers
+BIH|Dodex Auto|https://www.isbih.gov.ba/uploads/dokumenti/vin/registar-proizvodaca-vozila.pdf#dodex-auto|B|trailer|trailers for cars
+BIH|Auto servis Ćosić|https://www.isbih.gov.ba/uploads/dokumenti/vin/registar-proizvodaca-vozila.pdf#auto-servis-cosic|B|trailer|trailers
+BIH|Wilderwise BH||B|trailer|trailers
+BIH|Blackstone International Tire Europe||P|car|tyres
+BIH|Dub Garden|https://dubgarden.com/|V|agri|ploughs,seedbed cultivators,disc harrows,fertiliser spreaders,sprayers
+BIH|Liprad|https://liprad.com/|P|truck,bus|retreaded tyres
+BIH|Elad-Comerc|https://komorabih.ba/registar-kompanija/#elad-comerc|P|truck,bus|retreaded tyres
+BIH|PGL-Protect|https://komorabih.ba/registar-kompanija/#pgl-protect|P|truck,bus|retreaded tyres
+BIH|Ramić Tešanj|https://komorabih.ba/registar-kompanija/#ramic-tesanj|P|truck,bus|retreaded tyres
+BIH|Kalipso Kiseljak|https://komorabih.ba/registar-kompanija/#kalipso-kiseljak|P|truck,bus|retreaded tyres
+BIH|Vamant|https://komorabih.ba/registar-kompanija/#vamant|P|truck,bus|retreaded tyres
+BIH|PNP Janković|https://komorabih.ba/registar-kompanija/#pnp-jankovic|P|truck,bus|retreaded tyres
+BIH|Bis-Protekt|https://komorabih.ba/registar-kompanija/#bis-protekt|P|truck,bus|retreaded tyres
+BIH|Porsche BH|https://www.porschebh.ba/bs|I|car,van|Volkswagen / Audi / SEAT / Škoda
+BIH|Volkswagen Bosnia|https://www.volkswagen.ba/|I|car|Volkswagen
+BIH|Audi Bosnia|https://www.audi.ba/|I|car|Audi
+BIH|SEAT Bosnia|https://www.seat.ba/|I|car|SEAT
+BIH|Škoda Bosnia|https://www.skoda.ba/|I|car|Škoda
+BIH|Renault Bosnia|https://www.renault.ba/|I|car,van|Renault
+BIH|Dacia Bosnia|https://www.dacia.ba/|I|car,van|Dacia
+BIH|Nissan Bosnia|https://nissan.ba/|I|car,van|Nissan
+BIH|Ford Bosnia|https://ford.ba/|I|car,van|Ford
+BIH|Hyundai Bosnia|https://hyundai.ba/|I|car|Hyundai
+BIH|Toyota Bosnia|https://www.toyota.ba/|I|car,van|Toyota
+BIH|Mitsubishi Bosnia|https://www.mitsubishi.ba/|I|car|Mitsubishi
+BIH|MG Bosnia|https://www.mgmotor.ba/|I|car|MG
+BIH|Jeep Bosnia|https://www.jeep.ba/|I|car|Jeep
+BIH|Suzuki motorcycles Bosnia|https://www.suzuki.ba/|I|moto|Suzuki motorcycles
+BIH|STARline|https://mercedes-benz-starline.ba/|I|car,van,truck,bus|Mercedes-Benz,FUSO,Setra
+BIH|Star Import|https://www.mercedes-benz-star-import.com/ba/|I|car,van|Mercedes-Benz
+BIH|Marketauto|https://marketauto.ba/|D|car,van,moto|Fiat,Jeep,Changan,Honda,Piaggio
+BIH|AutoHit|https://autohit.ba/|I|car|SWM
+BIH|Scania BH|https://www.scania.com/ba/bs/home.html|I|truck,bus|Scania
+BIH|Volvo Trucks Bosnia|https://www.volvotrucks.ba/bs-ba/|I|truck|Volvo Trucks
+BIH|KAM i BUS|https://kamibus.ba/|I|truck,bus,trailer|MAN,Otokar,Kässbohrer
+BIH|Euromodus|https://euromodus.ba/|I|truck,van|Iveco
+BIH|Auto Animo|https://www.autoanimo.com/|I|truck,van|Iveco
+BIH|A.C.I.|https://www.aci.ba|D|truck,van,car|Iveco,Jeep
+BIH|Metago|https://metago.info/|I|truck,van,car,trailer|Isuzu,Mazda,Trigano
+BIH|Sejari|https://www.sejari.ba/|I|bus,trailer|Isuzu buses,VDL,Krone
+BIH|Palfinger BH|https://www.palfinger.ba/|I|truck|loader cranes,aerial platforms
+BIH|Lager|https://www.lager-doo.com/|I|off|Hyundai,Terex,Manitowoc,Atlas
+BIH|KITE BH|https://kitebhdoo.com/|I|agri|John Deere
+BIH|Motoremont|https://motoremont.ba/|I|agri|Case IH
+BIH|Agrocoop|http://www.agrocoop.ba/|I|agri|Zetor
+BIH|Motorex|https://motorex.ba/|D|car,van|parts for all makes
+BIH|Inter Cars Bosnia|https://intercars.ba|D|car,truck|parts for cars / trucks
+BIH|Unitrade|https://unitrade.ba/|D|car,truck|parts,tyres,Bosch Car Service
+BIH|Genel Trade|https://geneltrade.ba/|D|truck,bus|parts for trucks and buses,SEM,Dayel
+BIH|Auto Demi|https://autodemi.ba/|D|car|parts,body parts
+BIH|ARV centar|https://www.arvcentar.com/|D|car|engine parts,bearings
+BIH|Laki Line|https://laki-line.com/auto/|D|car|parts,tyres,oils
+BIH|Guma M|https://gumam.com/|D|car,truck|Renault,Nissan,Dacia,tyres
+BIH|CIAK Bosnia|https://www.ciak.ba/|D|car,truck|batteries,parts
+BIH|Ciak Truck|https://komorabih.ba/registar-kompanija/#ciak-truck|D|truck|parts for trucks
+BIH|Centrotrade|https://www.centrotrade.ba/|D|car|parts
+BIH|Autoelektra|https://www.autoelektra.ba/|D|car|parts
+BIH|Kare Autodijelovi|https://kare.ba/|D|car|parts
+BIH|Fibex|https://fibex.ba/|D|car|bearings,SKF
+BIH|Parts Expert|https://www.partsexpert.ba/|D|car|parts
+BIH|Tehnounion|https://tehnounion.ba/|D|car,truck|equipment for inspection stations and workshops
