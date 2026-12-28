@@ -1,0 +1,478 @@
+CHN|AC Auto Parts News|https://www.acqiche.com|O|car|aftermarket information
+CHN|Actia China|https://www.actia.com.cn|I|truck,bus|electronics
+CHN|Add Industry|http://www.addchina.com|P|car|shock absorbers
+CHN|ADO|https://www.adoebike.com|V|bike|
+CHN|Aeolus Tyre|https://www.aeolustyre.com|P|truck,off|tyres
+CHN|Aerosun|http://www.aerosun.cn|B|trailer,truck|
+CHN|Aima|https://www.aimatech.us|V|moped,bike|
+CHN|Aito|https://aito.auto|V|car|
+CHN|AllyNav|https://www.allynav.com|P|agri|guidance systems
+CHN|Ananda|http://www.ananda.com.cn|P|bike|electric motors
+CHN|Ancel|https://www.ancel.com|W|car|diagnostics
+CHN|Anche Technologies|https://www.anche.cn|W|car,truck|vehicle inspection
+CHN|Aodes|https://www.aodes.com|V|quad|
+CHN|Aotecar|https://www.aotecar.com|P|car|air conditioning
+CHN|Arcfox|https://www.arcfox.com.cn|V|car|
+CHN|ArcherMind|https://www.archermind.com|P|car|software
+CHN|Asia-Pacific Brake (APG)|https://www.apg.cn|P|car|brakes
+CHN|ASIMCO|https://www.asimco.com|P|truck,car|
+CHN|Audi China|https://www.audi.cn|I|car|
+CHN|Aulton|https://www.aulton.com|O|car,truck|battery change stations
+CHN|Autel Energy|https://www.autelenergy.com/global|P|car,truck|chargers
+CHN|Autel|https://www.autel.com|W|car,truck,bus|diagnostics
+CHN|Autohome|https://www.autohome.com.cn|O|car|car information
+CHN|Autool|https://autooltech.com|W|car|workshop equipment
+CHN|Autophix|https://www.autophix.com|W|car|diagnostics
+CHN|AVIC Jonhon|https://www.jonhon.cn|P|car,truck|connectors
+CHN|Bafang|https://www.bafang-e.com|P|bike|electric motors
+CHN|Baidu Apollo|https://www.apollo.auto|O|car|self-driving
+CHN|BAK Battery|https://www.bakpower.com|P|car|batteries
+CHN|Baolong Automotive|https://www.baolong.biz|P|car,truck|tyre valves and sensors
+CHN|Baturu|https://www.baturu.com|D|car|spare parts
+CHN|Beiben Trucks|https://www.beiben-trucks.com|V|truck|
+CHN|Benda Moto|https://bendamoto.com|V|moto|
+CHN|Bethel Automotive|https://www.btl-auto.com|P|car|brakes
+CHN|Better Life|https://www.blchina.com|D|car|car dealers
+CHN|BHAP|http://www.bhap.com.cn|P|car|
+CHN|Binzhou Bohai Piston|https://www.bhpiston.com|P|truck,car|pistons
+CHN|Bitauto|https://www.bitauto.com|O|car|car information
+CHN|Black Sesame Technologies|https://www.blacksesame.com/zh|P|car|chips for driver assistance systems
+CHN|BMW Brilliance|https://www.bmw-brilliance.cn|V|car|
+CHN|BMW China|https://www.bmw.com.cn|I|car|
+CHN|BMW Motorrad China|https://www.bmw-motorrad.com.cn|I|moto|
+CHN|Bosch Aftermarket China|https://www.boschaftermarket.com.cn|I|car,truck|spare parts
+CHN|Bosch Car Service China|https://www.boschcarservice.com.cn|O|car|workshops
+CHN|Bosch China|https://www.bosch.com.cn|I|car,truck|
+CHN|BPW China|https://www.bpw.cn|I|trailer|axles
+CHN|Brembo China|https://www.brembo.com/zh|I|car|brakes
+CHN|Bridgestone China|https://www.bridgestone.com.cn|I|car,truck|tyres
+CHN|Broad-Ocean Motor|https://www.broad-ocean.com|P|car,bus,truck|electric motors
+CHN|Buick (China)|https://www.buick.com.cn|V|car|
+CHN|BYD Forklift|https://www.bydforklift.com|V|off|
+CHN|BYD|https://www.byd.com/us|V|car,truck,bus,off|
+CHN|C&U Bearing|https://www.cugroup.com|P|car,truck|bearings
+CHN|Cadillac (China)|https://www.cadillac.com.cn|V|car|
+CHN|CALB|https://www.calb-tech.com|P|car,truck|batteries
+CHN|Camel Group|https://www.chinacamel.com|P|car,truck|batteries
+CHN|Casstime|https://www.casstime.com|D|car|spare parts
+CHN|CATL|https://www.catl.com|P|car,truck,bus|batteries
+CHN|Centenary United|https://www.car2000.com.cn|D|car|car dealers
+CHN|CGDI|https://www.cgditools.com/en|W|car|keys and diagnostics
+CHN|Changan Mazda|https://www.changan-mazda.com.cn|V|car|
+CHN|Changchai|http://www.changchai.com|P|agri,off|engines
+CHN|Changfa|https://www.changfanz.com|V|agri|
+CHN|Changhua Holding|https://www.changhua.com|P|car|
+CHN|Changjiang Bearing (CJB)|https://www.cjb.com.cn|P|car,moto|bearings
+CHN|Changshu Automotive Trim|https://www.caip.com.cn|P|car|interiors
+CHN|CHCNAV|https://www.chcnav.com|P|agri,off|guidance systems
+CHN|Chery Jaguar Land Rover|https://www.cheryjaguarlandrover.com|V|car|
+CHN|Chexiang|https://www.chexiang.com|O|car|workshops and car services
+CHN|Chilwee|https://www.chilwee.com|P|moped,car|batteries
+CHN|China Automotive Systems (CAAS)|https://www.caasauto.com|P|car,truck|steering
+CHN|China Lutong|http://www.china-lutong.net|P|truck,off|diesel injection
+CHN|CIMC Group|https://www.cimc.com|O|trailer,truck|
+CHN|CIMC Vehicles|https://www.cimcvehiclesgroup.com|B|trailer,truck|
+CHN|CITIC Dicastal|https://www.dicastal.com|P|car|wheels
+CHN|Coban Electronics|https://www.coban.net|P|car|telematics
+CHN|ComNav|https://www.comnavtech.com|P|agri,off|guidance systems
+CHN|Continental Tyres China|https://www.continental-tires.cn/car|I|car|tyres
+CHN|Corunclima|https://corunclima.com|P|truck,bus|cooling units
+CHN|Cosber|https://www.cosber.com|W|car,truck|vehicle inspection
+CHN|CRRC Times Electric|http://www.tec.crrczic.cc|P|car,bus|electric motors
+CHN|CRRC|https://www.crrcgc.cc/crrcgc|V|bus|electric buses
+CHN|CSCTruck|https://www.csctrucks.com|B|truck|
+CHN|CST (Zhengxin)|https://www.csttires.com|P|car,moto,bike|tyres
+CHN|Cummins China|https://www.cummins.com/zh-hans/cn|I|truck,bus,off|engines
+CHN|Dah Chong Hong|https://www.dch.com.hk|D|car,truck|car dealers
+CHN|Dasouche|https://www.souche.com|O|car|dealer software
+CHN|Dayun Group|https://www.dayunmotor.com|V|truck,moto|
+CHN|Deepal|https://www.deepal.com.cn|V|car|
+CHN|DeepRoute|https://www.deeproute.ai|P|car|self-driving software
+CHN|DeepWay|https://www.deepway.com|V|truck|
+CHN|Denso (China)|https://www.denso.com/cn/zh|I|car,truck|
+CHN|Desay SV|https://www.desaysv.com|P|car|electronics
+CHN|Dingli|https://www.cndingli.com|V|off|
+CHN|Dongfeng Agricultural Machinery|https://www.df-tractor.com|V|agri|
+CHN|Dongfeng Commercial Vehicle|https://www.dfcv.com.cn/cn/index|V|truck,bus|
+CHN|Dongfeng Cummins|https://www.dcec.com.cn|P|truck,bus|engines
+CHN|Dongfeng Nissan|https://www.dongfeng-nissan.com.cn|V|car|
+CHN|Double Coin|https://www.doublecointires.com|P|truck,off|tyres
+CHN|Doublestar|http://www.doublestar.com.cn|P|truck,car|tyres
+CHN|Ducati China|https://www.ducatichina.cn|I|moto|
+CHN|Dunlop China|https://www.dunlop.com.cn|I|car|tyres
+CHN|DYU|https://dyucycle.com|V|bike|
+CHN|EAE Automotive Equipment|https://www.eae-ae.com|W|car,truck|lifts and tyre equipment
+CHN|Eagle EV (Suzhou)|https://www.eg-ev.com|V|quad|golf and utility carts
+CHN|ECARX|https://www.ecarxgroup.com|P|car|electronics
+CHN|ECUHelp|https://www.ecuhelpshop.com|W|car,truck|programming tools
+CHN|Eelink|https://www.eelink.com.cn|P|truck|telematics
+CHN|Ensign Heavy Industries|https://www.ensignhi.com|V|off|
+CHN|Eounice|https://www.eounice.com|W|car|lifts
+CHN|EP Equipment|https://ep-equipment.com|V|off|
+CHN|Eucleia|https://www.eucleia.net|W|car|diagnostics
+CHN|EVE Energy|https://www.evebattery.com|P|car,truck|batteries
+CHN|Exeed|https://www.exeedcars.com|V|car|
+CHN|F6 Car|https://www.f6car.com|O|car|workshop software
+CHN|Fangchengbao|https://www.fangchengbao.com|V|car|
+CHN|Farasis Energy|https://www.farasis.com|P|car|batteries
+CHN|Farizon|https://www.geelycv.com|V|truck,van|
+CHN|Fast Group|https://www.chinafastgear.com|P|truck,bus|gearboxes
+CHN|FAW Toyota|https://www.ftms.com.cn|V|car|
+CHN|FAWER|https://www.fawer.com.cn|P|car,truck|
+CHN|FCAR|https://www.szfcar.com|W|truck,bus,off|diagnostics
+CHN|FeiLong Auto Components|https://www.flacc.com|P|car,truck|water pumps
+CHN|Fengcheng Turbo|https://www.fcturbo.com|P|truck|turbochargers
+CHN|Fengfan (Sail)|https://www.sail.com.cn|P|car,truck|batteries
+CHN|Ferrari China|https://www.ferrari.cn/zh-CN|I|car|
+CHN|Fiido|https://fiido.com|V|bike|
+CHN|FinDreams Battery|https://www.fdbatt.com|P|car,truck,bus|batteries
+CHN|Firefly|https://www.firefly.world|V|car|
+CHN|FJDynamics|https://www.fjdynamics.com|P|agri,off|guidance systems
+CHN|Forever Bicycle|https://www.cnforever.com|V|bike|
+CHN|Forthing|https://www.forthing.com|V|car|
+CHN|Foryou|https://www.foryougroup.com|P|car|electronics
+CHN|Founder Motor|https://www.fdm.com.cn|P|car|electric motors
+CHN|Foxwell|https://www.foxwelltech.us|W|car,truck|diagnostics
+CHN|Freetech|https://www.freetech.com|P|car|driver assistance systems
+CHN|Fushida (Battle)|https://www.battle-fsd.com|V|bike|
+CHN|Fuwa (Fuhua)|http://www.fuwa.com.cn|P|trailer,truck|axles,suspension
+CHN|Fuyao Glass|https://www.fuyaogroup.com|P|car,truck,bus|glass
+CHN|G7|https://www.g7.com.cn|O|truck|fleet telematics
+CHN|GAC Toyota|https://www.gac-toyota.com.cn|V|car|
+CHN|Gaochang (Peak)|https://www.gaochang.com|W|car,truck|lifts
+CHN|Gasgoo|https://www.gasgoo.com/robot|O|car,truck|parts information
+CHN|Geely Holding|https://www.zgh.com|O|car,truck|
+CHN|General Science (Qianlima)|https://www.ty-tyre.com|P|truck,car|tyres
+CHN|Giant (China)|https://www.giant.com.cn|V|bike|
+CHN|Gifore Agricultural|https://www.gifore.com|D|agri|farm machines
+CHN|Giti Tire (China)|https://www.giti.com|P|truck,car|tyres
+CHN|GODIAG|https://godiag.com|W|car|diagnostics
+CHN|Goertek|https://www.goertek.com|P|car|electronics
+CHN|Goodsense|https://www.goodsenseforklift.com|V|off|
+CHN|Goodyear China|https://www.goodyear.com.cn|I|car,truck|tyres
+CHN|Gosuncn|https://www.gosuncn.com|P|truck|telematics
+CHN|Great Power|https://www.greatpower.net|P|car|batteries
+CHN|Green Filter|https://www.greenfilter.com.cn|P|car,truck|filters
+CHN|Greencontrol|https://www.lvkon.com|P|truck,bus|electric drives
+CHN|Guazi|https://www.guazi.com|D|car|used cars
+CHN|Guchen|https://www.guchen.com|P|bus,truck|air conditioning
+CHN|Guizhou Tyre|https://www.gztyre.com|P|truck,agri,off|tyres
+CHN|Hande Axle|https://www.hdcq.com|P|truck|axles
+CHN|Hangcha Group|https://www.hcforklift.com|V|off|
+CHN|Hangsheng Electronics|http://www.hangsheng.com.cn|P|car|electronics
+CHN|Hangzhou Advance Gearbox|https://www.chinaadvance.com|P|off,truck|gearboxes
+CHN|Hangzhou Wuzhou Xinchun|https://www.xcc-zxz.com|P|car|bearings
+CHN|Hankook China|https://www.hankooktire.com/cn|I|car,truck|tyres
+CHN|Hanma Technology (CAMC)|https://www.camc.cc|V|truck|
+CHN|Hantek|https://www.hantek.com|W|car|oscilloscopes
+CHN|Haohua Tire|https://www.haohuatire.com|P|truck,car|tyres
+CHN|Haojue|https://www.haojue.com|V|moto|
+CHN|Harley-Davidson China|https://www.harley-davidson.cn|I|moto|
+CHN|Harmony Auto|https://www.hexieauto.com|D|car|car dealers
+CHN|Harsons (Huasheng)|https://www.harsons.cn|O|car|workshops for premium cars
+CHN|HASCO|https://www.hasco-group.com|P|car|
+CHN|Haval|https://www.haval.com.cn|V|car|
+CHN|HDK Electric Vehicles|https://www.hdkexpress.com|V|quad|golf and utility carts
+CHN|Hella China|https://www.hella.com/cn-en/|I|car|lights and electronics
+CHN|Hengfeng Rubber|http://www.hengfengtires.com|P|truck,car|tyres
+CHN|Hengxin Auto|https://www.hxqc.com|D|car|car dealers
+CHN|Hesai|https://www.hesaitech.com|P|car,truck|lidar
+CHN|Highly|https://www.highly.cc|P|car|air conditioning
+CHN|HikAuto|https://www.hikauto.com/cn|P|car,truck|cameras
+CHN|Himiway|https://himiwaybike.com|V|bike|
+CHN|Hirain Technologies|https://www.hirain.com|P|car,truck|electronics
+CHN|Hisun Motors|https://www.hisunmotors.com|V|quad|
+CHN|Hitachi Construction Machinery China|https://www.hitachicm.com.cn|I|off|
+CHN|Honda China|https://www.honda.com.cn|I|car,moto|
+CHN|Hongfa|https://www.hongfa.com|P|car,truck|relays
+CHN|Hongxie Clutch|https://www.hongxie.com|P|truck,car|clutches
+CHN|Hopechart|https://www.hopechart.com|P|truck,bus|tachographs and telematics
+CHN|Horizon Robotics|https://www.horizon.auto|P|car|chips for driver assistance systems
+CHN|Horwin|https://www.horwin.com|V|moto|
+CHN|Howen Technologies|https://www.howentech.com|P|truck,bus|cameras and telematics
+CHN|Huaihai|https://www.huaihaiglobal.com|V|quad,moped|
+CHN|Huayu Vision|https://www.hascovision.com|P|car|lights
+CHN|Hubei Vit|http://www.vitauto.com|P|truck|spare parts
+CHN|Huguang Harness|http://www.kshg.com|P|car|wiring
+CHN|Humzor|https://www.humzor.com|W|car,truck|diagnostics
+CHN|Hyundai China|https://www.hyundai.com.cn|I|car|
+CHN|iCarsoft|https://www.icarsoft.com|W|car|diagnostics
+CHN|Icarvisions|https://www.icarvisions.com|P|truck,bus|cameras and telematics
+CHN|iFlytek Automotive|https://www.iflytek.com/en|P|car|voice systems
+CHN|iMotion|https://www.imotion.ai|P|car|driver assistance systems
+CHN|Inceptio Technology|https://www.inceptio.ai|P|truck|self-driving software
+CHN|Inovance Automotive|https://www.inovance-automotive.com|P|car,truck|electric motors
+CHN|Isuzu (China)|https://www.isuzu.com.cn|I|truck|
+CHN|Java Bikes|https://www.javabikes.com|V|bike|
+CHN|JD Auto Care|https://car.jd.com|D|car|spare parts and workshops
+CHN|Jdiag|https://jdiagtool.com|W|car,moto|diagnostics
+CHN|Jiangxi Isuzu|https://www.jiangxi-isuzu.cn|V|van|
+CHN|Jianshe Motorcycle|https://www.jianshe.com.cn|V|moto|
+CHN|Jiayuan|https://www.jiayuantractor.com|V|agri|
+CHN|Jifeng (Jifeng Auto Parts)|https://www.nb-jf.com|P|car,truck|seat parts
+CHN|Jinan DG Truck Parts|https://www.cnsinotruk.com|D|truck|spare parts
+CHN|Jinan Future Truck Parts|https://www.jnfctp.com|D|truck|spare parts
+CHN|Jing-Jin Electric|https://www.jjeglobal.com|P|car,truck|electric motors
+CHN|Jingu Group|https://www.jgwheel.com|P|truck,car|wheels
+CHN|Jining Liangshan Trailer|https://www.chinaliangshantrailer.com|B|trailer|
+CHN|Jinma Tractor|http://jinma-tractor.com|V|agri|
+CHN|JMEV|https://www.jmev.com|V|car|
+CHN|John Deere China|https://www.deere.com.cn/zh|I|agri,off|
+CHN|Jointech|https://www.jointcontrols.com|P|truck|telematics
+CHN|JOST China|http://www.jost-world.cn|I|truck,trailer|
+CHN|Jungheinrich China|https://www.jungheinrich.cn|I|off|
+CHN|Kangyue Technology|http://www.chinakangyue.com|P|truck,off|turbochargers
+CHN|Kawasaki China|https://www.kawasaki-motors.cn/zh-cn|I|moto|
+CHN|Kayo|https://www.kayomoto.com|V|moto,quad|
+CHN|Keboda|https://www.keboda.com/en|P|car,truck|electronics
+CHN|Kedali|https://www.kedali.com.cn|P|car|battery cases
+CHN|Keeway|https://www.keeway.com/int-en|V|moto|
+CHN|Kehua|https://www.kehua.com|P|car|chargers
+CHN|Kenda (China)|http://www.kenda.com.cn|P|bike,moto,car|tyres
+CHN|KingClima|https://www.kingclima.com|P|truck,bus|air conditioning
+CHN|Kobelco China|https://www.kobelco-jianji.com|I|off|
+CHN|Komatsu China|https://www.komatsu.com.cn|I|off|
+CHN|Konnwei|https://www.konnwei.com|W|car|diagnostics
+CHN|Kove Moto|https://www.kovemoto.com|V|moto|
+CHN|Kuaizhun|https://www.kzmall.cn|D|car|spare parts
+CHN|Kuangda|https://www.kuangdacn.com|P|car,bus|seat fabrics
+CHN|L-Twoo|https://www.ltwoo.com/cn/ltwoo|P|bike|gears
+CHN|Land Rover China|https://www.landrover.com.cn|I|car|
+CHN|Launch Tech|https://www.cnlaunch.com|W|car,truck,bus|diagnostics and lifts
+CHN|Leadrive|https://www.leadrive.com|P|car|electric motors
+CHN|Leapmotor|https://www.leapmotor.com|V|car|
+CHN|Leemin|https://www.leemin.com.cn|P|off|filters
+CHN|Lei Shing Hong|https://www.lsh.com|D|car|car dealers
+CHN|Leoch Battery|https://www.leoch.com|P|car,moto|batteries
+CHN|Letol|https://www.letoltractor.com|V|agri|
+CHN|Lexus China|https://www.lexus.com.cn|I|car|
+CHN|LGMG|https://www.lgmg.com.cn|V|off|
+CHN|Li Auto|https://www.lixiang.com|V|car|
+CHN|Liangshan CIMC Dongyue|http://www.cimcchina.com|B|trailer|
+CHN|Liebherr China|https://www.liebherr.com.cn|I|off|
+CHN|Lincoln China|https://www.lincoln.com.cn|I|car|
+CHN|Linglong Tire|https://www.linglong.cn|P|truck,car|tyres
+CHN|Linhai|http://www.linhai.cn|V|quad,moto|
+CHN|Lishen|https://www.lishen.com.cn|P|car|batteries
+CHN|Litai Group|https://www.litaigroup.com|D|car|car dealers
+CHN|Livan|https://www.livanauto.com|V|car|
+CHN|Lizhong Wheels|https://www.lzwheel.com|P|car|wheels
+CHN|Loncin|https://www.loncinindustries.com|V|moto|engines
+CHN|Longji Machinery|https://www.longjigroup.cn|P|car,truck|brake discs
+CHN|Longjia|https://www.longjia.com.cn|V|moto|
+CHN|Lonking|https://www.lonking.cn|V|off|
+CHN|Lonsdor|https://www.lonsdor.com/home|W|car|keys
+CHN|Lotus Cars China|https://www.lotuscars.com.cn|V|car|
+CHN|Luview|https://luview.com|P|truck,bus|cameras
+CHN|Luyuan|https://www.luyuan.cn|V|moped|
+CHN|Luzhong Tractor|https://www.luzhongtractor.com|V|agri|
+CHN|Lvtong|http://www.lvtong.com|V|quad|golf and utility carts
+CHN|LYC Bearing|https://www.lyc.cn|P|truck,off|bearings
+CHN|Mahle China|https://www.cn.mahle.com|I|car,truck|
+CHN|Mantall|https://www.mantall.com|V|off|
+CHN|Marshell|http://www.marshell.com|V|quad|golf and utility carts
+CHN|Maxam Tire|https://maxamtire.com|P|off,agri|tyres
+CHN|Maximal Forklift|https://www.maxforklift.com|V|off|
+CHN|Mbpap|https://www.mbpap.com|P|trailer|axles, brakes and landing gear
+CHN|Meili Springs|https://www.china-springs.com|P|car|springs
+CHN|Meitrack|https://www.meitrack.com|P|truck,car|telematics
+CHN|Menoble|http://www.menoble.com|V|agri|farm machines
+CHN|Mercedes-Benz China|https://www.mercedes-benz.com.cn|I|car|
+CHN|Mercedes-Benz Trucks China|https://www.mercedes-benz-trucks.com.cn|I|truck|
+CHN|MG (China)|https://www.saicmg.com|V|car|
+CHN|Michelin China|https://www.michelin.com.cn|I|car,truck|tyres
+CHN|Minieye|https://www.minieye.cc|P|car,truck|driver assistance systems
+CHN|Minth Group|https://www.minthgroup.com|P|car|body parts
+CHN|Momenta|https://www.momenta.cn|P|car|self-driving software
+CHN|Nanhua Instruments|https://www.nanhua.com.cn|W|car,truck|vehicle inspection
+CHN|Nanyue Fuel Injection|https://nyfis.com|P|truck,off|diesel injection
+CHN|Neolix|https://www.neolix.cn|V|van|self-driving vans
+CHN|Neta Auto|https://www.hozonauto.com|V|car|
+CHN|Neusoft Reach|https://www.reachauto.com|P|car|software
+CHN|Nexteer (China)|https://www.nexteer.com|P|car|steering
+CHN|Ningbo Huaxiang|https://www.nbhx.com.cn|P|car|interiors
+CHN|Ningbo Joysonquin|https://www.joysonquin.com|P|car|interiors
+CHN|Nissan China|https://www.nissan.com.cn|I|car|
+CHN|Niu Technologies|https://global.niu.com/en-us|V|moped,moto|
+CHN|Noblelift|https://www.noblelift.com|V|off|
+CHN|Nonghaha|https://www.nonghaha.com|V|agri|farm machines
+CHN|OBDII365|https://www.obdii365.com|D|car,truck|diagnostics
+CHN|OBDSTAR|https://www.obdstar.com|W|car,moto|diagnostics and keys
+CHN|ORA|https://www.oraev.com|V|car|
+CHN|Otofix|https://www.otofixtech.com|W|car|diagnostics
+CHN|Panda Mech|https://www.pandamech.com|B|trailer|
+CHN|Pang Da|https://www.pdqmjt.com|D|car,truck|car dealers
+CHN|PATEO|https://www.pateo.com.cn/en|P|car|electronics
+CHN|Phoenix Bicycle|https://www.phoenix.com.cn|V|bike|
+CHN|Phylion|https://www.phylion.com|P|moped,bike|batteries
+CHN|Pirelli China|https://www.pirelli.cn|I|car|tyres
+CHN|Plus|https://www.plus.ai|P|truck|self-driving software
+CHN|Polestar China|https://www.polestar.cn/zh-cn|I|car|
+CHN|Pony.ai|https://pony.ai|O|car,truck|self-driving
+CHN|Porsche China|https://www.porsche.cn|I|car|
+CHN|Prinx Chengshan|http://www.prinxchengshan.com|P|truck,car|tyres
+CHN|QCraft|https://www.qcraft.ai/en|P|car,bus|self-driving software
+CHN|Qingling Isuzu|https://qinglingisuzu.com|V|truck|
+CHN|Qingte Group|http://www.qingte.com|P|truck,trailer|axles
+CHN|Quanchai Engine|https://en.quanchai.com.cn|P|truck,agri,off|engines
+CHN|Queclink|https://www.queclink.com|P|truck,trailer|telematics
+CHN|Quectel|https://www.quectel.com|P|car,truck|connection modules
+CHN|Refire|https://en.refire.com|P|truck,bus|fuel cells
+CHN|REPT Battero|https://www.reptbattero.com|P|car,truck|batteries
+CHN|Rhinotrail|https://rhinotrail.com|B|trailer|
+CHN|Rino.ai|https://www.rino.ai|V|van|self-driving vans
+CHN|Rippa|https://www.rippa.com|V|off|
+CHN|RoboSense|https://www.robosense.ai/en|P|car|lidar
+CHN|SAIC Hongyan|https://www.hongyantruck.com|V|truck|
+CHN|Sailun|https://www.sailungroup.com|P|truck,car,off|tyres
+CHN|Sanhua Automotive|https://www.sanhuaautomotive.com|P|car|cooling valves
+CHN|Santroll|https://www.santroll.com|P|car|electric motors
+CHN|Sany Truck|https://www.sanytruck.com|V|truck|
+CHN|SANY|https://www.sanyglobal.com|V|off,truck|
+CHN|SATA Tools|https://www.satatools.com|W|car,truck|hand tools
+CHN|Scania China|https://www.scania.com/cn|I|truck,bus|
+CHN|Schaeffler China|https://www.schaeffler.cn|I|car,truck|
+CHN|SDEC (Shangchai)|https://www.sdeciepower.com|P|truck,off|engines
+CHN|Segway Powersports|https://powersports.segway.com|V|quad|
+CHN|Segway-Ninebot|https://www.segway.com|V|moped,quad|
+CHN|SEM|https://www.semmachinery.com|V|off|
+CHN|Sentury Tire|http://www.senturytire.com.cn|P|car|tyres
+CHN|Seyond|https://seyond.com|P|car,truck|lidar
+CHN|Shaanxi Automobile Group|https://www.sxqc.com|V|truck|
+CHN|Shacman|https://www.shacman.com|V|truck|
+CHN|Shangrao Bus|https://www.srbus.com|V|bus|
+CHN|Shantui|https://www.shantui.com|V|off|
+CHN|Shengrui Transmission|https://www.shengrui.cn|P|car|gearboxes
+CHN|Shengyi|https://www.syimotor.com|P|bike|electric motors
+CHN|Shinry|https://www.shinry.com|P|car,truck|on-board chargers
+CHN|SHPT|https://www.shpt.com|P|truck,bus|fuel cells
+CHN|Shuanghuan Driveline|https://www.gearsnet.com|P|car,truck|gears
+CHN|Shuanglin|https://www.shuanglin.com|P|car|
+CHN|Shudu Bus|https://www.shudubus.com|V|bus|
+CHN|Sinoboom|https://www.sinoboom.com|V|off|
+CHN|Sinocastel|https://www.sinocastel.com|P|car,truck|telematics
+CHN|SinoHytec|https://www.sinohytec.com|P|truck,bus|fuel cells
+CHN|Sinoiov|https://www.sinoiov.com|O|truck|fleet telematics
+CHN|Sinomach Automobile|http://www.sinomach-auto.com|D|car|car dealers and imports
+CHN|Sinomach|https://www.sinomach.com.cn|O|off,agri|
+CHN|Sinosoon|https://sinosoon.com|D|truck,bus|spare parts
+CHN|Sinski|https://www.sinski.com|V|moto|
+CHN|SKF China|https://www.skf.com:443/cn|I|car,truck|bearings
+CHN|Skywell|https://www.skywellcorp.com|V|bus,van|
+CHN|Skyworth EV|https://www.skyworthev.com|V|car|
+CHN|Songz|https://www.shsongz.com.cn|P|bus,car|air conditioning
+CHN|SORL|https://www.sorl.com.cn|P|truck,bus,trailer|air brakes
+CHN|Souo|https://www.souomoto.com|V|moto|
+CHN|StarCharge|https://www.starcharge.com|P|car,truck|chargers
+CHN|Streamax|https://www.streamax.com|P|truck,bus|cameras and telematics
+CHN|Sundiro|http://www.sundiro.com|O|moto|
+CHN|Sunra|https://www.xinri.com|V|moped,moto|
+CHN|Sunsky Trailer|https://www.sunskytrailer.com|B|trailer|
+CHN|Sunward|https://www.sunward.com.cn|V|off|
+CHN|Sunwoda|https://www.sunwoda.com|P|car|batteries
+CHN|Surron|https://www.surron.com|V|moto|
+CHN|SVOLT|https://www.svolt.cn|P|car|batteries
+CHN|Tailg|https://www.tailg.com|V|moped|
+CHN|Tao Motor|https://taomotor.com|V|quad,moto|
+CHN|Tavol|https://www.tavolgroup.com|V|agri|
+CHN|Techking Tires|https://www.techking.com|P|off,truck|tyres
+CHN|TELD|https://www.teld.cn|O|car|chargers
+CHN|Tenways|https://www.tenways.com|V|bike|
+CHN|Terbon|https://www.terbonparts.com|P|car,truck|brakes and clutches
+CHN|Tesla (Shanghai)|https://www.tesla.cn|V|car|
+CHN|THB (Hebi)|https://www.thb.com.cn|P|car,truck|cables and connectors
+CHN|Thinkcar|https://www.thinkcar.com|W|car,truck|diagnostics
+CHN|Thundersoft|http://www.thundersoft.com|P|car|software
+CHN|Tianneng|https://www.tianneng.com|P|moped,car|batteries
+CHN|Tiecheng|https://www.tccharger.com|P|car|on-board chargers
+CHN|Tieliu Clutch|https://www.chinaclutch.com|P|truck,car,agri|clutches
+CHN|Tmall Car Care|https://www.tmallyc.com|O|car|workshops
+CHN|Topdon|https://www.topdon.com|W|car,truck|diagnostics
+CHN|Topflytech|https://www.topflytech.com/en|P|truck,trailer|telematics
+CHN|Toyota China|https://www.toyota.com.cn|I|car|
+CHN|Tri-Ring|http://www.triring.cn|P|truck|
+CHN|Triangle Tyre|https://www.triangle.com.cn|P|truck,car,off|tyres
+CHN|Trinova|http://www.trinova-tech.com|P|car|brake electronics
+CHN|Trunk Tech|https://trunk.tech|P|truck|self-driving software
+CHN|Tuhu|https://www.tuhu.cn|D|car|workshops and spare parts
+CHN|Tuopu Group|https://www.tuopu.com|P|car|chassis parts
+CHN|Twitter Bike|https://twitterbike.com|V|bike|
+CHN|Tyreplus (China)|https://www.tyreplus.com.cn|O|car|tyre workshops
+CHN|UAES|https://www.uaes.com|P|car|electronics
+CHN|UN Forklift|https://www.unforklift.com|V|off|
+CHN|UniStrong|https://www.unistrong.com|P|agri|guidance systems
+CHN|Universe Filter|http://www.universefilter.com|P|car,truck|filters
+CHN|Urtopia|https://newurtopia.com|V|bike|
+CHN|UUGreenPower|https://www.uugreenpower.com|P|car|chargers
+CHN|Uxin|https://www.xin.com|D|car|used cars
+CHN|Valeo China|https://www.valeo.com/cn|I|car,truck|
+CHN|Vident|https://www.videnttech.com|W|car|diagnostics
+CHN|VMAX|https://www.vmaxpower.com.cn|P|car|on-board chargers
+CHN|Vmoto|https://vmoto.com|V|moto|
+CHN|Voge|https://www.vogeglobal.com|V|moto|
+CHN|Volkswagen (China)|http://www.vw.com.cn|I|car|
+CHN|Volvo Cars China|https://www.volvocars.com.cn/zh-cn|V|car|
+CHN|Volvo CE China|https://www.volvoce.cn|I|off|
+CHN|Volvo Trucks China|https://www.volvotrucks.com.cn/zh-cn|I|truck|
+CHN|Voyah|https://www.voyah.com.cn|V|car|
+CHN|VXDIAG|https://www.vxdiag.net|W|car|diagnostics
+CHN|Wafangdian Bearing (ZWZ)|https://www.zwz-bearing.com|P|car,truck|bearings
+CHN|Wanfeng Auto Wheel|https://www.wfaw.com.cn|P|car,moto|wheels
+CHN|Wangye|https://www.wangyemotor.com|V|moto,moped|
+CHN|Wanliyang|https://www.zjwly.com|P|truck,car|gearboxes
+CHN|Webasto China|https://www.webasto.com/zh-cn.html|I|car,truck,bus|roofs and heaters
+CHN|Weifu High-Technology|https://www.weifu.com.cn|P|truck,car,off|diesel injection
+CHN|WeRide|https://www.weride.ai|O|car,van|self-driving
+CHN|Westwell|https://www.westwell-lab.com|V|truck,off|self-driving
+CHN|WEY|https://www.wey.com|V|car|
+CHN|Windrose Technology|https://windrose.tech|V|truck|
+CHN|Winhere|https://www.winhere.com.cn|P|car,truck|brake discs
+CHN|Winspace|https://www.winspace.cc|V|bike|
+CHN|Wolong|https://www.wolong.com|P|car|electric motors
+CHN|Wondee|https://www.wondee.com|D|truck,trailer|spare parts
+CHN|World Group (Wode)|https://www.worldgroup.com.cn|V|agri|
+CHN|Wuyang Honda|https://www.wuyang-honda.com|V|moto|
+CHN|Wuzheng Group|https://www.wuzheng.com|V|agri,truck,quad|
+CHN|XAG|https://www.xa.com/en|P|agri|guidance systems
+CHN|XCMG|https://www.xcmg.com|V|off,truck|
+CHN|XDS|https://www.xidesheng.com|V|bike|
+CHN|XGMA|https://www.xgma.com.cn|V|off|
+CHN|Xhorse|https://xhorse.com|W|car|keys
+CHN|Xiangyang Bearing|https://www.zxy.com.cn|P|truck|bearings
+CHN|Xiaomuzhi|https://www.xiaomuzhi.com|O|car|workshops
+CHN|Xinchai Power|https://www.xinchaipower.com|P|off,agri|engines
+CHN|Xingguang|http://www.xg1688.com|V|agri|harvesting machines
+CHN|Xingxing Machinery|https://www.xxjxpart.com|P|truck|spring brackets and shackles
+CHN|Xingyu Lighting|https://www.xyl.cn|P|car|lights
+CHN|Xinjuheng|https://www.truckpartxjh.com|D|truck|spare parts
+CHN|Xinquan Automotive|https://xinquan.cn|P|truck,car|interiors
+CHN|Xpromise|https://garageequipmentfactory.com|W|car,truck|lifts and tyre equipment
+CHN|Xtool|https://www.xtooltech.com|W|car,truck|diagnostics
+CHN|Yadea|https://yadea.com|V|moped,moto|
+CHN|Yamaha Motor China|https://www.yamaha-motor.com.cn|I|moto|
+CHN|Yanfeng|https://www.yanfeng.com|P|car|interiors and seats
+CHN|Yangwang|https://www.yangwangauto.com/cn|V|car|
+CHN|Yaxon|https://www.yaxon.com|P|truck,bus|telematics
+CHN|Yinlun|https://www.yinlun.cn|P|truck,car,off|cooling
+CHN|Yokohama China|https://www.yokohama.com.cn|I|car,truck|tyres
+CHN|Yuantong (Shandong)|https://www.sdyuantong.com|D|car|car dealers
+CHN|Yuchai International|https://www.cyilimited.com|P|truck,bus|engines
+CHN|Yuchai|https://www.yuchai.com|P|truck,bus,off|engines
+CHN|Zelos|https://zelostech.com.cn|V|van|self-driving vans
+CHN|Zenergy|https://www.zenergy.cn|P|car|batteries
+CHN|ZF China|https://www.zf.com/china/zh/home/home.html|I|car,truck,bus|
+CHN|Zhaofeng (HZF)|https://www.hzfb.com|P|car|wheel bearings
+CHN|Zhejiang Shibao|http://www.zjshibao.com|P|truck,car|steering
+CHN|ZhengTong Auto|https://www.zhengtongauto.com|D|car|car dealers
+CHN|Zhengxing Wheel (Zenix)|http://www.zenixauto.com|P|truck,trailer|wheels
+CHN|Zhongce Rubber (ZC Rubber)|https://www.zc-rubber.com|P|truck,car,agri|tyres
+CHN|Zhongding Group|https://www.zhongdinggroup.com|P|car|rubber and seals
+CHN|Zhongsheng Group|https://www.zs-group.com|D|car|car dealers
+CHN|Zhuomeng|https://www.saicmgautoparts.com|D|car,van|MG and Maxus parts
+CHN|Zixi Truck Parts|https://www.sinojnzx.com|D|truck,off|spare parts
+CHN|Zontes|https://www.zontes.com/zontes|V|moto|
+CHN|Zoomlion Agriculture|https://www.zoomlion-ag.com|V|agri|
+CHN|Zoomlion|https://en.zoomlion.com|V|off,agri|
+CHN|Zotye|https://www.zotye.com|V|car|
+CHN|ZX Auto|https://www.zxauto.com.cn|V|van|
+CHN|ZYT (Zhuoyu)|https://www.zyt.com|P|car|self-driving software
