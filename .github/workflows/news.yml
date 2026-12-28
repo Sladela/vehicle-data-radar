@@ -1,7 +1,7 @@
 name: Update the industry news
 on:
   schedule:
-    - cron: "23 5,14 * * *"
+    - cron: "43 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
