@@ -476,3 +476,115 @@ CHN|Zoomlion|https://en.zoomlion.com|V|off,agri|
 CHN|Zotye|https://www.zotye.com|V|car|
 CHN|ZX Auto|https://www.zxauto.com.cn|V|van|
 CHN|ZYT (Zhuoyu)|https://www.zyt.com|P|car|self-driving software
+CHN|GSP Automotive|https://www.gsp.cn|P|car|drive shafts and hubs
+CHN|ACHR (Huirun)|https://www.achr.cn|P|car|electrical parts
+CHN|BICV|https://www.bicv.com|P|car|electronics
+CHN|Luxshare|https://www.luxshare-ict.com|P|car|electronics and wiring
+CHN|MeiG Smart|https://www.meigsmart.com|P|car|connectivity
+CHN|Motorcomm|https://www.motor-comm.com|P|car|chips
+CHN|Raytron|http://www.raytrontek.com|P|car|thermal cameras
+CHN|Kotei|https://www.kotei.com.cn|P|car|software
+CHN|IAT Automobile|https://www.iat-auto.com|O|car|vehicle design
+CHN|Fuda|http://www.glfuda.com|P|truck,car|crankshafts and clutches
+CHN|Besita|http://www.besita.cn|W|car|workshop tools
+CHN|Bright|https://www.cnbright.com|W|car|tyre changers
+CHN|Guangli|https://www.gzguangli.com|W|car,truck|paint booths
+CHN|Onwings (Donglai Coating)|https://www.onwings.com.cn|P|car|paint
+CHN|Botny|http://www.botny.com|P|car|car care
+CHN|Lopal|https://www.lopal.cn|P|car,truck|oils and fluids
+CHN|Veslee|https://www.veslee.com|P|car|car care
+CHN|Delian|https://www.delian.cn|P|car|oils and fluids
+CHN|Vland|https://www.vland-official.com|P|car|lights
+CHN|maXpeedingRods|https://www.maxpeedingrods.com|P|car|tuning parts
+CHN|NAR|https://www.nar.com.cn|P|car|films
+CHN|GX Wheels|https://www.gx-wheels.com|P|car|wheels
+CHN|JC Forged (Juncheng)|http://www.jcforged.com|P|car,truck|wheels
+CHN|TX Forged Wheel|https://www.txforged.com|P|car|wheels
+CHN|Steelmate|https://en.steel-mate.com|P|car,truck|alarms and tyre pressure sensors
+CHN|Hongxin Technology|http://www.hongxintech.com|P|car|
+CHN|Runtong Rubber|http://www.runtongrubber.com|P|bike,moto|tyres and tubes
+CHN|Taiturn Filter|https://www.taiturnfilter.com|P|car,truck|filters
+CHN|Kema Friction|http://www.kema.com.cn|P|truck,car|clutch linings
+CHN|Hantian (Ruian)|https://www.zjjb.com|P|car|
+CHN|Aborn Sensor|https://www.aborn.com.cn|P|car|sensors
+CHN|Jizhi Mechatronic|https://www.zjjizhi.com|W|car|balancing machines
+CHN|Easdar|https://www.easdar.com|P|car|lights
+CHN|Wanjiang Aviation (WJEC)|https://www.wjec.cn|P|car|electric motors
+CHN|Sungrow|https://www.sungrowpower.com|P|car|chargers
+CHN|Mesnac|https://www.mesnac.com|O|car,truck|machines to make tyres
+CHN|ACParts|https://www.acparts.cn|D|car|air conditioning parts
+CHN|KAAC|https://www.kaac.com.cn|P|car|air conditioning
+CHN|ZonCen (ZC Parts)|https://www.zcparts.com|P|car|air conditioning parts
+CHN|Shuangkai|http://www.zjshuangkai.com|P|car|air conditioning
+CHN|Jinli Pump (Anhui)|https://www.ahjinli.com|P|car|water pumps
+CHN|Osmark Sensor|https://www.osmark.com.cn|P|car|sensors
+CHN|Tinafor|https://www.tinafor.com|P|car|bearings
+CHN|Gaoyang Automobile Electrical|https://www.zjgaoyang.com|P|car|fuel pumps
+CHN|Kinzo Carburetor|http://www.kinzo.cn|P|car|carburettors and throttle bodies
+CHN|Pingchai Pump|https://www.pingchai.com|P|car,truck|oil pumps
+CHN|Ukat|https://www.ukat.com.cn|P|car|
+CHN|Baofeng (Friction China)|https://frictionchina.com|P|car|brake pads
+CHN|Alpicool|https://www.alpicool.com|P|car|car fridges
+CHN|Kaller|http://www.jskaller.com/en/home/|P|car|radiators
+CHN|Roadfit|https://www.roadfitshocks.com|P|car|shock absorbers
+CHN|Ouri|https://www.chinaouri.com|D|truck,bus|spare parts
+CHN|Hohofilm|https://www.hohofilm.com|P|car|films
+CHN|Trustar Auto Parts|https://www.trustarauto.com|D|car,bus|parts for Chinese brands
+CHN|BigNose Parts|https://www.bignose-parts.com/en/|D|car|parts for Chinese brands
+CHN|IAMParts|https://www.iamparts.com/en/|O|car,moto|catalogue of independent makers of parts
+CHN|Weidi Auto Parts (Ruian)|http://www.raweidi.com|P|car,moto|
+CHN|Besos Machinery|http://tzbesos.com|P|car|drive shafts and joints
+CHN|Jasan Brake (Jiasheng)|http://www.jasanbrake.com|P|car,truck|brake pads and shoes
+CHN|Wantai Rubber (Wenzhou)|http://www.wantaixs.com|P|car|seals for connectors
+CHN|Chunfeng Auto Parts (Taizhou)|http://cfbrake.com|P|car|brakes
+CHN|Bondlye|http://www.bondlye.cn|P|truck,car|catalysts and EGR coolers
+CHN|Oufu Seals|http://www.chinaoufu.com|P|car|oil seals
+CHN|Baiban Filter|http://cnbaiban.com/en/|P|car|filters
+CHN|Golden Roads Auto Parts (JR Parts)|http://www.jrparts.net|P|car|
+CHN|Guoming Rubber|http://www.wzgmxs.com|P|car|rubber parts
+CHN|Sanhuan Rubber (Wenzhou)|http://www.wzshxs.com|P|car|rubber parts
+CHN|Andy Trans Parts (Zhiqiao)|http://www.andytransparts.com|D|car|parts for automatic gearboxes
+CHN|Kevin Electronic Technology (Taizhou)|https://www.tapasfair.com/en/show-1880-8046.html|P|car|LED lights and controllers
+CHN|Hongyi Electronics (Yueqing)|https://www.tapasfair.com/en/show-1880-6661.html|P|car|connectors and wire harnesses
+CHN|Zehong Electrical (Wenzhou)|https://www.tapasfair.com/en/show-1880-7782.html|P|moto|
+CHN|Fuerde Auto Parts (Fujian)|https://www.tapasfair.com/en/show-1880-7939.html|P|car|control arms and ball joints
+CHN|Yehallan Machinery (Yuhuan)|https://www.tapasfair.com/en/show-1880-8232.html|P|car|wheel bolts and ball pins
+CHN|Chengyi Sealing Parts (Yueqing)|https://www.tapasfair.com/en/show-1880-8270.html|P|car|seals
+CHN|Tongda Industrial (Jiangxi)|https://www.tapasfair.com/en/show-1880-5738.html|P|car|pipes
+CHN|Sitong Pipe-Making (Linhai)|https://www.tapasfair.com/en/show-1880-8269.html|P|car|oil pipes
+CHN|Jiapeng Motorcycle Parts (Ruian)|https://www.tapasfair.com/en/show-1880-5747.html|P|moto|intake parts
+CHN|Lirui Spring (Shanghai)|https://www.tapasfair.com/en/show-1880-5740.html|P|car|springs
+CHN|Minshine Auto Parts|https://www.tapasfair.com/en/show-1880-8246.html|P|car|
+CHN|Chida Auto Parts (Zhengzhou)|https://www.tapasfair.com/en/show-1880-8227.html|P|car|
+CHN|Juyue Gear (Zhejiang)|https://www.tapasfair.com/en/show-1880-8297.html|P|car,moto|gears
+CHN|Jinhao Axle (Taizhou)|https://www.tapasfair.com/en/show-1880-8083.html|P|car,van|electric drive axles
+CHN|Peize Technology (Sichuan)|https://www.tapasfair.com/en/show-1880-7944.html|P|car|
+CHN|Lechen Auto Parts (Ningbo)|https://www.tapasfair.com/en/show-1880-7937.html|P|car,off|cooling
+CHN|Kabang Valve (Shijiazhuang)|https://www.tapasfair.com/en/show-1880-7781.html|P|car|engine valves
+CHN|Linhai Muffler Factory (Ruian)|https://www.tapasfair.com/en/show-1880-8310.html|P|moto|exhausts
+CHN|Gongfei Auto Parts (Wenzhou)|https://www.tapasfair.com/en/show-1880-8194.html|P|car|
+CHN|Guger Auto Parts (Ruian)|https://www.tapasfair.com/en/show-1880-8225.html|P|car|
+CHN|Misen Automotive Power System|https://www.tapasfair.com/en/show-1880-8189.html|P|truck,car|remanufactured injectors
+CHN|Qiyuan Auto Parts (Wenling)|https://www.tapasfair.com/en/show-1880-8250.html|P|car|vacuum pumps
+CHN|Angcheng Auto Parts (Taizhou)|https://www.tapasfair.com/en/show-1880-8040.html|P|car|window motors and headlight adjusters
+CHN|Beyond Pipe Industry (Huzhou)|https://www.tapasfair.com/en/show-1880-8034.html|P|car|steel tubes
+CHN|Hongqing Wire Harness (Wenzhou)|https://www.tapasfair.com/en/show-1880-8196.html|P|car|wire harnesses
+CHN|BaoXiang Brake System|https://www.tapasfair.com/en/show-1880-8336.html|P|car|brakes
+CHN|Tongchuang Haicheng (Zhejiang)|https://www.tapasfair.com/en/show-1880-8152.html|P|car|fuel and cooling pipes
+CHN|Zhuanghui Sealing Parts (Xingtai)|https://www.tapasfair.com/en/show-1880-8289.html|P|car|seals
+CHN|Tongchi Air Conditioning (Wenling)|https://www.tapasfair.com/en/show-1880-7940.html|P|car|air conditioning
+CHN|Yingyi Plastic Parts (Wenzhou)|https://www.tapasfair.com/en/show-1880-8191.html|P|car|plastic parts
+CHN|Chamneo Technology (Yuhuan)|https://www.tapasfair.com/en/show-1880-8252.html|P|car|starter drives
+CHN|Datianyu Parts (Xiangtan)|https://www.tapasfair.com/en/show-1880-8044.html|P|car|
+CHN|Quansheng Sealing Parts (Xingtai)|https://www.tapasfair.com/en/show-1880-8325.html|P|car|seals
+CHN|Shalun Holdings (Zhejiang)|https://www.tapasfair.com/en/show-1880-8216.html|P|car|forged and cast parts
+CHN|Champions Filtration (Hebei)|https://www.tapasfair.com/en/show-1880-8130.html|P|car|filters
+CHN|Liangding Rubber (Xingtai)|https://www.tapasfair.com/en/show-1880-8123.html|P|car|rubber parts
+CHN|Chuangtai Auto Parts (Wenzhou)|https://www.tapasfair.com/en/show-1880-8337.html|P|car|
+CHN|Shanhui Auto Parts (Anhui)|https://www.tapasfair.com/en/show-1880-8185.html|P|car|
+CHN|Ruisheng Fastener (Tianjin)|https://www.tapasfair.com/en/show-1880-8226.html|P|car|fasteners
+CHN|Yikaizheng Auto Parts (Cangzhou)|https://www.tapasfair.com/en/show-1880-8311.html|P|car|
+CHN|Hezhen Auto Parts (Jiangxi)|https://www.tapasfair.com/en/show-1880-8340.html|P|car|
+CHN|Youming Fastener (Wenzhou)|https://www.tapasfair.com/en/show-1880-8308.html|P|car|fasteners
+CHN|Chenglong Motorcycle Parts (Renxian)|https://www.tapasfair.com/en/show-1880-8156.html|P|moto|
+CHN|Gold Auto Parts Trade Port (Wenzhou)|https://www.tapasfair.com/en/show-1880-8231.html|D|car|spare parts

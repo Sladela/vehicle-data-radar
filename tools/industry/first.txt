@@ -1,0 +1,27 @@
+ALA|Optinova|https://optinova.com/|P|car,truck,off|tubing for cables and sensors,brake hose liners
+ALA|Holmbergs|https://www.holmbergs.ax/|D|truck,off|hydraulics,bearings and seals,paint,workshop tools
+ALA|Bo Bil|https://www.bobil.ax/|D|car,truck,trailer,agri,off,quad|spare parts,workshop
+ALA|Mekonomen Åland (Kalmers)|https://www.kalmers.ax/mekonomen-aland|D|car|spare parts and accessories
+ALA|Teknikpartner|https://www.teknikpartner.ax/|D|truck,trailer|truck workshop,spare parts,tachographs
+ALA|Öhmans Bil|https://www.ohmansbil.ax/|D|car|Toyota dealer,workshop
+ALA|Motorcompany|https://www.motorcompany.ax/|D|car,van|Ford dealer,workshop
+ALA|Axbil|https://www.axbil.fi/|D|quad,car|microcars,spare parts,workshop
+ALA|Vianor Åland|https://www.vianor.ax/|D|car|tyres,workshop
+ALB|SEWS-CABIND Albania|https://www.sews-cabind.com/|P|truck,agri,off|wire harnesses
+ALB|Delmon Group Albania|https://www.delmon-group.com/|P|car|rubber seals and anti-vibration parts
+ALB|RED Albania|https://redalbania.al/|D|truck,bus,trailer|spare parts,workshop
+ALB|TOP Auto Parts|https://topautoparts.al/|D|car,truck,bus,off|spare parts,oils,batteries,tyres
+ALB|Alba Parts|https://albaparts.al/|D|truck,bus,trailer|spare parts
+ALB|GoMax|https://gomax.al/|D|car,truck|tyres
+ALB|Auto Star Albania|https://www.mercedes-benz.al/|D|car,van,truck|Mercedes-Benz dealer,workshop
+ALB|Albascan Trucks & Buses|https://albascan.al/en/|D|truck,bus,trailer|Scania dealer,workshop,spare parts
+ALB|Autovizion|https://www.iveco.com/albania|D|truck,van,bus|Iveco dealer
+ALB|Volvo Trucks (Albania)|https://www.volvotrucks.al/sq-al/|I|truck|
+ALB|Albanian Motor Company|https://www.hyundai.al/|D|car,van|Hyundai dealer
+ALB|Auto Master|https://www.mazda.al/home|D|car|Mazda dealer,workshop
+ALB|AVEL|https://www.peugeot.al/|D|car,van|Peugeot dealer
+ALB|Porsche Albania|https://www.volkswagen.al/|I|car,van|Volkswagen,Audi,SEAT,Škoda
+ALB|Italia Diesel|https://italiadiesel.al/|O|car|diesel injection workshop
+ALB|Auto-Trak 93|https://www.merrjep.al/auto-trak|D|agri|tractors and farm machines
+ALB|Forschner Albania|https://www.forschner.com/|P|car,truck,bus|wire harnesses
+ALB|Yura Corporation Albania|https://www.yuracorp.com|P|car|wire harnesses

@@ -3,7 +3,7 @@ import json,re,collections,sys,os,datetime as D
 HERE=os.path.dirname(os.path.abspath(__file__)); RAW=sys.argv[1]; OUT=os.path.join(HERE,'../../data/industry'); os.makedirs(OUT,exist_ok=True); sys.path.insert(0,HERE)
 from summaries import S,DROP; from summaries_big import S2,X2; from extra import A,F,MI
 M=json.load(open(RAW+'/m49.json')); L=json.load(open(RAW+'/all.json')); C={tuple(r['k']):r for f in('crawl_one','crawl_big') for r in json.load(open(f'{RAW}/{f}.json'))}; CAND2=json.load(open(RAW+'/cand2.json')); DEAD={tuple(o[0]) for o in json.load(open(RAW+'/dead.json')) if o[2]=='000' and any(z in o[3] for z in('resolve host','subject name','self-signed','unrecognized name','0A000','Bad hostname'))}; CAND=json.load(open(RAW+'/cand.json')); DIRS=json.load(open(RAW+'/dirs.json')); TODAY=str(D.date.today())
-DONE=['ALA','ALB','AND','AUT','BLR','BEL','ESP','DEU','ITA','FRA','PRT','CHN']; KNOWN={tuple(l.split('|')[:2]) for f in('iberia','china') for l in open(f'{HERE}/{f}.txt')}
+DONE=['ALA','ALB','AND','AUT','BLR','BEL','ESP','DEU','ITA','FRA','PRT','CHN']; KNOWN={tuple(l.split('|')[:2]) for f in('iberia','china','first') for l in open(f'{HERE}/{f}.txt')}
 CATS=[('car','Cars','M1','Vehicles for people, up to 8 seats and the driver'),('van','Vans and light commercial vehicles','N1','Vehicles for goods, up to 3.5 tonnes'),('truck','Trucks and heavy commercial vehicles','N2, N3','Vehicles for goods, more than 3.5 tonnes'),('bus','Buses and coaches','M2, M3','Vehicles for people, more than 8 seats and the driver'),('trailer','Trailers and semi-trailers','O1 to O4','Vehicles without engine, pulled by another vehicle'),('agri','Agricultural and forestry vehicles','T, R, S','Tractors, farm trailers and pulled farm machines'),('off','Off-highway and construction machines','Non-road mobile machinery','Machines with engine that are not made to carry people or goods on the road'),('moto','Motorcycles','L3, L4','More than 50 cm³ or 50 km/h, two wheels or with sidecar'),('moped','Mopeds and light scooters','L1, L2','Up to 50 cm³ and 50 km/h, two or three wheels'),('quad','Three-wheelers and quadricycles','L5 to L7','Vehicles with three equal wheels, and light four-wheel vehicles'),('bike','Bicycles','Cycle','Moved by the person. This word is in the Vienna Convention, not in the list of motor vehicles')]
 CI={c[0]:i for i,c in enumerate(CATS)}; OFF={'Austrian Vehicle Industry Association','ANSEMAT','ANMOPYC','ASCABUS','ANESDOR','AMBE','ANFAC','VDIK','IVM','ZIV','FederUnacoma','ANCMA','AXEMA','Evolis','GVA','bbi','VDAT','ASA','CIVD'}
 LEG=re.compile(r"[,\s]+(s\.?\s?r\.?\s?l\.?\s?u?\.?s?|s\.?\s?p\.?\s?a\.?|s\.?\s?n\.?\s?c\.?|s\.?\s?a\.?\s?s\.?|sasu|sarl|surl|ohg|kgaa|se( & co\.?( kg)?)?|gmbh.*|a socio unico|societa.? .*|unipersonale|inh\..*|e\.? ?k\.?|b\.?v\.?a?|n\.v\.|s\.l\.u\.|bvba|llc|ltd\.?|s\.?\s?a\.?\s?u?\.?|s\.?\s?l\.?\s?u?\.?|s\.?\s?a\.?\s?t\.?|sau|slu|spa|nv/sa|unipersonal|gmbh( & co\.?( kg| og)?)?|ges\.?\s?m\.?\s?b\.?\s?h\.?.*|gesellschaft m\.?\s?b\.?\s?h\.?|gesmbh|aktiengesellschaft|nfg\. gmbh.*|kg|ag|& co\.?)\.?$",re.I)
@@ -13,7 +13,7 @@ KIND={**{x:4 for x in('Kobelco','Komatsu Kesa','Bomag','Liebherr Ibérica','Mani
 BIG={'DEU','ITA','FRA'}
 NOT={'Miele','Ford Motor Credit Company','Association of International Motor Vehicle Manufacturers (VDIK)','Identica','Motorworld Region Stuttgart','BMW Startup Garage','Ionity','VGRDD','Flottweg','Boge Kompressoren','GEA Westfalia Separator','Everllence','Fiat India','Bologna Motor Show','Poltrona Frau','Atlante','TOM TOM Sales','A posto','BANQUE POPULAIRE Groupe BPCE','Smart Reuse','Itakashop','Total Energies Marketing France','Manufrance','Club-Auto','JCB Conseil Homologation','Maschinenfabrik Bernard Krone','AMAZONEN-WERKE H. Dreyer','KUBOTA Baumaschinen','Kubota Deutschland','AGCO Deutschland','Robert Bosch','TM Moto','Fiamm Energy Technology','Dayco Europe','Rolfo Evolution','Faurecia Emission Control Technologies Italy','Fresia Group','Volvo (Germany)','Mercedes-Benz Group','Electricfil Automotive','Haulotte France','AIR TOP Italia','Jetta','CMF Groupe','Wolfsburg','Dürr Technik','Seeburger Informatica','Luxoft Italy','CTS Fahrzeug-Dachsysteme X'}
 FIX.update({'AGCO':'Fendt (AGCO)','Deutz Italy':'Deutz (Italy)','BENTELER Automobiltechnik Eisenach':'Benteler (Eisenach plant)','Iko Sportartikel Handels':'iko (Corratec)','Cannondale Europe A division of Pon.Bike Sports':'Cannondale Europe','Mann+hummel':'MANN+HUMMEL','Mann-filter':'MANN-FILTER','DSPACE':'dSPACE','ABG Allgemeine Baumaschinen-Ges mbH':'ABG Allgemeine Baumaschinen','CLAAS Vertriebsgesellschaft mbH':'Claas (sales, Germany)','Dipl.-Ing. Georg Kersten Maschinenfabrik':'Georg Kersten','C2g-engineering':'Schindelhauer','MDMA Solutions':'Super73 (MDMA Solutions)' if 0 else 'MDMA Solutions','Marwi Europe B. V':'Marwi Europe','Colnago Ernesto e C':'Colnago','De Rosa Ugo e Figli':'De Rosa','Harley- Davidson Italia':'Harley-Davidson Italia','Honda Motor Europe Ltd.italia':'Honda Motor Europe (Italy)','Kawasaki Motors Europe N.v. Filiale Italiana':'Kawasaki (Italy)','KUBOTA EUROPE Sas Filiale Italiana':'Kubota (Italy)','ATS - Automobili Italia S.r.l. (dm9 Automobili)':'ATS Automobili','FENDT (AGCO ITALIA Spa)':'Fendt (Italy)','MASSEY FERGUSON (AGCO ITALIA SpA)':'Massey Ferguson (Italy)','VALTRA (AGCO ITALIA Spa)':'Valtra (Italy)','PTx Trimble (AGCO Italia Spa)':'PTx Trimble (Italy)','AUTOTRASPORTI CAVALLO GIORDANO & VALLAURI SpA - Divisione Macchine Agricole':'Cavallo Giordano & Vallauri','DAMILANO GROUP Srl - Divisione Riberi/Terra implements':'Damilano Group','NOBILI SpA Costruzioni Macchine per l\'Agricoltura':'Nobili','PEZZOLATO SpA Off.Costruz.Meccaniche':'Pezzolato','LOMBARDINI Srl-REHLKO Engines':'Lombardini (Rehlko)','ZAPPETTIFICIO MUZZI Soc.Coop.arl':'Zappettificio Muzzi','GREENKAR INNOVATION SRL Omologazioni e Servizi':'Greenkar Innovation','FOLLOW ME RESEARCH TECHNOLOGY SRL Start Up Innovativa':'Follow Me Research Technology','Peugeot Motocycles Italia SAS Italian Branch':'Peugeot Motocycles Italia','Tyco Electronics France SAS (TE Connectivity Ltd)':'TE Connectivity (France)','CNH Industrial France Case IH France':'Case IH (France)','CNH Industrial France NEW Holland France':'New Holland (France)','CNH Industrial France New Holland France':'New Holland (France)',"SOCIETE D'EQUIPEMENTS POUR L'ENVIRONNEMENT Division SAELEN":'Saelen','Grupo Tatoma - Ingenieria y Montajes Monzon':'Tatoma (France)','VOIT Automative':'Voit Automotive','A Raymond Italiana':'A. Raymond Italiana','Tosi di Tosi Alessandro, Matteoni Sonia & C':'Tosi','Dell’orto':"Dell'Orto",'Usine EvoBus de Ligny':'EvoBus Ligny plant (Daimler Buses)'})
-URL={('FRA','Peugeot'):'https://www.peugeot.fr/',('FRA','Michelin'):'https://www.michelin.com/',('FRA','Citroën'):'https://www.citroen.fr/'}
+URL={('ALB','Yura Corporation Albania'):'https://www.yura.co.kr/',('FRA','Peugeot'):'https://www.peugeot.fr/',('FRA','Michelin'):'https://www.michelin.com/',('FRA','Citroën'):'https://www.citroen.fr/'}
 def tidy(n):
     if '|' in n and n not in FIX: a,b=[z.strip() for z in n.split('|')[:2]]; n=b if re.search('automoci',a,re.I) else a
     return FIX.get(n,n)
@@ -44,9 +44,25 @@ for x in L:
     if r: r['c']|=set(cats); r['s']|=set(x['src']); r['m']=list(dict.fromkeys(r['m']+x['what'])); continue
     R[k]=dict(cc=cc,n=n,k=K.index(x['kind']) if cc in BIG else KIND.get(n,K.index(x['kind'])),c=set(cats),m=list(x['what']),w=w if (cc,n) in URL else '' if (x['cc'],n0) in DEAD else (c or {}).get('eff') if c and c['st'].startswith('200') and len((c or {}).get('eff') or '')<len(w)+12 else w,s=set(x['src']),nu=(c or {}).get('nu') or '',cat=((c or {}).get('cat') or [''])[0],st=st,o=(x['cc'],x['n']))
 import china; china.apply(R)
+for r in R.values():
+    if (r['cc'],r['n'])==('ALB','TIMAK'): r['k']=1; r['c']={'van','truck','car','trailer'}; r['m']=['ambulances','fire engines','municipal trucks']
 TAKEN=('gmobb.ec','continentalautomotive.es','gtmcars.com','goldstoneir.com','bengineering.it','tscombustion.com')   # these addresses now belong to somebody else (casinos, domains on sale): company without link
 for r in R.values():
     if any(t in r['w'] for t in TAKEN): r['w']=''; r['nu']=''
+from nhtsa import core
+for f in sorted(os.listdir(HERE)):   # makers in the register of the US road safety agency: only those that we do not have yet
+    if not re.fullmatch(r'nhtsa_[A-Z]{3}\.json',f): continue
+    cc=f[6:9]; H2={}; add=rep=0
+    for r in R.values():
+        if r['cc']==cc: H2[core(r['n'])]=r
+    for n,k,v,m,t in json.load(open(HERE+'/'+f,encoding='utf8')):
+        r=H2.get(core(n))
+        if r:
+            rep+=1; r['s'].add('NHTSA register'); r['m']+=[x for x in m if x not in r['m'] and len(r['m'])<5]; r['c']|=set(v) if r['k'] in(0,1) else set(); continue
+        kk=(cc,'n:'+re.sub(r'[^a-z0-9]','',n.lower()))
+        if kk in R: continue
+        R[kk]=dict(cc=cc,n=n,k=k,c=set(v),m=m+([t] if t and t.lower() not in n.lower() else []),w='',s={'NHTSA register'},nu='',cat='',st=None,o=(cc,'n:'+n)); add+=1
+    print(f,'new',add,'already here',rep)
 rows=sorted(R.values(),key=lambda r:(r['cc'],r['n'].lower())); idx={}
 SR=[]; 
 for i,r in enumerate(rows): idx[r['o']]=i
@@ -72,6 +88,11 @@ for x in DIRS['oica']:
 have=set(); asc=[a for a in asc if not(a[3] in have or have.add(a[3]))]
 cn=[[k,'China' if 0 else m['n'],m['reg'] or 'Other',m['sub'] or ''] for k,m in sorted(M.items(),key=lambda z:z[1]['n'].replace('Å','A'))]; n=collections.Counter(r['cc'] for r in rows)
 J=dict(u=TODAY,done=DONE,cn=cn,cats=CATS,k=K,s=SR,co=co,news=sorted(news,reverse=True),a=asc,f=[list(f) for f in F])
+PR=json.load(open(HERE+'/products.json',encoding='utf8')); ix={(c[1],c[0]):i for i,c in enumerate(co)}; J['pr']={}
+for k,v in PR.items():
+    i=ix.get(tuple(k.split('|',1)))
+    if i is None: print('products without company',k)
+    else: J['pr'][i]=v
 import add_news
 if os.path.exists(add_news.KEEP): add_news.apply(J,json.load(open(add_news.KEEP,encoding='utf8')))
 json.dump(J,open(OUT+'/industry.json','w'),ensure_ascii=False,separators=(',',':'))

@@ -1,0 +1,186 @@
+{
+"ALB|TIMAK": [
+[
+"Ambulances",
+[
+"Emergency Ambulance",
+"Intensive Care Ambulance",
+"Rescue Medical Vehicle",
+"Box Ambulance",
+"Armored Ambulance",
+"Military Ambulance",
+"Motor Ambulance",
+"Neonatal Ambulance",
+"SUV 4×4 Ambulance",
+"Minivan Ambulance"
+]
+],
+[
+"Firefighting vehicles",
+[
+"Firefighting Support Tanker",
+"Rescue Vehicle",
+"Rapid Intervention Vehicle",
+"Forest Fighting Vehicle",
+"Firefighting Truck"
+]
+],
+[
+"Mobile health vehicles",
+[
+"Mobile Clinic Vehicle",
+"Mobile Mammography Vehicle",
+"Mobile Laboratory Vehicle",
+"Mobile Dental Clinic",
+"Mobile Gynecological Examination Vehicle",
+"Mobile X Ray Vehicle",
+"Mobile Vaccination Vehicle",
+"Mobile Blood Collection Vehicle"
+]
+],
+[
+"Police and prison vehicles",
+[
+"Bomb Disposal Vehicle",
+"Motor Police",
+"Police Car",
+"SHOTA SWAT",
+"Surveillance Van",
+"Police Van",
+"Prisoner Van",
+"CSI Vans",
+"Riot Control Vehicle",
+"Patrol Vehicle"
+]
+],
+[
+"Municipal bodies for trucks",
+[
+"Skip Loader",
+"Garbage Truck",
+"Crane Mounted Garbage Truck",
+"Tipper",
+"Dump Truck",
+"Snow Plough",
+"Salt Spreader",
+"Water Tank",
+"Vacuum Sweeper",
+"Front Sweeper",
+"Vacuum Truck",
+"Canal Jetting Vehicle"
+]
+],
+[
+"Pile drivers",
+[
+"Guardrail Pile Driver",
+"Solar Pile Driver Machine",
+"Drilling Machine"
+]
+],
+[
+"Special vans and trailers",
+[
+"Mobile Food Trailer",
+"Customized Van",
+"Mobile Barber Shop",
+"Mobile Library"
+]
+],
+[
+"Defence vehicles",
+[
+"SHOTA MRAP",
+"Light Tactical Vehicle 4×4",
+"Military Dump Truck",
+"Light Utility SUV",
+"Light Tactical Pick Up",
+"Heavy Duty Tactical Carrier",
+"Heavy Duty Personnel Carrier",
+"Military Patrol Vehicle",
+"Armored SUVs & Pickups"
+]
+]
+],
+"ALB|Forschner Albania": [
+[
+"Cabling systems",
+[
+"Wire harnesses for trucks, buses and special vehicles",
+"Complete on-board wiring systems"
+]
+],
+[
+"SCR systems",
+[
+"Heated lines for cars",
+"Heated lines for commercial vehicles and off-road machines"
+]
+],
+[
+"Electromechanical systems",
+[
+"Fast-switching valves",
+"Coils",
+"Helical cables"
+]
+]
+],
+"ALB|PSZ Albania": [
+[
+"Cables",
+[
+"Cable spiders",
+"Battery cables",
+"Standardised connection cables"
+]
+],
+[
+"Plastic parts",
+[
+"Electronics housings",
+"Two-component parts"
+]
+],
+[
+"Systems",
+[
+"Control systems",
+"Switch cabinets"
+]
+]
+],
+"ALB|SEWS-CABIND Albania": [
+[
+"Wire harnesses",
+[
+"Heavy and light industrial vehicles",
+"Agricultural machinery",
+"Construction machinery",
+"Forklifts"
+]
+]
+],
+"ALB|Delmon Group Albania": [
+[
+"Rubber parts made to order",
+[
+"Anti-vibration parts",
+"Seals"
+]
+]
+],
+"ALA|Optinova": [
+[
+"Tubing for vehicles",
+[
+"PTFE: brake hose liners and hot fluid lines",
+"FEP: sensor tubing and cable liners",
+"PVDF: semi-rigid protective tubing",
+"ETFE: harness protection and wire insulation",
+"PFA",
+"PEEK"
+]
+]
+]
+}

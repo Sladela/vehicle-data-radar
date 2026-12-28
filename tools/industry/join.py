@@ -1,7 +1,7 @@
 """Join all the lists: one record for each company and country, with the reason of each vehicle type."""
 import json,re,html,sys,collections; sys.path.insert(0,'/home/claude/vehicle-data-radar/tools/news'); from read_page import clean
 D=json.load(open('raw/dirs.json')); W=json.load(open('raw/wd.json')); O={}
-def dom(u): return re.sub(r'^(www\d?|es|en)\.','',re.sub(r'^https?://','',u.strip().lower()).split('/')[0].split('?')[0])
+def dom(u): return u if 'tapasfair.com' in u else re.sub(r'^(www\d?|es|en)\.','',re.sub(r'^https?://','',u.strip().lower()).split('/')[0].split('?')[0])
 def add(cc,n,w,kind=None,cats=(),src='',what='',ev=''):
     w=(w or '').strip().replace('%20',''); w=w if not w or w.lower().startswith('http') else 'http://'+w
     n=re.sub(r'\s+',' ',n).strip(' ,'); k=(cc,dom(w) or n.lower()); o=O.setdefault(k,dict(cc=cc,n=n,w=w,kind=kind,cats={},src=[],what=[]))
@@ -91,9 +91,9 @@ M=json.load(open('manual.json')) if __import__('os').path.exists('manual.json') 
 for m in M: add(*m)
 # Spain, Portugal and China: distributors, dealers, body makers, makers of parts and workshop equipment, each page opened
 KI=dict(D='Distributor or dealer',P='Parts and systems maker',W='Workshop tools and diagnostics',V='Vehicle maker',B='Body and trailer maker',I='Importer or national branch',O='Other company of the industry')
-hst=lambda u:re.sub(r'^www\.','',re.sub(r'^https?://','',u or '').split('/')[0].lower())
+hst=lambda u:u if 'tapasfair.com' in (u or '') else re.sub(r'^www\.','',re.sub(r'^https?://','',u or '').split('/')[0].lower())
 HV={(x['cc'],hst(x['w'])):x for x in O.values() if x['w']}; same=0
-for l in [*open('iberia.txt'),*open('china.txt')]:
+for l in [*open('iberia.txt'),*open('china.txt'),*open('first.txt')]:
     cc,n,w,k,c,h=l.rstrip('\n').split('|'); q=HV.get((cc,hst(w)))
     if q:   # already in the list of an association: only the missing vehicles are added
         same+=1
