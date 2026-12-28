@@ -2444,5 +2444,148 @@
     "Weight from 0.5 to 14 kg"
    ]
   ]
+ ],
+ "BGR|Bulgarian Machine Building Dobrich": [
+  [
+   "Trailers",
+   [
+    "Dry freight, aluminium",
+    "Thermo-insulated",
+    "Refrigerated, 0 to +5 °C",
+    "Refrigerated, 0 to -18 °C",
+    "Shop trailers",
+    "Office and sanitary trailers",
+    "Platform trailers",
+    "Heavy load trailers",
+    "For construction",
+    "For farming"
+   ]
+  ],
+  [
+   "Truck bodies",
+   [
+    "Dry freight, aluminium",
+    "Thermo-insulated",
+    "Refrigerated, 0 to +5 °C",
+    "Refrigerated, 0 to -18 °C",
+    "Shop bodies",
+    "Platform bodies",
+    "Tippers",
+    "Special bodies"
+   ]
+  ]
+ ],
+ "HRV|Labinprogres - TPS": [
+  [
+   "Two-wheel tractors",
+   [
+    "Green",
+    "Greeny",
+    "Mini Greeny"
+   ]
+  ],
+  [
+   "Tillers",
+   [
+    "Adria 04",
+    "Adria Mini",
+    "Flora 55",
+    "Flora 45",
+    "Tiny"
+   ]
+  ],
+  [
+   "Mowers",
+   [
+    "Corona",
+    "Corona Mini",
+    "Herby 88"
+   ]
+  ],
+  [
+   "Other",
+   [
+    "Farm trailers, PV series",
+    "Front hydraulics for Tuber and Kioti tractors"
+   ]
+  ]
+ ],
+ "HRV|Hittner": [
+  [
+   "Forestry tractors",
+   [
+    "Ecotrac 60",
+    "Ecotrac 60G",
+    "Ecotrac 140 VD"
+   ]
+  ],
+  [
+   "Farm",
+   [
+    "Ecotrac 30",
+    "Tractor trailers",
+    "Mowers"
+   ]
+  ]
+ ],
+ "HRV|Leško": [
+  [
+   "Farm trailers",
+   [
+    "One axle",
+    "Two axles",
+    "Tandem",
+    "Load from 3 to 14 t"
+   ]
+  ],
+  [
+   "Sprayers",
+   [
+    "Mounted",
+    "Trailed",
+    "Atomisers",
+    "Tank from 200 to 3,000 l"
+   ]
+  ]
+ ],
+ "HRV|Flammifer": [
+  [
+   "Products",
+   [
+    "Fire engines",
+    "Rescue boats",
+    "Communication vehicles",
+    "Trailers",
+    "Refrigerated and commercial bodies"
+   ]
+  ]
+ ],
+ "HRV|RASCO": [
+  [
+   "Vehicles and machines",
+   [
+    "MUVO multipurpose vehicle",
+    "Lynx 5000 road sweeper",
+    "Solid salt spreader",
+    "Liquid spreaders",
+    "Snow ploughs",
+    "Brushes",
+    "Arm mowers",
+    "Washing units"
+   ]
+  ]
+ ],
+ "HRV|PK": [
+  [
+   "Trailers and bodies",
+   [
+    "Forestry semi-trailers",
+    "Roll-off trailers for waste",
+    "Tipper trailers",
+    "Tipper semi-trailers",
+    "Compactor semi-trailers",
+    "Farm trailers"
+   ]
+  ]
  ]
 }

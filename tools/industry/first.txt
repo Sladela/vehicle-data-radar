@@ -499,3 +499,230 @@ BIH|Kare Autodijelovi|https://kare.ba/|D|car|parts
 BIH|Fibex|https://fibex.ba/|D|car|bearings,SKF
 BIH|Parts Expert|https://www.partsexpert.ba/|D|car|parts
 BIH|Tehnounion|https://tehnounion.ba/|D|car,truck|equipment for inspection stations and workshops
+BGR|Bulgarian Machine Building Dobrich|https://bmd-dobrich.com/|B|truck,trailer|van bodies,refrigerated bodies,trailers,tippers
+BGR|Balkancar Zarya|https://balkancarzarya.com/bg|P|off|wheels for industrial vehicles
+BGR|Monbat|https://www.monbat.com/|P|car,truck|batteries
+BGR|SIN Cars|https://sincars.co.uk/|V|car|racing cars
+BGR|Drag Bicycles|https://www.dragbicycles.com/|V|bike|bicycles
+BGR|Sprint Bikes|https://www.sprintbikes.bg/|V|bike|bicycles
+BGR|Abrites|https://abrites.com/|W|car,truck,moto|diagnostic software,key programmers
+BGR|Arexim Engineering|https://www.areximengineering.bg/|P|car|plastic parts,tools
+BGR|Philplast|https://philplast.com/|P||plastic parts,moulds
+BGR|Metalin|https://metalin.com/|P||metal parts
+BGR|Kemmler Electronic|https://kemmler-electronic.com/|P|car|cables,connections
+BGR|Witte Automotive Bulgaria|https://www.witte-automotive.com/bg|P|car|locks,latches
+BGR|Sensata Technologies Bulgaria|http://www.sensata.com|P|car|sensors
+BGR|Visteon Electronics Bulgaria|http://visteon.com/|P|car|electronics
+BGR|Melexis Bulgaria|http://www.melexis.com|P|car|chips,sensors
+BGR|Hanon Systems Bulgaria|https://www.hanonsystems.com/En|P|car|heating and cooling
+BGR|Standard Profil Bulgaria|http://www.standardprofil.com|P|car|door and window seals
+BGR|Yazaki Bulgaria|https://www.yazaki-europe.com/bg/index|P|car|cable harnesses
+BGR|Etem Gestamp|https://etemgestamp.com/|P|car|aluminium profiles
+BGR|Nidec Bulgaria|https://www.nidec.com/en/|P|car|electric motors,electronics
+BGR|Bosch Bulgaria|http://www.bosch.com|P|car|electronics,software
+BGR|Alcomet|https://www.alcomet.bg/|P||aluminium products
+BGR|Kayser Automotive|https://www.kayser-automotive.com/?lang=en|P|car|hoses,tank systems
+BGR|Fremach Bulgaria|https://www.fremach.com/locations/|P|car|plastic parts
+BGR|Bader|https://bader-leder.com|P|car|leather for seats
+BGR|Sisecam Automotive Bulgaria||P|car|car glass
+BGR|Nichirin Bulgaria||P|car|hoses
+BGR|Aircooled Tops||P|car|soft tops
+BGR|Rumont|https://www.rumont-bg.com/?lang=en|D|agri|parts for farm machines
+BGR|Porsche Bulgaria|https://www.porschebulgaria.bg/bg|I|car,van|Volkswagen,Audi
+BGR|Eurotec (Škoda)|https://www.skoda-auto.bg/|I|car|Škoda
+BGR|Autotechnica (SEAT)|https://www.seat.bg/|I|car|SEAT
+BGR|Renault Bulgaria|https://www.renault.bg/|I|car,van|Renault
+BGR|Dacia Bulgaria|https://www.dacia.bg/|I|car|Dacia
+BGR|Nissan Bulgaria|https://www.nissan.bg/|I|car,van|Nissan
+BGR|Ford Bulgaria|https://ford.bg/|I|car,van|Ford
+BGR|Toyota Bulgaria|https://www.toyota.bg/|I|car,van|Toyota
+BGR|Mazda Bulgaria|https://www.mazda.bg/home|I|car|Mazda
+BGR|Suzuki Bulgaria|https://www.suzuki.bg/|I|car,moto|Suzuki
+BGR|Kia Bulgaria|https://www.kia.bg/|I|car|Kia
+BGR|Hyundai Bulgaria|https://hyundai.bg/|I|car|Hyundai
+BGR|Bultraco (Honda)|https://honda.bg/|I|car,moto|Honda
+BGR|Subaru Bulgaria|https://www.subarubg.bg/|I|car|Subaru
+BGR|Bulgarian Car Industry (GWM)|https://www.greatwall.bg/|I|car|GWM,Haval,XPeng
+BGR|Land Rover Bulgaria|https://www.landrover.bg/|I|car|Land Rover
+BGR|BMW Bulgaria|http://www.bmw.bg|I|car|BMW,Mini
+BGR|Hongqi Bulgaria|https://hongqi.bg/|I|car|Hongqi
+BGR|MHero Bulgaria|https://mhero.bg/|I|car|MHero
+BGR|Mercedes-Benz Bulgaria|https://www.mercedes-benz.bg/|I|car,van|Mercedes-Benz
+BGR|Jawa Bulgaria|https://www.jawa.bg/|I|moto|Jawa
+BGR|Triumph Sofia|https://triumph-sofia.bg/|I|moto|Triumph
+BGR|Rieju Bulgaria|https://rieju.com/bg|I|moto|Rieju
+BGR|Volvo Group Bulgaria|https://www.volvotrucks.bg/bg-bg/|I|truck|Volvo Trucks
+BGR|Renault Trucks Bulgaria|https://www.renault-trucks.bg/|I|truck|Renault Trucks
+BGR|Scania Bulgaria|https://www.scania.com/bg/bg/home.html|I|truck,bus|Scania
+BGR|Iveco Bulgaria|http://www.iveco.bg|I|truck,van|Iveco
+BGR|MVB Truck and Bus|http://www.mvb.bg|I|truck,bus|MAN
+BGR|Turbotrucks|https://www.turbotrucks.bg/|I|truck|DAF
+BGR|Bulauto|https://www.bulauto.com/|I|truck|Ford Trucks
+BGR|Isubus|https://isubus.bg/|I|bus,truck|Isuzu
+BGR|Unitrailer|https://unitrailer.bg/|I|trailer,truck|Kögel,Meiller,Knapen,Doll,Humbaur
+BGR|Agri-M|https://agri-m.bg/|D|truck,trailer|Scania,LeciTrailer,Stas,Magyar,Fliegl
+BGR|Interagri Bulgaria|https://www.interagri.bg/|I|agri,off|New Holland
+BGR|Titan Machinery Bulgaria|https://titanmachinery.bg/|I|agri,off|Case IH
+BGR|Megatron|https://megatron.bg/|I|agri|Kuhn
+BGR|Euromarket|https://www.euromarket.bg/|I|off|construction machines
+BGR|Mec-Diesel Bulgaria|https://www.mecdiesel.bg/home/|D|truck,bus|parts for trucks and buses
+BGR|Auto Plus Bulgaria|https://www.autoplus.bg/bg/|D|car|parts
+HRV|3D Mech|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#3d-mech|V||vehicles or trailers,maker code V39 ME1
+HRV|Adriatic Arca|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#adriatic-arca|V||vehicles or trailers,maker code V39 ZB2
+HRV|Agroklas|https://www.agroklas.hr/|V|agri|farm machines,maker code V39 AG7
+HRV|Agroservis proizvodnja|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#agroservis-proizvodnja|V||vehicles or trailers,maker code V39 MB4
+HRV|AKI Group|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#aki-group|V||vehicles or trailers,maker code V38
+HRV|Anka|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#anka|V||vehicles or trailers,maker code V39 ZB9
+HRV|Apparis grupa|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#apparis-grupa|V||vehicles or trailers,maker code V39 AG1
+HRV|Auto Poljana|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#auto-poljana|V||vehicles or trailers,maker code V39 PB5
+HRV|Automont Belina|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#automont-belina|V||vehicles or trailers,maker code V39 TB1
+HRV|Autoprikolice Bjelovar|https://www.autoprikolice-bjelovar.hr/|B|truck,trailer|truck bodies,trailers,maker code V39 HB9
+HRV|Autoservis Ćurak|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#autoservis-curak|V||vehicles or trailers,maker code V39 NB4
+HRV|Aviation Kondor|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#aviation-kondor|V||vehicles or trailers,maker code V39 AK1
+HRV|AZ Crobus|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#az-crobus|V|bus|buses,maker code V34
+HRV|B. M. V. - Metal|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#b-m-v-metal|V||vehicles or trailers,maker code V39 TB8
+HRV|Bertinovec|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#bertinovec|V||vehicles or trailers,maker code V39 EB7
+HRV|BIMEX prom|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#bimex-prom|V||vehicles or trailers,maker code V39 EB3
+HRV|BKL|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#bkl|V||vehicles or trailers,maker code V39 BK3
+HRV|BOMAD Metalski obrt|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#bomad-metalski-obrt|V||vehicles or trailers,maker code V39 VB3
+HRV|Bravarija Svetec|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#bravarija-svetec|V||vehicles or trailers,maker code V39 JB4
+HRV|Brodosplit - vozila|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#brodosplit-vozila|V||vehicles or trailers,maker code V39 AB1
+HRV|BTV Truck Construct|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#btv-truck-construct|V||vehicles or trailers,maker code V39 PB3
+HRV|Bugatti Rimac|https://www.bugatti-rimac.com/|V|car|sports cars,maker code V39 AB8
+HRV|Cargo+|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#cargo|V||vehicles or trailers,maker code V39 SB5
+HRV|Centar prikolica Zagreb|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#centar-prikolica-zagreb|B|trailer|trailers,maker code V39 AB2
+HRV|Conormax|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#conormax|V||vehicles or trailers,maker code V39 KB2
+HRV|Construo-Mat|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#construo-mat|V||vehicles or trailers,maker code V39 FB8
+HRV|Čepo|https://cepo.hr/|V||vehicles or trailers,maker code V39 GB8
+HRV|Dasović|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#dasovic|V||vehicles or trailers,maker code V39 TB6
+HRV|DOK-ING|https://www.dok-ing.hr/|V|off|demining and mining machines,maker code V39 UB2
+HRV|Dundo-promet|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#dundo-promet|V||vehicles or trailers,maker code V39 DP1
+HRV|Dutrax|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#dutrax|V||vehicles or trailers,maker code V39 DX2
+HRV|Đuro Đaković specijalna vozila|https://duro-dakovic.com/|V|truck|special and armoured vehicles,maker code V39 LB5
+HRV|Eccometal|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#eccometal|V||vehicles or trailers,maker code V39 BB3
+HRV|Elektrometal|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#elektrometal|V||vehicles or trailers,maker code V33
+HRV|Energa|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#energa|V||vehicles or trailers,maker code V39 JB9
+HRV|Eurobus|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#eurobus|V|bus|vehicles or trailers,maker code V39 CB3
+HRV|F. P. Moto|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#f-p-moto|V||vehicles or trailers,maker code V39 HB1
+HRV|Flammifer|https://flammifer.com/hr/naslovnica-2/|B|truck,trailer|fire engines,trailers,refrigerated bodies,maker code V39 VB1
+HRV|Gestus Metal|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#gestus-metal|V||vehicles or trailers,maker code V39 EB6
+HRV|GOMM Produkt|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#gomm-produkt|V||vehicles or trailers,maker code V39 GP1
+HRV|Greyp Bikes|https://www.greyp.com/en/|V|bike|electric bicycles,maker code V36
+HRV|Gusar|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#gusar|V||vehicles or trailers,maker code V39 GS3
+HRV|Hidraulika Kurelja|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#hidraulika-kurelja|V||vehicles or trailers,maker code V39 EB5
+HRV|Hittner|https://hittner.hr/en/about-us/|V|agri|forestry tractors,farm trailers,mowers,maker code V39 CB5
+HRV|Inter Grupa|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#inter-grupa|V||vehicles or trailers,maker code V39 RB6
+HRV|Intermetalis|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#intermetalis|V||vehicles or trailers,maker code V39 GB5
+HRV|Iviček|https://ivicek.hr/|V||vehicles or trailers,maker code V39 HB8
+HRV|Janbo|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#janbo|V||vehicles or trailers,maker code V39 AB3
+HRV|Jata|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#jata|V||vehicles or trailers,maker code V39 JT8
+HRV|Končar - Termotehnika|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#koncar-termotehnika|V||vehicles or trailers,maker code V39 MB2
+HRV|Labinprogres - TPS|https://www.labinprogres.hr/|V|agri|two-wheel tractors,tillers,mowers,trailers,maker code V39 FB4
+HRV|Letina intech|https://letina.com/en/|V||vehicles or trailers,maker code V39 LT6
+HRV|Leško|https://lesko.hr/|V|agri,trailer|farm trailers,sprayers,maker code V39 XB5
+HRV|LIOR|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#lior|V||vehicles or trailers,maker code V39 SB7
+HRV|Mataković|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#matakovic|V||vehicles or trailers,maker code V39 MT4
+HRV|Mavek dizajn|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#mavek-dizajn|V||vehicles or trailers,maker code V3A
+HRV|Mega Metal|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#mega-metal|V||vehicles or trailers,maker code V39 HB6
+HRV|METAGRA|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#metagra|V||vehicles or trailers,maker code V39 MB1
+HRV|Metal Vuraić|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#metal-vuraic|V||vehicles or trailers,maker code V39 LB2
+HRV|Metalac Co|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#metalac-co|V||vehicles or trailers,maker code V39 NB6
+HRV|Metalci i partneri|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#metalci-i-partneri|V||vehicles or trailers,maker code V39 FB7
+HRV|Metalne konstrukcije|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#metalne-konstrukcije|V||vehicles or trailers,maker code V39 SB9
+HRV|MGS grupa|https://www.mgs-grupa.hr/|V||vehicles or trailers,maker code V39 MG5
+HRV|MK - TECH|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#mk-tech|V||vehicles or trailers,maker code V39 MT1
+HRV|NIKOS|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#nikos|V||vehicles or trailers,maker code V39 MB3
+HRV|Novatec|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#novatec|V||vehicles or trailers,maker code V39 NT2
+HRV|Obrt PECO|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#obrt-peco|V||vehicles or trailers,maker code V39 PE1
+HRV|ODON|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#odon|V||vehicles or trailers,maker code V39 LB9
+HRV|OPZ Bent|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#opz-bent|V||vehicles or trailers,maker code V39 PB7
+HRV|PK|https://www.pk.hr/|B|truck,trailer|truck bodies,trailers,tippers,Palfinger cranes,maker code V39 BB9
+HRV|POGRA|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#pogra|V||vehicles or trailers,maker code V39 PG9
+HRV|Poljoopskrba tehno|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#poljoopskrba-tehno|V||vehicles or trailers,maker code V39 PT2
+HRV|Prvomajska TSD Tvornica strojnih dijelova|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#prvomajska-tsd-tvornica-strojnih-dijelova|V||vehicles or trailers,maker code V39 UB9
+HRV|RAIDEN|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#raiden|V||vehicles or trailers,maker code V39 YB6
+HRV|RASCO|https://rasco.hr/|V|truck,off|road sweepers,salt spreaders,snow ploughs,maker code V39 WB4
+HRV|Roler-mont|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#roler-mont|V||vehicles or trailers,maker code V39 DB2
+HRV|S-Metal|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#s-metal|V||vehicles or trailers,maker code V39 SM1
+HRV|Same Deutz-Fahr Žetelice|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#same-deutz-fahr-zetelice|V|agri|combine harvesters,maker code V35
+HRV|SIOP|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#siop|V||vehicles or trailers,maker code V39 GB7
+HRV|SMART FAB|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#smart-fab|V||vehicles or trailers,maker code V39 SF6
+HRV|STIM|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#stim|V||vehicles or trailers,maker code V39 CB1
+HRV|Škrlec i sinovi|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#skrlec-i-sinovi|V||vehicles or trailers,maker code V39 KB8
+HRV|TAMAR|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#tamar|V||vehicles or trailers,maker code V39 BB4
+HRV|Tehnomehanika|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#tehnomehanika|V||vehicles or trailers,maker code V39 DB4
+HRV|Tehnovar-metal|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#tehnovar-metal|V||vehicles or trailers,maker code V39 NB2
+HRV|Tepeš bravarski obrt|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#tepes-bravarski-obrt|V||vehicles or trailers,maker code V39 TP5
+HRV|Thermia|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#thermia|V||vehicles or trailers,maker code V39 DB5
+HRV|Timar promet|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#timar-promet|V||vehicles or trailers,maker code V39 RB4
+HRV|TLM-Promal|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#tlm-promal|V||vehicles or trailers,maker code V39 BB2
+HRV|Tomić|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#tomic|V||vehicles or trailers,maker code V39 DB6
+HRV|Torbarina|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#torbarina|V||vehicles or trailers,maker code V39 FB6
+HRV|Torpedo|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#torpedo|V||vehicles or trailers,maker code V32
+HRV|Trgošped International|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#trgosped-international|V||vehicles or trailers,maker code V39 GB9
+HRV|Tvornica autobusa Zagreb|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#tvornica-autobusa-zagreb|V|bus|buses,maker code V31
+HRV|Uniplast|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#uniplast|V||vehicles or trailers,maker code V39 UP1
+HRV|Vozila Zora|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#vozila-zora|V||vehicles or trailers,maker code V39 JB1
+HRV|VS CUSTOMS|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#vs-customs|V||vehicles or trailers,maker code V39 CB4
+HRV|Zvijezda 2005|https://data.gov.hr/ckan/dataset/proizvodjaci-vozila-dijelova#zvijezda-2005|V||vehicles or trailers,maker code V39 NB5
+HRV|AD Plastik|https://www.adplastik.hr/|P|car|plastic parts
+HRV|Boxmark Leather|https://www.boxmark.com/|P|car|leather for seats
+HRV|LTH Castings|https://www.lthcastings.com/|P|car|aluminium castings
+HRV|Monaris|https://monaris.hr/|P|car|rubber parts,hoses
+HRV|Eloda|https://eloda.hr/|P|car|electrical switches
+HRV|Feroimpex|https://www.feroimpex.hr/|P|car|bearing rings
+HRV|Kostel promet|https://kostelar.com/|P|car|headrests,armrests
+HRV|Lipik Glas|https://www.lipikglas.com/|P|car|windscreens,glass
+HRV|König Metall|https://www.koenigmetall.com/|P|car|metal parts
+HRV|Munja|https://www.munja.hr/|P|car,truck|batteries
+HRV|Gumiimpex|https://gumiimpex.hr/|P|truck,bus|retreaded tyres,rubber products
+HRV|Selk|https://selk.hr/|P||electronics
+HRV|Porsche Croatia|https://www.porschecroatia.hr/hr|I|car,van|Volkswagen,Audi,SEAT,Škoda,Cupra
+HRV|Hyundai Croatia|https://www.hyundai.hr/|I|car,van|Hyundai
+HRV|Toyota Croatia|https://www.toyota.hr/|I|car,van|Toyota,Lexus
+HRV|Ford Croatia|https://ford.hr/|I|car,van|Ford
+HRV|Nissan Croatia|https://www.nissan.hr/|I|car,van|Nissan
+HRV|Renault Croatia|https://www.renault.hr/|I|car,van|Renault
+HRV|Dacia Croatia|https://www.dacia.hr/|I|car|Dacia
+HRV|Mazda Croatia|https://www.mazda.hr/|I|car|Mazda
+HRV|Honda Ruting|https://www.honda.hr/|I|car,moto|Honda
+HRV|Suzuki Croatia|https://www.suzuki.hr/|I|car|Suzuki
+HRV|Mitsubishi Croatia|https://www.mitsubishi.hr/|I|car|Mitsubishi
+HRV|Star Import|https://www.mercedes-benz.hr/|I|car,van,truck,bus|Mercedes-Benz,Fuso,smart,EvoBus
+HRV|Panda|https://www.panda.hr/|I|car|Mahindra
+HRV|Novema Nova|https://www.novema-nova.hr/|I|moto|Suzuki / Triumph / Royal Enfield motorcycles
+HRV|Krk Moto|https://krkmoto.hr/|I|moto|Benelli,Kymco
+HRV|Panigale|https://www.ducati.hr/|I|moto|Ducati
+HRV|Autocommerce Hrvatska|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#autocommerce-hrvatska|I|car,van|Fiat,Alfa Romeo,Jeep,Lancia
+HRV|C Automobil Import|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#c-automobil-import|I|car,van|Citroën,DS
+HRV|P Automobil Import|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#p-automobil-import|I|car,van|Peugeot
+HRV|AW CRO Distribution|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#aw-cro-distribution|I|car,van|Opel,Chevrolet
+HRV|Tomić & Co|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#tomic-co|I|car|BMW,Mini
+HRV|KMAG|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#kmag|I|car|Kia,SsangYong
+HRV|VCAG|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#vcag|I|car|Volvo cars,Geely,Lynk & Co
+HRV|Wallis Adria|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#wallis-adria|I|car|Jaguar,Land Rover
+HRV|Omoda Adria|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#omoda-adria|I|car|Omoda,Jaecoo
+HRV|Grand Automotive Adriatic|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#grand-automotive-adriatic|I|car,van|MG,Maxus
+HRV|Piaggio Hrvatska|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#piaggio-hrvatska|I|moto,moped|Piaggio,Vespa,Aprilia,Moto Guzzi,Gilera
+HRV|Viktor Motosport|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#viktor-motosport|I|moto|KTM,Husqvarna
+HRV|Moto Futura|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#moto-futura|I|moto|Harley-Davidson
+HRV|TM Zagreb|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#tm-zagreb|I|moto|Yamaha
+HRV|Petran UMT|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#petran-umt|I|quad|Polaris,TGB
+HRV|Redagara|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#redagara|I|moto,moped|NIU,Zontes
+HRV|Pro Moto Rent|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#pro-moto-rent|I|moto|MV Agusta
+HRV|KAM i BUS Importer|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#kam-i-bus-importer|I|truck|Ford Trucks
+HRV|Auto Hrvatska (MAN Importer)|https://www.autohrvatska.hr/|I|truck,bus|MAN,Neoplan
+HRV|TTI|https://www.tti.hr/|I|truck|DAF
+HRV|Benussi|https://benussi.hr/|I|truck,van|Iveco,Astra,Piaggio vans
+HRV|Scania Croatia|https://www.scania.com/hr/hr/home.html|I|truck,bus|Scania
+HRV|Volvo Trucks Croatia|https://www.volvotrucks.hr/hr-hr/|I|truck|Volvo Trucks
+HRV|Renault Trucks Croatia|https://www.renault-trucks.hr/|I|truck|Renault Trucks
+HRV|Presečki Grupa|https://www.presecki.hr/|I|bus|Isuzu buses,VDL
+HRV|MB Zagreb|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#mb-zagreb|I|bus|Setra
+HRV|TCI Vozila|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#tci-vozila|I|trailer|Krone
+HRV|Schmitz Cargobull Croatia|https://dzm.gov.hr/istaknute-teme/homologacija-vozila-93/homologacija-vozila/dobavljaci-uvoznici-ovlasteni-za-izdavanje-potvrde-proizvodjaca/151?big=0#schmitz-cargobull-croatia|I|trailer|Schmitz Cargobull
+HRV|Hochstaffl|https://www.hochstaffl.com/hr/|I|trailer|Schwarzmüller
+HRV|Transport, prikolice i oprema|https://humbaur.hr/|I|trailer|Humbaur
+HRV|Tokić|https://www.tokic.hr/|D|car,truck|parts
+HRV|Silux|https://www.silux.hr/|D|car|parts
+HRV|CIAK|https://www.ciak.hr/|D|car,truck|batteries,parts
