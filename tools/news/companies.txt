@@ -243,3 +243,22 @@ Zetor|Czechia|Farm and building machines|https://www.zetor.cz/|https://www.zetor
 Bednar FMT|Czechia|Farm and building machines|https://www.bednar.com/|https://www.bednar.com/en/news/|Bednar FMT
 Agrostroj|Czechia|Parts and systems|https://www.agrostroj.cz/|https://www.agrostroj.cz/aktuality/|Agrostroj
 Eurowag|Czechia|Distributors|https://www.eurowag.com/|https://www.eurowag.com/news|Eurowag
+Wielton|Poland|Trucks and buses|https://wielton.com.pl/en|https://blog.wielton.com.pl/|Wielton
+Autosan|Poland|Trucks and buses|https://autosan.pl/|https://autosan.pl/o-nas/aktualnosci/|Autosan
+Bodex|Poland|Trucks and buses|https://www.bodex.com.pl/pl|https://www.bodex.com.pl/pl/blog|-
+Pronar|Poland|Farm and building machines|https://pronar.pl/|-|Pronar
+SaMASZ|Poland|Farm and building machines|https://www.samasz.pl/|https://www.samasz.pl/news|SaMASZ
+Agro-Masz|Poland|Farm and building machines|https://agro-masz.eu/|https://agro-masz.eu/aktualnosci/|Agro-Masz
+Inter Cars|Poland|Distributors|https://intercars.com.pl/|-|Inter Cars
+Auto Partner|Poland|Distributors|https://autopartner.com/|https://autopartner.com/aktualnosci/|-
+Martex|Poland|Distributors|https://www.martextruck.pl/|https://www.martextruck.pl/firma/aktualnosci|-
+Sanok Rubber|Poland|Parts and systems|https://www.sanokrubber.com/|https://sanokrubber.com/category/aktualnosci/|Sanok Rubber
+Leyland Trucks|United Kingdom|Trucks and buses|https://www.leylandtrucksltd.co.uk/|https://www.leylandtrucksltd.co.uk/en-gb/news-and-media|Leyland Trucks
+Alexander Dennis|United Kingdom|Trucks and buses|https://www.alexander-dennis.com/|-|Alexander Dennis
+Wrightbus|United Kingdom|Trucks and buses|https://wrightbus.com/|-|Wrightbus
+Mellor|United Kingdom|Trucks and buses|https://mellorbus.com/|https://mellorbus.com/latest-news/|-
+Montracon|United Kingdom|Trucks and buses|https://montracon.com/|https://montracon.com/news/|Montracon
+JCB|United Kingdom|Farm and building machines|https://www.jcb.com/|-|JCB
+BM Catalysts|United Kingdom|Parts and systems|https://bmcats.com/|https://bmcats.com/news/|BM Catalysts
+Totalkare|United Kingdom|Workshop tools|https://totalkare.co.uk/|https://totalkare.co.uk/news/all/|Totalkare
+Eclipse Technology|United Kingdom|Workshop tools|https://www.eclipse-tech.co.uk/|https://www.eclipse-tech.co.uk/news|-

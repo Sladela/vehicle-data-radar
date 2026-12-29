@@ -1504,3 +1504,558 @@ CZE|BMW Czech Republic|http://www.bmw.cz/|I|car,moto|BMW,Mini,test track
 CZE|Mercedes-Benz Cars Česká republika|https://www.mercedes-benz.cz/|I|car,van|Mercedes-Benz
 CZE|Robert Bosch odbytová|http://www.bosch.cz/|I|car,truck|parts,tools
 CZE|Advantage Cars|https://advantage-cars.cz/|D|car|car dealer
+POL|Inter Cars|https://intercars.com.pl/|D|car,truck,moto|spare parts,workshop equipment,Q-Service network
+POL|Auto Partner|https://autopartner.com/|D|car,moto|spare parts,Maxserwis network
+POL|Moto-Profil|https://moto-profil.pl/|D|car|spare parts,ProfiAuto network
+POL|Hart|https://www.hartphp.com.pl/|D|car|spare parts
+POL|Alliance Automotive Poland (Gordon)|https://allianceautomotive.pl/|D|car|spare parts
+POL|Auto Euro|https://www.autoeuro.com.pl/|D|car|spare parts
+POL|Autos|https://autos.com.pl/pl|D|truck,trailer,bus|truck parts,diagnostics,Jaltest
+POL|BSL Truck|https://www.bsltruck.pl/|D|truck,off|truck and machine parts
+POL|Hipol|https://hipol.com.pl/|D|car|spare parts
+POL|Inter Land|https://interland.com.pl/|D|car|spare parts
+POL|Kamar|https://mykamar.com/pl/|D|truck|truck parts
+POL|Martex|https://www.martextruck.pl/|D|truck,trailer,bus|truck parts
+POL|TNTP|https://www.tntp.pl/|D|truck|truck parts
+POL|Optimal|https://www.optimal.pl/|D|car|bearings
+POL|Winkler Polska|https://winkler.com/pl/|D|truck,trailer,bus|truck parts
+POL|GroupAuto Polska|https://groupautopolska.pl/|D|car,truck|buying group of distributors
+POL|Europart Polska|https://www.europart.net/pl/|D|truck,trailer,bus|truck parts
+POL|Opoltrans|https://www.opoltrans.com.pl/|D|truck,trailer|truck parts
+POL|Suder & Suder|https://www.suder.com.pl/|D|truck,bus|truck and bus parts
+POL|Tip-Topol|https://www.tiptopol.pl/|W|car,truck|tyre repair,workshop equipment
+POL|Granit Parts Polska|https://www.granit-parts.pl/|D|agri|parts for farm machines
+POL|Kramp Polska|https://www.kramp.com/shop-pl/pl|D|agri|parts for farm machines
+POL|Agrorami|https://www.agrorami.pl/|D|agri|parts for farm machines
+POL|Bromsok|https://bromsok-trucks.pl/|P|truck|brake calipers,remanufacturing
+POL|Bilstein Group Polska|https://www.bilsteingroup.com/pl/|P|car,truck|Febi,SWAG,Blue Print
+POL|Borg Automotive|https://borgautomotive-reman.com/|P|car|remanufactured starters,calipers
+POL|Asmet|https://asmet.eu/|P|car|exhaust systems
+POL|Art-Motor|http://www.art-motor.pl/|P|car|metal parts
+POL|Antalex|https://www.antalex.pl/|P|car|remanufactured rear axles
+POL|Bosal Poland|https://www.bosal.com/en|P|car|exhaust systems,tow bars
+POL|Brembo Poland|https://www.brembo.com/pl|P|car,truck|brake discs and systems
+POL|Clarios Poland|https://www.clarios.com/|P|car|batteries
+POL|Dinex Polska|https://www.dinex.pl/|P|truck|exhaust systems
+POL|DMS7|https://dms7.pl/|P|car|gearbox parts,remanufacturing
+POL|EFT Group|https://eftgroup.pl/|D|truck,trailer|tool boxes,load securing
+POL|EinParts|https://einparts.pl/|D|car|lighting,spare parts
+POL|Elerte|https://elerte.pl/|P|car,truck|remanufactured brake calipers
+POL|Exmot|https://exmot.pl/|P|truck,agri,off|filters
+POL|Exide Technologies Poland|https://www.exidegroup.com/pl/pl|P|car,truck|batteries
+POL|FAST Original|http://www.fastoriginal.eu/|P|van|parts for vans
+POL|Florimex|http://www.florimex.pl/pl/|P|car|wheel arches,engine covers
+POL|Hella Polska|https://www.hella.com/hella-pl/pl/index.html|P|car,truck|lamps,electronics
+POL|Hengst Filter Polska|https://www.hengst.com/en/home|P|car,truck|filters
+POL|Highway Automotive|https://highwayautomotive.eu/pl/|D|car|spare parts
+POL|Horpol|https://horpol.pl/|P|truck,trailer,agri|lamps
+POL|IHR Warszawa|https://ihr.com.pl/|D|car|spare parts
+POL|Iskra Kielce|http://www.iskra-kielce.pl/|P|car|spark plugs,glow plugs
+POL|Jenox|https://www.jenox-akumulatory.pl/pl/start|P|car,truck|batteries
+POL|Kampol|http://www.kampolsj.com/|P|car|brake shoes
+POL|KODE Turbo|https://kodeturbo.com/|P|car|turbocharger parts
+POL|KYB Polska|https://kyb-europe.com/polska/|P|car|shock absorbers
+POL|Lauber|https://lauber.pl/|P|car|remanufactured parts,lab
+POL|Madejski|https://madejski.com.pl/|D|off,agri|hydraulics
+POL|Mahle Polska|https://www.pl.mahle.com/pl/|P|car,truck|pistons,filters,thermal parts
+POL|MANN+HUMMEL FT Poland|https://mann-hummel-ft.pl/pl|P|car,truck|Wix and Filtron filters
+POL|Merit Automotive|https://www.merit-automotive.com/|P|car|electronics
+POL|Moto Remo|https://motoremo.pl/|P|car,truck|remanufactured turbochargers
+POL|Nissens Polska|https://nissens.com.pl/|P|car,truck|radiators
+POL|NRF Poland|https://www.nrf.eu/|P|car,truck|radiators
+POL|Odyssey Automotive|http://www.odysseyautomotive.com/|P|car,van|body panels
+POL|Orion|https://exhaust.pl/|P|car|exhaust mounting parts
+POL|Oximo|https://www.oximo.pl/|P|car|wiper blades
+POL|FŁT Kraśnik|https://www.flt.krasnik.pl/|P|car,truck,agri|bearings
+POL|Phillips Europe|https://phillips-europe.com/|P|truck,trailer|electrical and air connectors
+POL|Polmo Łomianki|https://polmosa.com.pl/|P|truck,bus|metal parts
+POL|PolStarter|http://www.polstarter.pl/|P|car|starters,alternators
+POL|Recar Automotive|https://www.recarautomotive.pl/|P|car|remanufactured gearboxes
+POL|Remanglobal|https://remanglobal.com/|D|car|automatic gearbox parts
+POL|Remante Poland|https://www.remante.com/|P|car|remanufactured parts
+POL|Rotinger|https://rotinger.com/pl/|P|car|brake discs
+POL|Tedgum|https://www.tedgum.pl/pl/|P|car,truck|rubber and metal parts
+POL|TMD Friction Polska|https://tmdfriction.com/|P|car,truck|brake linings
+POL|Tomex Brakes|https://tomexbrakes.pl/|P|car,truck|brake pads,brake shoes
+POL|Tri-Ring International Polska|https://triring.pl/|P|truck|truck parts
+POL|Valeo Service Polska|https://www.valeoservice.pl/pl|P|car,truck|clutches,lamps,wipers
+POL|Vanstar|https://vanstar.pl/|P|car|exhaust systems
+POL|VOSS Automotive Polska|https://www.voss.pl/|P|car,truck|line systems
+POL|WP|https://wpcompany.pl/|P|car|brake pipes
+POL|Wesem|https://www.wesem.pl/|P|agri,car,off|lamps
+POL|Wuzetem|https://www.wuzetem.pl/|P|truck,agri|injection parts
+POL|Xton|https://xton.pl/|W|car,truck|DPF cleaning machines
+POL|ZF Polska|https://www.zf.com/poland/pl/company/company.html|P|car,truck|brakes,steering,gearboxes
+POL|Suckert|https://suckert.com.pl/|P|truck,trailer|U-bolts for springs
+POL|Lumag|https://www.lumag.pl/|P|truck,trailer|brake linings
+POL|Fomar|https://www.fomar.com.pl/|P|truck,agri|friction materials
+POL|Sanok Rubber|https://www.sanokrubber.com/|P|car,agri|rubber parts,belts
+POL|Boryszew Maflow|https://www.maflow.com/|P|car|air conditioning lines
+POL|Mikrotronik|https://www.mikrotronik.pl/|W|truck|tachograph equipment
+POL|Teksid Iron Poland|https://www.teksid.com/|P|car|castings
+POL|Dębica (Goodyear)|https://www.debica.com.pl/|P|car,truck|tyres
+POL|Bridgestone Poznań|https://www.bridgestone.pl/|P|car,truck,agri|tyres
+POL|Michelin Polska|https://www.michelin.pl/|P|car,truck,agri|tyres
+POL|Orlen Oil|https://www.orlenoil.pl/|P|car,truck,agri|lubricants
+POL|Lotos Oil|https://www.lotosoil.pl/|P|car,truck|lubricants
+POL|K2 (Melle)|https://k2.com.pl/|P|car|car care
+POL|TEXA Poland|https://www.texapoland.pl/|W|car,truck,agri|diagnostics
+POL|Coframa|https://coframa.pl/|W|car,truck|lifts,tyre equipment
+POL|Italcom|https://italcom.com.pl/|W|car,truck|workshop equipment
+POL|Unimetal|https://unimetal-moto.com/|W|car,truck|inspection lines
+POL|Precyzja|http://precyzja.pl/|W|car,truck|wheel alignment
+POL|Precyzja Service|https://www.precyzja-service.pl/|W|car,truck|inspection equipment
+POL|Sosnowski|https://www.sosnowski.pl/|W|car,truck|workshop equipment
+POL|WSOP|https://www.wsop.pl/|W|car,truck|inspection lines
+POL|Josam Polska|https://www.josam.pl/|W|truck|truck alignment and frame straightening
+POL|Fudim Polmo|https://www.fudim.com/|W|car,truck|inspection lines
+POL|Werther International Polska|https://www.werther.pl/|W|car,truck|lifts,tyre equipment
+POL|Herkules|https://www.herkules.pl/|W|car|body repair equipment
+POL|Uni-Trol|https://www.unitrol.pl/|W|car,truck|wheel balancers
+POL|Inter-Auto-Technika|https://www.inter-auto-technika.com.pl/|W|car,truck|inspection equipment
+POL|Elwico|https://www.elwico.com.pl/|W|car,truck|lifts
+POL|Launch Polska|https://launch.pl/|W|car,truck|diagnostics,lifts
+POL|Magneti Marelli Aftermarket Polska|http://www.magnetimarelli-checkstar.pl/|W|car|diagnostics,parts,Checkstar network
+POL|Truck Experts|https://truck-experts.pl/|W|truck|diagnostics,Jaltest
+POL|Tekson|https://tekson.pl/|W|truck|tachograph testers
+POL|INELO|https://inelo.com/pl/|O|truck|tachograph software,telematics
+POL|Yanosik|https://yanosik.pl/|O|car|driver app
+POL|Trans.eu|https://www.trans.eu/pl/|O|truck|freight exchange
+POL|Zasław|https://www.zaslaw.pl/|B|trailer,truck,agri|trailers,tippers,bodies
+POL|KH-kipper|https://www.kh-kipper.pl/|B|truck,trailer|tipper bodies
+POL|Emtech|https://www.emtech.com.pl/|B|trailer|low loaders
+POL|CMT Chojnice|https://cmt.com.pl/|B|trailer|trailers
+POL|Igloocar|https://www.igloocar.com/pl-pl|B|truck,trailer|refrigerated bodies
+POL|Gniotpol|https://www.gniotpol.pl/|B|trailer,van|trailers,van bodies
+POL|Plandex|https://www.plandex.pl/|B|truck,trailer,van|bodies
+POL|Niewiadów|https://www.niewiadow.pl/|B|trailer|caravans,light trailers
+POL|Brenderup Polska|https://www.brenderup.com/pl|B|trailer|light trailers
+POL|Lorries|https://lorries.pl/|B|trailer|light trailers
+POL|Blyss|https://www.blyss.pl/|B|trailer|light trailers
+POL|WISS|https://www.wiss.com.pl/|B|truck|fire engines
+POL|Stolarczyk|https://www.stolarczyk.com/|B|truck|fire engines
+POL|Szczęśniak|https://psszczesniak.pl/|B|truck|special vehicles,fire engines
+POL|Melex|https://www.melex.com.pl/|V|car,off|electric vehicles
+POL|Jelcz|https://www.jelcz.com.pl/|V|truck|military trucks
+POL|AGCO Polska|https://www.agcocorp.com/|I|agri|Fendt,Massey Ferguson,Valtra
+POL|Agro-Masz|https://www.agro-masz.eu/|V|agri|soil machines,seed drills
+POL|Bury|https://bury.com.pl/|V|agri|sprayers
+POL|Interhandler|https://www.interhandler.pl/|I|agri,off|JCB
+POL|John Deere Polska|https://www.deere.pl/|I|agri|John Deere
+POL|Joskin Polska|https://www.joskin.com/pl|V|agri|farm trailers
+POL|Kuhn Maszyny Rolnicze|https://www.kuhn.com.pl/|I|agri|Kuhn
+POL|KFMR Krukowiak|https://krukowiak.com.pl/|V|agri|sprayers
+POL|Kverneland Group Polska|https://pl.kverneland.com/|I|agri|Kverneland
+POL|Maschio Gaspardo Poland|https://www.maschio.com/pl|I|agri|Maschio Gaspardo
+POL|Raitech|https://raitech.pl/|I|agri|farm machines
+POL|Riela Polska|https://riela.pl/|V|agri|grain dryers
+POL|Metal-Fach|https://metalfach.com.pl/|V|agri|balers,trailers,loaders
+POL|SaMASZ|https://samasz.pl/|V|agri|mowers
+POL|Sipma|https://sipma.pl/|V|agri|balers
+POL|Unia|https://www.uniagroup.com/|V|agri|soil machines,seed drills
+POL|Mandam|https://mandam.com.pl/|V|agri|soil machines
+POL|Rolmako|https://rolmako.pl/|V|agri|soil machines
+POL|Weremczuk|https://weremczukagro.pl/|V|agri|seed drills
+POL|Cynkomet|https://cynkomet.pl/|V|agri,trailer|farm trailers
+POL|Farmtrac Tractors Europe|https://farmtrac.com.pl/|V|agri|tractors
+POL|Claas Polska|https://www.claas.pl/|I|agri|Claas
+POL|Korbanek|https://korbanek.pl/|I|agri|farm machines
+POL|Fricke Maszyny Rolnicze|https://www.fricke.pl/|D|agri|farm machines
+POL|Liugong Dressta Machinery|https://www.dressta.com/|V|off|bulldozers
+POL|Huta Stalowa Wola|https://www.hsw.pl/|V|off,truck|defence vehicles
+POL|Bergerat Monnoyeur Poland|https://www.b-m.pl/|I|off|Caterpillar
+POL|BMW Polska|https://www.bmw.pl/|I|car,moto|BMW
+POL|DAF Trucks Polska|https://www.daftrucks.pl/|I|truck|DAF
+POL|Mercedes-Benz Polska|https://www.mercedes-benz.pl/|I|car,van|Mercedes-Benz
+POL|Daimler Truck Polska|https://www.mercedes-benz-trucks.com/pl_PL/home.html|I|truck|Mercedes-Benz Trucks
+POL|Ford Polska|https://www.ford.pl/|I|car,van|Ford
+POL|Honda Poland|https://www.honda.pl/|I|car,moto|Honda
+POL|Hyundai Motor Poland|https://www.hyundai.com/pl|I|car|Hyundai
+POL|Inchcape JLR Poland|https://www.landrover.pl/|I|car|Jaguar,Land Rover
+POL|Isuzu Automotive Polska|https://www.isuzu.com.pl/|I|car|Isuzu pick-ups
+POL|Isuzu Trucks Polska|https://www.isuzutrucks.pl/|I|truck|Isuzu trucks
+POL|Iveco Poland|https://www.iveco.com/poland/|I|truck,van,bus|Iveco
+POL|BAIC Auto Polska|https://www.baic-auto.pl/|I|car|BAIC
+POL|JAC Polska|https://www.jacpolska.pl/|I|car|JAC
+POL|Kia Polska|https://www.kia.com/pl/|I|car|Kia
+POL|Kawasaki Polska|https://www.kawasaki.pl/|I|moto|Kawasaki
+POL|Almot Junak|https://www.junak.com.pl/|V|moto,moped|Junak
+POL|Romet|https://romet.pl/|V|bike,moped,moto|bicycles,mopeds
+POL|Kross|https://kross.eu/pl|V|bike|bicycles
+POL|MG Motor Poland|https://www.mgmotor.pl/|I|car|MG
+POL|Mazda Motor Poland|https://www.mazda.pl/|I|car|Mazda
+POL|Nissan Polska|https://www.nissan.pl/|I|car,van|Nissan
+POL|Mitsubishi Polska|https://www.mitsubishi.pl/|I|car|Mitsubishi
+POL|Renault Polska|https://www.renault.pl/|I|car,van|Renault
+POL|Dacia Polska|https://www.dacia.pl/|I|car|Dacia
+POL|Renault Trucks Polska|https://www.renault-trucks.pl/|I|truck,van|Renault Trucks
+POL|Scania Polska|https://www.scania.com/pl/pl/home.html|I|truck,bus|Scania
+POL|Subaru Import Polska|https://www.subaru.pl/|I|car|Subaru
+POL|Suzuki Motor Poland|https://suzuki.pl/|I|car,moto|Suzuki
+POL|Toyota Central Europe|https://www.toyota.pl/|I|car,van|Toyota,Lexus
+POL|Toyota Motor Manufacturing Poland|https://www.toyotapl.com/|P|car|engines,gearboxes
+POL|Volkswagen Poznań|https://www.volkswagen-poznan.pl/|V|van|Caddy,Crafter
+POL|Volkswagen Group Polska|https://www.vw-group.pl/|I|car,van|Volkswagen,Audi,Škoda,SEAT,Cupra,Porsche
+POL|Volvo Car Poland|https://www.volvocars.com/pl/|I|car|Volvo
+POL|Volvo Trucks Polska|https://www.volvotrucks.pl/|I|truck,bus|Volvo Trucks
+POL|MAN Truck & Bus Polska|https://www.man.eu/pl/pl/homepage.html|I|truck,bus|MAN
+POL|Stellantis Polska|https://www.stellantis.com/|I|car,van|Peugeot,Citroën,Opel,Fiat
+POL|Yamaha Motor Polska|https://www.yamaha-motor.eu/pl/pl/|I|moto,moped,quad|Yamaha
+POL|Greenso|https://greenso.pl/|D|moto|motorcycles
+POL|Moto Wektor|https://www.motowektor.pl/|B|van|bodies for vans
+POL|Motor-Land (Kymco)|https://www.motor-land.pl/|I|moto,moped|Kymco
+POL|Krone Trailer Polska|https://www.krone-trailer.com/|I|trailer|Krone
+POL|Kögel Trailer Polska|https://www.koegel.com/pl/|I|trailer|Kögel
+POL|LG Energy Solution Wrocław|https://www.lgensol.pl/|P|car|batteries for electric cars
+POL|EuroWarsztat|https://eurowarsztat.pl/|O|car|workshop network
+POL|First Stop Polska|https://www.firststop.pl/|D|car,truck|tyres,workshop network
+POL|O.K. Serwis|https://www.okserwis.pl/|O|car|workshop network
+POL|Nexus Auto Polska|https://nexusautopolska.pl/|O|car|workshop network
+POL|NexDrive|http://www.nexdrive.pl/|O|car|electric car workshop network
+POL|Top Truck Polska|http://www.top-truck.pl/|O|truck|truck workshop network
+POL|MotoData|https://www.motodata.com.pl/|O|car|market research
+POL|Allegro|https://about.allegro.eu/pl|D|car|online marketplace
+POL|Oponeo|https://www.oponeo.pl/|D|car,truck,moto|online tyre shop
+POL|Dekra Polska|https://www.dekra.pl/|O|car,truck|vehicle inspection
+POL|TÜV Rheinland Polska|https://www.tuv.pl/|O|car,truck|testing
+GBR|HGV Direct|https://hgvdirect.co.uk/|D|truck,trailer|truck and trailer parts,workshop equipment
+GBR|LKQ Digraph|https://ukandireland.lkqeurope.com/businesses/lkq-digraph|D|truck,trailer|truck and trailer parts
+GBR|UPG UK & Ireland|https://www.upgglobal.co.uk/|D|truck|truck parts
+GBR|Universal Components|https://ucukltd.com/en|D|truck,trailer|truck and trailer parts
+GBR|SDC Truck & Trailer Parts|https://www.sdctruckandtrailerparts.com/|D|truck,trailer|truck and trailer parts
+GBR|Partic Motor Spares|https://partic.co.uk/|D|truck,bus,trailer|truck, bus and trailer parts
+GBR|Fleet Factors|https://www.fleetfactors.co.uk/|D|truck,trailer|truck and trailer parts
+GBR|Europart UK|https://www.europart.net/en/|D|truck,trailer|truck parts
+GBR|BPW Limited|https://www.bpw.co.uk/|P|trailer|axles and suspensions
+GBR|SAF-Holland UK|https://safholland.com/|P|trailer|axles,couplings
+GBR|Truckeast|https://www.truckeast.co.uk/|D|truck|Scania dealer
+GBR|Keltruck|https://keltruck.com/|D|truck,bus|Scania dealer
+GBR|Motus Commercials|https://www.motuscommercials.co.uk/|D|truck,van|DAF,MAN,Iveco dealer
+GBR|Ballyvesey Holdings|https://www.ballyveseyholdings.com/|O|truck,trailer|dealers,trailers
+GBR|LKQ UK & Ireland|https://ukandireland.lkqeurope.com/|D|car,truck|spare parts
+GBR|Alliance Automotive UK|https://allianceautomotivegroup.eu/|D|car,truck|spare parts,NAPA,GroupAuto
+GBR|GSF Car Parts|https://www.gsfcarparts.com/|D|car|spare parts
+GBR|Motor Parts Direct|https://www.mpdonline.co.uk/|D|car|spare parts
+GBR|A1 Motor Stores|https://www.a1motorstores.com/|D|car|spare parts,shops
+GBR|CD Group|https://cd-group.com/|D|car|spare parts
+GBR|PDP Group|https://www.pdpgroup.co.uk/|D|car|spare parts
+GBR|Factor Group 7|https://fg7.co.uk/|D|car|buying group
+GBR|IFA buying group|https://www.imtfa.co.uk/|D|car|buying group
+GBR|Marathon Warehouse Distribution|http://www.mwd.uk.com/|D|car|spare parts
+GBR|Alliance Automotive Logistics|https://allianceautomotive.co.uk/|D|car|spare parts
+GBR|Halfords|https://www.halfords.com/|D|car,bike|shops,workshops
+GBR|Autodoc UK|https://www.autodoc.co.uk/|D|car|online parts shop
+GBR|TPS (Trade Parts Specialists)|https://www.tps.trade/|D|car|Volkswagen Group parts
+GBR|3D Group|https://3dgroupuk.com/|D|car|keys and locks
+GBR|Alco Filters UK|https://www.alcofilters.com/en-gb/home/|P|car,truck|filters
+GBR|AME Auto|https://ameauto.co.uk/|D|car|spare parts
+GBR|Apec Automotive|https://apecautomotive.co.uk/|P|car|brakes,suspension
+GBR|AS-PL UK|https://as-pl.com/en/main|D|car,truck,agri|starters,alternators
+GBR|BM Catalysts|https://www.bmcatalysts.co.uk/|P|car|catalytic converters,DPF
+GBR|Banner Batteries GB|https://www.bannerbatterien.com/en-gb/Home|D|car,truck|batteries
+GBR|Bilstein Group UK|https://www.bilsteingroup.com/en/|D|car,truck|Febi,Blue Print,SWAG
+GBR|Carwood|https://carwood.co.uk/|P|truck,car,off|remanufactured parts,diesel injection
+GBR|Cataclean|https://cataclean.com/|P|car|fuel additives
+GBR|Clarios UK|https://www.clarios.com/|P|car,truck|batteries
+GBR|Comline|https://www.comline.uk.com/|P|car|brakes,filters,suspension
+GBR|Diesel Technic UK & Ireland|https://www.dieseltechnic.com/en/|D|truck,trailer,bus|DT Spare Parts,Siegel
+GBR|DRiV UK|https://www.drivparts.com/en-gb/|P|car,truck|Monroe,Ferodo,Moog
+GBR|Elta Automotive|https://eltaeurope.com/|P|car|sensors,lighting,electrical parts
+GBR|Emotive Group|http://www.emotive.group/|D|car|parts and accessories
+GBR|Equip Global Supplies|https://www.equipglobalsupplies.com/|D|car|parts and consumables
+GBR|Eurocams|https://eurocams.co.uk/|P|car|camshafts,valve parts
+GBR|European Exhaust & Catalyst|https://eurocats.co.uk/|P|car|exhausts,catalytic converters
+GBR|Exol Lubricants|https://www.exol-lubricants.com/|P|car,truck,agri|lubricants
+GBR|Morris Lubricants|https://www.morrislubricants.co.uk/|P|car,truck,agri|lubricants
+GBR|Millers Oils|https://www.millersoils.co.uk/|P|car,truck|lubricants
+GBR|Fuchs UK|https://www.fuchs.com/uk/en/|P|car,truck,agri|lubricants
+GBR|Ring Automotive|https://www.ringautomotive.com/|P|car|bulbs,inspection lamps
+GBR|Osram Automotive UK|https://www.osram.co.uk/|P|car|bulbs
+GBR|Durite|https://www.durite.co.uk/|P|truck,car|electrical parts
+GBR|Brigade Electronics|https://brigade-electronics.com/|P|truck,bus,off|vehicle safety systems
+GBR|Haldex UK|https://www.haldex.com/|P|truck,trailer|brake systems
+GBR|Knorr-Bremse UK|https://www.knorr-bremse.co.uk/|P|truck,bus,trailer|brake systems
+GBR|JOST UK|https://www.jost-world.com/en/|P|truck,trailer|fifth wheels
+GBR|Juratek|https://www.juratek.com/|P|truck,trailer,car|brake parts
+GBR|Roadlink International|https://www.roadlink-international.co.uk/|P|truck,trailer|brake parts
+GBR|Knott-Avonride|https://www.knottuk.com/|P|trailer|axles,couplings
+GBR|AL-KO UK|https://www.alko-tech.com/|P|trailer|axles,chassis
+GBR|Witter Towbars|https://www.witter-towbars.co.uk/|P|car,van|tow bars
+GBR|TMD Friction UK|https://tmdfriction.com/|P|car,truck|brake linings
+GBR|EBC Brakes|https://ebcbrakes.com/|P|car,moto|brake pads and discs
+GBR|Alcon Components|https://www.alcon.co.uk/|P|car,truck|brakes,clutches
+GBR|Unipart Group|https://www.unipart.com/|P|car,truck|parts and logistics
+GBR|Shield Batteries|https://www.shieldbatteries.co.uk/|P|car,truck|batteries
+GBR|Ecobat Battery UK|https://ecobat.com/|D|car,truck|batteries
+GBR|Yuasa Battery Sales UK|https://www.yuasa.co.uk/|P|car,moto,truck|batteries
+GBR|Autoglass|https://www.autoglass.co.uk/|D|car|glass repair
+GBR|Cummins UK|https://www.cummins.com/en/eu|P|truck,off,bus|engines,turbochargers
+GBR|Perkins Engines|https://www.perkins.com/|P|agri,off|engines
+GBR|Turbo Technics|https://www.turbotechnics.com/|P|car|turbochargers
+GBR|Melett|https://www.melett.com/|P|car,truck|turbocharger parts
+GBR|Continental Tyre Group UK|https://www.continental-tyres.co.uk/|P|car,truck|tyres
+GBR|Michelin UK|https://www.michelin.co.uk/|P|car,truck,agri|tyres
+GBR|Bridgestone UK|https://www.bridgestone.co.uk/|P|car,truck|tyres
+GBR|Goodyear UK|https://www.goodyear.eu/en_gb/consumer.html|P|car,truck|tyres
+GBR|Kirkby Tyres|https://www.kirkbytyres.co.uk/|D|agri,truck|tyres
+GBR|Stapleton's Tyre Services|https://www.stapletons-tyres.co.uk/|D|car,truck|tyres
+GBR|Micheldever Tyre Services|https://www.micheldever.co.uk/|D|car|tyres
+GBR|SDC Trailers|https://www.sdctrailers.com/|B|trailer|semi-trailers
+GBR|Tiger Trailers|https://www.tiger-trailers.com/|B|trailer,truck|semi-trailers,truck bodies
+GBR|Don-Bur|https://www.donbur.co.uk/|B|trailer,truck|semi-trailers,truck bodies
+GBR|Montracon|https://www.montracon.com/|B|trailer|semi-trailers
+GBR|Lawrence David|https://www.lawrencedavid.com/|B|trailer,truck|semi-trailers,truck bodies
+GBR|Gray & Adams|https://www.gray-adams.com/|B|trailer,truck|refrigerated trailers and bodies
+GBR|Dennison Trailers|https://www.dennisontrailers.com/|B|trailer|skeletal trailers
+GBR|Paneltex|https://www.paneltex.co.uk/|B|truck,van|refrigerated bodies
+GBR|Solomon Commercials|https://www.solomoncommercials.com/|B|truck,van|refrigerated bodies
+GBR|Wilcox Commercial Vehicles|https://www.wilcox.uk.com/|B|trailer,truck|tippers
+GBR|Thompsons UK|https://www.thompsonsuk.com/|B|truck|tipper bodies
+GBR|Andover Trailers|https://www.andovertrailers.co.uk/|B|trailer|low loaders
+GBR|King Trailers|https://www.kingtrailers.com/|B|trailer|low loaders
+GBR|Rothdean|https://www.rothdean.com/|B|trailer|trailers
+GBR|Ifor Williams Trailers|https://www.iwt.co.uk/|B|trailer|light trailers
+GBR|Brian James Trailers|https://www.brianjames.co.uk/|B|trailer|car transporters
+GBR|Bevan Group|https://www.bevangroup.com/|B|truck,van|truck and van bodies
+GBR|Boughton Engineering|https://www.boughtonengineering.com/|B|truck|hookloaders,skip loaders
+GBR|Hyva UK|https://www.hyva.com/|P|truck|tipper hydraulics
+GBR|Dennis Eagle|https://www.dennis-eagle.co.uk/|V|truck|refuse trucks
+GBR|Bucher Municipal UK|https://www.buchermunicipal.com/|B|truck,off|sweepers
+GBR|Scarab Sweepers|https://www.scarab-sweepers.com/|B|truck,off|sweepers
+GBR|Emergency One|https://www.emergencyone.co.uk/|B|truck|fire engines
+GBR|Angloco|https://www.angloco.co.uk/|B|truck|fire engines
+GBR|Bott|https://www.bottltd.co.uk/|B|van|van racking
+GBR|Penman|https://www.penman.co.uk/|B|truck,van|special vehicles
+GBR|Dhollandia UK|https://www.dhollandia.com/gb/en|P|truck|tail lifts
+GBR|Swift Group|https://www.swiftgroup.co.uk/|B|trailer,car|caravans,motorhomes
+GBR|Bailey of Bristol|https://www.baileyofbristol.co.uk/|B|trailer,car|caravans,motorhomes
+GBR|Coachman Caravans|https://www.coachman.co.uk/|B|trailer|caravans
+GBR|Elddis (Erwin Hymer Group UK)|https://www.elddis.co.uk/|B|trailer,car|caravans,motorhomes
+GBR|Mellor Coachcraft|https://www.mellorbus.com/|V|bus|minibuses
+GBR|Treka Bus|https://www.trekabus.com/|V|bus|minibuses
+GBR|Equipmake|https://www.equipmake.co.uk/|P|bus,truck|electric drivetrains
+GBR|Terberg DTS UK|https://www.terbergdts.co.uk/|I|truck|terminal tractors
+GBR|DAF Trucks UK|https://www.daf.co.uk/|I|truck|DAF
+GBR|Scania Great Britain|https://www.scania.com/uk/en/home.html|I|truck,bus|Scania
+GBR|MAN Truck & Bus UK|https://www.man.eu/uk/|I|truck,bus,van|MAN
+GBR|Volvo Trucks UK & Ireland|https://www.volvotrucks.co.uk/|I|truck|Volvo Trucks
+GBR|Renault Trucks UK|https://www.renault-trucks.co.uk/|I|truck,van|Renault Trucks
+GBR|Mercedes-Benz Trucks UK|https://www.mercedes-benz-trucks.com/en_GB/home.html|I|truck|Mercedes-Benz Trucks
+GBR|Isuzu Truck UK|https://www.isuzutruck.co.uk/|I|truck|Isuzu
+GBR|Isuzu UK|https://www.isuzu.co.uk/|I|car|Isuzu pick-ups
+GBR|BMW UK|https://www.bmw.co.uk/|I|car|BMW
+GBR|Volkswagen Group UK|https://www.volkswagen.co.uk/|I|car,van|Volkswagen
+GBR|Audi UK|https://www.audi.co.uk/|I|car|Audi
+GBR|Škoda UK|https://www.skoda.co.uk/|I|car|Škoda
+GBR|SEAT UK|https://www.seat.co.uk/|I|car|SEAT,Cupra
+GBR|Renault UK|https://www.renault.co.uk/|I|car,van|Renault
+GBR|Dacia UK|https://www.dacia.co.uk/|I|car|Dacia
+GBR|Peugeot UK|https://www.peugeot.co.uk/|I|car,van|Peugeot
+GBR|Citroën UK|https://www.citroen.co.uk/|I|car,van|Citroën
+GBR|Fiat UK|https://www.fiat.co.uk/|I|car,van|Fiat
+GBR|Toyota GB|https://www.toyota.co.uk/|I|car,van|Toyota,Lexus
+GBR|Honda UK|https://www.honda.co.uk/|I|car,moto|Honda
+GBR|Hyundai UK|https://www.hyundai.com/uk/en.html|I|car|Hyundai
+GBR|Kia UK|https://www.kia.com/uk/|I|car|Kia
+GBR|Mazda UK|https://www.mazda.co.uk/|I|car|Mazda
+GBR|Suzuki GB|https://www.suzuki.co.uk/|I|car,moto|Suzuki
+GBR|Subaru UK|https://www.subaru.co.uk/|I|car|Subaru
+GBR|KGM UK|https://www.kgm-motors.co.uk/|I|car|KGM
+GBR|BYD UK|https://www.byd.com/uk|I|car|BYD
+GBR|Jaguar Land Rover|https://www.jaguarlandrover.com/|V|car|Jaguar,Land Rover
+GBR|Lotus Cars|https://www.lotuscars.com/|V|car|sports cars
+GBR|Ineos Automotive|https://ineosgrenadier.com/|V|car|Grenadier
+GBR|Royal Enfield UK|https://www.royalenfield.com/uk/en/|I|moto|motorcycles
+GBR|Norton Motorcycles|https://nortonmotorcycles.com/|V|moto|motorcycles
+GBR|CCM Motorcycles|https://www.ccm-motorcycles.com/|V|moto|motorcycles
+GBR|Yamaha Motor UK|https://www.yamaha-motor.eu/gb/en/|I|moto,moped|Yamaha
+GBR|Kawasaki UK|https://www.kawasaki.co.uk/|I|moto|Kawasaki
+GBR|Hope Technology|https://www.hopetech.com/|P|bike|bicycle parts
+GBR|Madison|https://www.madison.co.uk/|D|bike|bicycle parts
+GBR|John Deere UK|https://www.deere.co.uk/|I|agri|John Deere
+GBR|AGCO UK (Massey Ferguson)|https://www.masseyferguson.com/en_gb.html|I|agri|Massey Ferguson
+GBR|CNH UK (New Holland Basildon)|https://agriculture.newholland.com/en-gb/europe|V|agri|tractors
+GBR|Claas UK|https://www.claas.co.uk/|I|agri|Claas
+GBR|Kubota UK|https://kuk.kubota-eu.com/|I|agri,off|Kubota
+GBR|Kuhn Farm Machinery UK|https://www.kuhn.co.uk/|I|agri|Kuhn
+GBR|McConnel|https://www.mcconnel.com/|V|agri|hedge cutters
+GBR|Bomford Turner|https://www.bomford-turner.com/|V|agri|hedge cutters
+GBR|Spearhead|https://www.spearheadmachinery.com/|V|agri|mowers
+GBR|Cousins of Emneth|https://www.cousinsofemneth.co.uk/|V|agri|soil machines
+GBR|Dale Drills|https://www.daledrills.com/|V|agri|seed drills
+GBR|Teagle Machinery|https://www.teagle.co.uk/|V|agri|bale processors,spreaders
+GBR|Richard Western|https://www.richardwestern.co.uk/|V|agri,trailer|farm trailers
+GBR|Bailey Trailers|https://www.baileytrailers.co.uk/|V|agri,trailer|farm trailers
+GBR|Marshall Trailers|https://www.marshall-trailers.co.uk/|V|agri,trailer|farm trailers
+GBR|Garford Farm Machinery|https://garford.com/|V|agri|row crop hoes
+GBR|Househam Sprayers|https://www.househam.com/|V|agri|sprayers
+GBR|Knight Farm Machinery|https://www.knight-ltd.co.uk/|V|agri|sprayers
+GBR|Shelbourne Reynolds|https://www.shelbourne.com/|V|agri|stripper headers
+GBR|Standen Engineering|https://www.standen.co.uk/|V|agri|potato machines
+GBR|Manitou UK|https://www.manitou.com/en-GB|I|agri,off|telehandlers
+GBR|Kramp UK|https://www.kramp.com/shop-gb/en|D|agri|parts for farm machines
+GBR|Granit Parts UK|https://www.granit-parts.co.uk/|D|agri|parts for farm machines
+GBR|Bepco UK|https://www.bepcoparts.com/|D|agri|tractor parts
+GBR|Finning UK & Ireland|https://www.finning.com/en_GB.html|I|off|Caterpillar
+GBR|Komatsu UK|https://www.komatsu.eu/en|V|off|excavators
+GBR|Powerscreen|https://www.powerscreen.com/|V|off|crushers and screens
+GBR|Thwaites|https://www.thwaitesdumpers.co.uk/|V|off|dumpers
+GBR|Mecalac UK|https://www.mecalac.com/|V|off|dumpers,backhoe loaders
+GBR|Hyster UK|https://www.hyster.com/en-gb/europe/|V|off|forklifts
+GBR|MAHA UK|https://www.maha.co.uk/|W|car,truck|test lanes,lifts
+GBR|Totalkare|https://www.totalkare.co.uk/|W|truck,bus|heavy vehicle lifts,brake testers
+GBR|Stertil UK|https://www.stertilkoni.co.uk/|W|truck,bus|heavy vehicle lifts
+GBR|Gemco|https://www.gemco.co.uk/|W|car,truck|workshop equipment
+GBR|Straightset|https://www.straightset.co.uk/|W|car,truck|workshop equipment
+GBR|Hickleys|https://www.hickleys.com/|W|car,truck|workshop equipment
+GBR|Tecalemit|https://www.tecalemit.co.uk/|W|car,truck|workshop equipment
+GBR|TEN Automotive Equipment|https://www.ten-automotive.co.uk/|W|car|workshop equipment
+GBR|Sealey|https://www.sealey.co.uk/|W|car,truck|tools
+GBR|Laser Tools|https://www.lasertools.co.uk/|W|car,truck|tools
+GBR|Sykes-Pickavant|https://www.sykes-pickavant.com/|W|car|tools
+GBR|Snap-on Diagnostics UK|https://www.snapon.com/EN/UK/Diagnostics|W|car,truck|diagnostics
+GBR|Opus IVS UK|https://opusivs-uk.com/|W|car|diagnostics
+GBR|TEXA UK|https://www.texa.co.uk/|W|car,truck,agri|diagnostics
+GBR|V-tech UK|https://www.v-tech.com/|W|car|emission testers
+GBR|Premier Diagnostics|https://www.premierdiagnostics.ltd.uk/|W|car,truck|emission testers
+GBR|Crypton|https://www.cryptontechnology.com/|W|car|emission testers
+GBR|Eclipse Technology|https://www.eclipse-tech.co.uk/|W|truck,bus,agri|diagnostics,Jaltest
+GBR|Bowmonk|https://www.bowmonk.com/|W|car,truck|brake testers
+GBR|Turnkey Instruments|https://www.turnkey-instruments.com/|W|car,truck|brake testers
+GBR|VL Test Systems|https://www.vltestuk.com/|W|car,truck|test lanes
+GBR|Concept Garage Equipment|https://www.concept-ge.co.uk/|W|car|workshop equipment
+GBR|Pro-Align|https://www.pro-align.co.uk/|W|car,truck|wheel alignment
+GBR|Majorlift|https://www.majorlift.com/|W|car,truck|jacks,pit equipment
+GBR|Premier Pits|https://premierpits.com/|W|truck,car|workshop pits
+GBR|Autolift|https://www.autolift.co.uk/|W|car,truck|lifts
+GBR|Liftmaster|https://liftmasterltd.com/|W|car|lifts
+GBR|Optac (Stoneridge)|https://www.stoneridge-tachographs.com/|P|truck|tachographs
+GBR|Microlise|https://www.microlise.com/|O|truck|telematics
+GBR|TruTac|https://www.trutac.co.uk/|O|truck|tachograph software
+GBR|Thatcham Research|https://www.thatcham.org/|O|car|repair research,safety tests
+GBR|Horiba MIRA|https://www.horiba-mira.com/|O|car,truck|testing,engineering
+GBR|VCA|https://www.vehicle-certification-agency.gov.uk/|O|car,truck|type approval authority
+POL|Bodex|https://www.bodex.com.pl/|B|trailer,truck|tipping trailers
+POL|Agromix|https://www.agromix.eu/|V|agri|farm machines,milking equipment
+POL|Expom Krośniewice|https://expom.com.pl/|V|agri|soil machines
+POL|Automet Group|https://www.automet.pl/pl|V|bus|minibuses
+POL|Mercus Group|https://www.mercus.pl/|V|bus|minibuses
+POL|Kubota Polska|https://www.kubota.pl/|I|agri,off|Kubota
+POL|Moto-Truck Kielce|https://www.mototruck.pl/pl/|B|truck|fire engines
+POL|Polska Grupa Zbrojeniowa|https://grupapgz.pl/|O|truck|defence group
+POL|Infolab|https://infolab.pl/|O|truck,bus|tachograph software
+POL|Siltruck|https://siltruck.iveco.pl/|D|truck,van,bus|Iveco dealer
+POL|Grupa Wanicki|https://wanicki.pl/|D|truck,van,bus,agri|dealer,workshops,inspection stations
+POL|ESA Trucks Polska|https://esatrucks.pl/|D|truck|DAF dealer
+POL|Solaris Bus & Coach|https://www.solarisbus.com/|V|bus|city buses,electric and hydrogen buses
+POL|Wielton|https://wielton.com.pl/|B|trailer,truck|trailers,semi-trailers,tippers
+POL|Autosan|https://autosan.pl/|V|bus|buses
+POL|Pronar|https://pronar.pl/|V|agri,trailer,off|farm trailers,mowers,municipal machines
+POL|Temared|https://temared.com/|B|trailer|light trailers
+POL|Dadelo|https://dadelo.pl/|D|bike|online bicycle shop
+POL|CentrumRowerowe.pl|https://centrumrowerowe.pl/|D|bike|online bicycle shop
+POL|Opel Manufacturing Poland|https://www.opel.pl/o-oplu/fabryka-opla|V|van|vans made in Gliwice
+GBR|Weightlifter Bodies|https://weightlifterbodies.com/|B|trailer,truck|tippers
+GBR|Abba Commercials|https://www.abbacommercials.com/|B|truck|truck bodies
+GBR|MV Fruehauf|https://www.mvfruehauf.co.uk/|B|trailer|tipping trailers
+GBR|Unitruck|https://unitruck.co.uk/|D|truck|mirrors,truck parts
+GBR|ATS Euromaster|https://www.atseuromaster.co.uk/|D|car,truck,van|tyres,workshop network
+GBR|Kwik Fit|https://www.kwik-fit.com/|D|car,van|tyres,workshop network
+GBR|Blackcircles|https://www.blackcircles.com/|D|car|online tyre shop
+GBR|HiQ Tyres & Autocare|https://www.hiqonline.co.uk/|D|car|tyres,workshop network
+GBR|Tructyre|https://www.tructyre.co.uk/|D|truck|tyres
+GBR|Evans Cycles|https://www.evanscycles.com/|D|bike|bicycle shops
+GBR|Cycle Surgery|https://www.cyclesurgery.com/|D|bike|bicycle shops
+GBR|Euro Car Parts|https://www.eurocarparts.com/|D|car|spare parts
+GBR|Arnold Clark Group|https://www.arnoldclark.com/|D|car,van|dealers,parts
+GBR|Raleigh|https://www.raleigh.co.uk/|V|bike|bicycles
+GBR|David Brown Automotive|https://davidbrownautomotive.com/|V|car|sports cars
+GBR|Swansway Motor Group|https://www.swanswaygarages.com/|D|car,van|dealers
+GBR|Inchcape|https://www.inchcape.com/|D|car|dealers and distribution
+GBR|Whitby Morrison|https://www.whitbymorrison.com/|B|van|ice cream vans
+GBR|GKN Automotive|https://www.gknautomotive.com/|P|car|drive shafts,electric drive systems
+GBR|Quaife|https://www.quaife.co.uk/|P|car|gearboxes,differentials
+GBR|Gordon Murray Automotive|https://gordonmurrayautomotive.com/|V|car|sports cars
+GBR|International Motors|https://www.imgroup.co.uk/|I|car,truck|Subaru,Isuzu,GWM
+GBR|Aptiv UK|https://www.aptiv.com/|P|car,truck|electrical systems
+GBR|Zenith carburettor|https://www.zenithcarb.co.uk/|P|car|carburettors
+GBR|Vauxhall|https://www.vauxhall.co.uk/|V|car,van|cars and vans
+GBR|Auto-Sleepers|https://auto-sleepers.co.uk/|B|car,van|motorhomes
+GBR|Lite-Trac|https://www.lite-trac.com/|V|agri|sprayers,tool carriers
+GBR|Westfield Sportscars|https://westfield-sportscars.co.uk/|V|car|sports cars
+GBR|JCB|https://www.jcb.com/|V|off,agri|diggers,telehandlers,tractors
+GBR|Leyland Trucks|https://www.leylandtrucksltd.co.uk/|V|truck|DAF trucks
+GBR|Alexander Dennis|https://www.alexander-dennis.com/|V|bus|city buses,coaches
+GBR|Wrightbus|https://wrightbus.com/|V|bus|city buses,electric and hydrogen buses
+GBR|Triumph Motorcycles|https://www.triumphmotorcycles.co.uk/|V|moto|motorcycles
+GBR|Alentec Orion|https://www.alentec-orion.co.uk/|W|car|workshop equipment
+GBR|All Wales Garage Equipment|https://allwalesgarageequipment.co.uk|W|car|workshop equipment
+GBR|Alpha Garage Equipment|https://alpha-ge.co.uk/|W|car|workshop equipment
+GBR|Atech Garage Equipment Services|https://www.atechges.co.uk|W|car|workshop equipment
+GBR|Auto Workshop Equipment Services|http://www.autoworkshopequipment.co.uk/|W|car|workshop equipment
+GBR|Automotive Tools & Supplies|https://auto-tools.co.uk/|W|car,truck|workshop equipment
+GBR|Autoquip (GB) Garage Equipment|https://www.autoquip.co.uk|W|car|workshop equipment
+GBR|BGS Load test|https://bgsloadtest.com/|W|car|workshop equipment
+GBR|Boston Garage Equipment|https://www.bostonequipment.com/|W|car|workshop equipment
+GBR|BTMS UK|https://www.BTMS.CO.UK|W|car|workshop equipment
+GBR|Bullworthy|http://www.bullworthy.co.uk/|W|car|workshop equipment
+GBR|Calibration & Consultancy Services UK|https://www.ccs-ge.co.uk/|W|car|workshop equipment
+GBR|Calibration and Repair Services (CARS)|http://calibrationandrepair.co.uk/|W|car|workshop equipment
+GBR|Calibration Engineering Services|http://www.cesws.co.uk/|W|car|workshop equipment
+GBR|Diamond Garage Equipment|https://www.diamondgarageequipment.co.uk/|W|car|workshop equipment
+GBR|DMF Wakefield|https://dmfwakefield.co.uk/|W|car|workshop equipment
+GBR|Everard Group|https://everard.co.uk/|W|car|workshop equipment
+GBR|Everquip Garage Equipment|https://www.everquip.net/|W|car,truck|workshop equipment
+GBR|Excel Garage Equipment|https://www.excelgarageequipment.co.uk/|W|car|workshop equipment
+GBR|Finkbeiner UK|https://www.finkbeiner.co.uk/|W|car|workshop equipment
+GBR|Garage Equipment Group|https://www.geg.co|W|car|workshop equipment
+GBR|GEMCAL Workshop Services|https://www.gemcal.co.uk|W|car|workshop equipment
+GBR|Giuliano Automotive UK|https://www.giuliano-automotive.co.uk/|W|car|workshop equipment
+GBR|Gott Technical Services|https://www.gottservices.com/|W|car|workshop equipment
+GBR|GT Services NW|https://gtservicesnw.co.uk/|W|car|workshop equipment
+GBR|Hilliers|https://www.hilliers-ltd.com/|W|car|workshop equipment
+GBR|ICT Workshop Solutions|https://www.ictworkshopsolutions.com|W|car|workshop equipment
+GBR|ISN Garage Assist|https://www.garage-assist.com|W|car|workshop equipment
+GBR|Lions Equipment UK|https://lionsequipmentuk.com/|W|car|workshop equipment
+GBR|Milton Garage Equipment|https://miltongarageequipment.co.uk|W|car|workshop equipment
+GBR|Nussbaum Automotive Lifts|https://nussbaumlifts.com|W|car|workshop equipment
+GBR|Premier Garage Equipment|https://premiergarageequipment.co.uk|W|car|workshop equipment
+GBR|R A Cox Garage Equipment|http://racox.co.uk/|W|car|workshop equipment
+GBR|R W Garage Equipment|https://www.rwge.co.uk/|W|car|workshop equipment
+GBR|RS Garage Equipment|https://rsgarageequipment.com|W|car,truck|workshop equipment
+GBR|S Catterall|https://www.stevecatterall.com|W|car|workshop equipment
+GBR|Samoa|https://www.samoa.ltd.uk/|W|car|workshop equipment
+GBR|Saracen Distribution|https://www.saracendistribution.co.uk/|W|car|workshop equipment
+GBR|Smart Garage Equipment Services|https://www.smartgarageequipment.co.uk/|W|car|workshop equipment
+GBR|Southfield Engineering & Calibration Services|https://www.secslimited.co.uk/|W|car|workshop equipment
+GBR|SP Diagnostics|https://spdiagnostics.com|W|car|workshop equipment
+GBR|Strongman Tools|https://www.strongmanlifts.co.uk|W|car|workshop equipment
+GBR|System Automation Monitoring|https://www.sam1.solutions/|W|car|workshop equipment
+GBR|Tech Vezoto|https://techvezoto.com/garage-equipment/|W|car|workshop equipment
+GBR|Todds Garage Equipment|https://www.toddsgarageequipment.co.uk|W|car|workshop equipment
+GBR|Transtec GE Services|https://transtecges.co.uk|W|car|workshop equipment
+GBR|Vortex Garage Systems|https://vortexgaragesystems.co.uk/|W|car|workshop equipment
+GBR|WCR Electrical Services|http://wcrelectricalservices.co.uk/|W|car|workshop equipment
+GBR|Carbon Clean UK|https://carbon-clean.uk/|W|car,truck|DPF and engine cleaning machines
+GBR|Vehicle Service Group UK|https://vsgdover.com/en/|W|car,truck|lifts,wheel service
+GBR|K & S McKenzie|https://www.kandsmckenzieltd.co.uk/|D|car|spare parts,workshop equipment
+GBR|Iveco (United Kingdom)|http://www.iveco.com/uk/Pages/Home-Page.aspx|I|truck,van,bus|Iveco
+GBR|Sturmey-Archer|http://www.sturmey-archer.com|P|bike|bicycle gear hubs
+GBR|Hewland|http://www.hewland.com|P|car|racing gearboxes
+GBR|Gibson Technology|https://www.gibsontech.co.uk/|P|car|racing engines
+GBR|Judd|http://www.engdev.com|P|car|racing engines
+GBR|Ilmor|http://www.ilmor.co.uk/|P|car|racing engines
+GBR|Cosworth|https://www.cosworth.com/|P|car|engines,electronics
+GBR|MG Motor|https://www.mg.co.uk/|I|car|MG
+GBR|John Bradshaw Ltd.|http://www.bradshawev.com/|V|off|electric tow tractors and carts
+GBR|Dunlop|http://www.dunlop.eu/|P|car,moto|tyres
+GBR|Diamondbrite|https://www.diamondbrite.co.uk/|P|car|car care
+GBR|Broadspeed|http://broadspeed.com/|D|car|new cars
+GBR|Prodrive|https://www.prodrive.com/|P|car|racing cars and engineering
+GBR|Douglas Equipment|http://www.douglas-equipment.com/|V|off|aircraft tow tractors
+POL|Boryszew|https://www.boryszew.com.pl/|P|car|plastic parts,air conditioning lines
+POL|Volkswagen Motor Polska|http://www.vwmp.com.pl/|P|car|engines
+POL|MAN Trucks|https://settlement.man.eu|V|truck|trucks made in Niepołomice
+GBR|Millbrook Proving Ground|http://www.millbrook.co.uk|O|car,truck|vehicle tests
+GBR|Transport Research Laboratory|http://www.trl.co.uk|O|car,truck|transport research
+GBR|Ricardo plc|https://www.ricardo.com|O|car,truck|engineering

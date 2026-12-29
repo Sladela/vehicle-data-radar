@@ -2784,5 +2784,243 @@
     "Fire engines"
    ]
   ]
+ ],
+ "POL|Solaris Bus & Coach": [
+  [
+   "Zero emissions",
+   [
+    "Urbino electric",
+    "Urbino hydrogen",
+    "Trollino"
+   ]
+  ],
+  [
+   "Low emissions",
+   [
+    "Urbino CNG",
+    "Urbino mild hybrid"
+   ]
+  ],
+  [
+   "Diesel",
+   [
+    "Urbino"
+   ]
+  ]
+ ],
+ "POL|Wielton": [
+  [
+   "Curtain semi-trailers",
+   [
+    "Curtain Master",
+    "Coil Master",
+    "Mega Curtain Master"
+   ]
+  ],
+  [
+   "Tipping semi-trailers",
+   [
+    "Bulk Master",
+    "Weight Master",
+    "Strong Master"
+   ]
+  ],
+  [
+   "Closed semi-trailers",
+   [
+    "Dry Master",
+    "HD Master"
+   ]
+  ],
+  [
+   "Other",
+   [
+    "Platform Master",
+    "Scrap Master",
+    "Dolly Master"
+   ]
+  ]
+ ],
+ "POL|Pronar": [
+  [
+   "Farming",
+   [
+    "tractors",
+    "farm trailers",
+    "mowers and green forage machines",
+    "loaders"
+   ]
+  ],
+  [
+   "Municipal",
+   [
+    "salt spreaders",
+    "sweepers",
+    "snow ploughs"
+   ]
+  ],
+  [
+   "Parts",
+   [
+    "wheels",
+    "axles",
+    "pneumatics and hydraulics"
+   ]
+  ]
+ ],
+ "POL|Bodex": [
+  [
+   "Semi-trailers",
+   [
+    "tippers",
+    "low loaders",
+    "moving floor",
+    "tanks",
+    "platforms"
+   ]
+  ]
+ ],
+ "POL|Zasław": [
+  [
+   "Semi-trailers",
+   [
+    "aluminium tippers",
+    "steel tippers",
+    "timber"
+   ]
+  ],
+  [
+   "Trailers",
+   [
+    "farm trailers",
+    "car trailers",
+    "timber trailers"
+   ]
+  ]
+ ],
+ "POL|Agro-Masz": [
+  [
+   "Farm machines",
+   [
+    "ploughs",
+    "disc harrows",
+    "cultivators",
+    "seed drills",
+    "hoes"
+   ]
+  ]
+ ],
+ "POL|Unimetal": [
+  [
+   "Inspection stations",
+   [
+    "test lanes",
+    "roller brake testers",
+    "suspension testers",
+    "headlight testers",
+    "play detectors"
+   ]
+  ]
+ ],
+ "GBR|Wrightbus": [
+  [
+   "Double deck",
+   [
+    "StreetDeck Hydroliner",
+    "StreetDeck Electroliner",
+    "StreetDeck Ultroliner"
+   ]
+  ],
+  [
+   "Single deck",
+   [
+    "GB Kite Hydroliner",
+    "GB Kite Electroliner",
+    "WB6",
+    "WB9"
+   ]
+  ],
+  [
+   "Coaches",
+   [
+    "Contour"
+   ]
+  ]
+ ],
+ "GBR|Dennis Eagle": [
+  [
+   "Refuse trucks",
+   [
+    "Elite+ chassis",
+    "eCollect",
+    "Olympus body"
+   ]
+  ]
+ ],
+ "GBR|Mellor Coachcraft": [
+  [
+   "Small buses",
+   [
+    "Strata",
+    "Maxima",
+    "Orion"
+   ]
+  ]
+ ],
+ "GBR|SDC Trailers": [
+  [
+   "Semi-trailers",
+   [
+    "curtainsiders",
+    "box vans",
+    "platforms",
+    "skeletals",
+    "machine carriers"
+   ]
+  ]
+ ],
+ "GBR|Montracon": [
+  [
+   "Semi-trailers",
+   [
+    "curtainsiders",
+    "box vans",
+    "flats",
+    "machinery carriers"
+   ]
+  ]
+ ],
+ "GBR|Dennison Trailers": [
+  [
+   "Semi-trailers",
+   [
+    "skeletals",
+    "platforms",
+    "extendable",
+    "curtainsiders",
+    "machinery carriers"
+   ]
+  ]
+ ],
+ "GBR|Teagle Machinery": [
+  [
+   "Farm machines",
+   [
+    "bale processors",
+    "fertiliser spreaders",
+    "toppers and mowers"
+   ]
+  ]
+ ],
+ "GBR|Totalkare": [
+  [
+   "Workshop equipment",
+   [
+    "mobile column lifts",
+    "four post lifts",
+    "brake testers",
+    "inspection pits"
+   ]
+  ]
  ]
 }
