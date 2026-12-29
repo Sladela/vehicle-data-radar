@@ -76,3 +76,163 @@ TEXA|Italy|Workshop tools|https://www.texa.com/|https://www.texa.com/news|TEXA d
 Autel|China|Workshop tools|https://www.autel.com/|-|Autel
 Cojali|Spain|Parts and systems|https://www.cojali.com/en/|https://www.cojaliparts.com/en/news-events/|Cojali
 Jaltest|Spain|Workshop tools|https://www.jaltest.com/en/|https://www.jaltest.com/en/news/|Jaltest
+AD Parts|Spain|Distributors|https://www.adparts.com/|https://www.adparts.com/noticias/|-
+AL-KO|Germany|Parts and systems|https://www.alko-tech.com/de_at|https://www.alko-tech.com/de_at/newsroom|-
+AMA|Italy|Parts and systems|https://www.ama.it/|https://www.ama.it/news/|-
+AS-PL|Poland|Parts and systems|https://as-pl.com/en|https://as-pl.com/en/news|-
+ATE|Germany|Parts and systems|https://www.ate-brakes.com/|https://www.ate-brakes.com/news/|-
+Akebono|Japan|Parts and systems|https://www.akebono-brake.com/english/|-|Akebono Brake
+Alfagomma|Italy|Parts and systems|https://www.alfagomma.com/en/|https://www.alfagomma.com/en/contatti/news/|Alfagomma
+Alkar|Spain|Parts and systems|https://www.alkar.es/es/|https://www.alkar.es/es/news/|-
+Alyco|Spain|Workshop tools|https://www.alycotools.com/|https://www.alycotools.com/es/noticias/|-
+Aspöck|Austria|Parts and systems|https://www.aspoeck.com/en|https://www.aspoeck.com/en/newsroom/news|-
+Autodis Group (Parts Holding Europe)|France|Distributors|https://www.partsholdingeurope.com/|-|Parts Holding Europe
+BFGoodrich Tires|United States|Tyres|https://www.bfgoodrichtires.com/|https://news.bfgoodrichtires.com/|BFGoodrich
+BGA|United Kingdom|Parts and systems|https://bgautomotive.co.uk/|http://news.bgautomotive.co.uk|-
+BORG Automotive (Elstock)|Denmark|Parts and systems|https://borgautomotive-group.com/|https://borgautomotive-group.com/news-and-articles/|-
+Bardahl|France|Oils and care products|https://bardahl.fr/fr|https://bardahl.fr/fr/actualites|-
+Barum|Czechia|Tyres|https://www.barum-tyres.com/|https://www.barum-tyres.com/about/news/|-
+Bepco|Belgium|Parts and systems|https://www.bepcoparts.com/en-xx|https://www.bepcoparts.com/en-xx/news|-
+Blickle|Germany|Workshop tools|https://www.blickle.com/|https://www.blickle.com/news|-
+CEAT|India|Tyres|https://www.ceat.com/|-|CEAT
+COBO|Italy|Parts and systems|https://www.cobogroup.net/|https://www.cobogroup.net/./news/|-
+CSB Battery|Taiwan|Parts and systems|https://csb-battery.com/|https://csb-battery.com/news/|-
+Car Repair System|Spain|Workshop tools|https://carrepairsystem.eu/|https://carrepairsystem.eu/category/comunicacion/|-
+Carglass (Belron)|United Kingdom|Parts and systems|https://www.belron.com/|https://www.belron.com/media-and-investors/media-centre|Belron;Carglass
+Carpriss|Spain|Parts and systems|https://www.carpriss.com/es/|https://www.carpriss.com/es/news/|-
+Castrol|United Kingdom|Oils and care products|https://www.castrol.com/|-|Castrol
+Cofan|Spain|Workshop tools|https://www.cofan.es/es/|https://blog.cofan.es/|-
+Continental Tires|Germany|Tyres|https://www.continental-tires.com/|https://www.continental-tires.com/press/|-
+Cooper Tires|United States|Tyres|https://www.coopertire.com/|-|Cooper Tire
+Corteco|Germany|Parts and systems|https://www.corteco.com/|https://www.corteco.com/company/press/|-
+Covind|Italy|Parts and systems|https://www.covind.it/|https://www.covind.it/news.html|-
+DeWalt|United States|Workshop tools|https://www.dewalt.com/en-us|https://www.dewalt.com/en-us/resources/highlights-news|-
+Denso Aftermarket|Netherlands|Parts and systems|https://www.denso-am.eu/|https://www.denso-am.eu/news|-
+Depo Auto Parts|Taiwan|Parts and systems|https://www.depoautolamp.com/index_en.php|https://www.depoautolamp.com/news_en.php|-
+Dicsa|Spain|Parts and systems|https://dicsaes.com/en|https://dicsaes.com/en/news|-
+Dometic|Sweden|Parts and systems|https://www.dometic.com/en-us|https://www.dometicgroup.com/en-us/press-media|Dometic
+Donaldson|United States|Parts and systems|https://www.donaldson.com/en/|-|Donaldson Company
+Dębica|Poland|Tyres|https://debica.com.pl/|https://debica.com.pl/o_firmie/aktualnosci|-
+ELF Lubricants|France|Oils and care products|https://elf.com/uk-en|https://elf.com/en/news_elf|-
+ERA|Italy|Parts and systems|https://www.eraspares.com/|https://www.eraspares.com/news/|-
+Eberspächer|Germany|Parts and systems|https://www.eberspaecher.com/|-|Eberspächer;Eberspaecher
+Ega Master|Spain|Workshop tools|https://www.egamaster.com/|https://www.egamaster.com/es/noticias|-
+Elring|Germany|Parts and systems|https://www.elring.com/|https://www.elring.com/newsroom|-
+Espiroflex|Spain|Parts and systems|https://www.espiroflex.com/|https://www.espiroflex.com/noticias/|-
+Febi|Germany|Parts and systems|https://www.febi.com/|https://blog.febi.com/en/|-
+Fersa Bearings|Spain|Parts and systems|https://www.fersa.com/|https://www.fersa.com/noticias/|-
+Ficosa (Ficomirrors)|Spain|Parts and systems|https://www.ficosa.com/|https://www.ficosa.com/news/|Ficosa
+Firestone|United States|Tyres|https://www.firestonetire.com/|-|Firestone tires;Firestone tyres
+First Line (Borg & Beck)|United Kingdom|Parts and systems|https://www.firstlineltd.com/|https://www.firstlineltd.com/News|Borg & Beck
+Fleetguard|United States|Parts and systems|https://www.fleetguard.com/|-|Fleetguard
+Four Seasons (SMP)|United States|Parts and systems|https://www.smpcorp.com/|https://www.smpcorp.com/newsroom/|Standard Motor Products
+Fras-le (Fremax)|Brazil|Parts and systems|https://www.fremax.com.br/|https://blog.fremax.com|Fras-le;Fremax;Frasle Mobility
+Fruehauf|France|Parts and systems|https://www.fruehauf.com/|-|Fruehauf
+GS Yuasa|Japan|Parts and systems|https://www.gs-yuasa.com/en/|https://newsroom.gs-yuasa.com/en|GS Yuasa
+GYS|France|Workshop tools|https://www.gys.fr/|-|GYS welding
+Galfer|Spain|Parts and systems|https://galfer.com/|https://galfer.com/moto/news/|-
+Gedore|Germany|Workshop tools|https://www.gedore.com/de-de/alle-marken/|https://www.gedore.com/de-de/alle-marken/unternehmen/news-und-presse/|-
+Gigant (SAF)|Germany|Parts and systems|https://www.gigant.com/|https://www.gigant.com/company/blog|-
+Gulf Oil|United Kingdom|Oils and care products|https://www.gulfoilltd.com/|https://www.gulfoilltd.com/blog|-
+Hankook|South Korea|Tyres|https://www.hankooktire.com/|-|Hankook
+Hella Pagid|Germany|Parts and systems|https://pagid.com/|https://pagid.com/news/|-
+Hepu|Germany|Parts and systems|https://www.hepu.de/|https://www.hepu.de/category/blog/|-
+Hutchinson|France|Parts and systems|https://www.hutchinson.com/fr|https://www.hutchinson.com/fr/actualites|-
+Ifam|Spain|Workshop tools|https://www.ifam.es/|http://www.ifam.es/blog|-
+Imcoinsa|Spain|Workshop tools|https://www.imcoinsa.es/|https://www.imcoinsa.es/es/noticias/|-
+Imopac|Spain|Parts and systems|https://imopac.es/|https://imopac.es/actualidad/|-
+Index Fixing Systems|Spain|Parts and systems|https://www.indexfix.com/|https://www.indexfix.com/noticias/|-
+Istobal|Spain|Workshop tools|https://istobal.com/|https://istobal.com/blog|Istobal;ISTOBAL
+JOST|Germany|Parts and systems|https://www.jost-world.com/|https://www.jost-world.com/corporate/mediacenter/|JOST World;Jost Werke
+JVCKenwood|Japan|Parts and systems|https://www.jvckenwood.com/en/|-|JVCKenwood
+Jasper|United States|Parts and systems|https://www.jasperengines.com/|https://www.jasperengines.com/blog/category/blog/|-
+Jonnesway|Taiwan|Workshop tools|https://www.jonnesway.com/en_US/|https://www.jonnesway.com/en_US/news/|-
+Juba|Spain|Workshop tools|https://www.jubappe.com/|https://www.jubappe.com/blog|-
+KYB (Kayaba)|Japan|Parts and systems|https://kyb-europe.com/|-|KYB Corp;Kayaba
+Kamoka|Poland|Parts and systems|https://kamoka.pl/|https://kamoka.pl/pl/news|-
+Kienzle|Germany|Parts and systems|https://kienzle.de/|https://kienzle.de/b/|-
+King Tony|Taiwan|Workshop tools|https://www.kingtony.com/|https://www.kingtony.com/news.php?utm_source=KT-Web-Index-en&utm_medium=News|-
+Klarius|United Kingdom|Parts and systems|https://www.klarius.eu/|https://www.klarius.eu/news/|-
+Koni|Netherlands|Parts and systems|https://www.koni.com/en-us|https://www.koni.com/en-us/news|-
+Krafft|Spain|Oils and care products|https://www.krafft.es/|https://www.krafft.es/noticias/|-
+Kumho|South Korea|Tyres|https://kumhotireusa.com/|https://kumhotireusa.com/press-room/|Kumho
+Kärcher|Germany|Workshop tools|https://www.kaercher.com/int/|-|Kärcher
+Landini|Italy|Farm and building machines|https://landini-tractors.com/|https://landini-tractors.com/it/it/news.html|Landini tractor
+Lesonal|Netherlands|Oils and care products|https://www.lesonal.com/en|https://www.lesonal.com/en/news-and-events|-
+Liqui Moly|Germany|Oils and care products|https://www.liqui-moly.com/en/us/|https://www.liqui-moly.com/en/us/press/press-releases.html|Liqui Moly;LIQUI MOLY
+Lizarte|Spain|Parts and systems|https://www.lizarte.com/index.aspx|-|Lizarte
+MAHLE Aftermarket|Germany|Parts and systems|https://www.mahle-aftermarket.com/na/en/|https://www.mahle-aftermarket.com/na/en/press/mahle-aftermarket-news/|-
+Magneti Marelli Parts & Services|Italy|Parts and systems|https://www.magnetimarelli-parts-and-services.com/|https://www.magnetimarelli-parts-and-services.com/news.html|Magneti Marelli
+Mapa Professional|France|Workshop tools|https://www.mapa-pro.com/|https://www.mapa-pro.com/news|-
+Maxxis|Taiwan|Tyres|https://www.maxxis.com/int/|https://www.maxxis.com/int/news/|Maxxis
+Mecafilter|France|Parts and systems|https://www.mecafilter.com/|https://www.mecafilter.com/actualites|-
+Megadyne|Italy|Parts and systems|https://megadynegroup.com/en/|https://megadynegroup.com/en/news/|-
+Mekra Lang|Germany|Parts and systems|https://mekra.de/|-|Mekra Lang;MEKRA Lang
+Metelli|Italy|Parts and systems|https://www.metelligroup.it/|https://www.metelligroup.it/News|Metelli Group
+Mintex|United Kingdom|Parts and systems|https://mintex.com/|https://mintex.com/news/|-
+Miraglio|Italy|Parts and systems|https://algogroup.net/|https://algogroup.net/news/|-
+Mirka|Finland|Workshop tools|https://www.mirka.com/en/|https://www.mirka.com/en/company/news/|-
+Mivv|Italy|Parts and systems|https://mivv.com/|https://mivv.com/news/|-
+Moeve (Cepsa)|Spain|Oils and care products|https://www.moeveglobal.com/en|-|Moeve
+Montcada|Spain|Distributors|https://montcada.com/|https://montcada.com/noticias-y-actualidad/|-
+Motul|France|Oils and care products|https://www.motul.com/en-US|-|Motul
+NGK and NTK (Niterra)|Japan|Parts and systems|https://www.niterragroup.com/english/|https://www.niterragroup.com/english/news/|Niterra;NGK Spark Plug
+NSK|Japan|Parts and systems|https://www.nsk.com/|-|NSK Ltd
+Nokian Tyres|Finland|Tyres|https://www.nokiantyres.com/|https://company.nokiantyres.com/news-and-media/|Nokian Tyres;Nokian Tires
+Norma Group|Germany|Parts and systems|https://www.normagroup.com/global/en?bypass=true|-|Norma Group;NORMA Group
+OMP Racing|Italy|Parts and systems|https://www.us.ompracing.com/|https://www.us.ompracing.com/news/|-
+Optibelt|Germany|Parts and systems|https://web.optibelt.com/|https://web.optibelt.com/en/c/about-optibelt/get-to-know-us/press-releases|-
+Osram Automotive|Germany|Parts and systems|https://www.osram.com/cb/|-|ams Osram;ams OSRAM
+Otto Zimmermann|Germany|Parts and systems|https://www.otto-zimmermann.de/de/|https://www.otto-zimmermann.de/de/aktuelles/|-
+Oxford Products|United Kingdom|Parts and systems|https://www.oxfordproducts.com/|https://oxfordproducts.com/blog|-
+Philips Automotive (Lumileds)|Netherlands|Parts and systems|https://lumileds.com/|https://lumileds.com/company/press-room/news/|Lumileds
+Phira|Spain|Parts and systems|https://www.phira.es/|-|Phira
+Pirelli|Italy|Tyres|https://www.pirelli.com/global/en-ww/homepage/|-|Pirelli
+Prestolite Electric|United States|Parts and systems|https://www.prestolite.com/|-|Prestolite Electric
+Provia (WABCO)|Germany|Parts and systems|https://provia-auto.com/|https://provia-auto.com/news/|-
+Puig|Spain|Parts and systems|https://puighitechparts.es/es|https://puighitechparts.es/es/noticias|-
+Purflux|France|Parts and systems|https://www.purflux.com/en/index.html|https://www.purflux.com/en/news/|-
+Raicam|Italy|Parts and systems|https://raicam.com/|-|Raicam
+Recalvi|Spain|Distributors|https://www.recalvi.es/|-|Recalvi
+Red Line Oil|United States|Oils and care products|https://www.redlineoil.com/|https://www.redlineoil.com/news|-
+Rema Tip Top|Germany|Workshop tools|https://rema-tiptop.de/en/|https://rema-tiptop.de/en/news/|-
+SHAD|Spain|Parts and systems|https://www.shad.es/|https://www.shad.es/noticias|-
+SW-Motech|Germany|Parts and systems|https://sw-motech.com/|https://sw-motech.com/de/presseportal|-
+Saleri|Italy|Parts and systems|https://www.saleri.com/|https://www.saleri.com/news/|-
+Sercore|Spain|Parts and systems|https://www.sercore.com/|https://www.sercore.com/noticias/|-
+Sidem|Belgium|Parts and systems|https://www.sidem.be/|https://www.sidem.be/news/|-
+Sikkens|Netherlands|Oils and care products|https://www.sikkensvr.com/|https://www.sikkensvr.com/en/news|-
+Sirfran|Spain|Parts and systems|https://sirfran.com/|https://sirfran.com/blog/|-
+Sisbrill|Spain|Oils and care products|https://sisbrill.com/|https://sisbrill.com/blog.html|-
+Snap-on|United States|Workshop tools|https://www.snapon.com/|https://www.snapon.com/EN/Investors/Corporate-Press-Releases|Snap-on Tools;Snap-on Inc
+Sogefi|Italy|Parts and systems|https://www.sogefigroup.com/en/index.html|-|Sogefi
+Solter|Spain|Workshop tools|https://www.solter.com/en_GB|https://www.solter.com/en_GB/blog/solter-welding-guides-1|-
+Stabilus|Germany|Parts and systems|https://www.stabilus.com/|-|Stabilus
+Stihl|Germany|Parts and systems|https://www.stihl.com/en|-|Stihl;STIHL
+TAB|Slovenia|Parts and systems|https://www.tab.si/|https://www.tab.si/news/|-
+TCMATIC|Spain|Parts and systems|https://www.tcmatic.com/|https://www.tcmatic.com/noticias/|-
+TNU|Spain|Parts and systems|https://tnu.es/|https://tnu.es/noticias/|-
+Textar|Germany|Parts and systems|https://textar.com/en/|https://textar.com/en/news/|-
+Thermo King|Ireland|Parts and systems|https://www.thermoking.com/na/en.html|-|Thermo King
+TotalEnergies Lubrifiants|France|Oils and care products|https://lubricants.totalenergies.com/|https://lubricants.totalenergies.com/news-press-releases|-
+Triscan|Denmark|Parts and systems|https://triscan.dk/en|https://triscan.dk/en/news|-
+Trucktec Automotive|Germany|Parts and systems|https://www.trucktec.de/|https://www.trucktec.de/blog|-
+UFI Filters|Italy|Parts and systems|https://www.ufifilters.com/|-|UFI Filters
+Valvoline|United States|Oils and care products|https://www.valvolineglobal.com/en/|-|Valvoline
+Varta Automotive|Germany|Parts and systems|https://www.varta-automotive.com/|-|Varta batteries;Clarios
+Velilla|Spain|Workshop tools|https://www.velilla-group.com/|https://www.velilla-group.com/es/noticias|-
+Vierol (Vaico, Vemo, Ackoja)|Germany|Parts and systems|https://www.vierol.de/|https://blog.vierol-shop.de/|-
+Visteon|United States|Parts and systems|https://www.visteon.com/overview/default.aspx|-|Visteon
+Vredestein (Apollo Tyres)|Netherlands|Tyres|https://www.vredestein.com/|-|Vredestein;Apollo Tyres
+WD-40|United States|Oils and care products|https://wd40company.com/|-|WD-40
+Webasto|Germany|Parts and systems|https://www.webasto.com/en-int.html|-|Webasto
+Wiha|Germany|Workshop tools|https://wiha.com/|https://wiha.com/news/blog/|-
+Wynn's|Belgium|Oils and care products|https://www.wynns.eu/|https://www.wynns.eu/news/|Wynn's additives
+Yokohama|Japan|Tyres|https://www.y-yokohama.com/global/|https://www.y-yokohama.com/release/?lang=en|Yokohama Rubber;Yokohama Tire;Yokohama Tyre
+sia Abrasives|Switzerland|Workshop tools|https://www.siaabrasives.com/en-us/|https://www.siaabrasives.com/en-us/sia-abrasives/news/|-
+tesa|Germany|Oils and care products|https://www.tesa.com/en|https://www.tesa.com/en/about-tesa/press-insights|-
+MANN-FILTER|Germany|Parts and systems|https://www.mann-filter.com/|-|MANN-FILTER
+Thule|Sweden|Parts and systems|https://www.thule.com/|-|Thule Group
+Exide (Tudor)|France|Parts and systems|https://www.exidegroup.com/|-|Exide
+3M|United States|Workshop tools|https://www.3m.com/|-|3M Collision
+Westlake Tyres|China|Tyres|https://www.westlaketyres.com/|-|ZC Rubber;Westlake Tyres;Westlake Tires
