@@ -1614,7 +1614,8 @@ POL|Inter-Auto-Technika|https://www.inter-auto-technika.com.pl/|W|car,truck|insp
 POL|Elwico|https://www.elwico.com.pl/|W|car,truck|lifts
 POL|Launch Polska|https://launch.pl/|W|car,truck|diagnostics,lifts
 POL|Magneti Marelli Aftermarket Polska|http://www.magnetimarelli-checkstar.pl/|W|car|diagnostics,parts,Checkstar network
-POL|Truck Experts|https://truck-experts.pl/|W|truck|diagnostics,Jaltest
+POL|Truck Experts|https://truck-experts.pl/|D|truck,agri|diagnostics,workshop equipment,Jaltest
+POL|Komtek|https://www.komtek.pl/|D|truck,trailer,bus,agri|brake linings,truck parts
 POL|Tekson|https://tekson.pl/|W|truck|tachograph testers
 POL|INELO|https://inelo.com/pl/|O|truck|tachograph software,telematics
 POL|Yanosik|https://yanosik.pl/|O|car|driver app
@@ -2213,7 +2214,8 @@ NLD|TVH Nederland|https://www.tvh.com/|D|off,agri|parts for forklifts and machin
 ROU|Ford Otosan Romania|https://www.fordotosan.com.tr/|V|car,van|vehicles made in Craiova
 ROU|IRUM|https://www.irum.ro/|V|agri,off|tractors,forestry tractors
 ROU|ATP Trucks|https://atp-trucks.com/|V|truck,bus|trucks,buses
-ROU|Autonet Import|https://www.autonet-group.ro/|D|car,truck|spare parts,workshop equipment
+ROU|Autonet Import|https://www.autonet-group.ro/|D|car,truck,trailer,moto|spare parts,workshop equipment,tyres,Truckzone network
+ROU|Truckzone|https://www.truckzonenet.ro/service/|O|truck,trailer|network of truck workshops
 ROU|Inter Cars Romania|https://intercars.ro/|D|car,truck|spare parts
 ROU|Materom|https://www.materom.ro/|D|car,truck|spare parts
 ROU|Augsburg International|https://www.augsburg.ro/|D|car,truck|spare parts
