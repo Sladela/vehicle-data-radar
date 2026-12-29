@@ -98,9 +98,10 @@ for l in [*open('iberia.txt'),*open('china.txt'),*open('first.txt')]:
     if q:   # already in the list of an association: only the missing vehicles are added
         same+=1
         for z in filter(None,c.split(',')): q['cats'].setdefault(z,'Company website') if isinstance(q['cats'],dict) else None
-        if k in 'DBW': q['kind']=KI[k]
+        if k in 'DBW' or cc in('CZE','CYP') and k!='O': q['kind']=KI[k]
+        if cc in('CZE','CYP') and h and not q['what']: q['what']=h.split(',')
         continue
-    add(cc,n,w,KI[k],[z for z in c.split(',') if z],'Finnish business register' if 'ytj.fi' in w else 'Foreign Trade Chamber of Bosnia and Herzegovina' if 'registar-kompanija' in w else 'Institute for Standardization of Bosnia and Herzegovina' if 'isbih.gov' in w else 'Croatian Standards Institute' if 'data.gov.hr' in w else 'State Office for Metrology of Croatia' if 'dzm.gov.hr' in w else 'Company website' if w else 'NHTSA register',h.split(','))
+    add(cc,n,w,KI[k],[z for z in c.split(',') if z],'Finnish business register' if 'ytj.fi' in w else 'Foreign Trade Chamber of Bosnia and Herzegovina' if 'registar-kompanija' in w else 'Institute for Standardization of Bosnia and Herzegovina' if 'isbih.gov' in w else 'Croatian Standards Institute' if 'data.gov.hr' in w else 'State Office for Metrology of Croatia' if 'dzm.gov.hr' in w else 'Company website' if w else 'Press list of importers' if cc=='CYP' else 'AutoSAP' if cc=='CZE' else 'NHTSA register',h.split(','))
 print('By hand, already in the list',same)
 L=list(O.values()); json.dump(L,open('raw/all.json','w'),ensure_ascii=False,indent=0)
 c=collections.Counter(x['cc'] for x in L); print(len(L),c.most_common(25)); print([ (k,c[k]) for k in('ALA','ALB','AND','AUT','BLR','BEL','ESP')]); print(collections.Counter(x['kind'] for x in L if x['cc'] in('ESP','AUT')))

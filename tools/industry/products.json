@@ -2587,5 +2587,202 @@
     "Farm trailers"
    ]
   ]
+ ],
+ "CZE|Tatra": [
+  [
+   "Trucks",
+   [
+    "Tatra Phoenix",
+    "Tatra Force",
+    "Tatra Force e-Drive",
+    "Tatra 810 M"
+   ]
+  ],
+  [
+   "Chassis",
+   [
+    "Tatra chassis"
+   ]
+  ]
+ ],
+ "CZE|SOR Libchavy": [
+  [
+   "Electric buses and trolleybuses",
+   [
+    "SOR EBN",
+    "SOR ENS"
+   ]
+  ],
+  [
+   "City buses",
+   [
+    "SOR NS"
+   ]
+  ],
+  [
+   "Intercity buses",
+   [
+    "SOR ICN"
+   ]
+  ]
+ ],
+ "CZE|Zetor Tractors": [
+  [
+   "Tractors",
+   [
+    "Compax",
+    "Major",
+    "Series 5",
+    "Series 6",
+    "Proxima",
+    "Forterra",
+    "Crystal"
+   ]
+  ],
+  [
+   "Other",
+   [
+    "Front loaders",
+    "Spare parts",
+    "Oils"
+   ]
+  ]
+ ],
+ "CZE|Bednar FMT": [
+  [
+   "Seeding and fertilising",
+   [
+    "Seed drills",
+    "Seeding unit",
+    "Tanks for fertiliser and seed"
+   ]
+  ],
+  [
+   "Soil",
+   [
+    "Disc cultivators",
+    "Seedbed compactors",
+    "Universal cultivators",
+    "Combined cultivators",
+    "Chisel ploughs",
+    "Rotary harrows"
+   ]
+  ],
+  [
+   "After the harvest",
+   [
+    "Harrows",
+    "Mulchers",
+    "Cutting rollers"
+   ]
+  ],
+  [
+   "Between the rows",
+   [
+    "Inter-row cultivators",
+    "Strip-till cultivators",
+    "Rotary hoes"
+   ]
+  ]
+ ],
+ "CZE|Agados": [
+  [
+   "Trailers",
+   [
+    "Aga Kit",
+    "Trailers with wheels beside the bed",
+    "Motorcycle trailers",
+    "Tipping trailers",
+    "Car transporters",
+    "Multi-purpose transporters VZ O",
+    "Box trailers",
+    "Mini excavator trailers"
+   ]
+  ]
+ ],
+ "CZE|PANAV": [
+  [
+   "Trailers, semi-trailers and bodies",
+   [
+    "Flatbeds",
+    "Tippers",
+    "Container vehicles",
+    "Timber vehicles",
+    "Box bodies",
+    "Low loaders",
+    "Swap body carriers",
+    "Special vehicles"
+   ]
+  ]
+ ],
+ "CZE|KH motor Centrum": [
+  [
+   "Minibuses",
+   [
+    "Taxi M1",
+    "Ekonomik",
+    "School Bus",
+    "Travel",
+    "Panorama",
+    "Premium",
+    "City",
+    "Party Bus"
+   ]
+  ]
+ ],
+ "CZE|Agrio MZS": [
+  [
+   "Sprayers",
+   [
+    "Dino",
+    "Gigant",
+    "Mamut XL",
+    "Mamut",
+    "Napa",
+    "Alka",
+    "Tiger"
+   ]
+  ],
+  [
+   "Other",
+   [
+    "Liquid manure applicator AFA",
+    "Drainage cleaners"
+   ]
+  ]
+ ],
+ "CZE|THT Polička": [
+  [
+   "Fire engines",
+   [
+    "Water tenders (CAS)",
+    "Transport vehicles (DA)",
+    "Special vehicles",
+    "Containers",
+    "Aerial platforms and ladders"
+   ]
+  ],
+  [
+   "Parts",
+   [
+    "Pumps and components"
+   ]
+  ]
+ ],
+ "CZE|KOBIT": [
+  [
+   "Bodies and machines",
+   [
+    "Bitumen machines",
+    "Fuel, AdBlue and oil tankers",
+    "Suction and combined bodies",
+    "Refuse collection",
+    "Loaders and tool carriers",
+    "Sweepers",
+    "Water tankers",
+    "Winter service",
+    "Fire engines"
+   ]
+  ]
  ]
 }
