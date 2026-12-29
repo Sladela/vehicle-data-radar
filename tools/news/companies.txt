@@ -262,3 +262,22 @@ JCB|United Kingdom|Farm and building machines|https://www.jcb.com/|-|JCB
 BM Catalysts|United Kingdom|Parts and systems|https://bmcats.com/|https://bmcats.com/news/|BM Catalysts
 Totalkare|United Kingdom|Workshop tools|https://totalkare.co.uk/|https://totalkare.co.uk/news/all/|Totalkare
 Eclipse Technology|United Kingdom|Workshop tools|https://www.eclipse-tech.co.uk/|https://www.eclipse-tech.co.uk/news|-
+VDL Bus Group|Netherlands|Trucks and buses|https://www.vdlbusgroup.com/en|https://www.vdlbusgroup.com/en/news|VDL Bus;VDL Citea;VDL Futura
+Ebusco|Netherlands|Trucks and buses|https://www.ebusco.com/|https://www.ebusco.com/news/|Ebusco
+Terberg Special Vehicles|Netherlands|Trucks and buses|https://www.terbergspecialvehicles.com/|https://www.terbergspecialvehicles.com/en/news/|Terberg
+Broshuis|Netherlands|Trucks and buses|https://www.broshuis.com/|https://www.broshuis.com/news|Broshuis
+Nooteboom Trailers|Netherlands|Trucks and buses|https://www.nooteboom.com/|-|Nooteboom
+Knapen Trailers|Netherlands|Trucks and buses|https://www.knapen-trailers.com/en|https://www.knapen-trailers.com/en/news|Knapen Trailers
+TIP Group|Netherlands|Trucks and buses|https://www.tip-group.com/en|https://www.tip-group.com/en/news|TIP Group
+Lely|Netherlands|Farm and building machines|https://www.lely.com/|https://www.lely.com/global/news/|-
+Trioliet|Netherlands|Farm and building machines|https://www.trioliet.com/|https://www.trioliet.com/news/news|Trioliet
+Eurol|Netherlands|Oils and care products|https://www.eurol.com/en|https://www.eurol.com/en/updates/news|-
+Kroon-Oil|Netherlands|Oils and care products|https://www.kroon-oil.com/|https://www.kroon-oil.com/blogs/|-
+Prins Autogas|Netherlands|Parts and systems|https://www.prinsautogas.com/en|https://www.prinsautogas.com/en/news|-
+VB-Airsuspension|Netherlands|Parts and systems|https://www.vbairsuspension.com/|https://www.vbairsuspension.com/nl-nl/nieuws|-
+VDL Weweler|Netherlands|Parts and systems|https://www.vdlweweler.nl/en|https://www.vdlweweler.nl/nieuws|-
+Rombat|Romania|Parts and systems|https://rombat.ro/|https://rombat.ro/noutati|Rombat
+Compa|Romania|Parts and systems|https://compa.ro/|https://compa.ro/noutati|-
+Materom|Romania|Distributors|https://www.materom.ro/|https://www.materom.ro/blog/|-
+Autonet Import|Romania|Distributors|https://www.autonet-group.ro/|https://www.autonet-group.ro/press/|Autonet Group
+Mecanica Ceahlău|Romania|Farm and building machines|https://mecanicaceahlau.ro/|https://mecanicaceahlau.ro/category/noutati/|-

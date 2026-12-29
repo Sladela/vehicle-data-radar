@@ -3022,5 +3022,94 @@
     "inspection pits"
    ]
   ]
+ ],
+ "NLD|DAF": [
+  [
+   "Trucks",
+   [
+    "XF",
+    "XD",
+    "XB"
+   ]
+  ]
+ ],
+ "NLD|VDL Bus & Coach": [
+  [
+   "Buses",
+   [
+    "Citea"
+   ]
+  ],
+  [
+   "Coaches",
+   [
+    "Futura",
+    "Van Hool EX"
+   ]
+  ]
+ ],
+ "NLD|Ebusco": [
+  [
+   "Electric buses",
+   [
+    "Ebusco 2.2",
+    "Ebusco 3.0"
+   ]
+  ]
+ ],
+ "NLD|Nooteboom Trailers": [
+  [
+   "Low loaders",
+   [
+    "MANOOVR",
+    "EURO-PX"
+   ]
+  ],
+  [
+   "Other semi-trailers",
+   [
+    "OSDS",
+    "MCO",
+    "Teletrailer"
+   ]
+  ]
+ ],
+ "NLD|Lely": [
+  [
+   "Dairy farming",
+   [
+    "Astronaut milking robot",
+    "Vector feeding system",
+    "Discovery cleaning robot",
+    "Juno feed pusher"
+   ]
+  ]
+ ],
+ "NLD|Terberg Special Vehicles": [
+  [
+   "Terminal tractors",
+   [
+    "YT",
+    "RT"
+   ]
+  ]
+ ],
+ "ROU|IRUM": [
+  [
+   "Tractors",
+   [
+    "TAGRO",
+    "TAG",
+    "TAF"
+   ]
+  ]
+ ],
+ "ROU|ATP Trucks": [
+  [
+   "Trucks",
+   [
+    "TRUSTON"
+   ]
+  ]
  ]
 }

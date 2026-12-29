@@ -2059,3 +2059,326 @@ POL|MAN Trucks|https://settlement.man.eu|V|truck|trucks made in Niepołomice
 GBR|Millbrook Proving Ground|http://www.millbrook.co.uk|O|car,truck|vehicle tests
 GBR|Transport Research Laboratory|http://www.trl.co.uk|O|car,truck|transport research
 GBR|Ricardo plc|https://www.ricardo.com|O|car,truck|engineering
+NLD|VDL Groep|https://www.vdlgroep.com/|V|bus,truck|buses,systems
+NLD|VDL Bus & Coach|https://www.vdlbuscoach.com/|V|bus|city buses,coaches,electric buses
+NLD|VDL Nedcar|https://www.vdlnedcar.nl/|O|car|vehicle factory in Born
+NLD|Ebusco|https://www.ebusco.com/|V|bus|electric buses
+NLD|Terberg Special Vehicles|https://www.terbergspecialvehicles.com/|V|truck|terminal tractors
+NLD|Terberg Techniek|https://www.terbergtechniek.nl/|B|truck|special trucks
+NLD|GINAF Trucks|https://www.ginaf.nl/|V|truck|special trucks
+NLD|Spijkstaal|https://www.spijkstaal.nl/|V|van,truck|electric vehicles
+NLD|Scania Nederland|https://www.scania.com/nl/nl/home.html|I|truck,bus|Scania
+NLD|Donkervoort|https://www.donkervoort.com/|V|car|sports cars
+NLD|Burton Car Company|https://www.burtoncar.com/|V|car|cars on 2CV base
+NLD|Broshuis|https://www.broshuis.com/|B|trailer|low loaders,container chassis
+NLD|Nooteboom Trailers|https://www.nooteboom.com/|B|trailer|low loaders
+NLD|D-TEC|https://www.d-tec.nl/|B|trailer|container chassis
+NLD|Van Hool|https://www.vanhool.com/|V|bus|coaches of VDL Bus Group
+NLD|Kraker Trailers|https://www.krakertrailers.eu/|B|trailer|moving floor semi-trailers
+NLD|Pacton Trailers|https://www.pacton.nl/|B|trailer|semi-trailers
+NLD|Van Eck Trailers|https://www.vanecktrailers.com/|B|trailer|air freight and box semi-trailers
+NLD|Faymonville|https://www.faymonville.com/|I|trailer|low loaders
+NLD|Heiwo|https://www.heiwo.nl/|B|truck,trailer|refrigerated bodies
+NLD|Chereau Benelux|https://www.chereau.com/|I|trailer|refrigerated semi-trailers
+NLD|Schmitz Cargobull Nederland|https://www.cargobull.com/nl|I|trailer|semi-trailers
+NLD|Krone Nederland|https://www.krone-trailer.com/|I|trailer|semi-trailers
+NLD|Henra|https://www.henra.nl/|B|trailer|light trailers
+NLD|Hapert|https://www.hapert.com/|B|trailer|light trailers
+NLD|Saris Aanhangwagens|https://www.saris.net/|B|trailer|light trailers
+NLD|Eduard Trailers|https://www.eduard.nl/|B|trailer|light trailers
+NLD|Kip Caravans|https://www.kipcaravans.nl/|B|trailer|caravans
+NLD|Hyva|https://www.hyva.com/|P|truck,trailer|tipping hydraulics
+NLD|VDL Container Systems|https://www.vdlcontainersystems.com/|B|truck|hookloaders,container handling
+NLD|N.C.H. Hydraulic Systems|https://www.nch.nl/|B|truck|hookloaders
+NLD|Dhollandia Nederland|https://www.dhollandia.com/nl/nl|P|truck|tail lifts
+NLD|Thule Nederland|https://www.thule.com/nl-nl|P|car,bike|roof boxes,bicycle carriers
+NLD|VB-Airsuspension|https://www.vbairsuspension.com/|P|van,car|air suspension
+NLD|VDL Weweler|https://www.vdlweweler.nl/|P|trailer,truck|springs,air suspension
+NLD|ZF Services Nederland|https://www.zf.com/netherlands/nl/home/home.html|P|car,truck|gearboxes,steering,brakes
+NLD|Bosch Nederland|https://www.bosch.nl/|P|car,truck|parts,diagnostics
+NLD|Prins Autogassystemen|https://www.prinsautogas.com/|P|car,truck|LPG and CNG systems
+NLD|Vialle|https://www.vialle.nl/|P|car|LPG systems
+NLD|Eurol|https://www.eurol.com/|P|car,truck,agri|lubricants
+NLD|Kroon-Oil|https://www.kroon-oil.com/|P|car,truck,agri|lubricants
+NLD|MPM Oil|https://www.mpmoil.com/|P|car,truck|lubricants
+NLD|Bardahl Nederland|https://www.bardahl.nl/|P|car|additives
+NLD|Winparts|https://www.winparts.nl/|D|car|online parts shop
+NLD|AkzoNobel Vehicle Refinishes|https://www.akzonobel.com/|P|car,truck|paint
+NLD|TRP Truck & Trailer Parts|https://trp.eu/|D|truck,trailer|truck and trailer parts
+NLD|PartsPoint|https://www.partspoint.nl/|D|car|spare parts
+NLD|Van Mossel|https://www.vanmossel.nl/|D|car,van|dealers
+NLD|Euromaster Nederland|https://www.euromaster.nl/|D|car,truck,agri|tyres,workshop network
+NLD|Profile Tyrecenter|https://www.profile.nl/|D|car,truck,agri|tyres,workshop network
+NLD|Bandenconcurrent|https://www.bandenconcurrent.nl/|D|car|online tyre shop
+NLD|Inter-Sprint Banden|https://www.inter-sprint.nl/|D|car,truck|tyres
+NLD|Van den Ban Autobanden|https://www.vandenban.nl/|D|car,truck|tyres
+NLD|Heuver Bandengroothandel|https://www.heuver.nl/|D|truck,agri,off|tyres
+NLD|TIP Group|https://www.tip-group.com/|O|trailer,truck|trailer rental and repair
+NLD|BAS World|https://www.basworld.com/|D|truck,trailer,van|trucks and parts
+NLD|Kleyn Trucks|https://www.kleyntrucks.com/|D|truck,trailer|used trucks
+NLD|Europart Nederland|https://www.europart.net/nl/|D|truck,trailer,bus|truck parts
+NLD|TurboTruckParts|https://www.turbotruckparts.nl/|D|truck|truck parts
+NLD|Lely|https://www.lely.com/|V|agri|milking robots,feeding machines
+NLD|Kverneland Benelux|https://nl.kverneland.com/|I|agri|Kverneland
+NLD|Schuitemaker|https://www.sr-schuitemaker.nl/|V|agri|loader wagons,slurry tanks
+NLD|Trioliet|https://www.trioliet.com/|V|agri|feed mixers
+NLD|Veenhuis|https://www.veenhuis.com/|V|agri|slurry tanks
+NLD|Vervaet|https://www.vervaet.nl/|V|agri|beet harvesters,slurry vehicles
+NLD|Dewulf|https://www.dewulfgroup.com/|V|agri|potato machines
+NLD|Lemken Nederland|https://lemken.com/|I|agri|Lemken,hoeing machines
+NLD|Evers Agro|https://www.eversagro.nl/|V|agri|soil machines
+NLD|Imants|https://www.imants.com/|V|agri|soil machines
+NLD|Agrifac|https://www.agrifac.com/|V|agri|sprayers
+NLD|Vredo|https://www.vredo.com/|V|agri|slurry vehicles
+NLD|Tobroco-Giant|https://www.tobroco-giant.com/|V|off,agri|compact loaders
+NLD|Kramp|https://www.kramp.com/|D|agri|parts for farm machines
+NLD|Granit Parts Nederland|https://www.granit-parts.nl/|D|agri|parts for farm machines
+NLD|Mechan|https://www.mechan.nl/|I|agri|farm machines
+NLD|Kamps de Wild|https://www.kampsdewild.nl/|I|agri|Claas
+NLD|Abemec|https://www.abemec.nl/|D|agri|Fendt dealer
+NLD|Pon Holdings|https://www.pon.com/|I|car,truck,bike|Volkswagen Group,MAN,bicycles
+NLD|Toyota Material Handling Nederland|https://toyota-forklifts.nl/|I|off|forklifts
+NLD|Gazelle|https://www.gazelle.nl/|V|bike|bicycles
+NLD|Batavus|https://www.batavus.nl/|V|bike|bicycles
+NLD|Sparta|https://www.sparta.nl/|V|bike|bicycles
+NLD|Koga|https://www.koga.com/|V|bike|bicycles
+NLD|Accell Group|https://www.accell-group.com/|V|bike|bicycles
+NLD|Cortina Fietsen|https://www.cortinafietsen.nl/|V|bike|bicycles
+NLD|VanMoof|https://www.vanmoof.com/|V|bike|electric bicycles
+NLD|Urban Arrow|https://www.urbanarrow.com/|V|bike|cargo bicycles
+NLD|Shimano Nederland|https://www.shimano.com/|I|bike|bicycle parts
+NLD|MotoPort|https://www.motoport.nl/|D|moto|motorcycle shops
+NLD|Hella Gutmann Nederland|https://www.hella-gutmann.com/nl/|W|car|diagnostics
+NLD|GMTO|https://www.gmto.nl/|W|car|diagnostics
+NLD|Stertil-Koni|https://www.stertil-koni.com/|W|truck,bus|heavy vehicle lifts
+NLD|Rema Tip Top Nederland|https://www.rema-tiptop.nl/|W|car,truck|tyre repair
+NLD|Airpress|https://www.airpress.nl/|W|car,truck|compressors
+NLD|Sonic Equipment|https://www.sonic-equipment.com/|W|car|tools
+NLD|BMW Nederland|https://www.bmw.nl/|I|car,moto|BMW
+NLD|Volkswagen Nederland|https://www.volkswagen.nl/|I|car,van|Volkswagen
+NLD|Audi Nederland|https://www.audi.nl/|I|car|Audi
+NLD|Škoda Nederland|https://www.skoda.nl/|I|car|Škoda
+NLD|SEAT Nederland|https://www.seat.nl/|I|car|SEAT
+NLD|Ford Nederland|https://www.ford.nl/|I|car,van|Ford
+NLD|Renault Nederland|https://www.renault.nl/|I|car,van|Renault
+NLD|Dacia Nederland|https://www.dacia.nl/|I|car|Dacia
+NLD|Peugeot Nederland|https://www.peugeot.nl/|I|car,van|Peugeot
+NLD|Citroën Nederland|https://www.citroen.nl/|I|car,van|Citroën
+NLD|Opel Nederland|https://www.opel.nl/|I|car,van|Opel
+NLD|Fiat Nederland|https://www.fiat.nl/|I|car,van|Fiat
+NLD|Toyota Nederland|https://www.toyota.nl/|I|car,van|Toyota
+NLD|Louwman Group|https://www.louwman.nl/|I|car|Toyota,Lexus,Suzuki
+NLD|Kia Nederland|https://www.kia.com/nl/|I|car|Kia
+NLD|Hyundai Nederland|https://www.hyundai.com/nl/nl.html|I|car|Hyundai
+NLD|Nissan Nederland|https://www.nissan.nl/|I|car,van|Nissan
+NLD|Mazda Nederland|https://www.mazda.nl/|I|car|Mazda
+NLD|Honda Nederland|https://www.honda.nl/|I|car,moto|Honda
+NLD|Mitsubishi Motors Nederland|https://www.mitsubishi-motors.nl/|I|car|Mitsubishi
+NLD|Suzuki Nederland|https://www.suzuki.nl/|I|car,moto|Suzuki
+NLD|Subaru Nederland|https://www.subaru.nl/|I|car|Subaru
+NLD|Volvo Car Nederland|https://www.volvocars.com/nl/|I|car|Volvo
+NLD|Tesla Nederland|https://www.tesla.com/nl_nl|I|car|Tesla
+NLD|Mercedes-Benz Nederland|https://www.mercedes-benz.nl/|I|car,van|Mercedes-Benz
+NLD|Mercedes-Benz Trucks Nederland|https://www.mercedes-benz-trucks.com/nl_NL/home.html|I|truck|Mercedes-Benz Trucks
+NLD|MAN Truck & Bus Nederland|https://www.man.eu/nl/|I|truck,bus,van|MAN
+NLD|Volvo Trucks Nederland|https://www.volvotrucks.nl/|I|truck|Volvo Trucks
+NLD|Renault Trucks Nederland|https://www.renault-trucks.nl/|I|truck,van|Renault Trucks
+NLD|Iveco Nederland|https://www.iveco.com/netherlands/|I|truck,van,bus|Iveco
+NLD|Isuzu Benelux|https://www.isuzu.nl/|I|car,truck|Isuzu
+NLD|Ford Trucks Nederland|https://www.fordtrucks.nl/|I|truck|Ford Trucks
+NLD|BYD Nederland|https://www.byd.com/nl|I|car|BYD
+NLD|Yamaha Motor Europe|https://www.yamaha-motor.eu/nl/nl/|I|moto,moped|Yamaha
+NLD|Kawasaki Motors Europe|https://www.kawasaki.nl/|I|moto|Kawasaki
+NLD|TomTom|https://www.tomtom.com/|P|car|navigation
+NLD|NXP Semiconductors|https://www.nxp.com/|P|car|chips
+NLD|Inalfa Roof Systems|https://www.inalfa.com/|P|car|sunroofs
+NLD|Bosch Transmission Technology|https://www.bosch.nl/ons-bedrijf/bosch-in-nederland/tilburg/|P|car|belts for automatic gearboxes
+NLD|DTI Group|https://www.dtigroup.eu/|P|car|remanufactured electronics
+NLD|ACtronics|https://www.actronics.eu/|P|car,truck|remanufactured electronics
+NLD|Vakgarage|https://www.vakgarage.nl/|O|car|workshop network
+NLD|Bosch Car Service Nederland|https://www.boschcarservice.com/nl/nl/|O|car|workshop network
+NLD|AutoCrew Nederland|https://www.autocrew.nl/|O|car|workshop network
+NLD|CarProf|https://www.carprof.nl/|O|car|workshop network
+NLD|James Autoservice|https://www.jamesautoservice.nl/|O|car|workshop network
+NLD|Autotaalglas|https://www.autotaalglas.nl/|O|car,truck|glass repair network
+NLD|Carglass Nederland|https://www.carglass.nl/|O|car,truck|glass repair network
+NLD|ABS Autoherstel|https://www.absautoherstel.nl/|O|car|body repair network
+NLD|TNO|https://www.tno.nl/|O|car,truck|tests and research
+NLD|DEKRA Nederland|https://www.dekra.nl/|O|car,truck|tests
+NLD|RDC|https://www.rdc.nl/|O|car|vehicle data
+NLD|HaynesPro|https://www.haynespro.com/|O|car,truck|technical data
+NLD|Nijwa|https://www.nijwa.nl/|D|truck,trailer|Volvo and Renault Trucks dealer
+NLD|Wensink|https://www.wensink.nl/|D|truck,van,car|Mercedes-Benz and Ford dealer
+NLD|Truckland|https://www.truckland.com/|D|truck|DAF dealer
+NLD|Harbers Trucks|https://www.harberstrucks.nl/|D|truck|Volvo dealer
+NLD|TVH Nederland|https://www.tvh.com/|D|off,agri|parts for forklifts and machines,Jaltest
+ROU|Ford Otosan Romania|https://www.fordotosan.com.tr/|V|car,van|vehicles made in Craiova
+ROU|IRUM|https://www.irum.ro/|V|agri,off|tractors,forestry tractors
+ROU|ATP Trucks|https://atp-trucks.com/|V|truck,bus|trucks,buses
+ROU|Autonet Import|https://www.autonet-group.ro/|D|car,truck|spare parts,workshop equipment
+ROU|Inter Cars Romania|https://intercars.ro/|D|car,truck|spare parts
+ROU|Materom|https://www.materom.ro/|D|car,truck|spare parts
+ROU|Augsburg International|https://www.augsburg.ro/|D|car,truck|spare parts
+ROU|Bardi Auto Romania|https://www.bardiauto.ro/|D|car,truck|spare parts
+ROU|Unix Auto Romania|https://www.unixauto.ro/|D|car,truck|spare parts
+ROU|Elit Romania|https://www.elit.ro/|D|car|spare parts
+ROU|Conex Distribution|https://www.conexdist.ro/|D|car|spare parts
+ROU|AutoKarma|https://www.autokarma.ro/|D|car|online parts shop
+ROU|ePiesa|https://www.epiesa.ro/|D|car|online parts shop
+ROU|Autodoc Romania|https://www.autodoc24.ro/|D|car|online parts shop
+ROU|Europart Romania|https://www.europart.net/ro/|D|truck,trailer,bus|truck parts
+ROU|Cefin Trucks|https://cefintrucks.com/|D|truck|used trucks
+ROU|DAF Trucks Romania|https://www.daf.ro/|I|truck|DAF
+ROU|Volvo Trucks Romania|https://www.volvotrucks.ro/|I|truck|Volvo Trucks
+ROU|Renault Trucks Romania|https://www.renault-trucks.ro/|I|truck,van|Renault Trucks
+ROU|Scania Romania|https://www.scania.com/ro/ro/home.html|I|truck,bus|Scania
+ROU|Mercedes-Benz Romania|https://www.mercedes-benz.ro/|I|car,van|Mercedes-Benz
+ROU|Mercedes-Benz Trucks Romania|https://www.mercedes-benz-trucks.com/ro_RO/home.html|I|truck|Mercedes-Benz Trucks
+ROU|Iveco Romania|https://www.iveco.com/romania/|I|truck,van,bus|Iveco
+ROU|Schmitz Cargobull Romania|https://www.cargobull.com/ro|I|trailer|semi-trailers
+ROU|CTE Trailers|https://www.krone.ro/|D|trailer|Krone semi-trailers
+ROU|Agropartners|https://agropartners.ro/|I|agri|New Holland
+ROU|Titan Machinery Romania|https://www.titanmachinery.ro/|I|agri,off|Case IH
+ROU|Mewi|https://www.mewi.ro/|D|agri|farm machines
+ROU|Agrocomerț Holding|https://www.agrocomert.ro/|D|agri|farm machines
+ROU|Agroconcept|https://www.agroconcept.ro/|D|agri|farm machines
+ROU|Mecanica Ceahlău|https://www.mecanicaceahlau.ro/|V|agri|soil machines,seed drills
+ROU|Kverneland Romania|https://ro.kverneland.com/|I|agri|Kverneland
+ROU|Kramp Romania|https://www.kramp.com/shop-ro/ro|D|agri|parts for farm machines
+ROU|Granit Parts Romania|https://www.granit-parts.ro/|D|agri|parts for farm machines
+ROU|Volkswagen Romania|https://www.volkswagen.ro/|I|car|Volkswagen
+ROU|Škoda Romania|https://www.skoda.ro/|I|car|Škoda
+ROU|Renault Romania|https://www.renault.ro/|I|car,van|Renault
+ROU|Ford Romania|https://www.ford.ro/|I|car,van|Ford
+ROU|Toyota Romania|https://www.toyota.ro/|I|car,van|Toyota
+ROU|Kia Romania|https://www.kia.com/ro/|I|car|Kia
+ROU|Nissan Romania|https://www.nissan.ro/|I|car|Nissan
+ROU|Mazda Romania|https://www.mazda.ro/|I|car|Mazda
+ROU|Honda Romania|https://www.honda.ro/|I|car|Honda
+ROU|Suzuki Romania|https://www.suzuki.ro/|I|car|Suzuki
+ROU|Mitsubishi Motors Romania|https://www.mitsubishi-motors.ro/|I|car|Mitsubishi
+ROU|BMW Romania|https://www.bmw.ro/|I|car|BMW
+ROU|Volvo Car Romania|https://www.volvocars.com/ro/|I|car|Volvo
+ROU|Peugeot Romania|https://www.peugeot.ro/|I|car,van|Peugeot
+ROU|Citroën Romania|https://www.citroen.ro/|I|car,van|Citroën
+ROU|Opel Romania|https://www.opel.ro/|I|car,van|Opel
+ROU|BYD Romania|https://www.byd.com/ro|I|car|BYD
+ROU|MG Motor Romania|https://www.mgmotor.ro/|I|car|MG
+ROU|Yamaha Motor Romania|https://www.yamaha-motor.eu/ro/ro/|I|moto|Yamaha
+ROU|Țiriac Auto|https://www.tiriacauto.ro/|D|car,van,truck|dealers
+ROU|Autoklass|https://www.autoklass.ro/|D|car,truck|Mercedes-Benz dealer
+ROU|Radacini Group|https://www.radacini.ro/|D|car,van|dealers
+ROU|Autoworld|https://www.autoworld.ro/|D|car|dealer
+ROU|Compa Sibiu|https://www.compa.ro/|P|car,truck|metal parts
+ROU|Ronera Rubber|https://www.ronera.ro/|P|car|rubber parts
+ROU|Rombat|https://www.rombat.ro/|P|car,truck|batteries
+ROU|UAMT Oradea|https://www.uamt.ro/|P|car|parts
+ROU|Altur Slatina|https://www.altursa.ro/|P|car|aluminium parts
+ROU|Hesper|https://www.hesper.ro/|P|truck,off|hydraulic pumps
+ROU|Anvelope.ro|https://www.anvelope.ro/|D|car|tyres
+ROU|Michelin Romania|https://www.michelin.ro/|P|car,truck|tyres
+ROU|Continental Romania|https://www.continental.com/ro-ro/|P|car,truck|tyres,electronics
+ROU|Schaeffler Romania|https://www.schaeffler.ro/|P|car,truck|bearings,parts
+ROU|Bosch Romania|https://www.bosch.ro/|P|car|electronics,steering
+ROU|Dräxlmaier Romania|https://www.draexlmaier.com/|P|car|wiring harnesses
+ROU|Leoni Romania|https://www.leoni.com/|P|car|wiring harnesses
+ROU|Marquardt Romania|https://www.marquardt.com/|P|car|switches
+ROU|OMV Petrom|https://www.omvpetrom.com/|P|car,truck|fuels,lubricants
+ROU|Rompetrol|https://www.rompetrol.ro/|P|car,truck|fuels,lubricants
+ROU|Automobile Bavaria|https://www.automobilebavaria.ro/|D|car,moto|BMW dealer
+ROU|Hidraulica|https://www.hidraulica.ro/|D|truck,off|hydraulics and pneumatics
+ROU|Repo Remorci|https://www.repo.ro/|B|trailer|light trailers
+ROU|Remorci.ro|https://www.remorci.ro/|D|trailer|trailer parts
+ROU|Deltamed|https://www.deltamed.ro/|B|van,truck|ambulances,special vehicles
+ROU|Grimex|https://www.grimex.ro/|B|truck|fire engines
+ROU|DHS Bike|https://www.dhsbike.ro/|V|bike|bicycles
+NLD|Knapen Trailers|https://www.knapen-trailers.com/|B|trailer|moving floor semi-trailers
+NLD|Kaweco|https://www.kaweco.com/|V|agri|slurry tanks,silage wagons
+NLD|Oxbo|https://www.oxbo.com/|V|agri|harvesters
+NLD|Koskamp|https://www.koskamp.nl/|D|car|spare parts,workshop equipment
+NLD|KwikFit Nederland|https://www.kwik-fit.nl/|D|car|tyres,workshop network
+NLD|LKQ Europe Nederland|https://lkqeurope.nl/|D|car|spare parts
+NLD|Alliance Automotive Group Benelux|https://www.allianceautomotivegroupbenelux.com/nl|D|car,truck|spare parts
+NLD|TruckXL|https://truckxl.eu/|O|truck,trailer|truck workshop network
+NLD|Topmotive Nederland|https://nl.topmotive.eu/nl/|O|car|parts catalogue software
+NLD|Van Vliet Automotive Group|https://vanvliet.com/|D|truck,off|trucks and machines for export
+NLD|ACM Products (Anssems)|https://acm-products.com/|B|trailer|light trailers
+NLD|Groeneveld-BEKA|https://www.groeneveld-beka.com/|P|truck,off,agri|automatic lubrication
+NLD|Zeppelin Cat|https://www.zeppelin-cat.com/|I|off|Caterpillar
+NLD|Beco|http://www.beco-vianen.nl/|V|agri,trailer,off|tipping trailers,machine attachments
+NLD|SMT Netherlands|https://www.smt.network/netherlands/nl/|I|off|Volvo Construction Equipment
+NLD|Verhoeven International|https://www.verhoevenbv.com/|D|off|machines
+NLD|Staad Groep|https://www.staad-groep.nl/|I|off|Develon
+NLD|Hiab Nederland|https://www.hiab.com/nl|P|truck|truck cranes,hookloaders
+NLD|Terberg Kinglifter|https://www.terbergkinglifter.eu/nl/|P|truck,off|truck mounted forklifts
+NLD|Crown Nederland|https://www.crown.com/nl-nl/|I|off|forklifts
+NLD|Jungheinrich Nederland|https://www.jungheinrich.nl/|I|off|forklifts
+NLD|Motrac|https://www.motrac.nl/|I|off|Linde forklifts
+NLD|STILL Nederland|https://www.still.nl/|I|off|forklifts
+NLD|Logisnext Nederland|https://www.mitsubishi-forklift.nl/nl/|I|off|Mitsubishi forklifts
+NLD|Heffiq|https://www.heffiq.nl/|I|off|Hyster and Yale forklifts
+NLD|Merlo Benelux|https://www.merlobenelux.com|I|agri,off|telehandlers
+NLD|Sherpa Miniloaders|http://www.sherpaminiloaders.com|V|off|mini loaders
+NLD|Pladdet|https://www.pladdet.nl/nl/|V|off,agri|attachments
+NLD|Heus Tractors|https://www.heustractors.com|D|agri|used tractors
+NLD|Limach|https://www.limach.nl/|V|off|electric excavators
+NLD|Eurosteel|https://www.eurosteel.nl|V|off|excavator buckets and quick couplers
+NLD|Ahlmann Nederland|https://www.ahlmann.nl/|I|off|Mecalac
+NLD|Alcar Benelux|https://www.alcar.nl/|D|car|wheels
+ROU|AD Auto Total|https://www.autototal.ro/|D|car,truck|spare parts
+ROU|MAN Truck & Bus Romania|https://www.man.ro/|I|truck,bus,van|MAN
+ROU|Marcom|https://www.marcom.com.ro/|I|off|Komatsu
+ROU|IPSO România|https://ipso.ro/|I|agri|farm machines
+ROU|Ruris|https://ruris.ro/|V|agri|garden and small farm machines
+ROU|Conagro Parts|https://conagroparts.ro/|D|truck,agri|truck and farm machine parts
+ROU|Cardane Camion|https://www.cardanecamion.ro/|P|truck,agri|drive shafts
+ROU|Trailers Store|https://www.kaessbohrer.ro/|I|trailer|Kässbohrer
+ROU|Euromaster Romania|https://www.euromaster.ro/|D|car,truck|tyres,workshop network
+ROU|Bosch Car Service Romania|https://www.boschcarservice.com/ro/ro/|O|car|workshop network
+ROU|Horse Powertrain|https://www.horse.cars/|P|car|engines and gearboxes made in Mioveni
+ROU|Fermit|http://www.fermit.ro/ro/homepage/|P|truck,car|brake pads,brake shoes,clutch discs
+ROU|Elba|https://www.elba.ro/|P|car,truck|lamps
+ROU|Romturingia|http://www.romturingia.ro/|B|van,truck|bodies,refrigerated bodies
+ROU|Romradiatoare|http://www.romradiatoare.com/|P|truck,off|radiators
+ROU|Caranda|http://www.caranda.ro/|D|car,truck,moto|batteries
+ROU|Autoliv Romania|https://www.autoliv.com/|P|car|airbags and seat belts
+ROU|Autonova|http://www.autonova.ro/nou/|P|car|metal parts
+ROU|ACS Automotive|http://www.acs-automotive.ro/|P|car|foam parts
+ROU|Comefin|http://comefin.ro/|P|car|metal parts,surface treatment
+ROU|GIC|http://www.gic.ro|P|car|plastic and metal parts
+ROU|ECA Elemente Comandă Auto|http://ecauto.ro/tek/ro/|P|car|control cables and parts
+ROU|Eberspächer Romania|https://www.eberspaecher.ro/|P|truck,bus,car|heaters
+ROU|Fuchs Romania|https://www.fuchs.com/ro/en/|P|car,truck,agri|lubricants
+ROU|Hutchinson Romania|https://www.hutchinson.com/|P|car|rubber parts
+ROU|Kirchhoff Automotive Romania|http://www.kirchhoff-automotive.com|P|car|metal parts
+ROU|Leman Industrie|http://www.leman-industrie.com/|P|car|metal parts
+ROU|Litens Romania|https://www.litens.com/|P|car|belt tensioners
+ROU|Magna Romania|http://www.magna.com/|P|car|vehicle systems
+ROU|Martur Romania|http://www.martur.com.tr/|P|car|seats
+ROU|Mefin|http://www.mefin.ro/start_r.htm|P|truck,agri|injection parts
+ROU|MUSA Pitești '96|http://www.musa.ro/|P|car|pressed metal parts
+ROU|Naposint|http://www.naposint.ro|P|car|sintered metal parts
+ROU|Novares Romania|https://www.novaresteam.com/|P|car|plastic parts
+ROU|Phinia Romania|https://www.phinia.com|P|car,truck|diesel injection
+ROU|Plastitek Romania|http://plastitek.fr/|P|car|plastic parts
+ROU|Ramira|http://www.ramira.ro|P|car|metal parts
+ROU|Romcarbon|http://www.romcarbon.com|P|car,truck|filters,plastic parts
+ROU|SFC Solutions Romania|https://sfc-solutions.com/|P|car|seals
+ROU|Sidem Romania|http://www.sidem.be/ro/index.php|P|car|steering and suspension parts
+ROU|Sogefi Romania|http://www.sogefigroup.com/en/index.html|P|car|filters,suspension
+ROU|Vibracoustic Romania|https://www.vibracoustic.com/|P|car,truck|rubber and metal parts
+ROU|Aumovio Romania|https://www.aumovio.com|P|car,truck|electronics
+ROU|Infineon Romania|https://www.infineon.com/cms/romania/en/|P|car|chips
+ROU|ZF Romania|https://www.zf.com/romania/ro/company/company.html|P|car,truck|steering,airbags
+ROU|Tesva|http://www.tesva.ro/|D|car,truck|bulbs
+ROU|AMAT Pitești|http://www.amat.ro|D|car|Dacia and Renault dealer
+ROU|AVL Romania|https://www.avl.com/|O|car,truck|engineering
+ROU|DEKRA Romania|http://www.dekra.ro/|O|car,truck|tests
+ROU|Autoitalia|https://www.autoitalia.ro/|I|car,van|Fiat,Alfa Romeo,Jeep
+ROU|Honda Trading Romania|https://www.hondatrading.ro/|I|car,moto|Honda
+ROU|KGM Romania|https://www.kgm.ro/|I|car|KGM
+ROU|Maxus Romania|https://www.maxus-romania.ro/|I|van,car|Maxus
+ROU|Omoda & Jaecoo Romania|https://www.omoda-jaecoo.ro/|I|car|Omoda,Jaecoo
+ROU|Land Rover Romania|https://www.landrover.ro/|I|car|Land Rover
+ROU|Avia Motors|https://www.aviamotors.ro/|D|car,truck|dealer
+NLD|DAF|https://www.daf.com/|V|truck|trucks made in Eindhoven
