@@ -37,6 +37,8 @@ In preparation: real fuel use compared with the official figure.
 | Workshops of Poland (`data/workshops/r`) | GUM, public register of tachograph workshops; the finders of ProfiAuto Serwis, MaXserwis, Nexus Auto and EuroWarsztat | December 2026 |
 | Workshops of the United Kingdom (`data/workshops/r`) | DVSA, list of MOT test stations, Open Government Licence v3.0; nidirect, tachograph centres of Northern Ireland | September and December 2026 |
 | Workshops of the Netherlands (`data/workshops/r`) | RDW, recognised companies, open data in the public domain; the finder of TruckXL | December 2026 |
+| Workshops of Slovakia (`data/workshops/r`) | TESTEK, inspection stations; S-EKA, emission stations; ÚNMS SR, authorised tachograph workshops: public official lists; the pages of the network Q-Service | December 2026 |
+| Workshops of Hungary (`data/workshops/r`) | Public partner list of Continental tyres: dealers and tyre workshops | December 2026 |
 
 ## How it works
 

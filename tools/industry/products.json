@@ -3111,5 +3111,179 @@
     "TRUSTON"
    ]
   ]
+ ],
+ "HUN|Ikarus": [
+  [
+   "Electric city buses",
+   [
+    "80e V4",
+    "120e V4",
+    "180e"
+   ]
+  ],
+  [
+   "Special vehicles",
+   [
+    "Mobilmedbus",
+    "ART",
+    "Aries"
+   ]
+  ]
+ ],
+ "SVK|Rošero-P": [
+  [
+   "City and regional minibuses",
+   [
+    "FCLLI",
+    "FCLEI"
+   ]
+  ],
+  [
+   "School minibuses",
+   [
+    "FLLI",
+    "FSLI"
+   ]
+  ],
+  [
+   "Tourist minibuses",
+   [
+    "FLHI"
+   ]
+  ]
+ ],
+ "SVK|Way Industries": [
+  [
+   "Loaders",
+   [
+    "Locust 753",
+    "Locust 904",
+    "Locust 1004",
+    "Locust 1203",
+    "Locust 1203 Telspeed"
+   ]
+  ],
+  [
+   "Defence",
+   [
+    "Demining systems"
+   ]
+  ]
+ ],
+ "HUN|Optigép": [
+  [
+   "Sunflower headers",
+   [
+    "NAS",
+    "NAS Z",
+    "NAS HZ",
+    "PSM"
+   ]
+  ],
+  [
+   "Maize",
+   [
+    "Maize headers"
+   ]
+  ]
+ ],
+ "HUN|Csepel Kerékpár": [
+  [
+   "City",
+   [
+    "Budapest",
+    "Cruiser",
+    "Royal"
+   ]
+  ],
+  [
+   "Mountain and touring",
+   [
+    "Woodlands",
+    "Traction",
+    "Landrider"
+   ]
+  ],
+  [
+   "Electric",
+   [
+    "Project-E"
+   ]
+  ]
+ ],
+ "HUN|Omikron": [
+  [
+   "Soil machines",
+   [
+    "Combinators",
+    "Cultivators",
+    "Disc harrows",
+    "Rollers",
+    "Spading harrows",
+    "Subsoilers"
+   ]
+  ]
+ ],
+ "HUN|Metalwolf": [
+  [
+   "Soil machines",
+   [
+    "Disc harrows",
+    "Medium-deep subsoilers",
+    "Combinators",
+    "Ring rollers",
+    "Inter-row cultivators"
+   ]
+  ]
+ ],
+ "SVK|Hyca": [
+  [
+   "Truck bodies",
+   [
+    "Flatbeds",
+    "Tippers",
+    "Box bodies",
+    "Recovery bodies",
+    "Container carriers",
+    "Tanks",
+    "Refuse bodies"
+   ]
+  ]
+ ],
+ "SVK|Agados Slovakia": [
+  [
+   "Light trailers",
+   [
+    "Motorcycle carriers",
+    "Tipping trailers",
+    "Car carriers",
+    "Box trailers",
+    "Excavator carriers",
+    "Multi-purpose VZ O"
+   ]
+  ]
+ ],
+ "SVK|Kellys Bicycles": [
+  [
+   "Bicycles",
+   [
+    "Mountain",
+    "Road",
+    "Gravel",
+    "Touring",
+    "City",
+    "Junior"
+   ]
+  ],
+  [
+   "Electric bicycles",
+   [
+    "Mountain",
+    "Touring",
+    "Gravel",
+    "City",
+    "Junior"
+   ]
+  ]
  ]
 }

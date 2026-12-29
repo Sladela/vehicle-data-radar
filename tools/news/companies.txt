@@ -281,3 +281,13 @@ Compa|Romania|Parts and systems|https://compa.ro/|https://compa.ro/noutati|-
 Materom|Romania|Distributors|https://www.materom.ro/|https://www.materom.ro/blog/|-
 Autonet Import|Romania|Distributors|https://www.autonet-group.ro/|https://www.autonet-group.ro/press/|Autonet Group
 Mecanica Ceahlău|Romania|Farm and building machines|https://mecanicaceahlau.ro/|https://mecanicaceahlau.ro/category/noutati/|-
+Rába|Hungary|Parts and systems|https://raba.hu/|https://raba.hu/blog|-
+Ikarus|Hungary|Trucks and buses|https://ikarus.hu/|https://www.ikarus.hu/news|Ikarus bus
+Eurotrade|Hungary|Distributors|https://www.eurotrade.hu/|https://eurotrade.hu/hirek/author/b660e54c1418fc20/|-
+Hankook Hungary|Hungary|Tyres|https://www.hankooktire.com/hu/|https://www.hankooktire-mediacenter.com/hu/?flt=1|-
+Matador Group|Slovakia|Parts and systems|https://www.matador-group.eu/|https://www.matador-group.eu/blog/|Matador Group
+AGRI CS Slovakia|Slovakia|Farm and building machines|https://www.agrics.sk/|https://www.agrics.sk/aktuality-sk|-
+Homola|Slovakia|Workshop tools|https://www.homola.sk/|https://homola.sk/blog|-
+Credo|Hungary|Trucks and buses|https://credobus.hu/|-|Kravtex Credo
+Magyar Suzuki|Hungary|Cars|https://www.suzuki.hu/|-|Magyar Suzuki
+AutoWallis|Hungary|Distributors|https://www.autowallis.com/|-|AutoWallis

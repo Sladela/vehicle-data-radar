@@ -821,7 +821,6 @@ ESP|Deaff|https://deaff.es/|D|agri,off|COBO products
 USA|Delco Remy|https://www.delcoremy.com/|P|truck,off|starters and alternators
 GBR|Delphi|https://www.delphiautoparts.com/|P|car,truck|injection,brakes and engine management
 POL|Denckermann|https://denckermann.pl/|P|car|spare parts
-HUN|Dension|https://www.dension.com/|P|car|car connectivity
 NLD|Denso Aftermarket|https://www.denso-am.eu/|P|car,truck|electrical and thermal parts
 TWN|Depo Auto Parts|https://www.depoautolamp.com/index_en.php|P|car,truck|lights
 ESP|Dicsa|https://dicsaes.com/en|P|truck,agri,off|hydraulic parts
@@ -978,7 +977,6 @@ PRT|Mabor|https://www.mabor.com/|P|car|tyres
 ITA|Magneti Marelli Parts & Services|https://www.magnetimarelli-parts-and-services.com/|P|car|parts for the aftermarket
 FRA|Mapa Professional|https://www.mapa-pro.com/|W|car|work gloves
 DEU|Mapco|https://www.mapco.com/|P|car|parts
-SVK|Matador|https://www.matador.tires/sk/sk/|P|car,truck|tyres
 DEU|Mato|https://mato.de/|W|truck,agri|greasing equipment
 TWN|Maxxis|https://www.maxxis.com/int/|P|car,moto,bike|tyres
 ITA|Meat & Doria|https://www.meat-doria.com/|P|car,truck|electronic and injection parts
@@ -2382,3 +2380,256 @@ ROU|Omoda & Jaecoo Romania|https://www.omoda-jaecoo.ro/|I|car|Omoda,Jaecoo
 ROU|Land Rover Romania|https://www.landrover.ro/|I|car|Land Rover
 ROU|Avia Motors|https://www.aviamotors.ro/|D|car,truck|dealer
 NLD|DAF|https://www.daf.com/|V|truck|trucks made in Eindhoven
+HUN|Audi Hungaria|https://audi.hu/|V|car|cars and engines made in Győr
+HUN|Mercedes-Benz Manufacturing Hungary|https://gyar.mercedes-benz.hu/|V|car|cars made in Kecskemét
+HUN|Magyar Suzuki|https://www.suzuki.hu/|V|car|cars made in Esztergom
+HUN|Rába|https://raba.hu/|P|truck,bus,agri|axles
+HUN|Kravtex-Kühne (Credo)|https://credobus.hu/|V|bus|buses
+HUN|Ikarus|https://ikarus.hu/|V|bus|electric buses
+HUN|BYD Hungary|https://www.byd.com/hu|I|car,bus|BYD
+HUN|Bárdi Autó|https://www.bardiauto.hu/|D|car,truck|spare parts
+HUN|Unix Autó|https://www.unixauto.hu/|D|car,truck|spare parts
+HUN|Inter Cars Hungária|https://intercars.hu/|D|car,truck|spare parts
+HUN|Alkatrész.hu|https://www.alkatresz.hu/|D|car|online parts shop
+HUN|Winkler Hungary|https://winkler.com/hu/|D|truck,trailer,bus,agri|truck parts
+HUN|Europart Hungary|https://www.europart.net/hu/|D|truck,trailer,bus|truck parts
+HUN|Convoy|https://convoy.hu/|D|truck|truck parts
+HUN|MAN Kamion és Busz|https://www.man.hu/|I|truck,bus,van|MAN
+HUN|Scania Hungária|https://www.scania.com/hu/hu/home.html|I|truck,bus|Scania
+HUN|Volvo Hungária|https://www.volvotrucks.hu/|I|truck|Volvo Trucks
+HUN|Renault Trucks Hungary|https://www.renault-trucks.hu/|I|truck,van|Renault Trucks
+HUN|Mercedes-Benz Trucks Hungary|https://www.mercedes-benz-trucks.com/hu_HU/home.html|I|truck|Mercedes-Benz Trucks
+HUN|Pappas Auto Magyarország|https://www.pappas.hu/|D|car,truck,van|Mercedes-Benz dealer
+HUN|Iveco Hungary|https://www.iveco.com/hungary/|I|truck,van,bus|Iveco
+HUN|Eurotrade|https://www.eurotrade.hu/|D|truck,van|Iveco dealer
+HUN|Schmitz Cargobull Hungary|https://www.cargobull.com/hu|I|trailer|semi-trailers
+HUN|Schwarzmüller Hungary|https://www.schwarzmueller.com/hu/|B|trailer|semi-trailers
+HUN|Agrikon|https://www.agrikon.hu/|P|agri,off|cabs for farm and building machines
+HUN|KITE|https://www.kite.hu/|D|agri|John Deere dealer
+HUN|Axiál|https://axial.hu/|D|agri,off|Claas,JCB,Fendt dealer
+HUN|Hanki-Ker|https://www.hanki-ker.hu/|D|agri|farm machines
+HUN|Valkon|https://www.valkon.hu/|D|agri|farm machines
+HUN|Agrotec Magyarország|https://www.agrotec.hu/|D|agri|Case IH
+HUN|Agroker|https://www.agroker.hu/|D|agri|parts for farm machines
+HUN|Kverneland Hungary|https://hu.kverneland.com/|I|agri|Kverneland
+HUN|Kuhn Center Hungary|https://www.kuhn.hu/|I|agri|Kuhn
+HUN|Kramp Hungary|https://www.kramp.com/shop-hu/hu|D|agri|parts for farm machines
+HUN|Granit Parts Hungary|https://www.granit-parts.hu/|D|agri|parts for farm machines
+HUN|Linamar Hungary|https://www.linamar.hu/|V|agri|harvester headers,parts
+HUN|Metalwolf|https://metalwolf.hu/|V|agri|farm machines
+HUN|Bosch Hungary|https://www.bosch.hu/|P|car|electronics
+HUN|Knorr-Bremse Hungary|https://www.knorr-bremse.hu/|P|truck,bus|brake systems
+HUN|ZF Hungária|https://www.zf.com/hungary/hu/company/company.html|P|truck,bus,car|gearboxes
+HUN|Continental Hungary|https://www.continental.com/hu-hu/|P|car|electronics
+HUN|Denso Hungary|https://www.denso.com/eu-en/|P|car|injection,electronics
+HUN|Hankook Tire Hungary|https://www.hankooktire.com/hu/|P|car,truck|tyres made in Rácalmás
+HUN|Michelin Hungária|https://www.michelin.hu/|P|car,truck,agri|tyres
+HUN|Apollo Tyres Hungary|https://www.apollotyres.com/hu-hu/|P|car,truck|tyres made in Gyöngyöshalász
+HUN|Bridgestone Tatabánya|https://www.bridgestone.hu/|P|car|tyres made in Tatabánya
+HUN|Perion|https://www.perion.hu/|P|car,truck|batteries
+HUN|Jász-Plasztik|https://www.jp.hu/|P|car|batteries,plastic parts
+HUN|Csaba Metal|https://www.csabametal.hu/|P|bus,car|metal parts
+HUN|Femalk|https://www.femalk.hu/|P|car|aluminium parts
+HUN|Pemü|https://www.pemu.hu/|P|car|plastic parts
+HUN|Magyarmet|https://www.magyarmet.com/|P|car|precision castings
+HUN|Videoton Autóelektronika|https://www.aut.videoton.hu/|P|car|electronics
+HUN|Karsai|https://www.karsai.hu/|P|car|plastic parts
+HUN|KVJ Művek|https://www.kvjmuvek.hu/|P|car|metal parts
+HUN|Hajdu Autotechnika|https://www.hajduautort.hu/|P|car|metal parts
+HUN|SMR Automotive Mirror|https://www.smr-automotive.com/|P|car|mirrors
+HUN|ZalaZone|https://www.zalazone.hu/|O|car,truck|test track
+HUN|Energotest|https://www.energotest.hu/|W|car,truck|inspection equipment
+HUN|Maha Hungária|https://www.maha.hu/|W|car,truck|test lanes
+HUN|Hennlich|https://www.hennlich.hu/|D|off,agri|lubrication,hydraulics
+HUN|Kaposgép|https://www.kaposgep.hu/|V|agri|front loaders and cranes
+HUN|Neuzer|https://neuzer.hu/|V|bike|bicycles
+HUN|Gepida (Olimpia Kerékpár)|https://www.gepida.eu/|V|bike|bicycles
+HUN|Porsche Hungaria|https://www.porschehungaria.hu/|I|car,van|Volkswagen,Audi,Škoda,SEAT
+HUN|Volkswagen Hungary|https://www.volkswagen.hu/|I|car|Volkswagen
+HUN|Škoda Hungary|https://www.skoda.hu/|I|car|Škoda
+HUN|Renault Hungária|https://www.renault.hu/|I|car,van|Renault
+HUN|Dacia Hungary|https://www.dacia.hu/|I|car|Dacia
+HUN|Toyota Hungary|https://www.toyota.hu/|I|car,van|Toyota
+HUN|Hyundai Hungary|https://www.hyundai.hu/|I|car|Hyundai
+HUN|Kia Hungary|https://www.kia.com/hu/|I|car|Kia
+HUN|Opel Hungary|https://www.opel.hu/|I|car,van|Opel
+HUN|Peugeot Hungary|https://www.peugeot.hu/|I|car,van|Peugeot
+HUN|Citroën Hungary|https://www.citroen.hu/|I|car,van|Citroën
+HUN|Fiat Hungary|https://www.fiat.hu/|I|car,van|Fiat
+HUN|Nissan Hungary|https://www.nissan.hu/|I|car|Nissan
+HUN|Mazda Hungary|https://www.mazda.hu/|I|car|Mazda
+HUN|Honda Hungary|https://www.honda.hu/|I|car,moto|Honda
+HUN|Volvo Car Hungary|https://www.volvocars.com/hu/|I|car|Volvo
+HUN|Mercedes-Benz Hungary|https://www.mercedes-benz.hu/|I|car,van|Mercedes-Benz
+HUN|MG Motor Hungary|https://www.mgmotor.hu/|I|car|MG
+HUN|Duna Autó|https://www.dunaauto.hu/|D|car|dealer
+HUN|Yamaha Motor Hungary|https://www.yamaha-motor.eu/hu/hu/|I|moto|Yamaha
+HUN|Bosch Car Service Hungary|https://www.boschcarservice.com/hu/hu/|O|car|workshop network
+HUN|Marso|https://www.marso.hu/|D|car,truck,agri|tyres
+HUN|Abroncs Kereskedőház|https://www.abroncs.hu/|D|car,truck|tyres
+HUN|DEKRA Hungary|https://www.dekra.hu/|O|car,truck|tests
+HUN|AVL Hungary|https://www.avl.com/|O|car|engineering
+HUN|Autótechnika|https://autotechnika.hu/|O|car,truck|trade magazine
+SVK|Volvo Cars Slovakia|https://www.volvocars.sk/|I|car|Volvo
+SVK|Rošero-P|https://www.rosero.sk/|V|bus|minibuses
+SVK|Agados Slovakia|https://www.agados.sk/|B|trailer|light trailers
+SVK|Knott Slovakia|https://www.knott.sk/|P|trailer|axles
+SVK|AL-KO Slovakia|https://www.al-ko.sk/|P|trailer|axles
+SVK|Unikont Group|https://unikont.sk/|D|truck,bus,off|cranes,special vehicles
+SVK|Inter Cars Slovenská republika|https://intercars.sk/|D|car,truck|spare parts
+SVK|Autodiely Unix|https://www.unixauto.sk/|D|car|spare parts
+SVK|Europart Slovakia|https://www.europart.net/sk/|D|truck,trailer,bus|truck parts
+SVK|Winkler Slovakia|https://winkler.com/sk/|D|truck,trailer,bus|truck parts
+SVK|DAF Trucks Slovakia|https://www.daftrucks.sk/|I|truck|DAF
+SVK|MAN Truck & Bus Slovakia|https://www.man.eu/sk/|I|truck,bus,van|MAN
+SVK|Scania Slovakia|https://www.scania.com/sk/sk/home.html|I|truck,bus|Scania
+SVK|Volvo Group Slovakia|https://www.volvotrucks.sk/|I|truck|Volvo Trucks
+SVK|Renault Trucks Slovakia|https://www.renault-trucks.sk/|I|truck,van|Renault Trucks
+SVK|Mercedes-Benz Trucks Slovakia|https://www.mercedes-benz-trucks.com/sk_SK/home.html|I|truck|Mercedes-Benz Trucks
+SVK|Iveco Slovakia|https://www.iveco.com/slovakia/|I|truck,van,bus|Iveco
+SVK|Delta Truck (Ford Trucks)|https://deltatruck.sk/|I|truck|Ford Trucks
+SVK|Isuzu Trucks Slovakia|https://www.isuzutrucks.sk/|I|truck|Isuzu trucks
+SVK|Isuzu Slovakia|https://www.isuzu-motors.sk/|I|car|Isuzu pick-ups
+SVK|Foton Slovakia|https://www.fotonsk.sk/|I|truck|Foton
+SVK|DFM Slovakia|https://www.dfmotor.sk/|I|van,truck|small trucks
+SVK|Agroservis Komárno|https://www.agroservis.sk/|D|agri|farm machines
+SVK|Kramp Slovakia|https://www.kramp.com/shop-sk/sk|D|agri|parts for farm machines
+SVK|Matador Holding|https://www.matador-group.eu/|P|car|metal parts
+SVK|Continental Matador Rubber|https://www.continental-pneumatiky.sk/|P|car,truck|tyres made in Púchov
+SVK|ZF Slovakia|https://www.zf.com/slovakia/sk/company/company.html|P|car|parts
+SVK|ZKW Slovakia|https://www.zkw.sk/|P|car|lamps
+SVK|Hella Slovakia|https://www.hella.com/hella-sk/|P|car,truck|lamps
+SVK|Schaeffler Slovakia|https://www.schaeffler.sk/|P|car,truck|bearings
+SVK|Mobis Slovakia|https://www.mobis.sk/|P|car|modules
+SVK|Küster Slovakia|https://www.kuester.sk/|P|car|control cables
+SVK|Fagor Ederlan Slovensko|https://www.fagorederlan.sk/|P|car|castings
+SVK|Miba Slovakia|https://www.miba.com/|P|car,truck|sintered parts,bearings
+SVK|Pankl Automotive Slovakia|https://www.pankl.sk/|P|car,moto|precision parts
+SVK|Hollen|https://www.hollen.sk/|O|car|quality services
+SVK|Neuman Aluminium Slovakia|https://www.neuman.at|P|car|aluminium parts
+SVK|Scherdel Myjava|https://www.scherdel.sk|P|car|springs
+SVK|Kongsberg Automotive Slovakia|https://www.kongsbergautomotive.com|P|car,truck|cables,couplings
+SVK|Garrett Motion Slovakia|https://www.garrettmotion.com/|P|car,truck|turbochargers
+SVK|Adient Slovakia|https://www.adient.com|P|car|seats
+SVK|Yanfeng Slovakia|https://www.yanfeng.com|P|car|interior parts
+SVK|Aumovio Slovakia|https://www.aumovio.com/|P|car,truck|electronics
+SVK|TotalEnergies Slovakia|https://www.totalenergies.sk|P|car,truck|lubricants
+SVK|Banner Batterien Slovakia|https://www.bannerbatterien.com/sk/|D|car,truck|batteries
+SVK|Bosch Slovakia|https://www.bosch.sk/|P|car|parts
+SVK|Homola|https://www.homola.sk/|W|car,truck|workshop equipment
+SVK|TachTest|https://www.tachtest.sk/|W|truck,bus|tachographs
+SVK|Servis Tachografov|https://www.servistachografov.sk/|W|truck,bus|tachographs
+SVK|Tachoservis|https://www.tachoservis.sk/|W|truck,bus|tachographs
+SVK|Škoda Slovakia|https://www.skoda-auto.sk/|I|car|Škoda
+SVK|Audi Slovakia|https://www.audi.sk|I|car|Audi
+SVK|Ford Slovakia|https://www.ford.sk|I|car,van|Ford
+SVK|Renault Slovakia|https://www.renault.sk|I|car,van|Renault
+SVK|Dacia Slovakia|https://www.dacia.sk|I|car|Dacia
+SVK|Toyota Slovakia|https://www.toyota.sk|I|car,van|Toyota
+SVK|Hyundai Slovakia|https://www.hyundai.sk|I|car|Hyundai
+SVK|Opel Slovakia|https://www.opel.sk|I|car,van|Opel
+SVK|Peugeot Slovakia|https://www.peugeot.sk/|I|car,van|Peugeot
+SVK|Citroën Slovakia|https://www.citroen.sk|I|car,van|Citroën
+SVK|Nissan Slovakia|https://www.nissan.sk|I|car,van|Nissan
+SVK|Mazda Slovakia|https://www.mazda.sk|I|car|Mazda
+SVK|Honda Slovakia|https://www.honda.sk|I|car|Honda
+SVK|Suzuki Slovakia|https://www.suzuki.sk|I|car,moto|Suzuki
+SVK|Mitsubishi Motors Slovakia|https://www.mitsubishi-motors.sk|I|car|Mitsubishi
+SVK|Mercedes-Benz Slovakia|https://www.mercedes-benz.sk|I|car,van|Mercedes-Benz
+SVK|MG Slovakia|https://www.mgmotor-slovakia.sk|I|car|MG
+SVK|Omoda & Jaecoo Slovakia|https://omoda-jaecoo.sk/|I|car|Omoda,Jaecoo
+SVK|JAC Slovakia|https://jac-motors.sk/|I|car,van|JAC
+SVK|Chery Slovakia|https://cheryslovakia.sk/sk/|I|car|Chery
+SVK|XPeng Slovakia|https://xpeng-auto.sk/|I|car|XPeng
+SVK|Moped Slovakia|https://www.moped-slovakia.sk|I|moped,moto|mopeds
+SVK|Ducati Slovakia|https://www.ducati.sk|I|moto|Ducati
+SVK|CFMoto Slovakia|https://www.cfmoto.sk|I|moto,quad|CFMoto
+SVK|Polaris Slovakia|https://www.polarissk.sk|I|quad|Polaris
+SVK|QJ Motor Slovakia|https://qjmotor.sk/|I|moto|QJ Motor
+SVK|DEKRA Slovensko|https://www.dekra.sk|O|car,truck|inspection
+SVK|TÜV SÜD Slovakia|https://www.tuvsud.com/sk-sk|O|car,truck|inspection
+SVK|Univnet|https://univnet.sk/|O|car|research
+SVK|Bosch Car Service Slovakia|https://www.boschcarservice.com/sk/sk/|O|car|workshop network
+SVK|Euromaster Slovakia|https://www.euromaster.sk/|D|car,truck|tyres,workshop network
+HUN|Delta-Truck|https://www.deltatruck.hu/|I|truck,trailer|Ford Trucks,Kögel semi-trailers
+HUN|Láng Autó|https://eshop.langauto.hu/|D|car|spare parts
+HUN|Schlosser Gumiszerviz|https://www.tehergumi.hu/|D|truck|truck tyres
+HUN|Dorker|https://dorker.hu/|D|agri|parts for farm machines
+HUN|Huniper|https://www.huniper.hu/|V|agri|sprayers
+HUN|Optigép|https://www.optigep.hu/|V|agri|harvester headers
+HUN|Omikron|https://www.omikronkft.hu/|V|agri|soil machines
+HUN|Liberatus Hungary|https://liberatus.eu/|D|truck,trailer,bus|Thermo King,Dhollandia tail lifts,Allison Transmission
+HUN|Imex Szerviztechnika|https://imex.szerviztechnika.hu/|W|car,truck|workshop equipment
+HUN|Garagent|https://www.garagent.hu/|W|car,truck|workshop equipment
+HUN|K&K 95|https://www.brakehose.hu/|P|car,truck,moto|brake hoses
+HUN|Seres|https://www.seres.hu/|B|truck|container and refuse bodies
+HUN|Csepel Kerékpár|https://csepelkerekpar.hu/|V|bike|bicycles
+HUN|AutoWallis|https://www.autowallis.com/|I|car|vehicle importer and dealer
+HUN|MOL-LUB|https://mol.hu/|P|car,truck,agri|lubricants
+HUN|HungaroTruck|https://www.hungarotruck.hu/|D|truck|DAF dealer
+HUN|WebEye (Eurowag)|https://www.eurowag.com/webeye|O|truck,bus|telematics
+HUN|iTrack|https://www.itrack.hu/|O|car,truck|vehicle tracking
+HUN|Bednar Hungary|https://www.bednar.com/hu/|I|agri|soil machines
+HUN|Gumiflex|https://gumiflex.hu/|D|car|online tyre shop
+HUN|Autotherm|https://www.autotherm.hu/|P|car,truck|radiators
+HUN|Gedia Hungary|https://www.gedia.com/|P|car|metal parts
+HUN|Eissmann Automotive Hungaria|https://www.eissmann.com/|P|car|interior parts
+HUN|Eckerle Automotive|https://www.eckerle-gruppe.com/|P|car|pumps
+HUN|CMS Electronics Hungary|https://www.cms-electronics.com/|P|car|electronics
+HUN|Knott-Technik-Flex|https://www.technik-flex.hu/|P|trailer,car|brake linings
+HUN|Hirschler Glas|https://www.hirschlerglas.hu/|P|car,truck,bus|mirror glass
+HUN|Tauril|https://www.tauril.hu/|P|car,truck|rubber parts
+HUN|Thun Hungary|https://www.thun-automotive.de/|P|car|metal parts
+HUN|Metalconstruct|https://www.metalconstruct.hu/|P|car|metal parts
+HUN|Gimex-Hidraulika|https://www.gimex.hu/|D|off,agri|hydraulics
+HUN|Aumovio Hungary|https://www.aumovio.com/|P|car,truck|electronics
+HUN|NIO Power Europe|https://www.nio.com/|P|car|battery swap stations
+SVK|Kia Slovakia|https://www.kia.com/sk/|V|car|cars made in Teplička nad Váhom
+SVK|Jaguar Land Rover Slovakia|https://www.jlr.com/|V|car|cars made in Nitra
+SVK|Troliga Bus|https://troliga.sk/|V|bus|buses
+SVK|Central Europe Trailer|https://www.cet.sk/|I|trailer|Schmitz Cargobull semi-trailers
+SVK|Reylon|https://www.schwarzmueller.sk/|I|trailer|Schwarzmüller semi-trailers
+SVK|Trailer Partner|https://trailerpartner.sk/|I|trailer|Krone semi-trailers,Meiller
+SVK|Way Industries|https://www.way.sk/|V|off|loaders and demining machines
+SVK|Hyca|https://www.hyca.sk/|B|truck|container carriers and tippers
+SVK|Kovaco|https://kovaco.com/sk|V|off,agri|attachments for loaders
+SVK|PPS Group Detva|https://www.ppsgroup.sk/|P|off,truck|steel structures
+SVK|LKQ SK|https://www.lkq.sk/|D|car,truck|spare parts
+SVK|Autodiely Online 24|https://www.autodielyonline24.sk/|D|car|online parts shop
+SVK|Mikona|https://www.mikona.sk/|D|car,truck|tyres,wheels
+SVK|MB Servis|https://www.mb-servis.sk/|D|truck,van|Mercedes-Benz chassis and bodies
+SVK|RB Truck Service|https://www.truckservice.sk/|D|truck|truck service
+SVK|Truckcentrum|https://www.truckcentrum.sk/|D|truck,van|truck service
+SVK|Hedin Automotive Slovakia|https://www.hedinautomotive.sk/|D|car,truck,van|Mercedes-Benz dealer
+SVK|Topagri|https://www.topagri.sk/|I|agri|Valtra tractors
+SVK|Agrobon Zvolen|https://www.agrobonzvolen.sk/|D|agri|Case IH dealer
+SVK|Agrotrade Dunajská Streda|https://www.agrotrade.sk/|D|agri|garden and farm machines
+SVK|AGRI CS Slovakia|https://www.agrics.sk/|I|agri|Case IH,Steyr,Amazone
+SVK|Zeppelin SK|https://zeppelin.sk/|I|off|Caterpillar
+SVK|Terra|https://www.terra-world.sk/|I|off,agri|JCB
+SVK|Slovnaft|https://slovnaft.sk/|P|car,truck|fuels,lubricants
+SVK|Autodiagnostika Jantolák|https://www.autodiagnostika.sk/|W|car|diagnostics
+SVK|Praklima|https://www.praklima.com/|D|bus|bus air conditioning
+SVK|Auto-Klima|https://www.auto-klima.sk/|B|van|van conversions,air conditioning
+SVK|LMPower|https://www.lmpower.sk/|D|moto|motorcycles
+SVK|K-Moto|https://www.k-moto.sk/|D|moto|BMW Motorrad and Honda dealer
+SVK|Volkswagen Slovakia|https://sk.volkswagen.sk/|V|car|cars made in Bratislava
+SVK|Porsche Inter Auto Slovakia|https://www.porscheinterauto.sk/|D|car|Volkswagen Group dealer
+SVK|Autogrand|https://www.autogrand.sk/|D|car|Toyota,Mazda dealer
+SVK|AAA Auto Slovakia|https://www.aaaauto.sk/|D|car|used cars
+SVK|Adria Mobil (Campers4U)|https://www.adriakaravany.cz/|I|van,trailer|motorhomes and caravans
+SVK|Grif (Alfa Romeo, Fiat)|https://www.fiat.sk/|I|car,van|Fiat
+SVK|Faber Moto SK|https://www.faber.at/|I|moto,moped|Vespa,Piaggio
+SVK|Fecupral|https://www.fecupral.sk/|O|car,truck|vehicle recycling
+SVK|Estamp Slovakia|https://neklargroup.com/|P|car|metal parts
+SVK|Coba Automotive|https://www.cobaplastics.com/|P|car|plastic parts
+SVK|Forvia Slovakia|https://www.forvia.com/|P|car|seats,interior parts
+HUN|Penzz-Impex|https://www.penzz-impex.hu/|D|car,truck|lubricants
+HUN|BMW Group Plant Debrecen|https://www.bmwgroup-werke.com/debrecen/en.html|V|car|cars made in Debrecen
+HUN|BMW Hungary|https://www.bmw.hu/|I|car|BMW
+HUN|Ford Hungary|https://www.ford.hu/|I|car,van|Ford
+SVK|BMW Slovakia|https://www.bmw.sk/|I|car|BMW
+HUN|Dension|https://www.dension.com/|P|car|car connectivity
+SVK|Matador|https://www.matador.tires/sk/sk/|P|car,truck|tyres
+SVK|Kellys Bicycles|https://www.kellysbike.com/|V|bike|bicycles
+SVK|Stellantis Slovakia|https://www.stellantis-slovakia.sk/|V|car|cars made in Trnava
