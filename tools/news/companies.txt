@@ -239,7 +239,7 @@ Westlake Tyres|China|Tyres|https://www.westlaketyres.com/|-|ZC Rubber;Westlake T
 Tatra Trucks|Czechia|Trucks and buses|https://www.tatra.cz/|https://www.tatra.cz/novinky-a-clanky/|Tatra Trucks
 SOR Libchavy|Czechia|Trucks and buses|https://www.sor.cz/|-|SOR Libchavy
 Škoda Group|Czechia|Trucks and buses|https://www.skodagroup.com/|-|Skoda Group;Škoda Group;Skoda Transportation;Škoda Transportation
-Zetor|Czechia|Farm and construction machines|https://www.zetor.cz/|https://www.zetor.cz/novinky|Zetor
-Bednar FMT|Czechia|Farm and construction machines|https://www.bednar.com/|https://www.bednar.com/en/news/|Bednar FMT
+Zetor|Czechia|Farm and building machines|https://www.zetor.cz/|https://www.zetor.cz/novinky|Zetor
+Bednar FMT|Czechia|Farm and building machines|https://www.bednar.com/|https://www.bednar.com/en/news/|Bednar FMT
 Agrostroj|Czechia|Parts and systems|https://www.agrostroj.cz/|https://www.agrostroj.cz/aktuality/|Agrostroj
 Eurowag|Czechia|Distributors|https://www.eurowag.com/|https://www.eurowag.com/news|Eurowag
