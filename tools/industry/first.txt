@@ -830,7 +830,6 @@ DEU|Dinitrol|https://www.dinitrol.com/|P|car|corrosion protection and adhesives
 ESP|Disprone|https://disprone.com/|W|car,truck|products for tyres and workshops
 ESP|Doga|https://www.doga.es/|P|car,bus,agri|wiper systems and motors
 ESP|Dolz (Litens Aftermarket)|https://litensaftermarket.com/es/|P|car,truck|water pumps and tensioners
-SWE|Dometic|https://www.dometic.com/en-us|P|car,truck|refrigerators and air conditioning
 DEU|Don Brakes (TMD Friction)|https://tmdfriction.com/|P|car,truck|brakes
 USA|Donaldson|https://www.donaldson.com/en/|P|truck,off,agri|filters
 USA|Duracell Automotive|https://www.duracell-automotive.com/de/Home|P|car|batteries
@@ -905,7 +904,6 @@ ITA|Graf Industries|https://grafindustries.com/|P|car|water pumps
 GBR|Gripple|https://www.gripple.com/|P|truck|wire fixings
 GBR|Gulf Oil|https://www.gulfoilltd.com/|P|car,moto|lubricants
 DNK|HC-Cargo|https://hc-cargo.com/gb/en|P|car,truck,agri|starters and alternators
-SWE|Haldex|https://www.haldex.com/|P|truck,trailer,bus|brakes and air systems
 KOR|Hankook|https://www.hankooktire.com/|P|car,truck|tyres
 ESP|Hegoplac|https://hegoplac.com/|P|car,truck|number plates
 DEU|Hella Pagid|https://pagid.com/|P|car|brakes
@@ -963,7 +961,6 @@ ESP|Lancar|https://www.lancar.es/|P|car,agri|lubricants
 ITA|Landini|https://landini-tractors.com/|V|agri|tractors
 ESP|Larzep|https://www.larzep.com/|W|truck,off|hydraulic tools
 CHN|Launch|https://www.cnlaunch.com/|W|car,truck|diagnostics
-SWE|Lesjöfors|https://www.lesjoforsab.com/|P|car,van|springs
 NLD|Lesonal|https://www.lesonal.com/en|P|car|paint
 USA|Lincoln|https://www.lincolnindustrial.com/|W|truck,agri,off|lubrication systems
 DEU|Liqui Moly|https://www.liqui-moly.com/en/us/|P|car,moto,truck|lubricants and additives
@@ -1140,7 +1137,6 @@ ITA|Unigom|https://www.unigom.it/|P|car|rubber parts
 SVN|Unior|https://www.uniortools.com/|W|car,bike|hand tools
 DEU|Uniroyal|https://www.uniroyal-tyres.com/|P|car,van|tyres
 ESP|Urvi|https://urvi.es/|D|truck,bus,trailer|buying group for truck parts
-SWE|VBG Group (Ringfeder)|https://www.vbg.eu/en/|P|truck,trailer|couplings
 FRA|Valeo|https://www.valeoservice.com/en-com|P|car,truck|electrical,thermal and lighting parts
 USA|Valvoline|https://www.valvolineglobal.com/en/|P|car,truck|lubricants
 NLD|Valx|https://www.valx.eu/|P|trailer|axles and trailer parts
@@ -1176,11 +1172,9 @@ CHE|sia Abrasives|https://www.siaabrasives.com/en-us/|W|car|abrasives
 DEU|tesa|https://www.tesa.com/en|P|car|adhesive tapes
 DEU|MANN-FILTER|https://www.mann-filter.com/|P|car,truck|filters
 USA|WIX Filters|https://www.wixfilters.com/|P|car,truck|filters
-SWE|Thule|https://www.thule.com/|P|car|roof racks and bike carriers
 ITA|Beta Utensili|https://www.beta-tools.com/|W|car,truck|professional tools
 FRA|Exide (Tudor)|https://www.exidegroup.com/|P|car,truck|batteries
 ESP|Irimo|https://www.irimo.com/|W|car|hand tools
-SWE|Bahco|https://www.bahco.com/|W|car|hand tools
 USA|3M|https://www.3m.com/|W|car|abrasives and body shop products
 DEU|Utsch|https://www.utsch.com/|P|car,truck|number plates
 CHN|Westlake Tyres|https://www.westlaketyres.com/|P|car,truck|tyres
@@ -2635,3 +2629,920 @@ HUN|Dension|https://www.dension.com/|P|car|car connectivity
 SVK|Matador|https://www.matador.tires/sk/sk/|P|car,truck|tyres
 SVK|Kellys Bicycles|https://www.kellysbike.com/|V|bike|bicycles
 SVK|Stellantis Slovakia|https://www.stellantis-slovakia.sk/|V|car|cars made in Trnava
+SWE|Volvo Buses|https://www.volvobuses.com/|V|bus|buses and coaches
+SWE|Volvo Trucks|https://www.volvotrucks.com/|V|truck|trucks
+SWE|Volvo Construction Equipment|https://www.volvoce.com/|V|off|excavators,wheel loaders,haulers
+SWE|Volvo Penta|https://www.volvopenta.com/|P|off,truck|engines
+SWE|Einride|https://einride.tech/|V|truck|electric and driverless trucks
+SWE|KABE|https://www.kabe.se/|V|car|caravans and motorhomes
+SWE|BAE Systems Hägglunds|https://www.baesystems.com/en-se/our-company/hagglunds|V|off|tracked vehicles
+SWE|Husqvarna Group|https://www.husqvarnagroup.com/|V|agri,off|garden and forest machines
+SWE|Komatsu Forest|https://www.komatsuforest.com/|V|off|forest machines
+SWE|Rottne|https://www.rottne.com/|V|off|forest machines
+SWE|Eco Log|https://www.ecologforestry.com/|V|off|forest machines
+SWE|Malwa Forest|https://www.malwaforest.com/|V|off|small forest machines
+SWE|Huddig|https://www.huddig.com/|V|off|backhoe loaders
+SWE|Epiroc|https://www.epiroc.com/|V|off|mining machines
+SWE|Sandvik|https://www.home.sandvik/|V|off|mining machines
+SWE|Väderstad|https://www.vaderstad.com/|V|agri|seed drills and soil tillage
+SWE|Toyota Material Handling Europe|https://toyota-forklifts.eu/|V|off|forklifts
+SWE|Swecon|https://www.swecon.com/|D|off|construction machines and parts
+SWE|Crescent|https://www.crescent.se/|V|bike|bicycles
+SWE|Monark|https://www.monark.se/|V|bike|bicycles and cargo bikes
+SWE|Skeppshult|https://www.skeppshult.se/|V|bike|bicycles
+SWE|JOAB|https://www.joab.se/|B|truck|hook lifts,waste trucks,bodies
+SWE|Laxo|https://www.laxo.se/|B|truck,trailer|bodies and timber equipment
+SWE|SKAB|https://www.skabgroup.com/|B|truck,trailer|box bodies and trailers
+SWE|Kilafors|https://www.kilafors.se/|B|trailer|trailers
+SWE|Parator|https://www.parator.se/|B|trailer|trailers
+SWE|Hammar Lift|https://www.hammarlift.com/|B|trailer|side loaders for containers
+SWE|Zetterbergs|https://www.zetterbergs.se/|B|truck|tipper bodies
+SWE|SKAB-Gruppen (Lagab, Groth, Specialkarosser)|https://www.specialkarosser.se/|B|truck,trailer|special bodies
+SWE|Autokaross i Floby|https://www.autokaross.se/|B|truck,van|rescue vehicles and bodies
+SWE|Berco Sweden|https://www.berco.se/|B|truck,van|truck beds and boxes
+SWE|Fogelsta|https://www.fogelsta.com/|B|trailer|car trailers
+SWE|Brenderup Group|https://www.brenderupgroup.com/|B|trailer|car trailers
+SWE|Tiki Sweden|https://www.tiki.se/|B|trailer|car trailers
+SWE|Bodensläp|https://www.bodenslap.se/|B|trailer|car trailers
+SWE|Zepro|https://www.zepro.com/|P|truck,van|tail lifts
+SWE|Cranab|https://www.cranab.com/|P|off,truck|forest cranes
+SWE|Olofsfors|https://www.olofsfors.com/|P|off,truck|bogie tracks and snow plough blades
+SWE|Mählers|https://www.mahlers.se/|P|truck,off|snow ploughs
+SWE|Drivex|https://www.drivex.se/|P|truck,off|snow ploughs
+SWE|Braunability Europe|https://www.braunability.eu/|P|van,bus|wheelchair lifts
+SWE|SKF|https://www.skf.com/|P|car,truck,trailer,off|bearings and seals
+SWE|Haldex|https://www.haldex.com/|P|truck,trailer,bus|air disc brakes,brake adjusters,air systems
+SWE|Autoliv|https://www.autoliv.com/|P|car,truck|airbags and seat belts
+SWE|Veoneer|https://www.veoneer.com/|P|car|safety electronics
+SWE|Öhlins|https://www.ohlins.com/|P|moto,car,bike|shock absorbers
+SWE|Gunnebo Industries|https://www.gunneboindustries.com/|P|truck|lashing and lifting
+SWE|Trelleborg|https://www.trelleborg.com/|P|car,truck,off|seals and anti-vibration parts
+SWE|Trelleborg Tires|https://www.trelleborg-tires.com/|P|agri|tyres for tractors
+SWE|Gestamp HardTech|https://www.gestamp.com/|P|car|pressed safety parts
+SWE|Nolato|https://www.nolato.com/|P|car,truck|plastic and rubber parts
+SWE|Concentric|https://www.concentricab.com/|P|truck,off|oil pumps,water pumps,fuel pumps
+SWE|Opus Group|https://opus.global/|O|car|vehicle inspection and emission test equipment
+SWE|Automotive Components Floby|https://www.acfloby.com/|P|truck,car|brake discs,hubs,connecting rods
+SWE|BorgWarner Sweden|https://www.borgwarner.com/|P|car|all-wheel drive couplings
+SWE|GKN Automotive Köping|https://www.gknautomotive.com/|P|car|driveline parts
+SWE|AnVa Industries|https://www.anva.se/|P|car,truck|plastic,rubber and metal parts
+SWE|Actia Nordic|https://www.actia.se/|P|truck,bus|telematics and electronics
+SWE|Stoneridge Sweden|https://www.stoneridge.com/|P|truck,bus|tachographs and instruments
+SWE|Stoneridge Tachographs|https://www.stoneridge-tachographs.com/|P|truck,bus|tachographs
+SWE|EBP i Olofström|https://www.ebp.se/|P|car,truck|pressed parts
+SWE|Lesjöfors|https://www.lesjoforsab.com/|P|car,van|springs
+SWE|Alfdex|https://www.alfdex.com/|P|truck|crankcase gas cleaning
+SWE|PHINIA Sweden|https://www.phinia.com/|P|truck|fuel injection
+SWE|SEM|https://www.sem.se/|P|truck,off|ignition and injection control
+SWE|Thule|https://www.thulegroup.com/|P|car,van|roof racks and bike carriers
+SWE|Calix|https://www.calix.se/|P|car,truck|engine heaters
+SWE|CTEK|https://www.ctek.com/|W|car,truck|battery chargers,vehicle chargers
+SWE|Dometic|https://www.dometic.com/|P|car,truck|refrigerators and air conditioning
+SWE|CrossControl|https://crosscontrol.com/|P|off,agri|displays and controllers
+SWE|HMS Networks|https://www.hms-networks.com/|P|truck,off|CAN communication
+SWE|Kvaser|https://www.kvaser.com/|W|car,truck,off|CAN interfaces
+SWE|Hedson Technologies|https://www.hedson.com/|W|car,truck|wheel washers,paint drying,lifts
+SWE|Car-O-Liner|https://www.car-o-liner.com/|W|car,truck|body repair benches and measuring
+SWE|Josam|https://www.josam.se/|W|truck,bus,trailer|wheel alignment and frame straightening
+SWE|Bahco|https://www.bahco.com/|W|car,truck|hand tools
+SWE|Teng Tools|https://www.tengtools.com/|W|car,truck|hand tools
+SWE|Atlas Copco|https://www.atlascopco.com/|W|car,truck|air tools and compressors
+SWE|Nederman|https://www.nederman.com/|W|car,truck|exhaust extraction
+SWE|Autocom|https://autocom.se/|W|car,truck|diagnostics
+SWE|MEKO (Mekonomen Group)|https://www.meko.com/|D|car,van,truck|spare parts and workshop chains
+SWE|Mekonomen|https://www.mekonomen.se/|D|car,van|spare parts,accessories,workshops
+SWE|MECA|https://www.meca.se/|D|car,van|spare parts,tools,workshops
+SWE|Autoexperten|https://www.autoexperten.se/|D|car,van,truck|spare parts and workshops
+SWE|KG Knutsson (KGK)|https://www.kgk.se/|D|car,truck,bus|spare parts and workshop equipment
+SWE|Hedin Parts|https://www.hedinparts.com/|D|car,van|spare parts
+SWE|Hedin Mobility Group|https://www.hedinmobilitygroup.com/|D|car,truck|dealers and importer
+SWE|Bilia|https://www.bilia.com/|D|car,truck|dealers and workshops
+SWE|TD Tunga Delar|https://www.tungadelar.se/|D|truck,trailer,bus|truck and trailer parts
+SWE|Swedish Lorry Parts|https://www.slp.se/|D|truck,bus,off|parts for Volvo and Scania
+SWE|T.Thorens Lastbilsdelar|https://www.thorenslastbilsdelar.se/|D|truck|truck parts
+SWE|Olsson Parts|https://www.olssonparts.com/|D|off,agri|parts for machines and forklifts
+SWE|Strands Lighting Division|https://www.strands.se/|P|truck|lights for trucks
+SWE|Lastexperten|https://www.lastexperten.se/|D|truck|truck accessories
+SWE|LKQ Atracco|https://www.atracco.se/|D|car|used parts
+SWE|Laga|https://www.laga.se/|D|car|used parts
+SWE|Bildelsbasen|https://www.bildelsbasen.se/|D|car|used parts
+SWE|Bilprovningen|https://www.bilprovningen.se/|O|car,truck|vehicle inspection
+SWE|Besikta|https://www.besikta.se/|O|car,truck|vehicle inspection
+SWE|Opus Bilprovning|https://www.opus.se/|O|car,truck|vehicle inspection
+SWE|Carspect|https://www.carspect.se/|O|car,truck|vehicle inspection
+SWE|DEKRA Bilbesiktning|https://www.dekra-bilbesiktning.se/|O|car,truck|vehicle inspection
+SWE|Euromaster Sverige|https://www.euromaster.se/|D|car,truck|tyres
+SWE|Vianor Sverige|https://vianor.se/|D|car,truck,agri|tyres
+SWE|Däckia|https://www.dackia.se/|D|car,truck|tyres
+SWE|Bythjul|https://www.bythjul.com/|D|car|tyres and wheels
+SWE|Carglass Sverige|https://www.carglass.se/|O|car,truck|vehicle glass
+SWE|Ryds Bilglas|https://www.rydsbilglas.se/|O|car,truck|vehicle glass
+SWE|MAN Truck and Bus Sverige|https://www.man.eu/se/|I|truck,bus|trucks and buses
+SWE|Iveco Sverige|https://www.iveco.com/sweden|I|truck,van|trucks and vans
+SWE|Volkswagen Group Sverige|https://www.volkswagengroup.se/|I|car,van|cars and vans
+SWE|Toyota Sweden|https://www.toyota.se/|I|car,van|cars and vans
+SWE|Schmitz Cargobull Sverige|https://www.cargobull.com/se|I|trailer|trailers
+SWE|Thermo King Sverige|https://www.thermoking.se/|I|truck,trailer|transport refrigeration
+SWE|Bosch Sverige|https://www.bosch.se/|I|car,truck|parts and diagnostics
+SWE|Lantmännen Maskin|https://www.lantmannenmaskin.se/|D|agri,off|tractors and farm machines
+SWE|Söderberg & Haak|https://www.soderberghaak.se/|D|agri|farm machines
+SWE|Axima|https://www.axima.se/|D|agri|tractors and farm machines
+SWE|Granit Sverige|https://www.granit-parts.se/|D|agri|parts for farm machines
+SWE|Kramp Sverige|https://www.kramp.com/|D|agri,off|parts for farm machines
+SWE|Trejon|https://www.trejon.se/|D|agri|tractor equipment
+SWE|Ålö (Quicke)|https://www.quicke.nu/|P|agri|front loaders
+SWE|Onspot|https://www.onspot.com/|P|truck,bus|automatic snow chains
+SWE|Hagmans Kemi|https://www.hagmans.com/|P|car,truck|paints and car care
+SWE|EWES|https://ewes.se/|P|car,truck|springs
+SWE|Wiretronic|https://www.wiretronic.com/|P|car,truck|cable harness parts
+SWE|Vehco|https://www.vehco.com/|O|truck|fleet telematics
+SWE|AddSecure Smart Transport|https://www.addsecure.com/|O|truck|fleet telematics
+SWE|Alkolås Dignita|https://dignita.se/|P|car,truck,bus|alcohol locks
+SWE|Be-Ge Företagen|https://www.be-ge.se/|D|truck|seats,parts and truck dealers
+SWE|Veho Sverige|https://www.vehotrucks.se/|D|truck,van|Mercedes-Benz trucks
+SWE|Rolba Svenska|https://www.rolba.se/|D|off,truck|snow and road machines
+SWE|Sandströms Center|https://www.sandstromscenter.se/|D|truck|truck workshops and tail lifts
+SWE|Abicon|https://www.abicon.se/|B|truck|bodies
+SWE|Wist Last & Buss|https://www.wist.se/|D|truck,bus|Volvo truck dealer
+SWE|Biltema|https://www.biltema.se/|D|car|parts,accessories and tools
+SWE|Skruvat Reservdelar|https://www.skruvat.se/|D|car|spare parts online
+SWE|Dieselspecialisten Norden|https://www.dieselspecialisten.se/|D|car,truck|diesel injection
+SWE|Zeppelin Sverige|https://www.zeppelin-cat.se/|D|off|Caterpillar machines
+SWE|Valtra Sverige|https://www.valtra.se/|I|agri|tractors
+SWE|Verkstadspartner|https://www.verkstadspartner.se/|D|car,truck|workshop equipment
+SWE|Nira Dynamics AB|https://niradynamics.se/|P|car|tyre pressure software
+SWE|VBG Group (Ringfeder)|https://www.vbg.eu/en/|P|truck,trailer|couplings,automatic snow chains
+SWE|Mont Blanc|https://www.montblancgroup.com/|P|car|roof racks and boxes
+SWE|Colmec|https://www.colmec.se/|D|truck,car|tyres and retreading
+SWE|Verktygsboden|https://www.verktygsboden.se/|D|car,truck|workshop tools and lifts
+SWE|Atlet AB|http://www.atlet.com/|V|off|forklifts
+SWE|AB Volvo|https://www.volvogroup.com/en/|V|truck,bus,off|trucks,buses,construction machines,engines
+SWE|Scania|https://www.scania.com/|V|truck,bus|trucks,buses,engines
+SWE|Semcon|http://www.semcon.com|O|car,truck|engineering services
+SWE|Sörling|https://www.sorling.se/|B|truck|tipper bodies
+SWE|Sala Brand|https://www.salabrand.se/|B|truck|fire engines
+SWE|Trux|https://www.trux.se/|P|truck|light bars and accessories
+TUR|Anadolu Isuzu|https://www.anadoluisuzu.com.tr/|V|truck,bus,van|trucks,midibuses and pick-ups
+TUR|BMC|https://www.bmc.com.tr/|V|truck,bus|trucks,buses and military vehicles
+TUR|Ford Otosan|https://www.fordotosan.com.tr/|V|van,truck|Ford Transit vans and Ford Trucks
+TUR|Ford Trucks|https://www.fordtrucks.com.tr/|V|truck|trucks and tractors
+TUR|Karsan|https://www.karsan.com/|V|bus,van|buses and electric minibuses
+TUR|Otokar|https://www.otokar.com.tr/|V|bus,truck,trailer|buses,trucks and military vehicles
+TUR|TEMSA|https://www.temsa.com/|V|bus,truck|buses,coaches and light trucks
+TUR|Mercedes-Benz Türk|https://www.mercedes-benz.com.tr/|V|truck,bus,car|trucks and coaches
+TUR|Oyak Renault|https://www.oyak-renault.com.tr/|V|car|cars
+TUR|Tofaş|https://www.tofas.com.tr/|V|car,van|Fiat cars and vans
+TUR|Hyundai Motor Türkiye|https://www.hyundai.com/tr/tr|V|car|cars
+TUR|Toyota Motor Manufacturing Turkey|https://www.toyotatr.com/|V|car|cars
+TUR|Togg|https://www.togg.com.tr/|V|car|electric cars
+TUR|Türk Traktör|https://www.turktraktor.com.tr/|V|agri,off|New Holland and Case IH tractors
+TUR|Hattat Traktör|https://www.hattattraktor.com/|V|agri|tractors
+TUR|Erkunt Traktör|https://www.erkunt.com.tr/|V|agri|ArmaTrac tractors
+TUR|Başak Traktör|https://www.basaktraktor.com.tr/|V|agri|tractors
+TUR|Tümosan|https://www.tumosan.com.tr/|V|agri|tractors and diesel engines
+TUR|Yağmur Traktör|https://www.yagmurtraktor.com/|V|agri|tractors
+TUR|Hidromek|https://www.hidromek.com.tr/|V|off|excavators and backhoe loaders
+TUR|MST İş Makinaları|https://www.mst-tr.com/|V|off|backhoe loaders and telehandlers
+TUR|Çukurova Makina|https://www.cukurovamakina.com.tr/|V|off|loaders and forklifts
+TUR|Mondial|https://www.mondialmotor.com.tr/|V|moto|motorcycles
+TUR|Kuba Motor|https://www.kubamotor.com.tr/|V|moto|motorcycles
+TUR|Pilotcar|https://pilotcar.com.tr/en/|V|car,van|electric golf cars and small vehicles
+TUR|Bozankaya|https://www.bozankaya.com.tr/|V|bus|electric buses and trolleybuses
+TUR|Güleryüz|https://www.guleryuz.com/|V|bus|buses
+TUR|Bisan|https://www.bisan.com.tr/|V|bike|bicycles
+TUR|Salcano|https://www.salcano.com/|V|bike|bicycles
+TUR|Tırsan Treyler|https://www.tirsan.com/|B|trailer|trailers,Kässbohrer tankers and low-loaders
+TUR|Adakon Treyler|https://www.adakon.com.tr/|B|trailer|trailers
+TUR|Aksoylu Trailer|https://www.aksoylu.com/|B|trailer|trailers
+TUR|Arıtaş|https://www.aritas.com.tr/|B|trailer|cryogenic tankers
+TUR|Aydeniz Dorse|https://treder.org.tr/uye-firmalar/aydeniz-3-2/|B|trailer|trailers
+TUR|BRF Trailer|https://www.brf.com.tr/|B|trailer|trailers
+TUR|Çarsan Treyler|https://treder.org.tr/uye-firmalar/carsan/|B|trailer|trailers
+TUR|Efe Endüstri|https://treder.org.tr/uye-firmalar/efe-3/|B|trailer,truck|vehicle bodies
+TUR|Fesan Makina|https://treder.org.tr/uye-firmalar/fesan-makina/|B|trailer|low-loaders
+TUR|Güneysan Dorse|https://treder.org.tr/uye-firmalar/guneysan-dorse/|B|trailer|trailers
+TUR|Güven Makina|https://treder.org.tr/uye-firmalar/guven-makina/|B|trailer|trailers
+TUR|Kartallar Treyler|https://www.kartallar.com.tr/|B|trailer|trailers
+TUR|Koluman|https://www.koluman.com/|B|trailer,truck|trailers and vehicle bodies
+TUR|Komodo Treyler|https://www.komodotreyler.com/|B|trailer|trailers
+TUR|Makinsan Treyler|https://www.makinsan.com.tr/|B|trailer|trailers
+TUR|Nükte Trailer|https://www.nuktetrailer.com/|B|trailer|tankers and silo trailers
+TUR|Nursan Trailer|https://www.nursantrailer.com/|B|trailer|trailers
+TUR|OKT Trailer|https://www.okt-trailer.com/|B|trailer|silos and tankers
+TUR|Orthaus|https://treder.org.tr/uye-firmalar/orthaus/|B|trailer|trailers
+TUR|Özgül Treyler|https://www.ozgul.com.tr/|B|trailer|low-loaders
+TUR|Özünlü Damper|https://www.ozunlu.com/|B|truck,trailer|tippers
+TUR|Reis Treyler|https://treder.org.tr/uye-firmalar/reis-treyler/|B|trailer|trailers
+TUR|Şahin Tanker|https://treder.org.tr/uye-firmalar/sahin-tanker/|B|trailer|tankers
+TUR|Schmitz Cargobull Türkiye|https://www.cargobull.com/tr|I|trailer|trailers
+TUR|Scorpion Trailer|https://www.scorpiontrailer.com/|B|trailer|trailers
+TUR|Serin Treyler|https://treder.org.tr/uye-firmalar/serin-3/|B|trailer|refrigerated trailers
+TUR|Seyit Usta Treyler|https://treder.org.tr/uye-firmalar/seyit-usta/|B|trailer|trailers
+TUR|Sinanlı Tanker|https://treder.org.tr/uye-firmalar/sinanli-tanker/|B|trailer|tankers
+TUR|Star Yağcılar|https://www.staryagcilar.com.tr/|B|trailer|trailers
+TUR|Takdir Treyler|https://treder.org.tr/uye-firmalar/takdir-treyler/|B|trailer|trailers
+TUR|Tal Treyler|https://treder.org.tr/uye-firmalar/tal-treyler/|B|trailer|trailers
+TUR|Yalçın Dorse|https://www.yalcintrailer.com/|B|trailer|low-loaders
+TUR|Katmerciler|https://www.katmerciler.com.tr/|B|truck|fire engines,tippers and special vehicles
+TUR|Volkan İtfaiye|https://www.volkan.com.tr/|B|truck|fire engines
+TUR|Safkar|https://www.safkar.com/|P|truck,bus|air conditioning and transport refrigeration,air conditioning
+TUR|Hidrokon|https://www.hidrokon.com.tr/|P|truck|truck cranes
+TUR|Brisa|https://www.brisa.com.tr/|P|car,truck,bus,agri|Bridgestone and Lassa tyres
+TUR|Petlas|https://www.petlas.com.tr/|P|car,truck,agri|tyres
+TUR|Özka Lastik|https://www.ozkalastik.com.tr/|P|agri,truck|tyres
+TUR|Anlas|https://www.anlas.com/|P|moto|motorcycle tyres
+TUR|Aktaş Holding (Airtech)|https://www.aktasholding.com/|P|truck,bus,trailer|air springs
+TUR|Vomeks|https://www.vomeks.com/|P|off|replacement parts for construction machines
+TUR|Arfesan|https://www.arfesan.com.tr/|P|truck,trailer|brake chambers
+TUR|Hema Endüstri|https://www.hemaendustri.com.tr/|P|agri,truck|gears and hydraulic pumps,gearbox and driveline,brake parts,engine parts,steering and suspension
+TUR|Rapro|https://www.rapro.com.tr/|P|car,truck|hoses
+TUR|Asaş Filtre|https://www.asasfilter.com/|P|truck,off|filters
+TUR|Nitro Mekatronik|https://nitrobilisim.com.tr/|W|truck,bus,agri,off|diagnostic tools,Jaltest distributor
+TUR|Metadiag|https://metadiag.com/|W|truck,bus|vehicle safety systems,telematics and diagnostics
+TUR|İzeltaş|https://www.izeltas.com.tr/|W|car,truck|hand tools
+TUR|TÜVTÜRK|https://www.tuvturk.com.tr/|O|car,truck,bus|vehicle inspection
+TUR|Doğuş Otomotiv|https://www.dogusotomotiv.com.tr/|I|car,van,truck|importer of Volkswagen,Audi,Scania and others
+TUR|Borusan Otomotiv|https://www.borusanotomotiv.com/|I|car|importer of BMW,Land Rover
+TUR|Volvo Trucks Türkiye|https://www.volvotrucks.com.tr/|I|truck|trucks
+TUR|Iveco Türkiye|https://www.iveco.com/turkey|I|truck,van|trucks and vans
+TUR|Renault Trucks Türkiye|https://www.renault-trucks.com.tr/|I|truck|trucks
+TUR|BPW Otomotiv|https://www.bpw.com.tr/|I|trailer|axles
+TUR|TTT Caliper|https://ttt-caliper.com/|P|truck,trailer|brake caliper parts,fifth wheels
+TUR|MAN Türkiye|https://www.man.eu/tr/tr/homepage.html|V|bus,truck|buses and coaches
+TUR|Doğuş Oto|http://www.dod.com.tr/|D|car|used cars
+TUR|5S Otomotiv|https://www.5sotomotiv.com/|D||spare parts,filters
+TUR|ABA Automotive|https://www.aba-automotive.com/|P||belts and tensioners
+TUR|A.Şen Otomotiv|https://www.asenotomotiv.com/|D||spare parts,brake parts,axles,engine parts
+TUR|ACV Süspansiyon Sistemleri|https://www.acvsuspension.com/|P|bus,trailer|steering and suspension
+TUR|Dinamik Otomotiv (Ada Group)|https://www.dinamikotomotiv.com.tr/|D||spare parts,body parts
+TUR|Adalon Otomotiv|https://adalon.com.tr/|P||spare parts
+TUR|Adım Plastik ve Metal|https://www.adim.com.tr/|D||spare parts
+TUR|Adlığ Otomotiv|https://www.adligotomotiv.com/|D|car,van,moto|spare parts,brake parts
+TUR|Parçahane (Affiks)|https://www.parcahane.com/|D|car|spare parts
+TUR|Ak Bilya Rulman|https://akbilya.com.tr/|D||spare parts
+TUR|Ak Tuna Otomotiv|https://www.aktunaoto.com/|D||spare parts
+TUR|Akkaya Otomotiv|https://www.akkayaotomotiv.com/|D||spare parts
+TUR|Akyol Otomotiv|https://www.akyoloto.com/|D||spare parts
+TUR|Ali Akın Otomotiv|https://aliakin.com.tr/|D||spare parts
+TUR|Altay Taşıt ve Otomotiv|https://www.altayoto.com/|D|car|spare parts,brake parts,engine parts,rubber parts and hoses
+TUR|Ans Buji Otomotiv|https://www.an-parts.com/|P||glow plugs
+TUR|Ardıç Otomotiv|https://www.ardicotomotiv.com.tr/|D|truck,agri,off|spare parts
+TUR|Arı Petrol (ARI OIL)|https://www.aripet.com/|P|car,truck|lubricants,gearbox and driveline,seals and gaskets
+TUR|ARL Otomotiv Elektrik|http://arlotomotiv.com.tr/|P|car|
+TUR|Arzu Otomotiv|https://arzuotomotiv.com/|D|car|spare parts,brake parts,filters,lubricants
+TUR|ASG Otomotiv|https://asgotomotiv.com/|D||spare parts,clutch parts,steering and suspension,engine parts
+TUR|Asist Otomotiv|https://www.asistoto.com.tr/|D|car,van,truck|spare parts,gearbox and driveline
+TUR|Asmetal Otomotiv|https://www.asmetal.com/|P||steering and suspension,seals and gaskets
+TUR|Atak Taşıt Yedekleri|https://www.ataktasit.com.tr/|D||spare parts
+TUR|Atılgan Otomotiv|https://www.atilganotomotiv.com.tr/|D|van|spare parts,body parts
+TUR|Avortex Conta Otomotiv|https://www.avortex.com.tr/|P|car,truck|seals and gaskets,moulds and dies
+TUR|AYD Otomotiv|https://www.aydtr.com/|P||brake parts,steering and suspension
+TUR|AYF Otomotiv|https://ayf.com.tr/|D|car|spare parts
+TUR|Ayfar Otomotiv|https://ayfar.com/|P|car,van,truck,bus,agri|lights
+TUR|Aygersan Aydınlatma Gereçleri|https://www.aygersan.com/|P||lights
+TUR|Aypar Yedek Parça ve Otomotiv|https://ayparotomotiv.com.tr/|D|car,van|spare parts
+TUR|AYZ Yedek Parça (Rantech)|https://www.rantech.com.tr/|D||spare parts
+TUR|Aztek Metal Otomotiv|https://aztek-group.com/|D||spare parts
+TUR|Bagen Yedek Parça Otomotiv|https://bagen.com/|P|van,truck,bus|steering and suspension,tanks
+TUR|Bakırcı Otomotiv|https://bakirci.com/|D|car|spare parts,diagnostics and workshop equipment
+TUR|Şahin Otomotiv (Balıkesir)|https://www.sahinotomotiv.com/|D|car,van|spare parts,lights,body parts
+TUR|BAR Otomotiv|https://baroto.com.tr/|D|van,off|spare parts,lubricants,tyres,filters
+TUR|Baran Otomotiv|https://www.baranoto.com.tr/|D|truck|spare parts,brake parts
+TUR|Başarı Yedek Parça ve Otomotiv|https://basariotomotive.com/|D||spare parts
+TUR|Başbuğ Oto|https://www.basbug.com.tr/|D|car,van,truck|spare parts
+TUR|Batı Fren Sistemleri Otomotiv|http://www.batifren.com/|D||spare parts,brake parts
+TUR|Beşer Balata|https://www.beser.com.tr/|P||brake parts
+TUR|Betto|https://www.betto.com.tr/|P|truck|fuel system,bolts and nuts
+TUR|Motorservice (BF Engine Parts)|https://www.ms-motorservice.com/|I||engine parts
+TUR|Big Otomotiv Su ve Zirai Motorlar|https://www.bigoto.com/|D|car|spare parts,seals and gaskets
+TUR|Bilen Otomotiv|https://www.bilenoto.com.tr/|D|car|spare parts,body parts
+TUR|Brio Enerji ve Otomotiv|https://www.brioeurope.com/|D||spare parts,batteries,lights
+TUR|Cansun Otomotiv (Wender Parts)|https://www.wenderparts.com/|D||spare parts
+TUR|Cehase Hidrolik|https://www.cehase.com/|P||steering and suspension,hydraulics
+TUR|Ceylan Motorlu Araçlar|https://www.ceylantractor.com/|D|truck,agri|spare parts,lights,electronics and sensors,body parts
+TUR|CNG Spare Parts|https://cngspareparts.com/|D|truck,trailer|spare parts,gearbox and driveline,engine parts,fuel system
+TUR|ContiTech Lastik|https://www.contitech.de/|I|car|rubber parts and hoses
+TUR|Çakmak Otomotiv|https://www.cakmak.com.tr/|D|van,truck|spare parts
+TUR|Davet Otomotiv|https://www.davetotomotiv.com.tr/|D||spare parts,brake parts,clutch parts,steering and suspension
+TUR|DE-GA Otomotiv|https://www.de-ga.com.tr/|D||spare parts
+TUR|Delta Oto Aksamı|https://www.deltaoto.com/|D|car,van|spare parts,brake parts,steering and suspension,shock absorbers
+TUR|Denge Otomotiv (Motortec)|https://motortec.com.tr/|D||spare parts,rubber parts and hoses,seals and gaskets
+TUR|Ditaş Bdy|https://www.ditas.com.tr/|P|truck,agri|steering and suspension,rubber parts and hoses,engineering services
+TUR|DNC Otomotiv|https://dncotomotiv.com/|D||spare parts
+TUR|Doğan Filtre Otomotiv|https://www.doganfiltre.com/|D|car,truck,off|spare parts,filters,fuel system
+TUR|Dönmez Motorlu Araçlar|https://www.donmez-tr.com/|D|car,van,truck|spare parts,clutch parts,steering and suspension,engine parts
+TUR|Ege Fren|https://www.egefren.com.tr/|P||brake parts,paint and coatings,castings,engineering services
+TUR|AD Ekol|https://www.adekol.com/|D||spare parts
+TUR|Elbir (ETS Auto)|https://www.etsauto.com/|P||
+TUR|ELS Equilibrium Lift System Amortisör|https://www.elsgs.com/|I|car,truck,agri|
+TUR|Emre Kargılı Otomotiv||D||spare parts
+TUR|Ertürk Motorlu Araçlar|https://erturkmotorluaraclar.com/|D||spare parts,filters,engine parts
+TUR|Esan Akümülatör ve Malzemeleri|https://www.esanaku.com/|P|car,van,truck|batteries
+TUR|Eternity Enerji|https://www.ocallarpetrol.com.tr/|P||
+TUR|Eurobump Otomotiv|https://www.eurobump.com/|P|car|plastic parts,body parts
+TUR|Euromaster Türkiye|https://www.euromaster.com.tr/|D||tyres
+TUR|Exq Otomotiv|https://www.exq.com.tr/|P||gearbox and driveline,fuel system,lights,rubber parts and hoses
+TUR|Fame Otomotiv (Famco)|https://famco.com.tr/|P|truck|cooling and radiators,fuel system,seals and gaskets
+TUR|Waspo (Fevzi Arçek)|https://www.waspo.com.tr/|P|truck|cooling and radiators,gearbox and driveline,seals and gaskets,bearings
+TUR|Filter Filtre|https://www.filterfiltre.com/|P|truck,off|filters,fuel system,brake parts,hydraulics
+TUR|Forka Otomotiv|https://forkaotomotiv.com.tr/|D||spare parts
+TUR|Forpar Otomotiv|https://www.forpar.com.tr/|D|car,van|spare parts
+TUR|Corteco (Freudenberg)|https://www.corteco.com/|I|car,truck|steering and suspension,seals and gaskets,filters,rubber parts and hoses
+TUR|Fuat Oto Yedek Parça|https://www.fuatoto.com/|D|truck,bus,trailer|truck and trailer spare parts,brake parts,air brake valves,brake tests
+TUR|Gates Güç Aktarım Sistemleri|https://www.gates.com/|I||belts and tensioners,rubber parts and hoses
+TUR|Gaysan Otomotiv|https://www.gaysanotomotiv.com/|P||engine parts
+TUR|Gaysan Supap Gaydları ve Motor|https://www.gaysan.com.tr/|P||engine parts
+TUR|Genckaya Otomotiv||D||spare parts
+TUR|Genel Oto|https://www.geneloto.com.tr/|D|car,van|spare parts
+TUR|Göral Otomotiv|https://www.goral.com.tr/|D|van|spare parts
+TUR|Grupoto (GROUPAUTO Türkiye)|https://www.grupototr.com/|D|agri|spare parts,lights
+TUR|GT Otomotiv|https://www.gtturbo.com.tr/|D||spare parts,turbochargers
+TUR|Guten Germany Otomotiv|https://gutengermany.com/|P||
+TUR|Günaydın Otomobilcilik|https://www.gunaydinoto.com/|D|car|spare parts,body parts
+TUR|Güneş Motor Supapları|https://www.gunessupap.com/|P||engine parts
+TUR|Güneybağlılar Oto Yedek Parça|https://www.guneybaglilar.com/|P|car|
+TUR|Gürmak Amortisör (Stal)|https://www.stal.com/|P|van,bus,trailer|shock absorbers,steering and suspension
+TUR|Hamle Otomotiv|https://www.hamle.co/|D||spare parts
+TUR|HD Kauçuk|https://www.hd.com.tr/|P|truck,trailer|rubber parts and hoses,steering and suspension,seals and gaskets
+TUR|Hıdırusta Otomotiv|https://www.hidirusta.com/|D|van,truck,agri|spare parts,lights,electronics and sensors
+TUR|Himpeks Otomotiv|https://himpeks.com/|D||spare parts,body parts
+TUR|HL Aftermarket Otomotiv|http://hlmandoaftermarket.com/|I||brake parts,steering and suspension
+TUR|Hobiex Otomotiv|https://www.hobiex.com/|P|truck|fuel system,exhaust systems,tanks,brake parts
+TUR|Işıksan Otomotiv|https://www.isiksan.com/|P|van,truck,trailer|lights,rubber parts and hoses,body parts
+TUR|İbraş Kauçuk Otomotiv|https://ibras.com/|P||rubber parts and hoses,seals and gaskets,fuel system,air springs
+TUR|İkiler Otomotiv Filtre|https://www.ikilerotomotiv.com/|P|car,van,truck,agri,off|brake parts,filters,hydraulics,lubricants
+TUR|İncegül Otomotiv|https://www.incegul.com.tr/|D|car,van|spare parts
+TUR|İntermobil Otomotiv|https://www.intermobil.com.tr/|I||gearbox and driveline,clutch parts,brake parts,glass
+TUR|İraz Otomotiv|https://irazotomotiv.com.tr/|D|car|spare parts
+TUR|Kale Balata Otomotiv|https://kalebalata.com/|P|car,van,truck,moto|brake parts
+TUR|Kale Oto Radyatör|https://www.kaleoto.com.tr/|P|car,van,truck,bus,agri,off|cooling and radiators,fuel system,air conditioning,tanks
+TUR|Kama Motorlu Araçlar Otomotiv|https://www.kamaotomotiv.com.tr/|D||spare parts
+TUR|Kameks Eksantrik Milleri|https://www.kameks.net/|P||engine parts
+TUR|Tigear (Kaplanlar Dişli)|https://tigear.com.tr/|P|truck|gearbox and driveline,engine parts
+TUR|Kaya Otomotiv ve Yedek Parça|https://kayapar.com/|P||lights
+TUR|Kayatel Yaylılar|https://www.kayatel.com.tr/|P|agri,off|springs,shock absorbers,electronics and sensors,steering and suspension,rubber parts and hoses
+TUR|Kaymazlar Motor|https://www.kaymazlarmotor.com/|D|car,truck|spare parts,filters
+TUR|KCS Dış Ticaret|https://www.kcsdisticaret.com.tr/|D|car,van,truck|spare parts
+TUR|Kentpar Otomotiv Yedek Parça|https://www.kentpar.com.tr/|P||rubber parts and hoses,seals and gaskets,pressed metal parts,engineering services
+TUR|Kırpart Otomotiv|https://www.kirpart.com.tr/|P||cooling and radiators,castings,batteries,electronics and sensors
+TUR|Kıtamak Otomotiv|https://www.kitatech.com/|P||belts and tensioners
+TUR|King Motor Yatakları|https://www.kingbearings.com/|I|truck|bearings,engine parts
+TUR|KLF Otomotiv|https://klfotomotiv.com/|P|truck|gearbox and driveline
+TUR|Knorr-Bremse Ticari Araç Fren Sistemleri|https://www.knorr-bremse.com/|I|truck|
+TUR|Kolaş Motor|http://www.kolas.com.tr/|D||spare parts
+TUR|Kolayparça Otomotiv|https://kolayparca.com/|D|car,van,truck|spare parts
+TUR|KYB Europe|https://kyb-europe.com/|I|moto|shock absorbers,steering and suspension,seals and gaskets
+TUR|Lepar Otomotiv|https://www.lepar.com.tr/|D|van,truck|spare parts,brake parts,axles,cooling and radiators
+TUR|Lubrico Petrokimya|https://www.lubrico.com.tr/|P|car,agri,moto|lubricants,brake parts,hydraulics,gearbox and driveline
+TUR|Lucas Elektrik|https://www.lucaselektrik.com/|P||starters and alternators
+TUR|Mahle Aftermarket Otomotiv|https://www.mahle-aftermarket.com/|I|truck|filters,seals and gaskets,engine parts,cooling and radiators
+TUR|MANN-HUMMEL Filtre|https://airfiltration.mann-hummel.com/|I||filters
+TUR|Mapa|https://www.mapa.com.tr/|P|van,bus|clutch parts,brake parts,gearbox and driveline
+TUR|Marelli Aftermarket Italy|https://www.magnetimarelliturkiye.com/|P||lights,electronics and sensors
+TUR|Martaş Otomotiv Yedek Parça|https://www.martas.com.tr/|D|truck|spare parts
+TUR|Maspar Tarım Makinaları|https://www.maspar.com.tr/|D|agri|spare parts
+TUR|Mavikent Otomotiv||D||spare parts
+TUR|Maxi Mobilite Çözümleri Teknoloji|https://maximobilite.com/|P||
+TUR|Maysan Mando|https://maysanmando.com/|I||shock absorbers,body parts,steering and suspension
+TUR|MEGA-TEK Otomotiv|https://www.megatekotomotiv.com/|D|car|spare parts,brake parts,engine parts,seals and gaskets
+TUR|Meha Automotive|https://www.meha-automotive.com/|P||
+TUR|MKS Parts|https://www.mksparts.com/|P||axles,steering and suspension,gearbox and driveline,shock absorbers
+TUR|Mercanlar Otomotiv|https://www.mercanlarotomotiv.com/|D||spare parts
+TUR|Merkez Otomotiv|https://www.merkezotomotiv.com.tr/|D||spare parts
+TUR|Mesay Otomotiv|https://www.mesay.com/|D|truck,bus,trailer,agri|spare parts,gearbox and driveline,fuel system
+TUR|Mest Otomotiv|https://www.mestoto.com.tr/|D|van|spare parts
+TUR|Meydan Group Otomotiv|https://www.meydangroup.com.tr/|P||brake parts,clutch parts,steering and suspension,axles
+TUR|Miba Grup Otomotiv|https://www.mibagrup.com.tr/|D|car|spare parts,body parts
+TUR|Mita Kalıp ve Döküm|https://www.mita-kalip.com/|P||moulds and dies,castings,gearbox and driveline,body parts
+TUR|Morel Eksport Otomotiv|https://www.morel.com.tr/|D|agri|spare parts
+TUR|Motor Aşin Otomotiv Bilgisayar|https://motorasin.com.tr/|D|car,van,truck|spare parts
+TUR|Mrk Otomotiv|https://mrkotomotiv.com/|P||
+TUR|MSB Otomotiv|https://msbautomotive.com/|P|car,van,truck|
+TUR|Murat Otomotiv|https://muratautomotive.com/|D|car|spare parts,brake parts,body parts
+TUR|MYM Endüstri|https://www.mymendustri.com.tr/|P||engine parts,castings
+TUR|Narin Kauçuk Hortum|https://www.narinkaucuk.com.tr/|P|truck|rubber parts and hoses,cooling and radiators,seals and gaskets,fuel system
+TUR|Neko Otomotiv|https://www.neko.com.tr/|D|car|spare parts
+TUR|Niterra EMEA|https://www.ngk.com.tr/|I|car,agri|electronics and sensors,gearbox and driveline,exhaust systems,cable harnesses
+TUR|Nomad Otomotiv Yedek Parça|https://nomad.com.tr/|P||spare parts
+TUR|Norm Elektronik|https://normelektronik.net/|D||spare parts,electronics and sensors,air conditioning
+TUR|Norteq|https://www.norteq.com/|P|off|
+TUR|NRF Turkey Otomotiv|https://nrf.eu/|I|car|
+TUR|NTN Europe|https://www.ntn-snr.com/|I|truck,agri,off|bearings
+TUR|Nur-Par Oto Yedek Parça|https://www.nurparotomotiv.com/|D|car|spare parts,brake parts,steering and suspension
+TUR|Obis|https://www.obis.com.tr/|D|car|spare parts,steering and suspension,filters
+TUR|Okutgen Otomotiv|https://www.okutgen.com.tr/|D||spare parts
+TUR|Onper Otomotiv|https://www.onperotomotiv.com/|P||spare parts
+TUR|Optibelt Güç Aktarma Ekipmanları|https://www.optibelt.com/|P|agri|belts and tensioners,seals and gaskets,engineering services
+TUR|Optimal İstanbul|https://www.optimal-germany.com/|D|car|spare parts,brake parts,steering and suspension,wheels
+TUR|Orbis Otomotiv|https://www.orbisticaret.com/|P||spare parts
+TUR|Organo Otomotiv|https://www.organo.com.tr/|P||rubber parts and hoses,plastic parts,turbochargers,cooling and radiators
+TUR|Orjin Otomotiv|https://www.orjinautomotive.com/|P||steering and suspension
+TUR|Ortaş Otomotiv|https://www.ortasotomotiv.com/|D||spare parts
+TUR|Oskim Otomotiv|https://www.oskim.com.tr/|P|car|steering and suspension,seals and gaskets,engineering services,rubber parts and hoses,pressed metal parts
+TUR|Osram|https://www.osram.com.tr/|I|truck,moto|lights,tyres,batteries
+TUR|Oto Bilya Otomotiv|http://www.otobilya.com.tr/|D|truck,off|spare parts,seals and gaskets,bearings,steering and suspension
+TUR|Oto Conta|https://www.otoconta.com.tr/|P||seals and gaskets,engine parts
+TUR|Oto Doğu||P||spare parts
+TUR|Oto Irmak Motorlu Araçlar|https://otoirmak.com.tr/|D||spare parts
+TUR|Oto İsmail Otomotiv|https://www.otoismail.com.tr/|D|car|spare parts
+TUR|Oto Rulman|https://izmirrulman.com/|D||spare parts,bearings,belts and tensioners
+TUR|Oto Sesli|https://otosesli.com/|D||spare parts
+TUR|Otodevi Otomotiv Perakende|https://otodevi.com/|P|car|
+TUR|Otokam Otomotiv|https://www.otokam.com.tr/|P||
+TUR|Otokoç Otomotiv|https://www.otokoc.com.tr/|D|car,truck,agri|spare parts,brake parts,tyres
+TUR|Otomarmara Otomotiv|https://www.otomarmara.com.tr/|D|car|spare parts
+TUR|Oysan Otomotiv Keçe|https://www.oysan.com.tr/|P|truck|seals and gaskets,bearings
+TUR|Oytaş Okutgen Yedek Parçacılık|https://www.oytasgrup.com.tr/|D|truck,agri|spare parts,starters and alternators,lights
+TUR|Örükçülüoğlu Motorlu Araçlar|https://www.orukculuoglu.com.tr/|D||spare parts
+TUR|Özaş Otomotiv|https://www.ozas.com.tr/|D|car|spare parts
+TUR|Özçete Otomotiv|https://ozcete.com.tr/|D|car,van|spare parts,rubber parts and hoses,body parts
+TUR|Öznur Oto Otomotiv|https://www.oznuroto.com.tr/|D||spare parts
+TUR|Parbulo Otomotiv|https://www.parbulo.com/|D|car,van,truck|spare parts
+TUR|PEVA Kimya ve Enerji|https://www.peva.com.tr/|P||paint and coatings
+TUR|Phinia Delphi Türkiye|https://www.delphiautoparts.com/|I|van|steering and suspension,fuel system,engineering services,starters and alternators,electronics and sensors
+TUR|Plastech Otomotiv|https://www.autoplastech.com/|P||
+TUR|Remar Otomotiv|https://www.remarotomotiv.com/|D||spare parts
+TUR|REN-PAR Otomotiv||D||spare parts
+TUR|Resco Otomobil|https://rescoshocks.com/|P|van,truck,bus|shock absorbers
+TUR|Rotaş Oto|https://www.rotas.com.tr/|D|car,van|spare parts,brake parts
+TUR|Rotweiss|https://rotweiss.com.tr/|D||spare parts,seals and gaskets,exhaust systems,air compressors and valves
+TUR|RS Servis|https://rsservis.com.tr/|P||
+TUR|Rulman Ticaret|https://www.rulmanticaret.com.tr/|D||spare parts,bearings,engine parts,lights
+TUR|Sandıkçı Yedek Parça|https://www.maksimumservis.com/|D||spare parts
+TUR|Sardes Otomotiv|https://sardesfiltre.com/|P|car|filters
+TUR|Schaeffler Turkey|https://www.schaeffler.de/|I||gearbox and driveline,clutch parts,bearings,belts and tensioners
+TUR|Seda Makina|https://www.sedaford.com/|D|car|spare parts,body parts
+TUR|Selsil (Sel Kimya)|https://selsil.com/|P|car|
+TUR|SIO Automotive Taşıt|https://www.sio-automotive.com/|P||
+TUR|Silkar|https://silkarekipman.com/|D|agri|spare parts
+TUR|Sincanlı Oto ve Traktör Gereçleri|https://www.sincanli.com/|D|agri|spare parts,brake parts,clutch parts,steering and suspension
+TUR|Sismak Otomotiv|https://sismak.com/|P||steering and suspension
+TUR|Sistemparts Otomotiv||P||
+TUR|SKF Türk|https://www.skf.com/|I|car,truck|bearings
+TUR|SKT Yedek Parça|https://www.skt.com.tr/|P||seals and gaskets,rubber parts and hoses,steering and suspension,engine parts
+TUR|Sodsan Standart Oto Döşeme|https://www.sodsan.com/|P||interior trim,body parts
+TUR|SRP Sadid Otomotiv|https://srp.com.tr/|D|truck,off|spare parts
+TUR|SRT Dişli||P||gearbox and driveline
+TUR|STY Otomotiv|https://www.styotomotiv.com.tr/|D||spare parts,filters
+TUR|Supar Supap|https://www.supar.com/|P||engine parts
+TUR|Supsan Motor Supapları|https://www.supsan.com/|P|car|engine parts,engineering services
+TUR|Süleyman Otomotiv|https://www.suleymanotomotiv.com.tr/|D||spare parts
+TUR|Şah Hortum İplik|https://sahhortum.com/|P|van,truck|cooling and radiators,rubber parts and hoses
+TUR|Şahin Motor Yatakları|https://www.sahin.com.tr/|P||engine parts,steering and suspension
+TUR|Şampiyon Filtre|http://www.sampiyonfilter.com.tr/|P||filters
+TUR|Şener Oto Yedek Parça|https://www.seneroto.com.tr/|D|car,van|spare parts
+TUR|Şükrüoğlu Filtre Oto|https://www.sukruoglufiltre.com.tr/|P||filters
+TUR|TAG Grup Otomotiv|https://www.taggrup.com.tr/|D||spare parts,body parts
+TUR|Taksim Grup|https://www.taksimgroup.com/|D||spare parts,seals and gaskets
+TUR|Tatcom Otomotiv|https://www.tatcom.com.tr/|D||spare parts
+TUR|Tekno Telematik Otomotiv Otomasyon||D||spare parts
+TUR|Teknorot Otomotiv|https://www.teknorot.com/|P|car|steering and suspension,rubber parts and hoses
+TUR|Tirsan Kardan|https://www.tiryakiler.com.tr/|P||gearbox and driveline
+TUR|Tok Otomotiv|https://www.tokotomotiv.com.tr/|D|car|spare parts
+TUR|Tradisk Traktör Diski Oto|https://www.tradisk.com.tr/|P|agri|brake parts,clutch parts
+TUR|Trakya Döküm|https://www.trakyadokum.com.tr/|P|truck,agri,off|castings,engineering services
+TUR|Trans34|https://trans34.com/|D|trailer|spare parts
+TUR|Trparts Otomotiv|https://www.trparts.com/|D|car|spare parts
+TUR|TTT Otomotiv|https://www.ttt-auto.com/|P|truck,bus,trailer|brake parts,wheels
+TUR|Tuncer Kesoğlu Otomotiv Yedek Parça|https://www.tuncerkesoglu.com.tr/|D||spare parts
+TUR|Turkas Amortisör|https://www.turkas.com.tr/|P|truck,bus,agri|
+TUR|Türkyılmaz Motorlu Araçlar|https://www.turkyilmazoto.com/|D|van|spare parts
+TUR|Türlas Hortum|https://www.turlas.com.tr/|P||rubber parts and hoses
+TUR|UFI Filters|https://www.ufifilters.com/|I|truck|filters,seals and gaskets
+TUR|Ukde (Svac Buji)|https://www.svacbuji.com/|P||spark plugs
+TUR|Üçel Kauçuk Taşıt Araçları|https://www.ucelkaucuk.com/|P||rubber parts and hoses,shock absorbers,seals and gaskets,tanks
+TUR|Üçel Otomotiv|https://ucelotomotiv.com.tr/|D|car|spare parts,axles,fuel system,filters
+TUR|Ümay Otomotiv|https://umayotomotiv.com/|P||body parts
+TUR|Vaden Otomotiv|https://vaden.com.tr/|P|truck|brake parts,air compressors and valves,gearbox and driveline,fuel system
+TUR|Vahdet Tiryakioğlu Otomotiv|https://vahdettiryakioglu.com.tr/|D||spare parts,bearings,belts and tensioners,cooling and radiators
+TUR|Valeo Otomotiv|https://www.valeo.com/|I|car,van,truck,bus,trailer|
+TUR|Vatan Motorlu Araçlar|https://www.vma.com.tr/|D|van|spare parts,fuel system
+TUR|Vision Yedek Parça Otomotiv|https://www.visionotomotiv.com.tr/|P||brake parts,lights
+TUR|Wintechauto Otomotiv|https://www.wintechauto.com.tr/|P|truck|fuel system,turbochargers,brake parts
+TUR|Yavuzsan Otomotiv|https://www.yavuzsan.com/|P||
+TUR|Yenmak Otomotiv|https://www.yenmak.com.tr/|P||engine parts
+TUR|YTT Otomotiv|https://www.yttotomotiv.com/|P||rubber parts and hoses,steering and suspension
+TUR|Yükseloğlu Filtre Otomotiv|https://www.yukselfiltre.com/|P||filters,hydraulics,fuel system
+TUR|A. Raymond Türkiye|https://www.araymond.com/|P|agri|cable harnesses,batteries,rubber parts and hoses,interior trim
+TUR|Abtekin Kalıp Döküm|https://abtekin.com.tr/|P||castings,moulds and dies,brake parts,glass
+TUR|Accuride Wheels Bilecik Jant|https://www.accuridecorp.com/|P||wheels,body parts
+TUR|Adöksan Döküm|https://adoksan.com/|P||castings,gearbox and driveline,paint and coatings,brake parts
+TUR|Ağırman Makina|https://agirmanmakina.com/|P||steering and suspension,gearbox and driveline,castings,bolts and nuts
+TUR|Aisin Otomotiv|https://www.aisin.com.tr/|P||gearbox and driveline
+TUR|Aka Otomotiv|https://akaoto.com.tr/|P||glass,body parts,moulds and dies,engineering services
+TUR|Akım Metal|https://akimmetal.com.tr/|P||starters and alternators,wheels,plastic parts,interior trim
+TUR|Ak-Pres Metal Yedek Parça|https://akpres.com.tr/|P|car|pressed metal parts,clutch parts,paint and coatings,engine parts
+TUR|Aks Otomotiv|https://www.aksotomotiv.com/|P||axles,pressed metal parts,moulds and dies,engineering services
+TUR|Aksan Çelik Dövme|https://www.aksanforging.com/|P||forgings
+TUR|Aksan Kalıp|https://aksan-co.com/|P||plastic parts,pressed metal parts,cable harnesses
+TUR|Aksantaş Otomotiv Metal|https://aksantas.net/|P||
+TUR|Alba Plastik|https://albaplastik.com.tr/|P||plastic parts,interior trim,lights,body parts
+TUR|Al-Kor|https://www.al-kor.com.tr/|P||lights,body parts,plastic parts,electronics and sensors
+TUR|Almesan Alüminyum|https://almesan.com.tr/|P||steering and suspension,pressed metal parts
+TUR|Alpha Metalurji|https://aht.com.tr/|P|agri|gearbox and driveline,engine parts,steering and suspension,body parts
+TUR|Alpplas|https://www.alpplas.com/|P||lights,electronics and sensors,plastic parts,moulds and dies
+TUR|Altan Hidrolik|https://altanhidrolik.com.tr/|P||rubber parts and hoses,hydraulics,seals and gaskets,engineering services
+TUR|Altan Plastik|https://www.altanplastik.com/|P||plastic parts,seals and gaskets,rubber parts and hoses,interior trim
+TUR|Altaş Alüminyum|https://www.altasal.com/|P||batteries
+TUR|Altınay Modifikasyon Merkezi|https://altinaymodcenter.com/|P||seals and gaskets
+TUR|Alümina|https://www.alumina.com.tr/|P||castings,engine parts,batteries,interior trim
+TUR|Ampherr Batarya|https://ampherr.com/|P|van,truck,bus|batteries,engineering services
+TUR|Anka Kalıp|https://ankaautomotive.com.tr/|P||moulds and dies,steering and suspension,gearbox and driveline,forgings
+TUR|A-Plas Genel Otomotiv Mamülleri|https://www.a-plasltd.com.tr/|P||
+TUR|Ar-Eks Otomotiv|https://www.areksauto.com/|P||
+TUR|Argen|https://argen.com.tr/|P||
+TUR|Arıkan Kriko|https://www.arikanautomotive.com/|P||pressed metal parts,body parts,seats,filters
+TUR|Arısan Vakum Plastik||P||interior trim
+TUR|Arkpres Emniyet Kemeri||P||seat belts
+TUR|Arma Bağlantı Sistemleri|https://www.armafixing.com/|P||rubber parts and hoses,bolts and nuts,plastic parts,cable harnesses
+TUR|Arobus Araç|https://www.arobus.com.tr/|O||engineering services
+TUR|Arpek Arkan Parça Alüminyum Enj. ve Kalıp|https://arpek.com.tr/|P|truck,agri|castings,batteries,engine parts,air compressors and valves
+TUR|Arsan Kauçuk Plastik|https://www.arsan.com/|P||rubber parts and hoses,seals and gaskets
+TUR|Artıdoksan|https://plus90.com/|P||castings
+TUR|Asaş Alüminyum|https://www.asastr.com/|P||batteries,body parts,seats,interior trim
+TUR|Asaş Filtrasyon|http://asasfiltrasyon.com/|P||filters
+TUR|Asil Çelik|https://asilcelik.com.tr/|P||steel
+TUR|Aslar Pres Döküm|https://aslarpres.com/|P||pressed metal parts,castings
+TUR|Aspilsan Enerji|https://www.aspilsan.com/|P|off|batteries,electronics and sensors,engineering services
+TUR|Assan Hanil Otomotiv||P||interior trim,plastic parts,body parts,cooling and radiators
+TUR|Astemo Bursa Otomotiv|https://www.astemo.com/|P||brake parts
+TUR|Asv Otomotiv|https://asv.com.tr/|O|agri|engineering services
+TUR|Atay Makina|https://ataymakina.com/|P|agri|air compressors and valves,brake parts
+TUR|Ataylar|https://ataylar.com/|P||
+TUR|Atermit|https://atermitautomotive.com/|P||interior trim,seats,body parts,engineering services
+TUR|Autoliv Cankor Otomotiv Emniyet Sistemleri|https://www.autoliv.com/|P|moto|steering and suspension,pressed metal parts,seals and gaskets
+TUR|Autoneum Erkurt|https://autoneum.com/|P||interior trim,batteries
+TUR|Avcı Kalıp Sac Metal|https://avcikalip.com/|P||pressed metal parts,moulds and dies,glass,interior trim
+TUR|Avitaş Kompozit Plastik|https://avitas.com.tr/|P||interior trim,plastic parts,body parts,engineering services
+TUR|Avl Araştırma|https://www.avl.com/|P|car,agri|electronics and sensors,axles,fuel system,engineering services
+TUR|B Plas Bursa Plastik Metal|https://bplas.com.tr/|P||plastic parts,body parts,interior trim,fuel system
+TUR|Bamesa Çelik Servis||P||steel
+TUR|Bant Boru|https://bantboru.com/|P||brake and fuel pipes
+TUR|Base Studio Arge ve Teknoloji|https://basestudio.com.tr/|P|truck|gearbox and driveline,axles,steering and suspension,brake parts
+TUR|Başaran Motor Rektifiye|https://bmy.com.tr/|P|truck|engine parts,forgings,seals and gaskets
+TUR|Başkurt Motor ve Kablo|https://baskurt.com/|P|bus,agri|cable harnesses,air conditioning,cooling and radiators,engineering services
+TUR|Başoğlu Kablo ve Profil|https://basoglu.com/|P||cable harnesses,rubber parts and hoses,plastic parts,body parts
+TUR|Bayrak Lastik|https://www.bayraklastik.com.tr/|P|car,van,truck|rubber parts and hoses,steering and suspension,tyres,plastic parts
+TUR|BCR Metal Otomotiv|https://www.bcrautomotive.com/|P||shock absorbers,moulds and dies,brake parts,springs
+TUR|Belgin Madeni Yağlar|https://belginoil.com/|P||lubricants
+TUR|Belka Kauçuk|https://www.belka.com.tr/|P||rubber parts and hoses,seals and gaskets
+TUR|Beltan Vibracoustic Titreşim Elemanları|https://beltan.com.tr/|P||rubber parts and hoses
+TUR|Beno Plastik Ambalaj ve Kalıp|https://www.benoplast.com/|P|agri|seals and gaskets,plastic parts,engineering services
+TUR|Benteler Gebze Taşıt|https://www.benteler.com/|P||pressed metal parts,body parts,interior trim,engineering services
+TUR|Beyçelik Gestamp Otomotiv|https://www.beycelikgestamp.com.tr/|P||body parts,moulds and dies,pressed metal parts,interior trim
+TUR|Birinci Otomotiv|https://birinci.com/|P||steering and suspension,gearbox and driveline,castings,clutch parts
+TUR|Birlik Klips Kalıp ve Bağlantı|https://www.birlikklips.com/|P||plastic parts,brake parts
+TUR|Borçelik Çelik|https://borcelik.com/|P||body parts
+TUR|Borusan Birleşik Boru Fabrikaları|https://borusanboru.com/|P||seals and gaskets
+TUR|Bosch Fren Sistemleri|https://www.boschfren.com.tr/|P||brake parts,body parts
+TUR|Bourbon Bursa Otomotiv Plastik|https://groupe-plastivaloire.com/|P||plastic parts,interior trim,castings,air conditioning
+TUR|Boyplast Boya Plastik|http://boyplast.com/|P||plastic parts,wheels,paint and coatings,seats
+TUR|Bumesh Teknik Enerji Otomotiv Isıtma Soğutma|https://www.bumesh.com.tr/|P||pressed metal parts,moulds and dies,body parts,engineering services
+TUR|Büyütech Teknoloji|https://buyutech.com.tr/|P||electronics and sensors,engineering services
+TUR|Canel Otomotiv|https://www.canelotomotiv.com.tr/|P|car,van,bus|batteries,glass,seats,castings
+TUR|Cavo Otomotiv|https://www.cavo.com.tr/|P||brake parts,tyres
+TUR|CDMMobil (Cadem)|https://cadem.com.tr/|P||batteries,electronics and sensors,interior trim,engineering services
+TUR|Cengiz Makina|https://www.cengizmakina.com.tr/|P||fuel system,steering and suspension,gearbox and driveline,engine parts
+TUR|Cevher Jant|https://cevher.com/|P||wheels,gearbox and driveline,engineering services
+TUR|Chinatool Otomotiv|https://ct-automotive.net/|P||interior trim,seats,moulds and dies,engineering services
+TUR|CMS Jant|https://cms.com.tr/|P||wheels
+TUR|Comet Mühendislik|https://cometmuhendislik.com.tr/|P||pressed metal parts,seals and gaskets,engineering services
+TUR|Comodif Teknoloji|https://www.comodif.com/|P||fuel system
+TUR|Cornaglia Turkey||P||rubber parts and hoses,filters,engineering services
+TUR|Coşkunöz Metal Form|https://www.coskunoz.com.tr/|P||interior trim,pressed metal parts,steering and suspension,batteries
+TUR|CPS Pressform|https://cpsform.com/|P||pressed metal parts,air compressors and valves,brake parts,engineering services
+TUR|Çağatay Kablo|https://www.cagataykablo.com/|P||cable harnesses
+TUR|Çelikel Alüminyum Döküm|https://celikel.com/|P||castings,electronics and sensors,seals and gaskets,engineering services
+TUR|Çelikyay Otomotiv|https://celikyay.com.tr/|P||springs,steering and suspension,leaf springs,axles
+TUR|Çemtaş Çelik|https://www.cemtas.com.tr/|P||steering and suspension
+TUR|Çetin Civata|https://cetin.com.tr/|P||bolts and nuts,pressed metal parts
+TUR|Çiftel Elektromekanik|https://ciftel-ltd.com/|P||cable harnesses,batteries
+TUR|Dabco Hava ve Fren Sistemleri|https://dabco.com.tr/|P||brake parts,air compressors and valves
+TUR|Daiichi Elektronik|https://daiichi.com/|P|car|electronics and sensors,air conditioning,seals and gaskets,engineering services
+TUR|Dalgıç Kalıp Metal ve Plastik|https://www.dalgickalip.com.tr/|P||lights,pressed metal parts,body parts,moulds and dies
+TUR|DCM Kalıp|https://dcmmould.com/|P||moulds and dies,castings,seals and gaskets,engineering services
+TUR|Debak Denizli Bagalıt Kalıp|https://debak.com.tr/|P||starters and alternators,plastic parts
+TUR|Delplast Plastik ve Metal|https://www.delplast.com.tr/|P||plastic parts,body parts,bolts and nuts,lights
+TUR|Deltal Otomotiv||P||gearbox and driveline,castings,engine parts,steering and suspension
+TUR|Demisaş Döküm Emaye Mamülleri|https://demisas.com/|P||brake parts,castings,clutch parts,gearbox and driveline
+TUR|Demsan Alüminyum|https://demsanaluminyum.com/|P||aluminium parts
+TUR|Denso Otomotiv|https://www.denso.com/|P||air conditioning,cooling and radiators
+TUR|Devaplast|https://devaplast.com.tr/|P||body parts,interior trim,glass,plastic parts
+TUR|Diniz Adient Oto Donanım|https://www.dinizadient.com/|P||seats
+TUR|Dirikanlar Otomotiv|https://dirikanlar.com/|P||castings,engineering services
+TUR|Disa Otomotiv|https://www.disaautomotive.com/|P|van|steering and suspension,gearbox and driveline,brake parts,forgings
+TUR|DLG Plast Otomotiv|https://www.dlgplast.com.tr/|P||lights,interior trim,plastic parts,glass
+TUR|Doğu Pres|https://dogupres.com/|P||gearbox and driveline,pressed metal parts,fuel system,clutch parts
+TUR|Doku-San Otomotiv|https://www.doku-san.com/|P||pressed metal parts,body parts,interior trim,moulds and dies
+TUR|Dora Otomotiv Cam|https://doraglass.com/|P|car,off|glass
+TUR|Dostel Makina|https://dostelmakina.com/|P||pressed metal parts,body parts,moulds and dies
+TUR|Döksan Basınçlı Döküm|http://doksandokum.com.tr/|P||steering and suspension,brake parts,lights,castings
+TUR|Döktaş Dökümcülük|https://doktas.com/|P||engine parts,gearbox and driveline,steering and suspension,clutch parts
+TUR|Dönmez Debriyaj|https://www.donmezdebriyaj.com.tr/|P||clutch parts,brake parts,gearbox and driveline,pressed metal parts
+TUR|Durden Plastik Ürünler ve Yapışkan Film|https://durden.com.tr/|P||plastic parts,paint and coatings,interior trim
+TUR|Ecoplas Otomotiv|https://www.ecoplas.com.tr/|P||plastic parts,electronics and sensors,interior trim,lights
+TUR|Ege Endüstri|https://egeendustri.com.tr/|P||axles
+TUR|Egebant Zımpara ve Polisaj|https://egebant.com.tr/|P||electronics and sensors,body parts,filters,paint and coatings
+TUR|Egemet Ege Metal Dövme|https://egemetforge.com/|P|agri,off|forgings
+TUR|Ejot Tezmak Bağlantı Elemanları|https://ejot-tezmak.com/|P||bolts and nuts
+TUR|Ekinler|https://www.ekinler.com/|P||electronics and sensors,batteries,cable harnesses,castings
+TUR|Eko Forging Soğuk Dövme|https://ekogrupsirketleri.com/|P||steering and suspension,gearbox and driveline,engine parts,forgings
+TUR|Eksal Alüminyum Kalıp|https://eksal.com.tr/|P||seats,interior trim,moulds and dies,engineering services
+TUR|Eku Fren ve Döküm|https://www.eku.com.tr/|P|bus,trailer|brake parts,castings,electronics and sensors
+TUR|Ekv Pres|https://www.ekvuretim.com/|P||pressed metal parts,body parts,exhaust systems
+TUR|Elba Basınçlı Döküm|https://elba.com.tr/|P|van|castings,cooling and radiators,body parts
+TUR|Electricfil Ünifil Otomotiv|https://www.efiautomotive.com/|P||electronics and sensors,gearbox and driveline
+TUR|Elringklinger TR Otomotiv|https://elringklinger.com.tr/|P|car|seals and gaskets
+TUR|Eltesan Elektromekanik Soğutma|https://eltesan.com/|P|bus|seals and gaskets
+TUR|Elvanlar Plastik ve Metal Enjeksiyon Kalıp|https://elvanlar.com.tr/|P||plastic parts,lights,cable harnesses,batteries
+TUR|Emg Plastik|https://emgplastik.com/|P||lights,plastic parts,interior trim,seats
+TUR|Empa Elektronik|https://empa.com/|P||electronics and sensors,cable harnesses,tyres,lights
+TUR|Era Elektronik|https://www.era-electronic.com/|P|car,bus|electronics and sensors,lights,engineering services
+TUR|Erbab Otomat|http://erbab.com.tr/|P||
+TUR|Erdemir Çelik Servis Merkezi|https://ersem.com.tr/|P||steel
+TUR|Eren Balatacılık|https://www.erenbalata.com.tr/|P|truck,bus,off|brake parts,axles
+TUR|Erenli Saç Profil Kauçuk ve Plastik|https://erenli.com/|P||rubber parts and hoses,engineering services
+TUR|Ermetal|https://ermetal.com/|P||pressed metal parts,steering and suspension,body parts,interior trim
+TUR|Erpar Otomotiv Yedek Parça|https://erpar.com.tr/|P||interior trim
+TUR|Ersan Kauçuk|https://ersankaucuk.com/|P||rubber parts and hoses,steering and suspension,plastic parts,pressed metal parts
+TUR|Ersel Döküm|https://www.ersel.com/|P||castings
+TUR|Ertanlar|https://ertanlar.com/|P||
+TUR|Estaş Eksantrik|https://estas.com.tr/|P||engine parts,gearbox and driveline,fuel system,castings
+TUR|Estelsan Kablo|https://www.estelsan.com/|P||cable harnesses,body parts
+TUR|Euro Plast Plastik|https://www.europlast.com.tr/|P|off|lights,electronics and sensors,plastic parts,engineering services
+TUR|Eurostyle Systems Turkey Deri ve Plastik Ürünler|https://www.eurostyle-systems.fr/|P||interior trim,seats,plastic parts
+TUR|Eurotec|https://www.eurotec-ep.com/|P|agri|plastic parts,body parts,engineering services
+TUR|Faraero Otomotiv|https://faraero.com.tr/|P||plastic parts,seats,interior trim
+TUR|Farba Otomotiv|https://www.farba.com.tr/|P||lights,electronics and sensors
+TUR|Farform Otomotiv|https://farform.com.tr/|P||plastic parts,interior trim,batteries,body parts
+TUR|Fark Holding|https://www.farkholding.com/|P|car,truck|plastic parts
+TUR|Farplas Otomotiv|https://www.farplas.com/|P||interior trim,plastic parts,body parts,seats
+TUR|Fastinap|https://fastinap.com/|P||batteries,moulds and dies,engineering services
+TUR|Faurecia Polifleks Otomotiv|https://faurecia.com/|P||interior trim
+TUR|Favori Grup Plastik|https://favorigrup.com/|P||plastic parts,castings,wheels,pressed metal parts
+TUR|Federal Mogul İzmit Piston ve Pim|https://www.federalmogul.com.tr/|P||engine parts
+TUR|Feka Otomotiv Mamülleri|https://fekaautomotive.com/|P||lights,body parts,tanks
+TUR|Ferro Döküm|https://ferrodokum.com.tr/|P||brake parts,castings,clutch parts,steering and suspension
+TUR|Fev TR Otomotiv ve Enerji Araştırma|https://www.fev.com/|P||electronics and sensors,seals and gaskets,engineering services
+TUR|Ficosa International Otomotiv|https://www.ficosa.com/|P||mirrors,electronics and sensors
+TUR|Figes|https://figes.com.tr/|P||plastic parts,engineering services
+TUR|Filkar Otomotiv|https://filkar.com.tr/|P|trailer,agri|brake parts,air compressors and valves,castings,steering and suspension
+TUR|Filtorq Filtre|https://filtorq.com.tr/|P|car,van,truck,agri,off|filters,lubricants,fuel system,seals and gaskets
+TUR|FKT Koltuk Sistemleri|https://www.fkt.com.tr/|P||seats
+TUR|Floteks Plastik|https://floteks.com.tr/|P||moulds and dies,plastic parts,body parts,engineering services
+TUR|Fontana Pietro Kalıp|https://www.fontana-group.com/|O||engineering services
+TUR|Formplast Yalıtım|https://formplastyalitim.com/|P||seals and gaskets
+TUR|Freudenberg Sealing Technologies|https://turkey.fst.com/|P|truck,bus,agri,off|fuel system,seals and gaskets,hydraulics,engineering services
+TUR|Galipoğlu Hidromas Hidrolik Otomotiv|https://www.hidromas.com/|P||hydraulics,air compressors and valves,engine parts,tanks
+TUR|Galsan Plastik ve Kalıp|https://www.galsan.com/|P||plastic parts,seats,body parts,cable harnesses
+TUR|Gebo Pres ve Bağlantı Elemanları|https://gebopres.com/|P||bolts and nuts,pressed metal parts,engine parts,gearbox and driveline
+TUR|GKN Eskişehir Otomotiv|https://www.dauch.com/|P||gearbox and driveline
+TUR|GKN Sinter İstanbul Metal|https://www.gknpm.com/|P||electronics and sensors,axles,filters
+TUR|Grammer Koltuk Sistemleri|https://www.grammer.com/|P|truck,bus|
+TUR|Green Chemicals|https://www.green-chemicals.com/|P||body parts
+TUR|Green Transfo Energy Turkey Enerji|https://green-transfo.com/|P||
+TUR|Güçsan Plastik Kalıp Metal||P||plastic parts,interior trim,lights,wheels
+TUR|Güngör Otomobil|https://gungorotomobil.com.tr/|P|car|
+TUR|Haksan Otomotiv Mamülleri|https://www.haksanotomotiv.com/|P||rubber parts and hoses,seals and gaskets,plastic parts,air springs
+TUR|Has Fasteners Vida Bağlantı Elemanları|https://hasvida.com.tr/|P||bolts and nuts
+TUR|Hasçelik|https://hascelik.com/|P||steel
+TUR|Hassan Tekstil|https://hassan.com.tr/|P||interior trim
+TUR|Hatko Teknik Donanımlar|https://hatko.com/|P||batteries,cable harnesses,electronics and sensors,pressed metal parts
+TUR|Hexagon Studio|https://hexagonstudio.com.tr/|P||engineering services
+TUR|Hızlanlar|http://hizlanlar.com/|P||
+TUR|Hisar Kalıp|https://hisarkalip.com.tr/|P||moulds and dies,plastic parts,engineering services
+TUR|HP Pelzer Pimsa Otomotiv|https://pelzerpimsa.com.tr/|P||interior trim
+TUR|İka|https://www.ika.com.tr/|P||steering and suspension,exhaust systems,pressed metal parts,body parts
+TUR|İleri Mekanik|https://www.ilerigroup.com/|O||engineering services
+TUR|İleten Metal Kaplama|https://iletenmetalkaplama.com/|O||engineering services
+TUR|İmortaş Oto Yedek Parça|https://imortas.com.tr/|P||gearbox and driveline,batteries,pressed metal parts,castings
+TUR|İnci Akü|https://www.inciaku.com/|P|car,van,truck,bus,agri|batteries,lights
+TUR|İnka Yapı Bağlantı Elemanları|https://inkafixing.com/|P||rubber parts and hoses,pressed metal parts,exhaust systems,engineering services
+TUR|İnsu Teknik|https://insuteknik.com/|P||shock absorbers
+TUR|İnter Kauçuk||P||rubber parts and hoses
+TUR|İrfan Plastik ve Kalıp|https://irfanplastik.com.tr/|P||plastic parts,moulds and dies,lights,brake parts
+TUR|İsmak Otomotiv Plastik|https://ismakgroup.com.tr/|P|bus|lights,electronics and sensors,plastic parts,moulds and dies
+TUR|İsmet Kazcıoğlu Otomotiv|https://kzctr.com/|P||rubber parts and hoses,fuel system,steering and suspension,brake parts
+TUR|İtameks|https://itameks.com/|P||plastic parts,interior trim,engineering services
+TUR|İzotek Otomotiv İzolasyon|https://izo-tek.com/|P|car,truck,bus,agri,off|interior trim,plastic parts,seats,steering and suspension
+TUR|Jantsa Jant|https://jantsa.com/|P|agri|wheels,body parts
+TUR|Johnson Electric Otomotiv||P||
+TUR|Kabel Kablo Elemanları|https://endelgroup.com/|P||cable harnesses,electronics and sensors,batteries,engineering services
+TUR|Kale Bağlantı|https://www.kaleclamp.com/|P|truck|seals and gaskets
+TUR|Kalıpyansan Standart Kalıp Elemanları|https://kalipyansan.com/|P||moulds and dies
+TUR|Kalibre Boru|https://www.kalibreboru.com/|P||steering and suspension,gearbox and driveline,batteries,body parts
+TUR|Kalkancı Pres Döküm ve Kalıp|https://kalkanci.com/|P||castings,lights,seals and gaskets,moulds and dies
+TUR|Kanca El Aletleri Dövme Çelik|https://www.kanca.com.tr/|P||engine parts,forgings,gearbox and driveline,steering and suspension
+TUR|Kansai Altan Boya|https://www.kansaialtan.com.tr/|P|bus|paint and coatings
+TUR|Kaplam Otomotiv Plastik|https://www.kaplam.com.tr/|P||plastic parts
+TUR|Kar Plastik ve Bakalit|https://karplastik.com/|P||plastic parts
+TUR|Karakaya 86 Katoforez Kaplama|https://karakaya86.com.tr/|P||paint and coatings
+TUR|Karat Güç Sistemleri|https://karatguc.com/|P|truck|batteries,lights
+TUR|Kardeş Elektrik|https://www.kardeselektrik.com.tr/|P||electronics and sensors,cable harnesses
+TUR|Karel Elektronik|https://www.karel.com.tr/|P||electronics and sensors,batteries,body parts,engineering services
+TUR|Karluna Muhendislik|https://karluna.com.tr/|P|van|batteries,electronics and sensors,brake parts,interior trim
+TUR|Kazcıoğlu Otomotiv|https://kazcioglu.com.tr/|P||rubber parts and hoses,body parts,fuel system,brake parts
+TUR|Kesesan Torna|https://www.kesesan.com/|P||steering and suspension,bolts and nuts,axles,rubber parts and hoses
+TUR|KGD Grafit Metal|https://www.kgd.com.tr/|P||castings
+TUR|Kimpa Metal|https://kimpametal.com/|P||
+TUR|Konak Civata|https://konakcivata.com/|P||bolts and nuts
+TUR|Koneks Piston Gömlek|https://koneks.com.tr/|P||engine parts
+TUR|Kormas Elektrikli Motor|https://kormas.com/|P||air conditioning,cooling and radiators
+TUR|Kormetal|https://kormetal.com/|P||wheels,tyres,castings,forgings
+TUR|Koza Otomotiv|https://kozaotomotiv.com/|P||interior trim
+TUR|Kozanoğlu Kozmaksan|https://kozmaksan.com.tr/|P|truck,agri|hydraulics,gearbox and driveline,air compressors and valves,engineering services
+TUR|Kros Otomotiv|https://krosotomotiv.com.tr/|P||rubber parts and hoses,fuel system,exhaust systems,plastic parts
+TUR|Kutes Metal|https://kutes.com/|P|agri,off|castings,engineering services
+TUR|L&L Products Otomotiv|https://www.llproducts.com/|P|bus|seals and gaskets,engineering services
+TUR|Lang Yüzer Otomotiv|https://www.langyuzer.com.tr/|P||rubber parts and hoses,seals and gaskets,steering and suspension,castings
+TUR|Leoni Kablo|https://www.leoni.com/|P|truck|cable harnesses,batteries
+TUR|M. İnci Otomat|https://inciotomat.com.tr/|P||bolts and nuts,seals and gaskets,exhaust systems,rubber parts and hoses
+TUR|Magna Otomotiv|https://www.magna.com/|P||seats
+TUR|Mahir Plastik|https://www.mahirplastik.com.tr/|P||plastic parts,interior trim,seats,wheels
+TUR|Mahle Filtre Sistemleri|https://www.mahle.com/|P|car|filters,fuel system,cooling and radiators
+TUR|Makel Yalıtım|https://makelinsulation.eu/|P|bus|seals and gaskets,rubber parts and hoses,plastic parts,castings
+TUR|Makersan|https://www.makersan.com/|P|bus,agri,off|electronics and sensors,seals and gaskets,engineering services
+TUR|Maktel|https://maktel.com.tr/|P||springs,rubber parts and hoses,engineering services
+TUR|Makyay|https://makyay.com.tr/|P||pressed metal parts,springs,rubber parts and hoses,steering and suspension
+TUR|Manisa Kardan Cemmer Otomotiv|https://www.cemmer.com/|P||gearbox and driveline
+TUR|Mann ve Hummel Filtre|https://mann-hummel.com/|P||filters,rubber parts and hoses,fuel system
+TUR|MAPA Civata|https://mapafastener.com/|P||bolts and nuts
+TUR|Marelli Mako Turkey Elektrik|https://www.mako.com.tr/|P||lights
+TUR|Martur Sünger ve Koltuk|https://martur.com.tr/|P||seats
+TUR|Matay Otomotiv|https://matay.com.tr/|P||exhaust systems
+TUR|Maxion İnci Jant|https://www.maxionwheels.com/|P|car,truck,agri|wheels,forgings
+TUR|May Fren Sistemleri|https://mayfren.com/|P||brake parts,seals and gaskets,rubber parts and hoses,clutch parts
+TUR|Mazsan|https://mazsan.com/|P||electronics and sensors
+TUR|Mebant Otomotiv|https://mebant.com.tr/|P||
+TUR|Mekra Lang Otomotiv|https://mekra-turkey.com/|P|van,truck,bus,agri,off|body parts
+TUR|Mervan Otomotiv Mamülleri|https://mervanotomotiv.com/|P||rubber parts and hoses,seals and gaskets,plastic parts,lights
+TUR|Most Otomotiv|https://mostotomotiv.com/|P||steering and suspension,bolts and nuts,gearbox and driveline,rubber parts and hoses
+TUR|Motus Otomotiv Metalurji|https://motuscompany.com/|P||
+TUR|MSK Forge Metal|https://www.mskforge.com/|P||gearbox and driveline,engine parts,forgings,clutch parts
+TUR|MTN Kalıp|https://mtn.com.tr/|P||interior trim,moulds and dies,plastic parts,castings
+TUR|Mundo Kimyevi Maddeler|https://www.mundokimya.com.tr/|P||seals and gaskets,filters,electronics and sensors
+TUR|Murat Ticaret Kablo|https://www.muratticaret.com/|P|truck|cable harnesses
+TUR|Mutlu Akü|https://www.mutlu.com.tr/|P|car,van,truck,bus,agri|batteries
+TUR|Nemak İzmir Döküm|https://www.nemak.com/|P||seals and gaskets
+TUR|Nesan Otomotiv|https://www.nesan.com.tr/|P||electronics and sensors,interior trim,clutch parts,gearbox and driveline
+TUR|Neşe Plastik|https://www.neseplastik.com/|P||plastic parts
+TUR|Net Boru|https://netboru.com/|P||seals and gaskets,paint and coatings
+TUR|Net Cıvata ve Vida|https://netcivata.com/|P||bolts and nuts,engine parts,gearbox and driveline,steering and suspension
+TUR|Norm Civata|https://normfasteners.com/|P||bolts and nuts,engineering services
+TUR|Nova Kalıp|https://novakalip.com.tr/|P||plastic parts,moulds and dies,gearbox and driveline,lights
+TUR|Novares Turkey Otomotiv|https://www.novaresteam.com/|P|car|plastic parts,air springs,interior trim,engine parts
+TUR|Novi Robot|https://novirobotics.com/|P||pressed metal parts,batteries,body parts,engineering services
+TUR|NSK Otomotiv|https://nskgroup.com.tr/|P|agri|steering and suspension,axles,wheels,rubber parts and hoses
+TUR|Nursan Kablo Donanımları|https://nursankd.com/|P||cable harnesses,engineering services
+TUR|Obel Cıvata|https://obel.com.tr/|P||bolts and nuts
+TUR|Ocak Kalıp|https://ocakkalip.com/|P||plastic parts,moulds and dies,paint and coatings,lights
+TUR|Olgunçelik|https://www.olguncelik.com.tr/|P|van,truck,bus,trailer|batteries,steering and suspension,axles,engineering services
+TUR|Olimpia Oto Camları|https://www.olimpia.com.tr/|P|car,bus,agri,off|glass
+TUR|Opaş Otomotiv Platinleri|https://opasauto.com/|P|bus|electronics and sensors,cable harnesses
+TUR|Opsan Orijinal Saç Parça|https://opsan.com.tr/|P|car,truck|pressed metal parts,seats,body parts,interior trim
+TUR|Orau Orhan Otomotiv|https://orau.com.tr/|P||
+TUR|Orsan Ticari Araç Fren Sistemleri|https://www.orsantr.com/|P|truck,bus,trailer|brake parts
+TUR|Ortadoğu Rulman|https://orsbearings.com/|P||bearings,clutch parts
+TUR|Ortem Elektronik|https://www.ortem.com.tr/|P||body parts
+TUR|Otam Otomotiv|https://otam.com.tr/|P||batteries,engineering services
+TUR|Ototrim Otomotiv|https://ototrim.com.tr/|P||glass,interior trim,paint and coatings,castings
+TUR|Ototrim Panel|https://ototrim.com/|P||interior trim
+TUR|Ottonom|https://ottonom.com/|O||engineering services
+TUR|Oyak Horse|https://horse.cars/|P||gearbox and driveline,seals and gaskets
+TUR|Öz Çelik|https://www.oz-celik.com.tr/|P||bolts and nuts,gearbox and driveline,clutch parts,engine parts
+TUR|Özay Döküm|https://ozaydokum.com/|P||castings,engine parts,rubber parts and hoses,steering and suspension
+TUR|Özen Pres|https://www.ozenpres.com/|P||pressed metal parts,steering and suspension,moulds and dies,seats
+TUR|Özer Toprak|https://ozer.com/|P||interior trim,plastic parts,batteries,seats
+TUR|Özgür Estelasyon Elektrik Elektronik Kablo Elemanları|https://ozgurkablo.com/|P||cable harnesses,electronics and sensors
+TUR|Özkar Otomotiv|http://ozkarotomotiv.com/|P||engine parts,body parts,pressed metal parts,forgings
+TUR|Özler Plastik|https://ozlerplastik.com/|P||plastic parts,body parts,air springs,engineering services
+TUR|Özlider Plastik ve Metal|https://www.ozlider.com/|P||plastic parts
+TUR|Özteknik Motorlu Taşıtlar ve Yedek Parça|https://ozteknikoto.com/|P|truck,bus,agri,off|steering and suspension,clutch parts,hydraulics,brake parts
+TUR|Öztuğ|https://oztugotomotiv.com/|P||plastic parts,pressed metal parts,rubber parts and hoses,engineering services
+TUR|Öztürk Plastik (Manisa)|https://ozturk-manisa.com/|P||plastic parts,cable harnesses,moulds and dies,wheels
+TUR|Paksan|https://paksan.com.tr/|P|agri|steering and suspension,brake parts,gearbox and driveline
+TUR|Parladı Metal|https://parladi.com/|P||pressed metal parts
+TUR|Parsan|https://www.parsan.com/|P|van,truck,agri,off|
+TUR|Paye Makina|https://paye.com.tr/|P||moulds and dies,body parts,engineering services
+TUR|Pek Teknik|https://www.pektechnic.com/|P||castings,engine parts,cooling and radiators,engineering services
+TUR|PGS Plastik Ahşap Metal Kaplama|https://pgsplastik.com.tr/|P||plastic parts
+TUR|Phi Metal Otomotiv|https://phimetal.com.tr/|P||steering and suspension,moulds and dies
+TUR|Pikosan Metal Form|https://pikosan.com.tr/|P||pressed metal parts,clutch parts,gearbox and driveline,body parts
+TUR|Pimsa Otomotiv|https://www.pimsaautomotive.com/|P|car,truck,bus,agri,off|seats,plastic parts,body parts,steering and suspension
+TUR|Piston Amortisör|https://piston.com.tr/|P|agri,off|engine parts,shock absorbers
+TUR|Planet Plastik|https://www.planetplastik.com/|P||plastic parts,moulds and dies,clutch parts,engineering services
+TUR|Plascam Plastik Oto Cam|https://plascam.com/|P||plastic parts,moulds and dies,interior trim,engineering services
+TUR|Plaskar Plastik Enjeksiyon Otomotiv|https://plaskar.com/|P||plastic parts
+TUR|PLG Labs|https://www.plglabs.com/|P||plastic parts,interior trim,engineering services
+TUR|Po Lighting Turkey||P||lights
+TUR|Polymix Petrokimya|https://www.polymix.com.tr/|P|agri|plastic parts,electronics and sensors,engineering services
+TUR|Poverplast Plastik Otomotiv|https://www.poverplast.com/|P||cooling and radiators,plastic parts,electronics and sensors,pressed metal parts
+TUR|PPG Industries Kimya|https://www.ppg.com/|P|car|paint and coatings,glass
+TUR|Presmetal Otomotiv|https://presmetal.com.tr/|P||pressed metal parts,body parts,moulds and dies,engineering services
+TUR|Pressan Madeni Eşya|https://pressan.com/|P||plastic parts,interior trim,seats,cooling and radiators
+TUR|Prodemo Ar-Ge|https://www.prodemo.com.tr/|P||plastic parts,engineering services
+TUR|Profil Sanayi|https://www.profilsanayi.com.tr/|P||steering and suspension,pressed metal parts,brake parts,body parts
+TUR|Prometal Hafif Metaller Döküm|https://prometaltr.com/|P||castings,moulds and dies,engineering services
+TUR|Punteks İzolasyon Beyaz Eşya ve Otomotiv|https://www.punteks.com/|P||seals and gaskets,rubber parts and hoses,filters,interior trim
+TUR|Pürplast Otomotiv|https://purplast.com.tr/|P||interior trim,seats,castings,body parts
+TUR|Rapier Otomotiv|https://rapier.com.tr/|P||steering and suspension,bolts and nuts,exhaust systems,air compressors and valves
+TUR|Rayko Otomotiv||P||
+TUR|Revar Otomotiv|https://www.revar.com.tr/|P|van,truck,bus|glass,engineering services
+TUR|Reyil Plastik Kalıp|https://reyil.com/|P||plastic parts,moulds and dies
+TUR|Rokeron Otomotiv|https://www.rokeron.com/|P||batteries,starters and alternators,seats,body parts
+TUR|Rollmech Automotive|https://rollmech.com/|P||pressed metal parts,interior trim,engineering services
+TUR|Royal Conta|https://royalconta.com.tr/|P||seals and gaskets,rubber parts and hoses
+TUR|Royal Otomotiv|https://www.royalotomotiv.com/|P||wheels
+TUR|RTC Tec Bağlantı Elemanları|https://www.rtc-tec.com/|P||batteries,moulds and dies,plastic parts,seals and gaskets
+TUR|Ruba Fermuar ve Pres Döküm||P||castings
+TUR|Salman Mühendislik Plastik|https://www.salmanas.com.tr/|P||rubber parts and hoses,plastic parts,fuel system,brake parts
+TUR|Sampa Otomotiv|https://www.sampa.com/|P|truck|clutch parts,gearbox and driveline,plastic parts,engineering services
+TUR|Sanel|https://sanel.com.tr/|P|trailer|electronics and sensors,lights,batteries,cable harnesses
+TUR|Sango Otomotiv|https://sango.com.tr/|P||exhaust systems
+TUR|Sarıgözoğlu Hidrolik|https://sarigozoglu.com/|P||body parts,pressed metal parts,brake parts,batteries
+TUR|Saykal Elektronik|https://saykal.com/|P|off|electronics and sensors,steering and suspension,lights,hydraulics
+TUR|Scattolini Otomotiv|https://scattolini.com.tr/|P|van|
+TUR|Seçil Kauçuk|https://www.seciltr.com/|P||rubber parts and hoses
+TUR|Seger Ses ve Elektrikli Gereçler|https://www.seger.com/|P||lights,electronics and sensors
+TUR|Sekiso Otomotiv|https://sekiso.com.tr/|P|car|batteries,air conditioning,rubber parts and hoses
+TUR|Sema Plastik Kalıp|https://www.semakalip.com.tr/|P||plastic parts,lights,body parts,moulds and dies
+TUR|Sertplas|https://sertplas.com.tr/|P|truck,trailer|lights,cable harnesses,body parts,rubber parts and hoses
+TUR|Servet Madeni Eşya|https://www.servetmadeni.com/|P|van,truck,bus|body parts
+TUR|Siro Silk Road Temiz Enerji Depolama|https://siro.energy/|P||batteries
+TUR|Sisan|https://www.sisansanayi.com/|P||
+TUR|Sistaş Çelik Dövme|https://www.sistasforge.com/|P|moto|
+TUR|Sistem Alüminyum|https://www.sistemal.com/|P||steering and suspension,forgings,batteries,seats
+TUR|Ske Otomotiv|https://skegrup.com.tr/|P||seats,steering and suspension
+TUR|SMR Plast Met Automotive Tec Turkey Plastik|http://plast-met.com.tr/|P||
+TUR|SNOP İzmit Metal|https://www.snop.eu/|P||pressed metal parts,engine parts,seals and gaskets
+TUR|Som Civata Somun|https://somas.com.tr/|P||bolts and nuts
+TUR|Spirmak|https://spirmak.com/|P||pressed metal parts,rubber parts and hoses
+TUR|Standard Profil Ege Otomotiv|https://standardprofil.com/|P|car|
+TUR|Standart Yay|https://standartyay.com/|P||springs,shock absorbers,brake parts,air springs
+TUR|Standex Gravür|https://mold-tech.com/|P||
+TUR|Steep TR Plastik|https://www.steep-plastique.com/|P||tanks,filters,engine parts,fuel system
+TUR|Sumika Polymer Compounds Turkey Plastik|https://www.sumikaeurope.com/|P||plastic compounds
+TUR|Suptek Yağ Keçeleri|https://suptex.com/|P|agri|seals and gaskets,rubber parts and hoses,hydraulics,engineering services
+TUR|Süperpar Otomotiv|https://superpar.com/|P||castings,moulds and dies
+TUR|Sütrak|https://sutrak.com.tr/|P||air conditioning
+TUR|Şafak Kauçuk|https://www.safak.com/|P|agri|rubber parts and hoses,forgings,engine parts,engineering services
+TUR|Şahin Metal|https://www.sahinmetal.com:443/|P||castings,gearbox and driveline,engine parts,moulds and dies
+TUR|Şahinay|https://sahinay.com/|P||pressed metal parts,brake parts
+TUR|Şahince Otomotiv|https://sahince.com.tr/|P||body parts
+TUR|Şahinkul|https://sahinkulmakina.com.tr/|P||pressed metal parts,steering and suspension,body parts,batteries
+TUR|Şener Mekanik Sistemler|https://senermekanik.com/|P||body parts,castings,forgings,steering and suspension
+TUR|Şişecam Otomotiv|https://sisecam.com/|P||glass
+TUR|Takosan Otomobil Göstergeleri|https://takosan.com.tr/|P|agri|electronics and sensors,plastic parts
+TUR|Tanatar Kalıp Pres İşleri|https://www.tanatar.com.tr/|P||pressed metal parts,clutch parts,interior trim,seats
+TUR|Tatmetal Çelik|https://tatmetal.com/|P||steel
+TUR|TB Sewtech Turkey Otomotiv|https://tbsewtechturkey.com.tr/|P||seats
+TUR|Tefaş Kimyasal ve Seramik Kaplama|https://www.tefas.com/|P|car|pressed metal parts,paint and coatings,body parts,gearbox and driveline
+TUR|Tekay|https://tekay.com.tr/|P|truck|steering and suspension,leaf springs,bolts and nuts
+TUR|Tekaydınlar Otomotiv Motorlu Araçlar ve Karoser|https://tekaydinlar.com.tr/|P|bus|
+TUR|Tekiş Teknik Erozyon Kalıp|https://www.tekiskalip.com.tr/|P||moulds and dies,plastic parts,engineering services
+TUR|Tekkan Plastik|https://www.tekkan.com.tr/|P||plastic parts
+TUR|Teklas Kauçuk|https://teklas.com/|P|car|rubber parts and hoses,air conditioning
+TUR|Teknik Kimya Donatım|https://teknikkim.com.tr/|P||moulds and dies,paint and coatings
+TUR|Teknik Makina|https://teknikmakina.com/|P||interior trim,pressed metal parts,seats,castings
+TUR|Tekno Kauçuk|https://teknokaucuk.com.tr/|P||rubber parts and hoses,seals and gaskets,steering and suspension,brake parts
+TUR|Teknodizayn|https://teknodizayn.com/|O||engineering services
+TUR|Teknoform Bağlantı Elemanları|https://www.teknoform.com/|P||bolts and nuts
+TUR|Telas Lastik|https://www.telas.com.tr/|P||seals and gaskets,rubber parts and hoses,body parts,interior trim
+TUR|Telform Kelepçe ve Yay|https://www.telform.com.tr/|P|agri|springs,rubber parts and hoses
+TUR|Temel Conta|https://temelconta.com.tr/|P|car,van,truck,agri,off|seals and gaskets
+TUR|Terbay|https://terbay.com.tr/|P|off|body parts,pressed metal parts,interior trim,tanks
+TUR|Tesa Bant|https://www.tesa.com/|P||seals and gaskets
+TUR|TI Otomotiv|https://tifluidsystems.com/|P|car|fuel system,tanks,air conditioning
+TUR|Tisan|https://www.tisan.com.tr/|P||plastic parts,engineering services
+TUR|TKG Otomotiv|https://www.tkg.com.tr/|P||pressed metal parts,body parts,batteries,engineering services
+TUR|Tokez Yağ Keçeleri|https://tokez.com/|P|truck,trailer,agri,off|seals and gaskets,wheels,gearbox and driveline,hydraulics
+TUR|Toksan Yedek Parça|https://toksanotomotiv.com/|P||interior trim,body parts,pressed metal parts,engineering services
+TUR|Topçesan Topbaş Çelik||P||bolts and nuts,gearbox and driveline,steering and suspension,clutch parts
+TUR|Toyota Boshoku Türkiye Otomotiv|https://toyota-boshokutr.com/|P||seats
+TUR|Toyotetsu Otomotiv|https://toyotetsu.com.tr/|P||pressed metal parts,clutch parts,batteries,body parts
+TUR|Tuğçelik Alüminyum ve Metal|https://www.tugcelik.com.tr/|P||castings,batteries,electronics and sensors,steering and suspension
+TUR|Tunca Teknik|https://tuncateknik.com/|P||plastic parts,seats,interior trim
+TUR|Tyco Elektronik Amp|https://www.te.com/|P||cable harnesses
+TUR|Üçaslar|https://www.ucaslar.com/|P||gearbox and driveline,castings,forgings,engine parts
+TUR|Ünüvar Elektronik|https://unuvar.com/|P|car,truck|electronics and sensors,lights,cable harnesses
+TUR|Ünver Grup Otomotiv|https://www.unvergroup.com/|P||rubber parts and hoses,plastic parts,fuel system,engineering services
+TUR|Van Pres Döküm Kromaj|https://vanpres.com.tr/|P|van|pressed metal parts,body parts
+TUR|Varna Deri|https://varnaderi.com/|P|car|interior trim
+TUR|Vatan Pres Otomotiv|https://www.vatanpres.com.tr/|P||pressed metal parts
+TUR|Ve-Ge Bant|https://www.ve-ge.com.tr/|P||adhesive tapes
+TUR|Veldo Teknoloji|https://veldo.com.tr/|P||electronics and sensors,engineering services
+TUR|Vestel Elektronik|https://www.vestel.com.tr/|P||electronics and sensors,air conditioning
+TUR|Vibracoustic Çerkezköy Otomotiv|https://vibracoustic.com/|P||rubber parts and hoses
+TUR|Weger Motorlu Araçlar|https://weger.com.tr/|P|car,truck|brake parts
+TUR|Winkelmann Otomotiv|https://winkelmann-flowforming.com/|P||
+TUR|Yamas Yaşar|https://yamas.com.tr/|P||rubber parts and hoses,steering and suspension,moulds and dies,engineering services
+TUR|Yazaki Otomotiv||P||cable harnesses
+TUR|Yemenici Otomotiv|https://yemenici.com/|P||
+TUR|Yepsan Yedek Parça|https://www.yepsan.com.tr/|P|car|pressed metal parts,interior trim,batteries,engineering services
+TUR|Yetsan Oto Kalorifer ve Radyatör||P||cooling and radiators,air conditioning,engine parts
+TUR|Yıldız Kalıp ve Teknoloji|https://www.yildizkalip.com/|P||pressed metal parts,moulds and dies,body parts,interior trim
+TUR|Yıldızdemir Çelik|https://yildizdemircelik.com.tr/|P||pressed metal parts
+TUR|YB Makina|https://ybmakina.com/|P||castings,rubber parts and hoses
+TUR|Yiğit Akü Malzemeleri|https://yigitaku.com/|P|car,truck,bus,agri,off,moto|batteries,starters and alternators,lights
+TUR|Zatel Pres Döküm|https://zatel.com.tr/|P||castings
+TUR|ZF Türkiye|https://www.zf.com/|I|car,truck|brake systems,transmissions,steering and suspension,shock absorbers

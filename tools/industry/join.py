@@ -1,7 +1,7 @@
 """Join all the lists: one record for each company and country, with the reason of each vehicle type."""
 import json,re,html,sys,collections; sys.path.insert(0,'/home/claude/vehicle-data-radar/tools/news'); from read_page import clean
 D=json.load(open('raw/dirs.json')); W=json.load(open('raw/wd.json')); O={}
-def dom(u): return u if re.search('tapasfair.com|tietopalvelu.ytj.fi|registar-|data.gov.hr|dzm.gov.hr',u) else re.sub(r'^(www\d?|es|en)\.','',re.sub(r'^https?://','',u.strip().lower()).split('/')[0].split('?')[0])
+def dom(u): return u if re.search('tapasfair.com|treder.org.tr|tietopalvelu.ytj.fi|registar-|data.gov.hr|dzm.gov.hr',u) else re.sub(r'^(www\d?|es|en)\.','',re.sub(r'^https?://','',u.strip().lower()).split('/')[0].split('?')[0])
 def add(cc,n,w,kind=None,cats=(),src='',what='',ev=''):
     w=(w or '').strip().replace('%20',''); w=w if not w or w.lower().startswith('http') else 'http://'+w
     n=re.sub(r'\s+',' ',n).strip(' ,'); k=(cc,dom(w) or n.lower()); o=O.setdefault(k,dict(cc=cc,n=n,w=w,kind=kind,cats={},src=[],what=[]))
@@ -91,15 +91,15 @@ M=json.load(open('manual.json')) if __import__('os').path.exists('manual.json') 
 for m in M: add(*m)
 # Spain, Portugal and China: distributors, dealers, body makers, makers of parts and workshop equipment, each page opened
 KI=dict(D='Distributor or dealer',P='Parts and systems maker',W='Workshop tools and diagnostics',V='Vehicle maker',B='Body and trailer maker',I='Importer or national branch',O='Other company of the industry')
-hst=lambda u:u if re.search('tapasfair.com|tietopalvelu.ytj.fi|registar-|data.gov.hr|dzm.gov.hr',u or '') else re.sub(r'^www\.','',re.sub(r'^https?://','',u or '').split('/')[0].lower())
+hst=lambda u:u if re.search('tapasfair.com|treder.org.tr|tietopalvelu.ytj.fi|registar-|data.gov.hr|dzm.gov.hr',u or '') else re.sub(r'^www\.','',re.sub(r'^https?://','',u or '').split('/')[0].lower())
 HV={(x['cc'],hst(x['w'])):x for x in O.values() if x['w']}; same=0
 for l in [*open('iberia.txt'),*open('china.txt'),*open('first.txt')]:
     cc,n,w,k,c,h=l.rstrip('\n').split('|'); q=HV.get((cc,hst(w))) if w else None
     if q:   # already in the list of an association: only the missing vehicles are added
         same+=1
         for z in filter(None,c.split(',')): q['cats'].setdefault(z,'Company website') if isinstance(q['cats'],dict) else None
-        if k in 'DBW' or cc in('CZE','CYP','POL','GBR','NLD','ROU','HUN','SVK') and k!='O': q['kind']=KI[k]
-        if cc in('CZE','CYP','POL','GBR','NLD','ROU','HUN','SVK') and h and not q['what']: q['what']=h.split(',')
+        if k in 'DBW' or cc in('CZE','CYP','POL','GBR','NLD','ROU','HUN','SVK','SWE','TUR') and k!='O': q['kind']=KI[k]
+        if cc in('CZE','CYP','POL','GBR','NLD','ROU','HUN','SVK','SWE','TUR') and h and not q['what']: q['what']=h.split(',')
         continue
     add(cc,n,w,KI[k],[z for z in c.split(',') if z],'Finnish business register' if 'ytj.fi' in w else 'Foreign Trade Chamber of Bosnia and Herzegovina' if 'registar-kompanija' in w else 'Institute for Standardization of Bosnia and Herzegovina' if 'isbih.gov' in w else 'Croatian Standards Institute' if 'data.gov.hr' in w else 'State Office for Metrology of Croatia' if 'dzm.gov.hr' in w else 'Company website' if w else 'Press list of importers' if cc=='CYP' else 'AutoSAP' if cc=='CZE' else 'NHTSA register',h.split(','))
 print('By hand, already in the list',same)

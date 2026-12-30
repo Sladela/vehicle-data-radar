@@ -291,3 +291,13 @@ Homola|Slovakia|Workshop tools|https://www.homola.sk/|https://homola.sk/blog|-
 Credo|Hungary|Trucks and buses|https://credobus.hu/|-|Kravtex Credo
 Magyar Suzuki|Hungary|Cars|https://www.suzuki.hu/|-|Magyar Suzuki
 AutoWallis|Hungary|Distributors|https://www.autowallis.com/|-|AutoWallis
+Karsan|Türkiye|Trucks and buses|https://www.karsan.com/en|https://www.karsan.com/en/blog|Karsan
+Ford Trucks|Türkiye|Trucks and buses|https://www.fordtrucksglobal.com/|https://www.fordtrucksglobal.com/news|Ford Trucks
+Otokar|Türkiye|Trucks and buses|https://www.otokar.com/|-|Otokar
+Temsa|Türkiye|Trucks and buses|https://www.temsaglobal.com/|-|Temsa bus;TEMSA;Temsa Skoda
+Tırsan|Türkiye|Parts and systems|https://www.tirsan.com/en|-|Tırsan;Tirsan;Kässbohrer
+Einride|Sweden|Trucks and buses|https://einride.tech/|https://einride.tech/press|Einride
+Autoliv|Sweden|Parts and systems|https://www.autoliv.com/|https://www.autoliv.com/media_press-releases|Autoliv
+Hedin Mobility Group|Sweden|Distributors|https://hedinmobilitygroup.com/|https://hedinmobilitygroup.com/news-and-media/news|Hedin Mobility
+Concentric|Sweden|Parts and systems|https://www.concentricab.com/|https://www.concentricab.com/the-latest-company-news/|Concentric AB
+Volvo Construction Equipment|Sweden|Farm and building machines|https://www.volvoce.com/global/en/|https://www.volvoce.com/global/en/news-and-events/|Volvo CE;Volvo Construction Equipment

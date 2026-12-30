@@ -5,6 +5,7 @@ python3 refresh.py registers <folder>                                      offic
 What was corrected by hand stays: only new workshops come in, and workshops deleted from the map go out."""
 import json,os,re,sys,subprocess,time,math,datetime,collections as C
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H); D=H+'/../../data/workshops/'; UA='VehicleDataRadar/1.0 (+https://sladela.github.io/vehicle-data-radar/)'; TODAY=str(datetime.date.today())
+BR={'petlas':'Petlas','good-year':'Goodyear','michlen':'Michelin','continental ag':'Continental','bmw (cars & motorbikes)':'BMW','eurorepar':'Eurorepar Car Service','bosch':'Bosch'}; BAD=re.compile(r'(?i)her marka|\boto\b|otomotiv|royal mail|garage kast|ikinci|vizyon|makina|bisiklet|^tüv$|dora glass')
 nz=lambda t:re.sub(r'\W','',t.lower()); rd=lambda f:json.load(open(f,encoding='utf8')); wr=lambda f,x:json.dump(x,open(f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 def recount(I,cc):
     """Numbers of the country: the map and its registers together"""
@@ -42,7 +43,7 @@ def osm(which,raw):
             if k in old or k in skip: continue
             x=one(e,cc)
             if not x: continue
-            nm,v,y,br=x; v={0 if i<2 else i-1 for i in v}; t=e['tags']; c=e.get('center') or e; a_,b_=c.get('lat'),c.get('lon'); town=(t.get('addr:city') or '').strip(); nr=0
+            nm,v,y,br=x; nm=re.sub(r'\+?\d[\d ()/.-]{8,}\d','',nm).strip(' -/,|') or br or 'Workshop'; br=BR.get(br.lower(),br); br='' if BAD.search(br) else br; v={0 if i<2 else i-1 for i in v}; t=e['tags']; c=e.get('center') or e; a_,b_=c.get('lat'),c.get('lon'); town=(t.get('addr:city') or '').strip(); nr=0
             if not town and a_ is not None: town=near(cc,a_,b_); nr=1 if town else 0
             q=(nm.lower(),round(a_ or 0,3),round(b_ or 0,3))
             if q in seen or (nz(nm),nz(town)) in HAVE or q[1:] in XY: continue
