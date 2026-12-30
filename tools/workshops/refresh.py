@@ -16,12 +16,12 @@ def ask(cc,iso):
     S=['https://overpass-api.de','https://overpass.private.coffee','https://maps.mail.ru/osm/tools/overpass','https://overpass.kumi.systems']; R={}
     Q=['nwr["shop"~"^(car_repair|truck_repair|motorcycle_repair|tyres)$"]','nwr["shop"~"^(car|truck|motorcycle|trailer|caravan|agrarian|tractor)$"][~"^service(:vehicle)?(:.*)?$"~"repair|yes"]','nwr["shop"="motorcycle"]["motorcycle:repair"="yes"]','nwr["shop"="bicycle"]["service:bicycle:repair"="yes"]','nwr["craft"="agricultural_engines"]','nwr["amenity"="vehicle_inspection"]']
     for q in Q:
-        for t in range(9):
-            r=subprocess.run(['curl','-s','-m','290','-A',UA,S[t%4]+'/api/interpreter','--data-urlencode',f'data=[out:json][timeout:280];area["ISO3166-1"="{iso}"]->.a;{q}(area.a);out tags center;'],capture_output=True).stdout
+        for t in range(6):
+            r=subprocess.run(['curl','-s','-m','200','-A',UA,S[t%4]+'/api/interpreter','--data-urlencode',f'data=[out:json][timeout:190];area["ISO3166-1"="{iso}"]->.a;{q}(area.a);out tags center;'],capture_output=True).stdout
             try:
                 j=json.loads(r); assert 'error' not in str(j.get('remark')); R.update({e['type'][0]+str(e['id']):e for e in j['elements']}); break
             except Exception: time.sleep(10+5*t)
-        else: return None
+        else: print(cc,'no answer:',q[:60],r[:200],flush=True); return None
         time.sleep(2)
     return R
 def osm(which,raw):

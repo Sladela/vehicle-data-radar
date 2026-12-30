@@ -58,7 +58,11 @@ jobs:
       - run: |
           mkdir -p work/raw
           curl -sSL --fail --retry 5 -o work/raw/cities500.zip https://download.geonames.org/export/dump/cities500.zip
-          python3 tools/workshops/refresh.py osm ${{ inputs.countries || 12 }} work
+          L="${{ inputs.countries }}"
+          if [ -z "$L" ]; then python3 tools/workshops/refresh.py osm 12 work; else
+            A=""; case "$L" in again:*) A="again:"; L="${L#again:}";; esac
+            for c in ${L//,/ }; do python3 tools/workshops/refresh.py osm "$A$c" work; bash tools/update/save.sh "Update the workshops" data/workshops; done
+          fi
       - run: bash tools/update/save.sh "Update the workshops" data/workshops
   registrations:
     if: github.event.schedule == '37 4 * * 1' || inputs.job == 'weekly'
