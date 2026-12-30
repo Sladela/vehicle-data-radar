@@ -764,7 +764,6 @@ GBR|BGA|https://bgautomotive.co.uk/|P|car|engine parts and gaskets
 DEU|BGS Technic|https://www.bgstechnic.com/|W|car,truck|tools
 DNK|BORG Automotive (Elstock)|https://borgautomotive-group.com/|P|car|remanufactured parts
 GBR|BP|https://www.bp.com/|P|car,truck|lubricants and fuels
-USA|Baldwin Filters|https://www.baldwinfilters.com/|P|truck,off|filters
 AUT|Banner|https://www.bannerbatterien.com/de/Home|P|car,truck|batteries
 FRA|Bardahl|https://bardahl.fr/fr|P|car,truck|additives and lubricants
 CZE|Barum|https://www.barum-tyres.com/|P|car,truck|tyres
@@ -789,7 +788,6 @@ NLD|Brink|https://brink.eu/nl-nl|P|car|towing hitches
 CZE|Brisk|https://www.brisk.eu/|P|car,moto|spark plugs and glow plugs
 DNK|Budweg Caliper|https://www.budweg.com/|P|car,truck|remanufactured brake calipers
 ESP|Bugobrot|https://www.bugobrot.com/tienda/|D|car,truck|air conditioning and cooling parts
-IND|CEAT|https://www.ceat.com/|P|car,agri,truck|tyres
 ITA|CEI|https://www.cei.it/|P|truck|gearbox and transmission parts for trucks
 ITA|COBO|https://www.cobogroup.net/|P|agri,off|lights,cabins and electronics
 USA|CRC Industries|https://crcind.com/|P|car,truck|maintenance chemicals
@@ -818,7 +816,6 @@ DNK|DRI|https://www.dri.dk/en/|P|car|remanufactured brake calipers and electrica
 USA|Dayco|https://www.dayco.com/|P|car,truck|belts and tensioners
 USA|DeWalt|https://www.dewalt.com/en-us|W|car|power tools
 ESP|Deaff|https://deaff.es/|D|agri,off|COBO products
-USA|Delco Remy|https://www.delcoremy.com/|P|truck,off|starters and alternators
 GBR|Delphi|https://www.delphiautoparts.com/|P|car,truck|injection,brakes and engine management
 POL|Denckermann|https://denckermann.pl/|P|car|spare parts
 NLD|Denso Aftermarket|https://www.denso-am.eu/|P|car,truck|electrical and thermal parts
@@ -831,7 +828,6 @@ ESP|Disprone|https://disprone.com/|W|car,truck|products for tyres and workshops
 ESP|Doga|https://www.doga.es/|P|car,bus,agri|wiper systems and motors
 ESP|Dolz (Litens Aftermarket)|https://litensaftermarket.com/es/|P|car,truck|water pumps and tensioners
 DEU|Don Brakes (TMD Friction)|https://tmdfriction.com/|P|car,truck|brakes
-USA|Donaldson|https://www.donaldson.com/en/|P|truck,off,agri|filters
 USA|Duracell Automotive|https://www.duracell-automotive.com/de/Home|P|car|batteries
 CHN|Dynavolt|https://www.dynavolt.net/|P|moto|batteries
 POL|Dębica|https://debica.com.pl/|P|car,truck|tyres
@@ -874,7 +870,6 @@ USA|Firestone|https://www.firestonetire.com/|P|car,van,agri|tyres
 GBR|First Line (Borg & Beck)|https://www.firstlineltd.com/|P|car,truck|clutches,brakes and steering
 DEU|Fischer|https://www.fischer.de/de-de|P|car|fixings
 ESP|Flamar Meridional|https://www.flamarmeridional.com/tienda/|D|car|spare parts
-USA|Fleetguard|https://www.fleetguard.com/|P|truck,off,agri|filters
 DEU|Flennor|https://www.flennor.de/|P|car|belts,tensioners and suspension parts
 DEU|Foliatec|https://www.foliatec.com/|P|car|styling accessories
 GBR|Forté|https://www.forteuk.co.uk/|P|car,truck|additives
@@ -1011,7 +1006,6 @@ USA|Motorcraft (Ford)|https://www.motorcraft.com/|P|car|spare parts
 CHE|Motorex|https://motorex.com/en-us|P|car,moto,truck|lubricants
 DEU|Motorservice (KS Kolbenschmidt, Pierburg)|https://www.ms-motorservice.com/|P|car,truck|pistons,pumps and engine parts
 FRA|Motul|https://www.motul.com/en-US|P|car,moto,truck|lubricants
-USA|NAPA|https://napaautoparts.eu/|P|car,truck|parts
 JPN|NGK and NTK (Niterra)|https://www.niterragroup.com/english/|P|car,moto|spark plugs and sensors
 DNK|NK (SBS Automotive)|https://nk-autoparts.com/|P|car|brakes and parts
 NLD|NRF|https://nrf.eu/|P|car,truck|radiators and cooling
@@ -1039,7 +1033,6 @@ DEU|Osram Automotive|https://www.osram.com/cb/|P|car,truck|bulbs
 DEU|Otto Zimmermann|https://www.otto-zimmermann.de/de/|P|car|brake discs
 CHN|Outdo|https://www.outdobattery.com/|P|moto|batteries
 GBR|Oxford Products|https://www.oxfordproducts.com/|P|moto,bike|motorcycle accessories
-IND|PIX Transmissions|https://www.pixtrans.com/|P|car,agri|belts
 USA|PPG Refinish|https://www.ppg.com/en-US/refinish-landing|P|car|paint
 USA|Parker Hannifin|https://www.parker.com/|P|truck,agri,off|hydraulic and pneumatic parts
 PRT|Pecol|https://pecol.pt/|P|car,truck|screws and fixings
@@ -1096,7 +1089,6 @@ ESP|Signus|https://www.signus.es/|O|car,truck|recycling of used tyres
 NLD|Sikkens|https://www.sikkensvr.com/|P|car|paint
 ESP|Sirfran|https://sirfran.com/|P|car|steering and suspension parts
 ESP|Sisbrill|https://sisbrill.com/|P|car|car cleaning products
-USA|Snap-on|https://www.snapon.com/|W|car,truck|professional tools and diagnostics
 ITA|Sogefi|https://www.sogefigroup.com/en/index.html|P|car,truck|filters,suspension and cooling
 ESP|Solter|https://www.solter.com/en_GB|W|car|welding and battery chargers
 DEU|Sonax|https://www.sonax.com/en|P|car|car care
@@ -1121,8 +1113,6 @@ USA|Texaco Lubricants|https://www.texacolubricants.com/|P|car,truck|lubricants
 DEU|Textar|https://textar.com/en/|P|car,truck|brakes
 IRL|Thermo King|https://www.thermoking.com/na/en.html|P|truck,trailer|transport refrigeration
 SRB|Tigar Tyres|https://passenger-car.tigar-tyres.com/|P|car|tyres
-USA|Timken|https://www.timken.com/|P|car,truck,off|bearings
-USA|Titan International|https://www.titan-intl.com/|P|agri,off|wheels and tyres
 ESP|Tomás Bodero|https://www.tomasbodero.com/|W|car|safety equipment
 FRA|TotalEnergies Lubrifiants|https://lubricants.totalenergies.com/|P|car,truck,agri|lubricants
 ESP|Transmicoch|https://www.transmicoch.com/|P|car|drive shafts and steering
@@ -1171,7 +1161,6 @@ CZE|ZKL|https://www.zkl.cz/cs/|P|truck,agri,off|bearings
 CHE|sia Abrasives|https://www.siaabrasives.com/en-us/|W|car|abrasives
 DEU|tesa|https://www.tesa.com/en|P|car|adhesive tapes
 DEU|MANN-FILTER|https://www.mann-filter.com/|P|car,truck|filters
-USA|WIX Filters|https://www.wixfilters.com/|P|car,truck|filters
 ITA|Beta Utensili|https://www.beta-tools.com/|W|car,truck|professional tools
 FRA|Exide (Tudor)|https://www.exidegroup.com/|P|car,truck|batteries
 ESP|Irimo|https://www.irimo.com/|W|car|hand tools
@@ -2887,12 +2876,12 @@ TUR|Ali Akın Otomotiv|https://aliakin.com.tr/|D||spare parts
 TUR|Altay Taşıt ve Otomotiv|https://www.altayoto.com/|D|car|spare parts,brake parts,engine parts,rubber parts and hoses
 TUR|Ans Buji Otomotiv|https://www.an-parts.com/|P||glow plugs
 TUR|Ardıç Otomotiv|https://www.ardicotomotiv.com.tr/|D|truck,agri,off|spare parts
-TUR|Arı Petrol (ARI OIL)|https://www.aripet.com/|P|car,truck|lubricants,gearbox and driveline,seals and gaskets
+TUR|Arı Petrol (ARI OIL)|https://www.aripet.com/|P|car,truck|lubricants,gearbox and driveline
 TUR|ARL Otomotiv Elektrik|http://arlotomotiv.com.tr/|P|car|
 TUR|Arzu Otomotiv|https://arzuotomotiv.com/|D|car|spare parts,brake parts,filters,lubricants
 TUR|ASG Otomotiv|https://asgotomotiv.com/|D||spare parts,clutch parts,steering and suspension,engine parts
 TUR|Asist Otomotiv|https://www.asistoto.com.tr/|D|car,van,truck|spare parts,gearbox and driveline
-TUR|Asmetal Otomotiv|https://www.asmetal.com/|P||steering and suspension,seals and gaskets
+TUR|Asmetal Otomotiv|https://www.asmetal.com/|P||steering and suspension
 TUR|Atak Taşıt Yedekleri|https://www.ataktasit.com.tr/|D||spare parts
 TUR|Atılgan Otomotiv|https://www.atilganotomotiv.com.tr/|D|van|spare parts,body parts
 TUR|Avortex Conta Otomotiv|https://www.avortex.com.tr/|P|car,truck|seals and gaskets,moulds and dies
@@ -2914,7 +2903,7 @@ TUR|Batı Fren Sistemleri Otomotiv|http://www.batifren.com/|D||spare parts,brake
 TUR|Beşer Balata|https://www.beser.com.tr/|P||brake parts
 TUR|Betto|https://www.betto.com.tr/|P|truck|fuel system,bolts and nuts
 TUR|Motorservice (BF Engine Parts)|https://www.ms-motorservice.com/|I||engine parts
-TUR|Big Otomotiv Su ve Zirai Motorlar|https://www.bigoto.com/|D|car|spare parts,seals and gaskets
+TUR|Big Otomotiv Su ve Zirai Motorlar|https://www.bigoto.com/|D|car|spare parts
 TUR|Bilen Otomotiv|https://www.bilenoto.com.tr/|D|car|spare parts,body parts
 TUR|Brio Enerji ve Otomotiv|https://www.brioeurope.com/|D||spare parts,batteries,lights
 TUR|Cansun Otomotiv (Wender Parts)|https://www.wenderparts.com/|D||spare parts
@@ -2926,7 +2915,7 @@ TUR|Çakmak Otomotiv|https://www.cakmak.com.tr/|D|van,truck|spare parts
 TUR|Davet Otomotiv|https://www.davetotomotiv.com.tr/|D||spare parts,brake parts,clutch parts,steering and suspension
 TUR|DE-GA Otomotiv|https://www.de-ga.com.tr/|D||spare parts
 TUR|Delta Oto Aksamı|https://www.deltaoto.com/|D|car,van|spare parts,brake parts,steering and suspension,shock absorbers
-TUR|Denge Otomotiv (Motortec)|https://motortec.com.tr/|D||spare parts,rubber parts and hoses,seals and gaskets
+TUR|Denge Otomotiv (Motortec)|https://motortec.com.tr/|D||spare parts,rubber parts and hoses
 TUR|Ditaş Bdy|https://www.ditas.com.tr/|P|truck,agri|steering and suspension,rubber parts and hoses,engineering services
 TUR|DNC Otomotiv|https://dncotomotiv.com/|D||spare parts
 TUR|Doğan Filtre Otomotiv|https://www.doganfiltre.com/|D|car,truck,off|spare parts,filters,fuel system
@@ -2963,10 +2952,10 @@ TUR|Güneş Motor Supapları|https://www.gunessupap.com/|P||engine parts
 TUR|Güneybağlılar Oto Yedek Parça|https://www.guneybaglilar.com/|P|car|
 TUR|Gürmak Amortisör (Stal)|https://www.stal.com/|P|van,bus,trailer|shock absorbers,steering and suspension
 TUR|Hamle Otomotiv|https://www.hamle.co/|D||spare parts
-TUR|HD Kauçuk|https://www.hd.com.tr/|P|truck,trailer|rubber parts and hoses,steering and suspension,seals and gaskets
+TUR|HD Kauçuk|https://www.hd.com.tr/|P|truck,trailer|rubber parts and hoses,steering and suspension
 TUR|Hıdırusta Otomotiv|https://www.hidirusta.com/|D|van,truck,agri|spare parts,lights,electronics and sensors
 TUR|Himpeks Otomotiv|https://himpeks.com/|D||spare parts,body parts
-TUR|HL Aftermarket Otomotiv|http://hlmandoaftermarket.com/|I||brake parts,steering and suspension
+TUR|HL Aftermarket Otomotiv|http://hlmandoaftermarket.com/|I||steering and suspension
 TUR|Hobiex Otomotiv|https://www.hobiex.com/|P|truck|fuel system,exhaust systems,tanks,brake parts
 TUR|Işıksan Otomotiv|https://www.isiksan.com/|P|van,truck,trailer|lights,rubber parts and hoses,body parts
 TUR|İbraş Kauçuk Otomotiv|https://ibras.com/|P||rubber parts and hoses,seals and gaskets,fuel system,air springs
@@ -3004,7 +2993,7 @@ TUR|Maspar Tarım Makinaları|https://www.maspar.com.tr/|D|agri|spare parts
 TUR|Mavikent Otomotiv||D||spare parts
 TUR|Maxi Mobilite Çözümleri Teknoloji|https://maximobilite.com/|P||
 TUR|Maysan Mando|https://maysanmando.com/|I||shock absorbers,body parts,steering and suspension
-TUR|MEGA-TEK Otomotiv|https://www.megatekotomotiv.com/|D|car|spare parts,brake parts,engine parts,seals and gaskets
+TUR|MEGA-TEK Otomotiv|https://www.megatekotomotiv.com/|D|car|spare parts,brake parts,engine parts
 TUR|Meha Automotive|https://www.meha-automotive.com/|P||
 TUR|MKS Parts|https://www.mksparts.com/|P||axles,steering and suspension,gearbox and driveline,shock absorbers
 TUR|Mercanlar Otomotiv|https://www.mercanlarotomotiv.com/|D||spare parts
@@ -3038,7 +3027,7 @@ TUR|Orbis Otomotiv|https://www.orbisticaret.com/|P||spare parts
 TUR|Organo Otomotiv|https://www.organo.com.tr/|P||rubber parts and hoses,plastic parts,turbochargers,cooling and radiators
 TUR|Orjin Otomotiv|https://www.orjinautomotive.com/|P||steering and suspension
 TUR|Ortaş Otomotiv|https://www.ortasotomotiv.com/|D||spare parts
-TUR|Oskim Otomotiv|https://www.oskim.com.tr/|P|car|steering and suspension,seals and gaskets,engineering services,rubber parts and hoses,pressed metal parts
+TUR|Oskim Otomotiv|https://www.oskim.com.tr/|P|car|steering and suspension,engineering services,rubber parts and hoses,pressed metal parts
 TUR|Osram|https://www.osram.com.tr/|I|truck,moto|lights,tyres,batteries
 TUR|Oto Bilya Otomotiv|http://www.otobilya.com.tr/|D|truck,off|spare parts,seals and gaskets,bearings,steering and suspension
 TUR|Oto Conta|https://www.otoconta.com.tr/|P||seals and gaskets,engine parts
@@ -3093,7 +3082,7 @@ TUR|Şampiyon Filtre|http://www.sampiyonfilter.com.tr/|P||filters
 TUR|Şener Oto Yedek Parça|https://www.seneroto.com.tr/|D|car,van|spare parts
 TUR|Şükrüoğlu Filtre Oto|https://www.sukruoglufiltre.com.tr/|P||filters
 TUR|TAG Grup Otomotiv|https://www.taggrup.com.tr/|D||spare parts,body parts
-TUR|Taksim Grup|https://www.taksimgroup.com/|D||spare parts,seals and gaskets
+TUR|Taksim Grup|https://www.taksimgroup.com/|D||spare parts
 TUR|Tatcom Otomotiv|https://www.tatcom.com.tr/|D||spare parts
 TUR|Tekno Telematik Otomotiv Otomasyon||D||spare parts
 TUR|Teknorot Otomotiv|https://www.teknorot.com/|P|car|steering and suspension,rubber parts and hoses
@@ -3108,9 +3097,9 @@ TUR|Tuncer Kesoğlu Otomotiv Yedek Parça|https://www.tuncerkesoglu.com.tr/|D||s
 TUR|Turkas Amortisör|https://www.turkas.com.tr/|P|truck,bus,agri|
 TUR|Türkyılmaz Motorlu Araçlar|https://www.turkyilmazoto.com/|D|van|spare parts
 TUR|Türlas Hortum|https://www.turlas.com.tr/|P||rubber parts and hoses
-TUR|UFI Filters|https://www.ufifilters.com/|I|truck|filters,seals and gaskets
+TUR|UFI Filters|https://www.ufifilters.com/|I|truck|filters
 TUR|Ukde (Svac Buji)|https://www.svacbuji.com/|P||spark plugs
-TUR|Üçel Kauçuk Taşıt Araçları|https://www.ucelkaucuk.com/|P||rubber parts and hoses,shock absorbers,seals and gaskets,tanks
+TUR|Üçel Kauçuk Taşıt Araçları|https://www.ucelkaucuk.com/|P||rubber parts and hoses,shock absorbers,tanks
 TUR|Üçel Otomotiv|https://ucelotomotiv.com.tr/|D|car|spare parts,axles,fuel system,filters
 TUR|Ümay Otomotiv|https://umayotomotiv.com/|P||body parts
 TUR|Vaden Otomotiv|https://vaden.com.tr/|P|truck|brake parts,air compressors and valves,gearbox and driveline,fuel system
@@ -3144,7 +3133,7 @@ TUR|Alpplas|https://www.alpplas.com/|P||lights,electronics and sensors,plastic p
 TUR|Altan Hidrolik|https://altanhidrolik.com.tr/|P||rubber parts and hoses,hydraulics,seals and gaskets,engineering services
 TUR|Altan Plastik|https://www.altanplastik.com/|P||plastic parts,seals and gaskets,rubber parts and hoses,interior trim
 TUR|Altaş Alüminyum|https://www.altasal.com/|P||batteries
-TUR|Altınay Modifikasyon Merkezi|https://altinaymodcenter.com/|P||seals and gaskets
+TUR|Altınay Modifikasyon Merkezi|https://altinaymodcenter.com/|P||
 TUR|Alümina|https://www.alumina.com.tr/|P||castings,engine parts,batteries,interior trim
 TUR|Ampherr Batarya|https://ampherr.com/|P|van,truck,bus|batteries,engineering services
 TUR|Anka Kalıp|https://ankaautomotive.com.tr/|P||moulds and dies,steering and suspension,gearbox and driveline,forgings
@@ -3170,7 +3159,7 @@ TUR|Asv Otomotiv|https://asv.com.tr/|O|agri|engineering services
 TUR|Atay Makina|https://ataymakina.com/|P|agri|air compressors and valves,brake parts
 TUR|Ataylar|https://ataylar.com/|P||
 TUR|Atermit|https://atermitautomotive.com/|P||interior trim,seats,body parts,engineering services
-TUR|Autoliv Cankor Otomotiv Emniyet Sistemleri|https://www.autoliv.com/|P|moto|steering and suspension,pressed metal parts,seals and gaskets
+TUR|Autoliv Cankor Otomotiv Emniyet Sistemleri|https://www.autoliv.com/|P|moto|steering and suspension,pressed metal parts
 TUR|Autoneum Erkurt|https://autoneum.com/|P||interior trim,batteries
 TUR|Avcı Kalıp Sac Metal|https://avcikalip.com/|P||pressed metal parts,moulds and dies,glass,interior trim
 TUR|Avitaş Kompozit Plastik|https://avitas.com.tr/|P||interior trim,plastic parts,body parts,engineering services
@@ -3179,7 +3168,7 @@ TUR|B Plas Bursa Plastik Metal|https://bplas.com.tr/|P||plastic parts,body parts
 TUR|Bamesa Çelik Servis||P||steel
 TUR|Bant Boru|https://bantboru.com/|P||brake and fuel pipes
 TUR|Base Studio Arge ve Teknoloji|https://basestudio.com.tr/|P|truck|gearbox and driveline,axles,steering and suspension,brake parts
-TUR|Başaran Motor Rektifiye|https://bmy.com.tr/|P|truck|engine parts,forgings,seals and gaskets
+TUR|Başaran Motor Rektifiye|https://bmy.com.tr/|P|truck|engine parts,forgings
 TUR|Başkurt Motor ve Kablo|https://baskurt.com/|P|bus,agri|cable harnesses,air conditioning,cooling and radiators,engineering services
 TUR|Başoğlu Kablo ve Profil|https://basoglu.com/|P||cable harnesses,rubber parts and hoses,plastic parts,body parts
 TUR|Bayrak Lastik|https://www.bayraklastik.com.tr/|P|car,van,truck|rubber parts and hoses,steering and suspension,tyres,plastic parts
@@ -3187,13 +3176,13 @@ TUR|BCR Metal Otomotiv|https://www.bcrautomotive.com/|P||shock absorbers,moulds 
 TUR|Belgin Madeni Yağlar|https://belginoil.com/|P||lubricants
 TUR|Belka Kauçuk|https://www.belka.com.tr/|P||rubber parts and hoses,seals and gaskets
 TUR|Beltan Vibracoustic Titreşim Elemanları|https://beltan.com.tr/|P||rubber parts and hoses
-TUR|Beno Plastik Ambalaj ve Kalıp|https://www.benoplast.com/|P|agri|seals and gaskets,plastic parts,engineering services
+TUR|Beno Plastik Ambalaj ve Kalıp|https://www.benoplast.com/|P|agri|plastic parts,engineering services
 TUR|Benteler Gebze Taşıt|https://www.benteler.com/|P||pressed metal parts,body parts,interior trim,engineering services
 TUR|Beyçelik Gestamp Otomotiv|https://www.beycelikgestamp.com.tr/|P||body parts,moulds and dies,pressed metal parts,interior trim
 TUR|Birinci Otomotiv|https://birinci.com/|P||steering and suspension,gearbox and driveline,castings,clutch parts
 TUR|Birlik Klips Kalıp ve Bağlantı|https://www.birlikklips.com/|P||plastic parts,brake parts
 TUR|Borçelik Çelik|https://borcelik.com/|P||body parts
-TUR|Borusan Birleşik Boru Fabrikaları|https://borusanboru.com/|P||seals and gaskets
+TUR|Borusan Birleşik Boru Fabrikaları|https://borusanboru.com/|P||
 TUR|Bosch Fren Sistemleri|https://www.boschfren.com.tr/|P||brake parts,body parts
 TUR|Bourbon Bursa Otomotiv Plastik|https://groupe-plastivaloire.com/|P||plastic parts,interior trim,castings,air conditioning
 TUR|Boyplast Boya Plastik|http://boyplast.com/|P||plastic parts,wheels,paint and coatings,seats
@@ -3206,21 +3195,21 @@ TUR|Cengiz Makina|https://www.cengizmakina.com.tr/|P||fuel system,steering and s
 TUR|Cevher Jant|https://cevher.com/|P||wheels,gearbox and driveline,engineering services
 TUR|Chinatool Otomotiv|https://ct-automotive.net/|P||interior trim,seats,moulds and dies,engineering services
 TUR|CMS Jant|https://cms.com.tr/|P||wheels
-TUR|Comet Mühendislik|https://cometmuhendislik.com.tr/|P||pressed metal parts,seals and gaskets,engineering services
+TUR|Comet Mühendislik|https://cometmuhendislik.com.tr/|P||pressed metal parts,engineering services
 TUR|Comodif Teknoloji|https://www.comodif.com/|P||fuel system
 TUR|Cornaglia Turkey||P||rubber parts and hoses,filters,engineering services
 TUR|Coşkunöz Metal Form|https://www.coskunoz.com.tr/|P||interior trim,pressed metal parts,steering and suspension,batteries
 TUR|CPS Pressform|https://cpsform.com/|P||pressed metal parts,air compressors and valves,brake parts,engineering services
 TUR|Çağatay Kablo|https://www.cagataykablo.com/|P||cable harnesses
-TUR|Çelikel Alüminyum Döküm|https://celikel.com/|P||castings,electronics and sensors,seals and gaskets,engineering services
+TUR|Çelikel Alüminyum Döküm|https://celikel.com/|P||castings,electronics and sensors,engineering services
 TUR|Çelikyay Otomotiv|https://celikyay.com.tr/|P||springs,steering and suspension,leaf springs,axles
 TUR|Çemtaş Çelik|https://www.cemtas.com.tr/|P||steering and suspension
 TUR|Çetin Civata|https://cetin.com.tr/|P||bolts and nuts,pressed metal parts
 TUR|Çiftel Elektromekanik|https://ciftel-ltd.com/|P||cable harnesses,batteries
 TUR|Dabco Hava ve Fren Sistemleri|https://dabco.com.tr/|P||brake parts,air compressors and valves
-TUR|Daiichi Elektronik|https://daiichi.com/|P|car|electronics and sensors,air conditioning,seals and gaskets,engineering services
+TUR|Daiichi Elektronik|https://daiichi.com/|P|car|electronics and sensors,air conditioning,engineering services
 TUR|Dalgıç Kalıp Metal ve Plastik|https://www.dalgickalip.com.tr/|P||lights,pressed metal parts,body parts,moulds and dies
-TUR|DCM Kalıp|https://dcmmould.com/|P||moulds and dies,castings,seals and gaskets,engineering services
+TUR|DCM Kalıp|https://dcmmould.com/|P||moulds and dies,castings,engineering services
 TUR|Debak Denizli Bagalıt Kalıp|https://debak.com.tr/|P||starters and alternators,plastic parts
 TUR|Delplast Plastik ve Metal|https://www.delplast.com.tr/|P||plastic parts,body parts,bolts and nuts,lights
 TUR|Deltal Otomotiv||P||gearbox and driveline,castings,engine parts,steering and suspension
@@ -3253,7 +3242,7 @@ TUR|Ekv Pres|https://www.ekvuretim.com/|P||pressed metal parts,body parts,exhaus
 TUR|Elba Basınçlı Döküm|https://elba.com.tr/|P|van|castings,cooling and radiators,body parts
 TUR|Electricfil Ünifil Otomotiv|https://www.efiautomotive.com/|P||electronics and sensors,gearbox and driveline
 TUR|Elringklinger TR Otomotiv|https://elringklinger.com.tr/|P|car|seals and gaskets
-TUR|Eltesan Elektromekanik Soğutma|https://eltesan.com/|P|bus|seals and gaskets
+TUR|Eltesan Elektromekanik Soğutma|https://eltesan.com/|P|bus|
 TUR|Elvanlar Plastik ve Metal Enjeksiyon Kalıp|https://elvanlar.com.tr/|P||plastic parts,lights,cable harnesses,batteries
 TUR|Emg Plastik|https://emgplastik.com/|P||lights,plastic parts,interior trim,seats
 TUR|Empa Elektronik|https://empa.com/|P||electronics and sensors,cable harnesses,tyres,lights
@@ -3278,12 +3267,12 @@ TUR|Farform Otomotiv|https://farform.com.tr/|P||plastic parts,interior trim,batt
 TUR|Fark Holding|https://www.farkholding.com/|P|car,truck|plastic parts
 TUR|Farplas Otomotiv|https://www.farplas.com/|P||interior trim,plastic parts,body parts,seats
 TUR|Fastinap|https://fastinap.com/|P||batteries,moulds and dies,engineering services
-TUR|Faurecia Polifleks Otomotiv|https://faurecia.com/|P||interior trim
+TUR|Faurecia Polifleks Otomotiv|https://faurecia.com/|P||
 TUR|Favori Grup Plastik|https://favorigrup.com/|P||plastic parts,castings,wheels,pressed metal parts
 TUR|Federal Mogul İzmit Piston ve Pim|https://www.federalmogul.com.tr/|P||engine parts
 TUR|Feka Otomotiv Mamülleri|https://fekaautomotive.com/|P||lights,body parts,tanks
 TUR|Ferro Döküm|https://ferrodokum.com.tr/|P||brake parts,castings,clutch parts,steering and suspension
-TUR|Fev TR Otomotiv ve Enerji Araştırma|https://www.fev.com/|P||electronics and sensors,seals and gaskets,engineering services
+TUR|Fev TR Otomotiv ve Enerji Araştırma|https://www.fev.com/|P||electronics and sensors,engineering services
 TUR|Ficosa International Otomotiv|https://www.ficosa.com/|P||mirrors,electronics and sensors
 TUR|Figes|https://figes.com.tr/|P||plastic parts,engineering services
 TUR|Filkar Otomotiv|https://filkar.com.tr/|P|trailer,agri|brake parts,air compressors and valves,castings,steering and suspension
@@ -3328,10 +3317,10 @@ TUR|İzotek Otomotiv İzolasyon|https://izo-tek.com/|P|car,truck,bus,agri,off|in
 TUR|Jantsa Jant|https://jantsa.com/|P|agri|wheels,body parts
 TUR|Johnson Electric Otomotiv||P||
 TUR|Kabel Kablo Elemanları|https://endelgroup.com/|P||cable harnesses,electronics and sensors,batteries,engineering services
-TUR|Kale Bağlantı|https://www.kaleclamp.com/|P|truck|seals and gaskets
+TUR|Kale Bağlantı|https://www.kaleclamp.com/|P|truck|
 TUR|Kalıpyansan Standart Kalıp Elemanları|https://kalipyansan.com/|P||moulds and dies
 TUR|Kalibre Boru|https://www.kalibreboru.com/|P||steering and suspension,gearbox and driveline,batteries,body parts
-TUR|Kalkancı Pres Döküm ve Kalıp|https://kalkanci.com/|P||castings,lights,seals and gaskets,moulds and dies
+TUR|Kalkancı Pres Döküm ve Kalıp|https://kalkanci.com/|P||castings,lights,moulds and dies
 TUR|Kanca El Aletleri Dövme Çelik|https://www.kanca.com.tr/|P||engine parts,forgings,gearbox and driveline,steering and suspension
 TUR|Kansai Altan Boya|https://www.kansaialtan.com.tr/|P|bus|paint and coatings
 TUR|Kaplam Otomotiv Plastik|https://www.kaplam.com.tr/|P||plastic parts
@@ -3353,7 +3342,7 @@ TUR|Koza Otomotiv|https://kozaotomotiv.com/|P||interior trim
 TUR|Kozanoğlu Kozmaksan|https://kozmaksan.com.tr/|P|truck,agri|hydraulics,gearbox and driveline,air compressors and valves,engineering services
 TUR|Kros Otomotiv|https://krosotomotiv.com.tr/|P||rubber parts and hoses,fuel system,exhaust systems,plastic parts
 TUR|Kutes Metal|https://kutes.com/|P|agri,off|castings,engineering services
-TUR|L&L Products Otomotiv|https://www.llproducts.com/|P|bus|seals and gaskets,engineering services
+TUR|L&L Products Otomotiv|https://www.llproducts.com/|P|bus|engineering services
 TUR|Lang Yüzer Otomotiv|https://www.langyuzer.com.tr/|P||rubber parts and hoses,seals and gaskets,steering and suspension,castings
 TUR|Leoni Kablo|https://www.leoni.com/|P|truck|cable harnesses,batteries
 TUR|M. İnci Otomat|https://inciotomat.com.tr/|P||bolts and nuts,seals and gaskets,exhaust systems,rubber parts and hoses
@@ -3361,7 +3350,7 @@ TUR|Magna Otomotiv|https://www.magna.com/|P||seats
 TUR|Mahir Plastik|https://www.mahirplastik.com.tr/|P||plastic parts,interior trim,seats,wheels
 TUR|Mahle Filtre Sistemleri|https://www.mahle.com/|P|car|filters,fuel system,cooling and radiators
 TUR|Makel Yalıtım|https://makelinsulation.eu/|P|bus|seals and gaskets,rubber parts and hoses,plastic parts,castings
-TUR|Makersan|https://www.makersan.com/|P|bus,agri,off|electronics and sensors,seals and gaskets,engineering services
+TUR|Makersan|https://www.makersan.com/|P|bus,agri,off|electronics and sensors,engineering services
 TUR|Maktel|https://maktel.com.tr/|P||springs,rubber parts and hoses,engineering services
 TUR|Makyay|https://makyay.com.tr/|P||pressed metal parts,springs,rubber parts and hoses,steering and suspension
 TUR|Manisa Kardan Cemmer Otomotiv|https://www.cemmer.com/|P||gearbox and driveline
@@ -3383,10 +3372,10 @@ TUR|MTN Kalıp|https://mtn.com.tr/|P||interior trim,moulds and dies,plastic part
 TUR|Mundo Kimyevi Maddeler|https://www.mundokimya.com.tr/|P||seals and gaskets,filters,electronics and sensors
 TUR|Murat Ticaret Kablo|https://www.muratticaret.com/|P|truck|cable harnesses
 TUR|Mutlu Akü|https://www.mutlu.com.tr/|P|car,van,truck,bus,agri|batteries
-TUR|Nemak İzmir Döküm|https://www.nemak.com/|P||seals and gaskets
+TUR|Nemak İzmir Döküm|https://www.nemak.com/|P||
 TUR|Nesan Otomotiv|https://www.nesan.com.tr/|P||electronics and sensors,interior trim,clutch parts,gearbox and driveline
 TUR|Neşe Plastik|https://www.neseplastik.com/|P||plastic parts
-TUR|Net Boru|https://netboru.com/|P||seals and gaskets,paint and coatings
+TUR|Net Boru|https://netboru.com/|P||paint and coatings
 TUR|Net Cıvata ve Vida|https://netcivata.com/|P||bolts and nuts,engine parts,gearbox and driveline,steering and suspension
 TUR|Norm Civata|https://normfasteners.com/|P||bolts and nuts,engineering services
 TUR|Nova Kalıp|https://novakalip.com.tr/|P||plastic parts,moulds and dies,gearbox and driveline,lights
@@ -3401,14 +3390,14 @@ TUR|Olimpia Oto Camları|https://www.olimpia.com.tr/|P|car,bus,agri,off|glass
 TUR|Opaş Otomotiv Platinleri|https://opasauto.com/|P|bus|electronics and sensors,cable harnesses
 TUR|Opsan Orijinal Saç Parça|https://opsan.com.tr/|P|car,truck|pressed metal parts,seats,body parts,interior trim
 TUR|Orau Orhan Otomotiv|https://orau.com.tr/|P||
-TUR|Orsan Ticari Araç Fren Sistemleri|https://www.orsantr.com/|P|truck,bus,trailer|brake parts
+TUR|Orsan Ticari Araç Fren Sistemleri|https://www.orsantr.com/|P|truck,bus,trailer|
 TUR|Ortadoğu Rulman|https://orsbearings.com/|P||bearings,clutch parts
 TUR|Ortem Elektronik|https://www.ortem.com.tr/|P||body parts
 TUR|Otam Otomotiv|https://otam.com.tr/|P||batteries,engineering services
 TUR|Ototrim Otomotiv|https://ototrim.com.tr/|P||glass,interior trim,paint and coatings,castings
-TUR|Ototrim Panel|https://ototrim.com/|P||interior trim
+TUR|Ototrim Panel|https://ototrim.com/|P||
 TUR|Ottonom|https://ottonom.com/|O||engineering services
-TUR|Oyak Horse|https://horse.cars/|P||gearbox and driveline,seals and gaskets
+TUR|Oyak Horse|https://horse.cars/|P||gearbox and driveline
 TUR|Öz Çelik|https://www.oz-celik.com.tr/|P||bolts and nuts,gearbox and driveline,clutch parts,engine parts
 TUR|Özay Döküm|https://ozaydokum.com/|P||castings,engine parts,rubber parts and hoses,steering and suspension
 TUR|Özen Pres|https://www.ozenpres.com/|P||pressed metal parts,steering and suspension,moulds and dies,seats
@@ -3474,7 +3463,7 @@ TUR|Sistaş Çelik Dövme|https://www.sistasforge.com/|P|moto|
 TUR|Sistem Alüminyum|https://www.sistemal.com/|P||steering and suspension,forgings,batteries,seats
 TUR|Ske Otomotiv|https://skegrup.com.tr/|P||seats,steering and suspension
 TUR|SMR Plast Met Automotive Tec Turkey Plastik|http://plast-met.com.tr/|P||
-TUR|SNOP İzmit Metal|https://www.snop.eu/|P||pressed metal parts,engine parts,seals and gaskets
+TUR|SNOP İzmit Metal|https://www.snop.eu/|P||pressed metal parts,engine parts
 TUR|Som Civata Somun|https://somas.com.tr/|P||bolts and nuts
 TUR|Spirmak|https://spirmak.com/|P||pressed metal parts,rubber parts and hoses
 TUR|Standard Profil Ege Otomotiv|https://standardprofil.com/|P|car|
@@ -3546,3 +3535,602 @@ TUR|YB Makina|https://ybmakina.com/|P||castings,rubber parts and hoses
 TUR|Yiğit Akü Malzemeleri|https://yigitaku.com/|P|car,truck,bus,agri,off,moto|batteries,starters and alternators,lights
 TUR|Zatel Pres Döküm|https://zatel.com.tr/|P||castings
 TUR|ZF Türkiye|https://www.zf.com/|I|car,truck|brake systems,transmissions,steering and suspension,shock absorbers
+IND|Ashok Leyland|https://www.ashokleyland.com/|V|truck,bus,van|trucks,buses and light commercial vehicles
+IND|Tata Motors Limited|https://www.tatamotors.com/|V|truck,bus,van|trucks,buses and vans
+IND|Eicher Motors|https://www.eichermotors.com/|V|moto,truck|Royal Enfield motorcycles,trucks with Volvo
+IND|VE Commercial Vehicles (Eicher)|https://www.vecv.in/|V|truck,bus|Eicher trucks and buses,Volvo buses
+IND|BharatBenz|https://www.bharatbenz.com/|V|truck,bus|trucks and buses
+IND|Mahindra & Mahindra|https://www.mahindra.com/|V|car,van,truck,agri|cars,trucks and tractors
+IND|Mahindra Last Mile Mobility|https://mahindralastmilemobility.com/|V|van|electric three-wheelers
+IND|SML Mahindra|https://smlmahindra.com/|V|truck,bus|trucks and buses
+IND|Force Motors|https://www.forcemotors.com/|V|van,bus|vans and minibuses
+IND|JBM Auto|https://www.jbmgroup.com/|V|bus|electric buses and pressed parts
+IND|Olectra|https://olectra.com/|V|bus,truck|electric buses and trucks
+IND|PMI Electro Mobility|https://www.pmielectro.com/|V|bus|electric buses
+IND|EKA Mobility (Pinnacle)|https://www.ekamobility.com/|V|bus,van|electric buses and small trucks
+IND|Switch Mobility|https://www.switchmobility.tech/|V|bus,van|electric buses and vans
+IND|Montra Electric (TI Clean Mobility)|https://www.montraelectric.com/|V|truck,agri|electric trucks,three-wheelers and tractors
+IND|BEML Limited|https://www.bemlindia.in/|V|off,truck|mining and defence machines
+IND|Maruti Suzuki|https://www.marutisuzuki.com/|V|car,van|cars
+IND|Hyundai Motor India|https://www.hyundai.com/in/en|V|car|cars
+IND|Kia India|https://www.kia.com/in/home.html|V|car|cars
+IND|Toyota Kirloskar Motor|https://www.toyotabharat.com/|V|car|cars
+IND|BYD India|https://bydautoindia.com/|I|car,bus|electric cars
+IND|VinFast Auto India|https://vinfastauto.in/en|V|car|electric cars
+IND|Mercedes-Benz India|https://www.mercedes-benz.co.in/|V|car|cars
+IND|Nissan Motor India|https://www.nissan.in/|I|car|cars
+IND|Jaguar Land Rover India|https://www.landrover.in/|I|car|cars
+IND|Volvo Car India|https://www.volvocars.com/in/|I|car|cars
+IND|Scania India|https://www.scania.in/|I|truck,bus|trucks
+IND|Volvo Trucks India|https://www.volvotrucks.in/|I|truck|trucks
+IND|Bajaj Auto|https://www.bajajauto.com/|V|moto|motorcycles and three-wheelers
+IND|TVS Motor Company|https://www.tvsmotor.com/|V|moto|motorcycles and scooters
+IND|Hero MotoCorp|https://www.heromotocorp.com/|V|moto|motorcycles and scooters
+IND|Honda Motorcycle & Scooter India|https://www.honda2wheelersindia.com/|V|moto|motorcycles and scooters
+IND|India Yamaha Motor|https://www.yamaha-motor-india.com/|V|moto|motorcycles and scooters
+IND|Suzuki Motorcycle India|https://www.suzukimotorcycle.co.in/|V|moto|motorcycles and scooters
+IND|India Kawasaki Motors|https://www.kawasaki-india.com/|V|moto|motorcycles
+IND|Piaggio Vehicles India|https://www.piaggio-cv.co.in/|V|van,moto|three-wheelers and scooters
+IND|Atul Auto|https://www.atulauto.co.in/|V|van|three-wheelers
+IND|Greaves Electric Mobility|https://greaveselectricmobility.com/|V|moto|electric scooters
+IND|Greaves Cotton|https://www.greavescotton.com/|P|van,agri|engines and spare parts
+IND|Ather Energy|https://www.atherenergy.com/|V|moto|electric scooters
+IND|Ola Electric|https://www.olaelectric.com/|V|moto|electric scooters
+IND|River Mobility|https://www.rideriver.com/|V|moto|electric scooters
+IND|Escorts Kubota|https://www.escortskubota.com/|V|agri,off|Farmtrac and Powertrac tractors,cranes
+IND|Sonalika International Tractors Limited|https://www.sonalika.com/|V|agri|tractors
+IND|TAFE Tractors|https://www.tafe.com/|V|agri|Massey Ferguson and Eicher tractors
+IND|VST Tillers Tractors|https://www.vsttractors.com/|V|agri|power tillers and tractors
+IND|Preet Tractors|https://preet.co/|V|agri|tractors and combine harvesters
+IND|ACE Action Construction Equipment|https://www.ace-cranes.com/|V|off,agri|cranes and tractors
+IND|JCB India|https://www.jcb.com/en-in|V|off|backhoe loaders and excavators
+IND|Tata Hitachi|https://www.tatahitachi.co.in/|V|off|excavators
+IND|Cummins India|https://www.cummins.com/en/in|P|truck,off|engines and filters
+IND|Bosch India|https://www.boschindia.com/|P|car,truck|fuel injection,braking and diagnostics
+IND|ZF India|https://www.zf.com/india|I|car,truck,trailer|brakes,steering and transmissions
+IND|Knorr-Bremse India|https://www.knorr-bremse.co.in/|I|truck,trailer|brakes
+IND|Brakes India|https://www.brakesindia.com/|P|car,truck|brakes,TVS Girling and TVS Apache
+IND|Rane Group|https://ranegroup.com/|P|car,truck,agri|steering,brake linings and engine valves
+IND|Sundram Fasteners|https://www.sundram.com/|P|car,truck|bolts,pumps and gears
+IND|Lucas TVS|https://www.lucastvs.com/|P|car,truck,agri|starters and alternators
+IND|Delphi TVS (Phinia)|https://www.delphitvs.com/|P|car,truck,agri|diesel injection
+IND|Wheels India|https://www.wheelsindia.com/|P|truck,agri,off|steel wheels and air suspension
+IND|MyTVS|https://www.mytvs.in/|D|car,truck,van|spare parts and workshops
+IND|Ki Mobility Solutions|https://kimobility.com/|D|car,truck|spare parts and digital services
+IND|Endurance Technologies|https://www.endurancegroup.com/|P|moto,car|brakes,suspension and castings
+IND|Uno Minda|https://www.unominda.com/|P|car,moto|switches,lights and horns
+IND|Minda Corporation (Spark Minda)|https://sparkminda.com/|P|car,moto,truck|locks,wiring and dashboards
+IND|Samvardhana Motherson|https://www.motherson.com/|P|car,truck|cable harnesses,mirrors and plastic parts
+IND|Bharat Forge|https://www.bharatforge.com/|P|truck,car|forged crankshafts and axles
+IND|Sona Comstar|https://sonacomstar.com/|P|car,truck|gears and motors
+IND|Varroc|https://varroc.com/|P|moto,car|lights and electronics
+IND|Lumax|https://www.lumaxworld.in/|P|car,moto|lights and filters
+IND|Fiem Industries|https://fiemindustries.com/|P|moto|lights and mirrors
+IND|Gabriel India|https://www.anandgroupindia.com/gabrielindia/|P|car,truck,moto|shock absorbers
+IND|Anand Group|https://www.anandgroupindia.com/|P|car,truck|shock absorbers,clutches and cooling
+IND|Valeo India|https://www.valeo.com/en/india/|I|car|clutches and electronics
+IND|Setco Automotive|https://setcoauto.com/|P|truck|clutches
+IND|Jamna Auto Industries|https://www.jaispring.com/|P|truck,trailer|leaf springs and air suspension
+IND|York Transport Equipment India|https://www.yorktransport.com/|P|trailer|axles and suspensions
+IND|Automotive Axles|https://www.autoaxle.com/|P|truck,bus|axles and brakes
+IND|RSB Group|https://www.rsbglobal.com/|P|truck,trailer|axles,propeller shafts and trailers
+IND|Talbros|https://www.talbros.com/|P|car,truck,agri|gaskets and forgings
+IND|Shriram Pistons & Rings|https://www.shrirampistons.com/|P|car,truck|pistons and rings
+IND|India Pistons|https://www.indiapistons.com/|P|car,truck|pistons
+IND|Federal-Mogul Goetze India|https://www.federalmogulgoetzeindia.net/|P|car,truck|pistons and rings
+IND|Hi-Tech Gears|https://www.thehitechgears.com/|P|moto,truck|gears
+IND|Bharat Gears|https://bharatgears.com/|P|truck,agri|gears
+IND|Schaeffler India|https://www.schaeffler.co.in/|P|car,truck|bearings,clutches
+IND|SKF India|https://www.skf.com/in|P|car,truck|bearings
+IND|NRB Bearings|https://www.nrbbearings.com/|P|car,truck|bearings
+IND|NBC Bearings|https://www.nbcbearings.com/|P|car,truck,agri|bearings
+IND|NRB Industrial Bearings|https://www.nrbindustrialbearings.com/|P|off|bearings
+IND|MAHLE India|https://www.mahle.com/|I|car,truck|filters and cooling
+IND|Banco Products|https://www.bancoindia.com/|P|truck,car,agri|radiators and gaskets
+IND|Subros|https://www.subros.com/|P|car,truck,bus|air conditioning
+IND|Sandhar|https://sandhargroup.com/|P|moto,car|locks and mirrors
+IND|Suprajit|https://suprajit.com/|P|moto,car|control cables
+IND|Steelbird|https://www.steelbirdhelmet.com/|P|moto|helmets
+IND|Elofic Industries|https://www.elofic.com/|P|car,truck,agri|filters
+IND|Exide Industries|https://www.exideindustries.com/|P|car,truck,moto|batteries
+IND|Amara Raja (Amaron)|https://www.amararaja.com/|P|car,truck,moto|batteries
+IND|Pricol|https://www.pricol.com/|P|moto,truck,agri|dashboards,pumps and sensors
+IND|Kalyani Forge|https://www.kalyaniforge.com/|P|truck|forgings
+IND|Ramkrishna Forgings|https://ramkrishnaforgings.com/|P|truck|forgings
+IND|MM Forgings|https://www.mmforgings.com/|P|truck|forgings
+IND|Craftsman Automation|https://www.craftsmanautomation.com/|P|truck,agri|engine blocks and heads
+IND|Craftsman Sunbeam Lightweighting|https://www.sunbeamauto.com/|P|moto,car|castings
+IND|Rico Auto|https://www.ricoauto.in/|P|car,moto|castings and clutches
+IND|Steel Strips Wheels|https://sswlindia.com/|P|car,truck,agri|wheels
+IND|Asahi India Glass|https://www.aisglass.com/|P|car,truck|glass
+IND|JK Fenner|https://www.jkfennerindia.com/|P|car,agri|belts and hoses
+IND|PIX Transmissions|https://www.pixtrans.com/|P|car,agri|belts
+IND|Apollo Tyres|https://www.apollotyres.com/|P|car,truck,agri|tyres
+IND|MRF Tyres|https://www.mrftyres.com/|P|car,truck,moto,agri|tyres
+IND|CEAT|https://www.ceat.com/|P|car,truck,agri,moto|tyres
+IND|JK Tyre|https://www.jktyre.com/|P|car,truck,bus|tyres
+IND|Balkrishna Industries (BKT)|https://www.bkt-tires.com/|P|agri,off|tyres
+IND|TVS Eurogrip|https://www.tvseurogrip.com/|P|moto,agri|tyres
+IND|Ralco Tyres (Ralson)|https://www.ralcotyres.com/|P|moto|tyres
+IND|Elgi Rubber|https://www.elgirubber.com/|P|truck|retreading
+IND|Indag Rubber|https://www.indagrubber.com/|P|truck|retreading
+IND|Hyva India|https://www.hyva.com/|P|truck|tipping cylinders
+IND|Jupiter Wagons|https://www.jupiterwagons.com/|B|truck|vehicle bodies
+IND|Veera Vahana|https://www.veerabus.com/|B|bus|buses
+IND|Boodmo|https://boodmo.com/|D|car|spare parts online
+IND|GoMechanic|https://gomechanic.in/|D|car|workshops and spare parts
+IND|Parts Big Boss|https://www.partsbigboss.in/|D|car|spare parts online
+IND|Elgi Equipments|https://www.elgi.com/in/|W|car,truck|compressors
+IND|ATS Elgi|https://www.ats-elgi.com/|W|car,truck|workshop equipment and lifts
+IND|Manatec|https://www.manatec.in/|W|car,truck|wheel alignment
+IND|Madhus Garage Equipment|https://madhusindia.com/|W|car,truck|workshop equipment
+IND|Sarveshwari Technologies|https://www.sarveshwari.com/|W|car,truck|workshop equipment
+IND|Aro Equipments|https://www.aroequipments.com/|W|car|workshop equipment
+IND|Taparia Tools|https://www.tapariatools.com/|W|car|hand tools
+IND|KPIT|https://www.kpit.com/|O|car,truck|vehicle software
+IND|Tata Technologies|https://www.tatatechnologies.com/|O|car,truck|engineering services
+IND|Tata Elxsi|https://www.tataelxsi.com/|O|car|vehicle software
+IND|Cojali India|https://www.cojali.com/en/cojali-india/|I|truck,bus,agri,off|diagnostics and parts for trucks
+IND|Automotive Research Association of India|https://www.araiindia.com/|O|car,truck,bus|vehicle tests and approval
+IND|ICAT|https://www.icat.in/|O|car,truck,bus|vehicle tests and approval
+IND|Isuzu Motors India|https://www.isuzu.in/|P|truck|
+IND|JBM Electric Vehicles|https://jbmbuses.com/|P|car,bus,moto|batteries
+IND|Acey Engineering|https://www.aceyindia.com/|P||
+IND|Acme Udyog|https://acmeudyog.com/|P|van,truck,trailer,agri|castings,forgings,steering and suspension
+IND|Advantec Wheels|https://www.advantecwheels.com/|P|car|wheels,forgings
+IND|Akshay Enterprise|https://www.abcbrass.com/|P||
+IND|Aroma Engineering (India)|https://www.aromaeng.com/|P||
+IND|Automax Tools|https://www.automaxtools.in/|P||
+IND|BEE Overseas|https://www.beeoverseas.com/|P|truck,trailer|wheels,bearings
+IND|Carl Zeiss India (Bangalore)|https://www.zeiss.co.in/|P||electronics and sensors
+IND|CI Car International|https://www.autohandles.com/|P|car,truck|shock absorbers,fuel system,lights,switches
+IND|Eastman Cast & Forge|https://eastmanhandtools.com/|P||
+IND|Enza|https://www.enzacorporation.com/|P|car,agri|batteries,lights,horns,switches
+IND|Firstedge Marketing|https://www.firstedgegaskets.com/|P||seals and gaskets,rubber parts and hoses,moulds and dies,engine parts
+IND|Friends Casting|https://www.friendsgroup.com/|P||engine parts,bolts and nuts
+IND|Garware Hi-Tech Films|https://www.garwarepolyesterfilms.com/|P||
+IND|Gentech Engineers|https://gentechengineers.com/|P|moto|cable harnesses,switches
+IND|Groz NET Industries|https://groz-tools.com/|P|truck,agri|fuel system,lights,rubber parts and hoses,accessories
+IND|Hi-Bond Bearings|https://hibond.com/|P|car,truck,bus,agri,off|bearings,air compressors and valves,castings,oil seals
+IND|Hilek Auto Industries|https://hilek.in/|P||starters and alternators,lights,fuel system,horns
+IND|JAI Industries|https://www.jaiindustries.com/|P||moulds and dies
+IND|JAY Kishan Engineering|https://www.jkliners.com/|P|truck,agri,moto|engine parts
+IND|Jonas Wood Head and Sons India|https://woodheadsprings.com/|P|agri|steering and suspension,leaf springs,bolts and nuts,springs
+IND|JSP Automotive|https://jspbrakes.com/|P|truck,off,moto|brake parts,clutch parts,castings,moulds and dies
+IND|K K Industries|https://www.rkpropshaft.com/|P||
+IND|Kansara Engineers|https://www.skbearings.com/|P|agri|bearings
+IND|Klinger Industrial Products India|https://www.klinger.in/|P||seals and gaskets
+IND|Kobe Suspensions|https://www.kobeshox.com/|P||
+IND|Kusauto India|https://www.kusauto.com/|P||
+IND|Maple Car Care|https://www.maplecarcare.com/|P|car,moto|paint and coatings,car care
+IND|Mask Polymers|https://www.maskpolymer.com/|P|car|rubber parts and hoses
+IND|Metaforge Engg India|https://metaforgeindia.com/|P||bolts and nuts,forgings
+IND|Motorhunk|https://www.motorhunk.com/|P||
+IND|MTI Cylinder Liners|https://www.mtiengineparts.com/|P||
+IND|New Star Industries|https://newstarinds.com/|P||bolts and nuts,springs
+IND|Power Source Engine Parts|https://www.powerallpumps.in/|P|truck,agri|cooling and radiators
+IND|Reliable Mechatronics|https://www.rmpl.co/|P|car|batteries,wheels,tyres,switches
+IND|Roger Motors|https://www.rogermotors.com/|P||
+IND|Samkrg Pistons and Rings|https://www.samkrgpistonsandrings.com/|P|moto|engine parts
+IND|Sikand Forgings|https://www.sikandforgings.com/|P|agri|forgings
+IND|Silkaans|https://silkaansrivet.com/|P||accessories
+IND|Smic Auto Parts|https://www.smicautoparts.com/|P|car|
+IND|Star Techno Engineers|https://www.starconnectingrod.com/|P|car,van,agri|air compressors and valves
+IND|Surex Auto Components|https://www.surindraauto.com/|P|truck,bus,trailer,agri|steering and suspension,bolts and nuts,wheels
+IND|Swami Shreeji Turning|https://www.flexbearing.com/|P||bearings
+IND|Swarup Polymers|https://www.swaruppolymers.com/|P||body parts
+IND|Syrma SGS Technology|https://syrmasgs.com/|P||electronics and sensors
+IND|Talco India|https://talcoindia.com/|P|truck|
+IND|Supreme Industries|https://www.supreme.co.in/|P||plastic parts,rubber parts and hoses,moulds and dies
+IND|United Engineering Works|https://www.united-cylinderliners.com/|P|car,truck,agri|engine parts
+IND|Venol India|https://www.venol.in/|P|car,truck,agri,moto|
+IND|Accurate Engineering|https://www.accurateengineering.in/|P||
+IND|Auto Pins (India)|https://www.autopinsindia.com/|P|truck,trailer|steering and suspension,leaf springs,bolts and nuts,springs
+IND|Divine Industries|https://www.divineind.in/|P|agri|
+IND|G S Auto International|http://www.gsgroupindia.com/|P||
+IND|GT Motors|https://www.godpowerturbo.com/|P||turbochargers
+IND|Hamlai Industries|http://www.hamlaiindustries.com/|P||
+IND|Jamuna Udyog|https://www.bajato.com/|P||
+IND|JKS Exports|https://www.jksexports.com/|P||car care
+IND|JMP Manufacturing|https://www.jmp.co.in/|P||
+IND|Kylin India|https://www.kylindia.com/|P||
+IND|M J Distributors (Smart Parts)|https://www.smartpartsexports.com/|P|car|
+IND|Magna Automations|https://www.magnacorp.in/|P||plastic parts,accessories
+IND|Mark Exhaust Systems|https://www.markexhaust.com/|P||
+IND|Modi Wrapstar|https://www.modwrap.com/|P||
+IND|Munish Forge|https://munishforge.com/|P||accessories
+IND|OM SAI Auto Industries|https://www.omsaiautoindustries.com/|P|truck,trailer|leaf springs,springs
+IND|PCP Commercial|https://www.paracoat.com/|P||
+IND|Pitzo India|https://www.pitzo.com/|P||
+IND|Puja Fluid Seals|https://pujaseals.com/|P||rubber parts and hoses,seals and gaskets,oil seals
+IND|Punjab Bevel Gears|https://pbgl.in/|P|car,van,truck,agri,off|gearbox and driveline,wheels,forgings
+IND|Rajan Auto Industries|https://pipeandhoses.com/|P|car|rubber parts and hoses,brake parts,steering and suspension,fuel system
+IND|Roop Industries|https://osiroop.com/|P|trailer|clutch parts,bolts and nuts
+IND|RP Auto Styles - Autoform- VIN Laminates|https://autoformindia.com/|P|car|accessories
+IND|Rydermatic Automotive|https://rydermatic.com/|P|van,truck,agri|wheels,gearbox and driveline
+IND|S K Spring|https://skspring.com/|P||springs
+IND|Stork Rubber Products|https://www.storkrubber.com/|P||
+IND|Super Seals India|https://superseal.com/|P|agri|seals and gaskets,oil seals
+IND|Tata Autocomp GY Batterries|https://www.tatagreenbattery.com/|P|car,agri,moto|batteries
+IND|Premier Auto|https://premierauto.in/|P||rubber parts and hoses,steering and suspension
+IND|Trigno Engineering|https://www.trignoindia.com/|P||
+IND|Turbo Tech Engineers|https://turbotech.in/|P|car,truck|turbochargers,fuel system,engine parts,electronics and sensors
+IND|Vaish Industries|https://vaishindustries.com/|P||moulds and dies,rubber parts and hoses,bolts and nuts
+IND|ALP Overseas|https://www.alpoverseas.com/|P|truck,bus|rubber parts and hoses,seals and gaskets,plastic parts
+IND|Anand Pistons International|https://www.anandpistons.com/|P|car,truck,agri|engine parts
+IND|ARB Bearings|https://www.arb-bearings.com/|P|car,moto|bearings,clutch parts
+IND|B J Springs|https://bjsprings.com/|P|truck,trailer|leaf springs,bolts and nuts,steering and suspension,shock absorbers
+IND|Celette India|https://www.celette.com/|W|car,truck|electronics and sensors,diagnostics and workshop equipment,workshop equipment,accessories
+IND|East India Electronics|https://www.indiglow.in/|P|car,moto|lights
+IND|Garima Global|https://www.garimaglobal.com/|P|van,truck,agri|castings,engine parts
+IND|Greenfuel Energy Solutions|https://greenfuelenergy.in/|P|car,bus|fuel system
+IND|Indicators Manufacturing|https://www.indicatorsmfg.com/|P|car,moto|
+IND|Jagan Lamps|https://www.jaganlamps.com/|P||
+IND|KG Bearing India|https://www.kgbearing.com/|P|car,truck,agri|bearings,wheels,gearbox and driveline
+IND|KK Lighting India|https://www.kklights.com/|P|car,truck,agri,moto|lights
+IND|Kross|https://www.krossindia.com/|P|truck,trailer,agri|
+IND|Makhija International|https://makhijainternational.com/|P|car,truck,agri,off|cooling and radiators,hydraulics
+IND|Mato Industries|https://www.matoindustries.com/|P||
+IND|Meghdoot Pistons|https://www.meghdootpistons.com/|P||engine parts
+IND|Minda Silca Engineering|https://www.mindasilca.in/|P||accessories
+IND|Nandan Petrochem|https://velvex.in/|P|car,moto|wheels,gearbox and driveline,rubber parts and hoses,bearings
+IND|Neolite ZKW Lightings|https://neolitezkw.com/|P|car,agri,off|lights,interior trim,electronics and sensors
+IND|Pabla Bearings|https://www.pablabearings.com/|P|agri,moto|bearings
+IND|Protectron Electromech|https://protectron.in/|P||electronics and sensors
+IND|Quintess International|https://quintessinternational.in/|P|car,truck,agri,moto|tyres,engine parts
+IND|Raaj Unocal Lubricants|https://www.unocal.in/|P|car,truck,moto|lubricants
+IND|Sigma Corporation India|https://www.sigmacorporation.com/|P||
+IND|Vikas Forgings|https://www.vikasforgings.com/|P|agri,moto|forgings
+IND|Accurate Bearing Components|https://accuratebearing.in/|P|car,agri,moto|steering and suspension,bearings,forgings,engine parts
+IND|Agrim Components|http://agrim.in/|P||rubber parts and hoses,plastic parts
+IND|Ambika Auto Industries|https://www.ambikaautoindustries.com/|P||
+IND|Ampro Testing Machines|https://www.amproindia.com/|W|car,truck|diagnostics and workshop equipment,electronics and sensors,diagnostics
+IND|Anand Liners India|https://www.anandliners.com/|P|agri|castings,engine parts
+IND|Anand Motor Products|https://www.amp-india.com/|P|car,truck|steering and suspension,rubber parts and hoses,moulds and dies,pressed metal parts
+IND|ARN Sealing Components|https://www.rivonbrakes.com/|P|car,truck,bus|brake parts
+IND|Delite Industries|https://www.delite-industries.com/|P|agri|accessories
+IND|DGC Industries|https://www.dgc.co.in/|P|car,truck,bus,moto|engine parts,clutch parts
+IND|Auto Spares (Aspo Genuine Parts)|https://aspoindia.com/|P||wheels,bolts and nuts
+IND|Durga Engineers|https://www.durgaengineers.in/|P|car,trailer,agri,moto|rubber parts and hoses,brake parts,clutch parts,steering and suspension
+IND|Esteem Auto|https://esteemauto.com/|P|agri|castings,moulds and dies,engine parts
+IND|Galaxy Bearings|https://www.galaxybearings.com/|P||bearings
+IND|Global Liners|https://globalautoliners.com/|P||castings,engine parts
+IND|Grindlays Engine Parts|https://www.grindlaysindia.com/|P|car,agri,off|engine parts
+IND|HIM Teknoforge|https://www.himteknoforge.com/|P||
+IND|Inesh Radiators|https://www.ineshradiators.com/|P||
+IND|J. K. Fenner (India)|https://www.jkfenner.com/|P||gearbox and driveline,accessories
+IND|Jalex Tuboflex|https://www.jalex.in/|P|car,agri|rubber parts and hoses
+IND|Kasuma Auto Engineering|https://kasumabearings.com/|P|truck,bus,trailer,agri|bearings,axles
+IND|Kishan Autoparts|https://www.kishanauto.com/|P||engine parts
+IND|KMP Manufacturing|https://www.kmpindia.com/|P|car,truck,bus,agri|cooling and radiators
+IND|KSC Engineers|https://www.kscengineer.com/|P||
+IND|Lumileds India (Philips)|https://lumileds.com/|P||lights
+IND|Lumineye Automotive|https://lumineyeautomotive.com/|P|car,truck|lights,mirrors
+IND|Luthra Industrial|https://www.flywheelassembly.com/|P||
+IND|Malhotra Engineering Works|https://www.magical.net.in/|P||
+IND|Mansons International|https://mansons.in/|P|truck|
+IND|Masu Brakes|https://www.masubrakes.com/|P|moto|brake parts
+IND|MBL Impex (Launch India)|https://www.launchindia.in/|W|car,truck,bus|batteries,diagnostics
+IND|Metrix Autocomp|https://www.metrixauto.in/|P||bolts and nuts
+IND|Mini Meters Mfg. CO|https://www.minimetersindia.net/|P|moto|fuel system,electronics and sensors,switches
+IND|Modern Metals India|https://www.modernmetalsindia.com/|P||
+IND|Moonrise Foundry|https://www.cylinderheadindia.com/|P||air compressors and valves,engine parts
+IND|Morya Springs|https://www.moryasprings.com/|P||springs
+IND|MVD Auto Components|https://www.mvdindia.com/|P|off|electronics and sensors,switches
+IND|National Piston Rings India|https://www.nationalpistonrings.com/|P|moto|engine parts
+IND|OAM Saai International|http://www.cromepistonrings.com/|P||
+IND|OTR Corporation|https://www.otrcorporation.com/|P||steering and suspension,brake parts
+IND|PAL Radiators|https://palradiators.com/|P|car,truck,agri|cooling and radiators
+IND|PAL Shellcast|https://www.westernautoindia.com/|P|agri,moto|
+IND|Parsvnath Technologies|https://parsvtechindia.com/|P|car|filters
+IND|Parul Rubber Products|https://parulrubber.com/|P|car|rubber parts and hoses,oil seals
+IND|Paul Automobiles|https://paulautomobiles.com/|P||starters and alternators,clutch parts
+IND|Purnima Auto Meter|https://www.purnimameters.com/|P|car,moto|cable harnesses,car care,diagnostics
+IND|R.E. Components|https://www.recpl.co.in/|P|truck,bus,trailer|steering and suspension,axles
+IND|R R International|https://www.mnrgoldbearings.com/|P|truck,bus,trailer,agri|bearings
+IND|Radhey Autotech (Apex Tractor)|https://www.apextractor.com/|P||
+IND|Rahil Industries|https://www.rahilindustries.com/|P||forgings
+IND|RM Engineering|https://www.rmengineering.net/|P|car,truck|brake parts,wheels,castings
+IND|RMP Bearings|https://rmpbearings.com/|P|agri|bearings
+IND|S K Enterprises (Xtools)|https://www.xtoolindia.in/|W|car,truck|diagnostics and workshop equipment,tyres,diagnostics
+IND|SAK Automotive|https://sakautomotive.in/|P||
+IND|Scanon Electronics|https://www.scanonindia.com/|P||
+IND|Scarlett Engineers|https://www.scarlettengineers.com/|P||engine parts
+IND|SH Auto Electricals|https://www.yessem.co.in/|P||
+IND|Shekhar Brothers|https://www.kmention.in/|P||
+IND|Skyward Overseas|https://www.skywardoverseas.com/|P||
+IND|SMB Engineering Works|https://smbengineeringworks.com/|P||starters and alternators
+IND|Sonu Hose|https://www.sonuhose.in/|P||rubber parts and hoses,exhaust systems
+IND|Steel Impex & Industries|https://trusttec.eu/|P|truck,trailer,agri|steering and suspension,axles,wheels,gearbox and driveline
+IND|Sumax Engineering|https://sumaxindia.com/|P|car|car care
+IND|Sunny Engineering Industries|https://www.kingpins.in/|P|truck|
+IND|Super Circle Auto|https://supercircle.com/|P||
+IND|Technique Auto Industries|https://kalapiauto.com/|P|agri|
+IND|Technomech (India)|https://www.technomechindia.com/|P||
+IND|UNI Expo India|https://www.uniexpoindia.com/|P|car,truck|steering and suspension,engine parts
+IND|United Petrochem|https://www.unitedpetrochem.com/|P|car,truck|gearbox and driveline,lubricants,hydraulics,car care
+IND|Universal Precision Screws|https://upsind.com/|P||bolts and nuts
+IND|Vimal Auto Industries|https://www.vimalbearings.com/|P|truck,trailer,agri|bearings,axles,gearbox and driveline
+IND|Vishwaarma Auto Pipes|https://www.vkautopipes.com/|P|car|
+IND|Wheel Movers India|https://www.wheelmovers.com/|P||steering and suspension,rubber parts and hoses,springs,oil seals
+IND|Abilities India Pistons & Rings|https://www.aippistons.com/|P||engine parts,castings,paint and coatings
+IND|ADR Axles India|https://www.adraxles.in/|P|agri|steering and suspension,axles,wheels,brake parts
+IND|Alicon Castalloy|https://www.alicongroup.co.in/|P||castings
+IND|Balaji Precision Components|https://balajiforge.in/|P|truck|gearbox and driveline
+IND|Basant Autotech|https://basantinternational.com/|P|truck,trailer,agri|
+IND|Brady Company India|https://www.hugedomains.com/|P||
+IND|Coventry Coil-O-Matic (Haryana)|https://coilomatic.com/|P||
+IND|Excel Controlinkage|https://excelcontrolinkage.com/|P|agri|cable harnesses,electronics and sensors,control cables,accessories
+IND|Datta Rubber Industries|https://www.vulcanrubber.net/|P||rubber parts and hoses,steering and suspension,springs
+IND|Elite Engineers|https://eliteengineers.in/|P||
+IND|Enco (Mumbai)|https://www.enco.in/|P|car|brake parts,steering and suspension
+IND|Ghaziabad Precision Products|https://www.gpp-india.com/|P||engine parts,springs
+IND|Goldseal-Saargummi India|https://www.goldseal.in/|P||seals and gaskets
+IND|Helvoet Rubber & Plastic Technologies (I)|https://helvoet.com/|P|car,moto|moulds and dies,plastic parts
+IND|Hilux Auto Electric|https://www.hiluxautoelectric.com/|P|truck,bus,trailer,agri,off,moto|lights,plastic parts
+IND|Macrosmart|https://www.macbot.co.in/|P|car,truck,moto|lights,cable harnesses,car care
+IND|Maharashtra Polymer Products|https://www.maharashtrapolymerproduct.com/|P||rubber parts and hoses
+IND|Meenakshi Polymers|https://www.meenakshipolymers.com/|P|bus,moto|seats,accessories
+IND|Mega Audio Intl|https://megaaudio.com/|P|car|accessories
+IND|Meko Auto Components|https://www.mekoautoindia.com/|P|agri|cooling and radiators
+IND|Nick Petrochem|https://nickpetrochem.in/|P|car,truck,agri,moto|lubricants,clutch parts,car care
+IND|Power Industries|https://www.powerinds.com/|P|truck,agri|engine parts,bearings
+IND|Rajmoti Metals|https://rajmotimetals.com/|P||castings
+IND|Rock Engines India|https://www.rockenginesindia.co.in/|P|moto|
+IND|Roop Polymers|https://rooppolymers.com/|P|moto|rubber parts and hoses,plastic parts,moulds and dies
+IND|Rosmerta Technologies|https://www.rosmertatech.com/|P||
+IND|Safil Auto India|https://www.safilindia.co/|P|car|steering and suspension,rubber parts and hoses
+IND|Samvardhana Motherson Auto System|https://www.mothersonautoparts.com/|P|car,moto|steering and suspension,brake parts,mirrors
+IND|Samyak International|https://www.quantappf.com/|P|car|paint and coatings,car care
+IND|Sankar Sealing Systems|https://www.sankar.com/|P||seals and gaskets,engine parts
+IND|Sellowrap Industries|https://sellowrap.com/|P||plastic parts
+IND|Siphon Electronics|https://www.siphonewarninglight.com/|P|car,van,moto|electronics and sensors,lights,plastic parts
+IND|Smith Motors|https://www.smithmotors.in/|P|truck,off|batteries,seats
+IND|Super Screws|https://www.superscrews.com/|P||bolts and nuts
+IND|Tata AutoComp Systems|https://www.tataautocomp.com/|P|car,van,bus,agri,moto|
+IND|Toughla Automotive|https://www.toughla.com/|P|agri|brake parts,clutch parts
+IND|Vimal Trading|https://www.blackbirdgears.com/|P|agri,off|gearbox and driveline,clutch parts,steering and suspension,axles
+USA|International (Navistar)|https://www.international.com/|V|truck,bus|trucks
+USA|Freightliner|https://www.freightliner.com/|V|truck|trucks
+USA|Freightliner Custom Chassis|https://www.fcccommercial.com/|V|truck,bus|chassis for vans,buses and motorhomes
+USA|Western Star Trucks|https://www.westernstartrucks.com/|V|truck|trucks
+USA|Mack Trucks|https://www.macktrucks.com/|V|truck|trucks
+USA|Volvo Trucks North America|https://www.volvotrucks.us/|V|truck|trucks
+USA|Kenworth|https://www.kenworth.com/|V|truck|trucks
+USA|Peterbilt|https://www.peterbilt.com/|V|truck|trucks
+USA|Paccar|https://www.paccar.com/|V|truck|Kenworth,Peterbilt and DAF trucks
+USA|Hino Trucks|https://www.hino.com/|V|truck|trucks
+USA|Isuzu Commercial Truck of America|https://www.isuzucv.com/|V|truck|trucks
+USA|Autocar Company|https://www.autocartruck.com/|V|truck|work trucks
+USA|Battle Motors|https://battlemotors.com/|V|truck|waste and work trucks
+USA|Oshkosh Corporation|https://www.oshkoshcorp.com/|V|truck,off|special trucks,JLG and Pierce
+USA|Ford Commercial Vehicles|https://www.ford.com/commercial-trucks/|V|truck,van|trucks and vans
+USA|Tesla|https://www.tesla.com/|V|car,truck|electric cars and trucks
+USA|Rivian Automotive|https://rivian.com/|V|car,van|electric cars and vans
+USA|Workhorse Group|https://workhorse.com/|V|van,truck|electric work vans
+USA|Harbinger Motors|https://harbingermotors.com/|V|truck|electric truck chassis
+USA|Orange EV|https://orangeev.com/|V|truck|electric yard trucks
+USA|Capacity Trucks|https://www.capacitytrucks.com/|V|truck|yard trucks
+USA|TICO|https://ticotractors.com/|V|truck|yard trucks
+USA|Kalmar Ottawa|https://www.kalmarusa.com/|V|truck|yard trucks
+USA|E-ONE|https://www.e-one.com/|V|truck|fire engines
+USA|Pierce Manufacturing|https://www.piercemfg.com/|V|truck|fire engines
+USA|Rosenbauer America|https://rosenbaueramerica.com/|V|truck|fire engines
+USA|Blue Bird|https://www.blue-bird.com/|V|bus|school buses
+USA|Thomas Built Buses|https://thomasbuiltbuses.com/|V|bus|school buses
+USA|IC Bus|https://www.icbus.com/|V|bus|school buses
+USA|Gillig|https://www.gillig.com/|V|bus|city buses
+USA|New Flyer of America|https://www.newflyer.com/|V|bus|city buses
+USA|MCI Motor Coach Industries|https://www.mcicoach.com/|V|bus|coaches
+USA|Collins Bus|https://www.collinsbuscorp.com/|V|bus|school buses
+USA|Prevost Car US|https://www.prevostcar.com/|V|bus|coaches
+USA|ABC Companies|https://www.abc-companies.com/|D|bus|coaches,parts and service
+USA|Utility Trailer Manufacturing Company|https://www.utilitytrailer.com/|B|trailer|refrigerated and dry trailers
+USA|Great Dane|https://www.greatdane.com/|B|trailer|refrigerated and dry trailers
+USA|Wabash National|https://onewabash.com/|B|trailer,truck|trailers and truck bodies
+USA|Hyundai Translead|https://www.hyundaitranslead.com/|B|trailer|trailers
+USA|Stoughton Trailers|https://www.stoughtontrailers.com/|B|trailer|trailers
+USA|Vanguard National Trailer|https://www.vanguardtrailer.com/|B|trailer|trailers
+USA|Fontaine Trailer|https://www.fontainetrailer.com/|B|trailer|flatbeds and low-loaders
+USA|Wilson Trailer|https://www.wilsontrailer.com/|B|trailer|livestock and grain trailers
+USA|MAC Trailer|https://www.mactrailer.com/|B|trailer,truck|dump trailers and tankers
+USA|East Manufacturing|https://eastmfg.com/|B|trailer,truck|aluminium trailers
+USA|Heil Trailer|https://www.heiltrailer.com/|B|trailer|tankers
+USA|Polar Tank Trailer|https://www.polartank.com/|B|trailer|tankers
+USA|Trail King Industries|https://www.trailking.com/|B|trailer|low-loaders
+USA|Talbert Manufacturing|https://talbertmfg.com/|B|trailer|low-loaders
+USA|XL Specialized Trailers|https://www.xlspecializedtrailer.com/|B|trailer|low-loaders
+USA|Dorsey Trailer|https://www.dorseytrailer.com/|B|trailer|flatbeds
+USA|Reitnouer|https://www.reitnouer.com/|B|trailer|aluminium flatbeds
+USA|Timpte|https://www.timpte.com/|B|trailer|grain trailers
+USA|Strick Trailers|https://www.stricktrailers.com/|B|trailer|trailers
+USA|Pitts Trailers|https://pittstrailers.com/|B|trailer|low-loaders and log trailers
+USA|Morgan Truck Body|https://www.morgancorp.com/|B|truck|box bodies
+USA|J&J Truck Bodies & Trailers|https://www.jjbodies.com/|B|truck,trailer|dump bodies
+USA|Knapheide|https://www.knapheide.com/|B|truck|service bodies
+USA|Reading Truck|https://www.readingbody.com/|B|truck|service bodies
+USA|Heil Environmental|https://www.heil.com/|B|truck|waste bodies
+USA|McNeilus|https://www.mcneiluscompanies.com/|B|truck|waste and concrete bodies
+USA|The Shyft Group|https://theshyftgroup.com/|B|truck,van|delivery vans and bodies
+USA|Miller Industries|https://www.millerind.com/|B|truck|tow trucks
+USA|Jerr-Dan|https://www.jerrdan.com/|B|truck|tow trucks
+USA|Terex|https://www.terex.com/|V|off,truck|lifts and special trucks
+USA|Altec|https://www.altec.com/|B|truck|aerial lifts on trucks
+USA|Caterpillar|https://www.caterpillar.com/|V|off|construction machines and engines
+USA|Deere & Company|https://www.deere.com/|V|agri,off|tractors and construction machines
+USA|AGCO|https://www.agcocorp.com/|V|agri|Fendt,Massey Ferguson and Valtra tractors
+USA|Case IH|https://www.caseih.com/|V|agri|tractors
+USA|New Holland|https://agriculture.newholland.com/|V|agri|tractors
+USA|Bobcat Company|https://www.bobcat.com/|V|off|compact loaders
+USA|Kubota Tractor Corporation|https://www.kubotausa.com/|V|agri,off|tractors
+USA|Cummins|https://www.cummins.com/|P|truck,bus,off|engines and filters
+USA|Detroit Diesel|https://www.demanddetroit.com/|P|truck|engines,axles and gearboxes
+USA|Allison Transmission|https://www.allisontransmission.com/|P|truck,bus|automatic gearboxes
+USA|Eaton Cummins Automated Transmission|https://www.eatoncummins.com/|P|truck|gearboxes
+USA|Eaton|https://www.eaton.com/|P|truck,car|clutches and gearboxes
+USA|Meritor|https://www.meritor.com/|P|truck,trailer,bus|axles and brakes
+USA|Dana Corporation|https://www.dana.com/|P|car,truck,off|axles and driveshafts
+USA|Bendix Commercial Vehicle Systems|https://www.bendix.com/|P|truck,trailer,bus|air brakes and safety systems
+USA|Hendrickson|https://www.hendrickson-intl.com/|P|truck,trailer|suspensions and axles
+USA|SAF-Holland USA|https://safholland.com/us/en|I|truck,trailer|axles and couplings
+USA|JOST International|https://www.jostinternational.com/|I|truck,trailer|fifth wheels and landing gear
+USA|Fontaine Fifth Wheel|https://www.fontaine.com/|P|truck|fifth wheels
+USA|ConMet|https://www.conmet.com/|P|truck,trailer|hubs and wheel ends
+USA|Accuride|https://www.accuridecorp.com/|P|truck,trailer|wheels
+USA|Webb Wheel Products|https://www.webbwheel.com/|P|truck,trailer|brake drums and hubs
+USA|MGM Brakes|https://www.mgmbrakes.com/|P|truck,trailer|brake chambers
+USA|TSE Brakes|https://www.tsebrakes.com/|P|truck,trailer|brake chambers
+USA|Stemco|https://www.stemco.com/|P|truck,trailer|wheel seals,brakes and air springs
+USA|Dayton Parts|https://www.daytonparts.com/|P|truck,trailer|springs,brakes and suspension
+USA|Triangle Suspension Systems|https://www.triangleusa.com/|P|truck,trailer|springs and suspension
+USA|ATRO Engineered Systems|https://www.atrobushing.com/|P|truck|suspension bushings
+USA|Automann USA|https://www.automann.com/|D|truck,trailer|truck and trailer parts
+USA|Sampa USA|https://www.sampa.com/|I|truck,trailer|truck parts
+USA|PAI Industries|https://www.paiindustries.com/|P|truck|engine and gearbox parts
+USA|Interstate-McBee|https://www.interstate-mcbee.com/|P|truck,off|diesel engine parts
+USA|IPD (Industrial Parts Depot)|https://www.ipdparts.com/|P|truck,off|engine parts
+USA|Alliant Power|https://www.alliantpower.com/|P|truck|diesel injection
+USA|Horton|https://www.hortonww.com/|P|truck|engine fans
+USA|Kit Masters|https://www.kitmasters.com/|P|truck|fan clutches
+USA|BorgWarner|https://www.borgwarner.com/|P|car,truck|turbochargers and electric drives
+USA|Grote Industries|https://www.grote.com/|P|truck,trailer|lights and wiring
+USA|Truck-Lite|https://www.truck-lite.com/|P|truck,trailer|lights
+USA|Peterson Manufacturing|https://www.pmlights.com/|P|truck,trailer|lights
+USA|Phillips Industries|https://www.phillipsind.com/|P|truck,trailer|cables and air connections
+USA|Tramec Sloan|https://www.tramecsloan.com/|P|truck,trailer|air brake and electrical connections
+USA|Velvac|https://www.velvac.com/|P|truck|mirrors and brake parts
+USA|Delco Remy|https://www.delcoremy.com/|P|truck|starters and alternators
+USA|Leece-Neville (Prestolite)|https://www.prestolite.com/|P|truck,bus|starters and alternators
+USA|Donaldson|https://www.donaldson.com/|P|truck,agri,off|filters
+USA|Baldwin Filters|https://www.baldwinfilters.com/|P|truck,off|filters
+USA|Fleetguard|https://www.fleetguard.com/|P|truck,agri,off|filters
+USA|WIX Filters|https://www.wixfilters.com/|P|car,truck|filters
+USA|Commercial Vehicle Group|https://cvgrp.com/|P|truck,bus|seats,trim and cable harnesses
+USA|Bostrom Seating|https://www.bostromseating.com/|P|truck|seats
+USA|Minimizer|https://minimizer.com/|P|truck|mudguards and seats
+USA|Link Manufacturing|https://www.linkmfg.com/|P|truck,trailer|suspensions
+USA|Ridewell Suspensions|https://www.ridewellcorp.com/|P|truck,trailer,bus|suspensions
+USA|Reyco Granning|https://www.reycogranning.com/|P|truck,trailer,bus|suspensions
+USA|Firestone Airide|https://www.firestoneairide.com/|P|truck,trailer,bus|air springs
+USA|Thermo King|https://www.thermoking.com/|P|truck,trailer,bus|refrigeration units
+USA|Carrier Transicold|https://www.carrier.com/truck-trailer/|P|truck,trailer|refrigeration units
+USA|Waltco Lift|https://www.waltco.com/|P|truck|tail lifts
+USA|Maxon Lift|https://www.maxonlift.com/|P|truck,trailer|tail lifts
+USA|Palfinger USA|https://www.palfinger.com/en-us|I|truck|cranes and tail lifts
+USA|Muncie Power Products|https://www.munciepower.com/|P|truck|power take-offs and hydraulics
+USA|Parker Chelsea|https://ph.parker.com/|P|truck|power take-offs and hydraulics
+USA|Timken|https://www.timken.com/|P|car,truck,off|bearings
+USA|Neapco|https://www.neapco.com/|P|car,truck|driveshafts
+USA|Standard Motor Products|https://www.smpcorp.com/|P|car,truck|ignition,sensors and air conditioning
+USA|Dorman Products|https://www.dormanproducts.com/|P|car,truck|repair parts
+USA|DRiV (Tenneco)|https://www.driv.com/|P|car,truck|Monroe,Moog,Walker and Champion parts
+USA|Tenneco|https://www.tenneco.com/|P|car,truck|engine,brake and suspension parts
+USA|Gates Corporation|https://www.gates.com/|P|car,truck,off|belts and hoses
+USA|PHINIA|https://www.phinia.com/|P|car,truck|Delphi and Delco Remy parts
+USA|Purolator Filters|https://www.purolatornow.com/|P|car|filters
+USA|Gentex|https://www.gentex.com/|P|car|mirrors and electronics
+USA|Gentherm Incorporated|https://gentherm.com/|P|car|seat heating
+USA|Garrett Motion|https://www.garrettmotion.com/|P|car,truck|turbochargers
+USA|Lear Corporation|https://www.lear.com/|P|car|seats and wiring
+USA|American Axle|https://www.aam.com/|P|car|axles
+USA|East Penn Manufacturing|https://www.eastpennmanufacturing.com/|P|car,truck|batteries
+USA|Holley|https://www.holley.com/|P|car|performance parts
+USA|FleetPride (TruckPro)|https://www.fleetpride.com/|D|truck,trailer|truck and trailer parts and service
+USA|TruckPro|https://www.truckpro.com/|D|truck,trailer|truck and trailer parts
+USA|VIPAR Heavy Duty|https://vipar.com/|D|truck,trailer|network of truck parts distributors
+USA|Midwest Wheel Companies|https://www.midwestwheel.com/|D|truck,trailer|truck parts
+USA|Weldon Parts|https://weldonparts.com/|D|truck,trailer|truck parts
+USA|Betts Truck Parts & Service|https://bettstruckparts.com/|D|truck,trailer|parts and service
+USA|Point Spring & Driveshaft|https://www.pointspring.com/|D|truck|parts and service
+USA|Tidewater Fleet Supply|https://tidewaterfleetsupply.com/|D|truck|truck parts
+USA|Inland Truck Parts & Service|https://www.inlandtruck.com/|D|truck|driveline parts and service
+USA|Weller Truck Parts|https://wellertruck.com/|P|truck|rebuilt gearboxes and axles
+USA|Vander Haag's|https://www.vanderhaags.com/|D|truck|new and used truck parts
+USA|FinditParts|https://www.finditparts.com/|D|truck,trailer|truck parts online
+USA|Stewart & Stevenson|https://www.stewartandstevenson.com/|D|truck,off|engines,parts and service
+USA|W.W. Williams|https://www.wwwilliams.com/|D|truck,off|engines,parts and service
+USA|Power Brake & Spring Service|https://www.powerbrake.com/|D|truck|parts and service
+USA|Action Truck Parts|https://www.actiontruckparts.com/|D|truck|truck parts
+USA|4 State Trucks|https://www.4statetrucks.com/|D|truck|chrome and accessories
+USA|Raney's Truck Parts|https://www.raneystruckparts.com/|D|truck|truck parts and accessories
+USA|Iowa 80 Chrome Shop|https://www.iowa80.com/|D|truck|chrome and accessories
+USA|Trux Accessories|https://truxaccessories.com/|P|truck|lights and accessories
+USA|High Bar Brands|https://highbarbrands.com/|P|truck|accessories
+USA|Rush Truck Centers|https://www.rushtruckcenters.com/|D|truck,bus|dealers,parts and service
+USA|Velocity Vehicle Group|https://www.vvgtruck.com/|D|truck,bus|dealers,parts and service
+USA|MHC Kenworth|https://www.mhc.com/|D|truck|dealers,parts and service
+USA|TEC Equipment|https://www.tecequipment.com/|D|truck,trailer|dealers,parts and service
+USA|Penske Truck Leasing|https://www.pensketruckleasing.com/|O|truck|truck rental and maintenance
+USA|Ryder|https://www.ryder.com/|O|truck|truck rental and maintenance
+USA|TravelCenters of America|https://www.ta-petro.com/|O|truck|truck stops and truck service
+USA|Love's Truck Care (Speedco)|https://www.loves.com/|O|truck|truck stops,tyres and service
+USA|WheelTime Network|https://www.wheeltime.com/|D|truck|network of truck workshops
+USA|LKQ Corporation|https://www.lkqcorp.com/|D|car,truck|new and used parts
+USA|LKQ Heavy Truck|https://www.lkqheavytruck.com/|D|truck|used truck parts
+USA|Genuine Parts Company (NAPA)|https://www.genpt.com/|D|car,truck|parts distribution
+USA|NAPA|https://www.napaonline.com/|D|car,truck|spare parts and workshops
+USA|AutoZone|https://www.autozone.com/|D|car|spare parts
+USA|O'Reilly Auto Parts|https://www.oreillyauto.com/|D|car|spare parts
+USA|Advance Auto Parts|https://www.advanceautoparts.com/|D|car|spare parts
+USA|CARQUEST|https://www.carquest.com/|D|car|spare parts
+USA|Parts Authority|https://www.partsauthority.com/|D|car,truck|spare parts
+USA|Worldpac|https://www.worldpac.com/|D|car|spare parts
+USA|RockAuto|https://www.rockauto.com/|D|car|spare parts online
+USA|Aftermarket Auto Parts Alliance|https://www.alliance1.com/|D|car|Auto Value and Bumper to Bumper
+USA|Transtar Industries|https://transtarindustries.com/|D|car|gearbox parts
+USA|A&I Products|https://www.aiproducts.com/|D|agri,off|parts for tractors
+USA|Snap-on|https://www.snapon.com/|W|car,truck|tools and diagnostics
+USA|Matco Tools|https://www.matcotools.com/|W|car,truck|tools
+USA|Mac Tools|https://www.mactools.com/|W|car,truck|tools
+USA|OTC Tools (Bosch)|https://www.otctools.com/|W|car,truck|tools and diagnostics
+USA|Noregon Systems|https://www.noregon.com/|W|truck,bus,trailer|truck diagnostics (JPRO)
+USA|Nexiq Technologies|https://www.nexiq.com/|W|truck|truck diagnostics
+USA|Diesel Laptops|https://www.diesellaptops.com/|W|truck,bus,off|truck diagnostics,sells Jaltest
+USA|Cojali USA|https://cojaliusa.com/|I|truck,bus,trailer,agri,off|Jaltest diagnostics and truck parts
+USA|Triad Diagnostic Solutions|https://www.triad-ds.com/|W|truck,car,bus|diagnostics,dealer of Jaltest and Autel
+USA|TVH Americas|https://www.tvh.com/en-us|D|off,agri|parts for forklifts and machines,sells Jaltest OHW
+USA|DG Technologies|https://www.dgtech.com/|W|truck|vehicle interfaces
+USA|TEXA USA|https://www.texausa.com/|I|truck,car|diagnostics
+USA|Autel US|https://www.autel.us/|I|car,truck|diagnostics
+USA|Launch Tech USA|https://www.launchtechusa.com/|I|car,truck|diagnostics
+USA|Drew Technologies|https://www.drewtech.com/|W|car|vehicle interfaces
+USA|Hunter Engineering|https://www.hunter.com/|W|car,truck|wheel alignment and balancing
+USA|Rotary Lift|https://rotarylift.com/|W|car,truck|lifts
+USA|BendPak|https://www.bendpak.com/|W|car,truck|lifts
+USA|Stertil-Koni|https://www.stertil-koni.com/|W|truck,bus|heavy vehicle lifts
+USA|Mohawk Lifts|https://www.mohawklifts.com/|W|car,truck|lifts
+USA|Coats|https://coatsgarage.com/|W|car,truck|tyre changers
+USA|Mitchell 1|https://mitchell1.com/|W|car,truck|repair information
+USA|ALLDATA|https://www.alldata.com/|W|car|repair information
+USA|MOTOR Information Systems|https://www.motor.com/|W|car,truck|repair information
+USA|Samsara|https://www.samsara.com/|O|truck|fleet telematics
+USA|Motive|https://gomotive.com/|O|truck|fleet telematics
+USA|Platform Science|https://www.platformscience.com/|O|truck|fleet telematics
+USA|Michelin North America|https://www.michelinman.com/|I|car,truck|tyres
+USA|Bridgestone Americas|https://www.bridgestoneamericas.com/|I|car,truck|tyres
+USA|Continental Tire the Americas|https://www.continentaltire.com/|I|car,truck|tyres
+USA|Yokohama Tire|https://www.yokohamatire.com/|I|car,truck|tyres
+USA|Bandag|https://www.bandag.com/|P|truck|retreading
+USA|Titan International|https://www.titan-intl.com/|P|agri,off|wheels and tyres
+USA|Southern Tire Mart|https://www.stmtires.com/|D|truck|truck tyres
+USA|Winnebago Industries|https://www.winnebagoind.com/|V|car|motorhomes and caravans
+USA|Thor Industries|https://www.thorindustries.com/|V|car,trailer|motorhomes and caravans
+USA|Forest River|https://forestriverinc.com/|V|car,trailer,bus|motorhomes,caravans,buses and trailers
+USA|LCI Industries (Lippert)|https://www.lippert.com/|P|trailer,car|parts for caravans
+USA|Dexter Axle|https://www.dexteraxle.com/|P|trailer|axles for light trailers
+USA|Featherlite Trailers|https://www.fthr.com/|B|trailer|light trailers
+USA|Big Tex Trailers|https://www.bigtextrailers.com/|B|trailer|light trailers
+USA|PJ Trailers|https://www.pjtrailers.com/|B|trailer|light trailers
+USA|Harley-Davidson|https://www.harley-davidson.com/|V|moto|motorcycles
+USA|Polaris|https://www.polaris.com/|V|quad,moto|off-road vehicles
+USA|Copart|https://www.copart.com/|O|car,truck|vehicle auctions
+USA|Arcimoto|https://www.arcimoto.com/|V|quad|electric three-wheelers
+USA|Keystone Automotive|https://www.keystoneautomotive.com/|D|car,truck|accessories
+USA|Trico|https://www.tricoproducts.com/|P|car,truck|wipers
+USA|Tower International|https://www.autokiniton.com/|P|car|pressed metal parts
+USA|Xos|https://www.xostrucks.com/|V|truck,van|electric trucks
+USA|Nikola Corporation|https://nikolamotor.com/|V|truck|electric trucks
+USA|Jiffy Lube|https://www.jiffylube.com/|O|car|oil change workshops
+USA|Bardahl|https://www.bardahl.com/|P|car,truck|oils and additives
+USA|Joyson Safety Systems|https://www.joysonsafety.com/|P|car|airbags and seat belts
+USA|Henniges Automotive|https://www.hennigesautomotive.com/|P|car|rubber seals

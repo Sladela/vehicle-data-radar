@@ -301,3 +301,33 @@ Autoliv|Sweden|Parts and systems|https://www.autoliv.com/|https://www.autoliv.co
 Hedin Mobility Group|Sweden|Distributors|https://hedinmobilitygroup.com/|https://hedinmobilitygroup.com/news-and-media/news|Hedin Mobility
 Concentric|Sweden|Parts and systems|https://www.concentricab.com/|https://www.concentricab.com/the-latest-company-news/|Concentric AB
 Volvo Construction Equipment|Sweden|Farm and building machines|https://www.volvoce.com/global/en/|https://www.volvoce.com/global/en/news-and-events/|Volvo CE;Volvo Construction Equipment
+Daimler Truck North America|United States|Trucks and buses|https://northamerica.daimlertruck.com/|https://northamerica.daimlertruck.com/company/newsroom/|Daimler Truck North America;Western Star Trucks;Thomas Built Buses
+Mack Trucks|United States|Trucks and buses|https://www.macktrucks.com/|-|Mack Trucks
+Blue Bird|United States|Trucks and buses|https://www.blue-bird.com/|https://www.blue-bird.com/blog|Blue Bird Corporation;Blue Bird school bus
+Oshkosh|United States|Trucks and buses|https://www.oshkoshcorp.com/|https://www.oshkoshcorp.com/news|Oshkosh Corporation;Oshkosh Corp
+Utility Trailer|United States|Parts and systems|https://www.utilitytrailer.com/|https://www.utilitytrailer.com/discover-utility/news|Utility Trailer Manufacturing
+Great Dane|United States|Parts and systems|https://www.greatdane.com/|-|Great Dane Trailers;Great Dane trailer
+Hyundai Translead|United States|Parts and systems|https://www.hyundaitranslead.com/|https://www.hyundaitranslead.com/news/|Hyundai Translead
+Hendrickson|United States|Parts and systems|https://www.hendrickson-intl.com/|https://www.hendrickson-intl.com/company/media-events/press-releases|Hendrickson suspension;Hendrickson International
+Stemco|United States|Parts and systems|https://www.stemco.com/|https://www.stemco.com/company/news-events/|STEMCO;Stemco
+ConMet|United States|Parts and systems|https://conmet.com/|https://conmet.com/?s=News|ConMet
+Accuride|United States|Parts and systems|https://www.accuridecorp.com/|https://www.accuridecorp.com/news|Accuride
+Grote Industries|United States|Parts and systems|https://www.grote.com/|-|Grote Industries
+Allison Transmission|United States|Parts and systems|https://www.allisontransmission.com/|-|Allison Transmission
+Standard Motor Products|United States|Parts and systems|https://www.smpcorp.com/|https://www.smpcorp.com/newsroom/|Standard Motor Products
+Dorman Products|United States|Parts and systems|https://www.dormanproducts.com/|-|Dorman Products
+FleetPride|United States|Distributors|https://www.fleetpride.com/|-|FleetPride;TruckPro
+VIPAR Heavy Duty|United States|Distributors|https://vipar.com/|https://vipar.com/news|VIPAR Heavy Duty
+Rush Truck Centers|United States|Distributors|https://www.rushtruckcenters.com/|https://www.rushtruckcenters.com/blog|Rush Truck Centers;Rush Enterprises
+Noregon|United States|Workshop tools|https://www.noregon.com/|-|Noregon
+Diesel Laptops|United States|Workshop tools|https://www.diesellaptops.com/|-|Diesel Laptops
+Ashok Leyland|India|Trucks and buses|https://www.ashokleyland.com/|https://www.ashokleyland.com/in/newsroom|Ashok Leyland
+VE Commercial Vehicles|India|Trucks and buses|https://www.vecv.in/|-|VE Commercial Vehicles;VECV;Eicher Trucks
+Olectra|India|Trucks and buses|https://www.olectra.com/|-|Olectra Greentech
+Uno Minda|India|Parts and systems|https://www.unominda.com/|-|Uno Minda
+Bharat Forge|India|Parts and systems|https://www.bharatforge.com/|-|Bharat Forge
+Motherson|India|Parts and systems|https://www.motherson.com/|-|Samvardhana Motherson
+Sona Comstar|India|Parts and systems|https://sonacomstar.com/|-|Sona Comstar;Sona BLW
+Escorts Kubota|India|Farm and building machines|https://www.escortskubota.com/|-|Escorts Kubota
+Apollo Tyres|India|Tyres|https://corporate.apollotyres.com/|-|Apollo Tyres
+JK Tyre|India|Tyres|https://www.jktyre.com/|https://www.jktyre.com/press-release|JK Tyre
