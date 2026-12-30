@@ -71,12 +71,24 @@
 "Mauro Pessi appointed Senior Vice President, Passenger Car Tyres, Central and Southern Europe at Nokian Tyres",
 "https://news.cision.com/nokian-tyres/r/mauro-pessi-appointed-senior-vice-president--passenger-car-tyres--central-and-southern-europe-at-nok,c4441672",
 "From 1 January 2027 Mauro Pessi, who led Fintyre and Pirelli in the Americas, will run the car tyre business of Nokian Tyres in Central and Southern Europe; he replaces Tommi Alhola."
+],
+[
+"2026-12-30",
+"USA",
+"Stellantis North America",
+"Stellantis Reaches Strategic Agreement to Sell StarPlus Energy Stake to Samsung SDI",
+"https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi.html",
+"Samsung SDI will buy the 49% that Stellantis holds in StarPlus Energy, their battery company in Kokomo (Indiana), and become its only owner; both will keep looking at joint battery work."
 ]
 ],
 "fixes": [
 [
 "https://www.google.com/",
 "https://www.gys.fr/"
+],
+[
+"http://www.kiekert.com/cs/",
+"https://www.kiekert.com/en/locations/"
 ]
 ]
 }
