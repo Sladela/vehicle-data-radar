@@ -34,13 +34,18 @@ def near(k,a,b):
                 d=math.hypot((t[0]-a)*111,(t[1]-b)*111*math.cos(math.radians(a)))-min(4,math.log10(t[3]+10)*.8)
                 if best is None or d<best[0]: best=(d,t[2])
     return best[1] if best and best[0]<18 else ''
+BRN={'トヨタ':'Toyota','トヨペット':'Toyota','日産':'Nissan','ニッサン':'Nissan','ホンダ':'Honda','本田':'Honda','ダイハツ':'Daihatsu','スズキ':'Suzuki','マツダ':'Mazda','三菱ふそう':'Mitsubishi Fuso','三菱':'Mitsubishi','スバル':'Subaru','いすゞ':'Isuzu','日野':'Hino','ヨコハマ':'Yokohama','ブリヂストン':'Bridgestone','ダンロップ':'Dunlop','ミシュラン':'Michelin','あさひ':'Cycle Base Asahi','イオンバイク':'Aeon Bike','サイクルスポット':'Cycle Spot','ヤマハ':'Yamaha','カワサキ':'Kawasaki','현대':'Hyundai','기아':'Kia','쌍용':'KG Mobility','르노':'Renault','쉐보레':'Chevrolet','한국타이어':'Hankook','금호타이어':'Kumho','넥센':'Nexen','미쉐린':'Michelin','丰田':'Toyota','本田汽车':'Honda','大众':'Volkswagen','比亚迪':'BYD','奔驰':'Mercedes-Benz','宝马':'BMW','奥迪':'Audi','途虎':'Tuhu','تويوتا':'Toyota','هيونداي':'Hyundai','نيسان':'Nissan','بترومين':'Petromin'}
+def brand(b,t,k):
+    if not NLAT.search(b): return b
+    if t.get('brand:en') and not NLAT.search(t['brand:en']): return t['brand:en'].split(';')[0].strip()
+    return net(b,k) or next((v for a,v in BRN.items() if a in b),b)
 def one(e,k):
     t=e['tags']; nm=(t.get('name') or t.get('operator') or t.get('brand') or '').strip(); sh=t.get('shop','')
     if M[k]['reg']!='Europe' and NLAT.search(nm) and t.get('name:en') and not NLAT.search(t['name:en']): nm=t['name:en'].strip()
     if not nm or len(nm)<2 or 'disused:shop' in t or t.get('access')=='private': return None
     if sh=='craft' or t.get('amenity')=='fuel' and 'repair' not in str(t.get('service','')): return None
     S={x.strip().lower() for x in re.split(r'[;,]',t.get('service',''))}|{a.split(':')[-1] for a,v in t.items() if a.startswith('service:vehicle:') and OK(v)}|{a.split(':')[-1] for a,v in t.items() if a.startswith('service:tyres') and OK(v)}
-    v=set(); y={SV[x] for x in S if x in SV}; br=(t.get('brand') or '').split(';')[0].strip(); nb=nm+' '+br
+    v=set(); y={SV[x] for x in S if x in SV}; br=brand((t.get('brand') or '').split(';')[0].strip(),t,k); nb=nm+' '+br
     if sh=='bicycle': return nm,{9},{12},br
     for i,p in NV:
         if p.search(nm): v.add(i)

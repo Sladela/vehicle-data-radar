@@ -331,3 +331,32 @@ Sona Comstar|India|Parts and systems|https://sonacomstar.com/|-|Sona Comstar;Son
 Escorts Kubota|India|Farm and building machines|https://www.escortskubota.com/|-|Escorts Kubota
 Apollo Tyres|India|Tyres|https://corporate.apollotyres.com/|-|Apollo Tyres
 JK Tyre|India|Tyres|https://www.jktyre.com/|https://www.jktyre.com/press-release|JK Tyre
+Hino Motors|Japan|Trucks and buses|https://www.hino-global.com/|https://www.hino-global.com/corp/hinotopics/|Hino Motors;Hino Trucks
+Isuzu|Japan|Trucks and buses|https://www.isuzu.co.jp/world/|-|Isuzu Motors;Isuzu Trucks
+Mitsubishi Fuso|Japan|Trucks and buses|https://www.mitsubishi-fuso.com/en/|https://www.mitsubishi-fuso.com/en/news/|Mitsubishi Fuso
+UD Trucks|Japan|Trucks and buses|https://www.udtrucks.com/|https://www.udtrucks.com/news-and-stories|UD Trucks
+Archion|Japan|Trucks and buses|https://archion.co.jp/en/|https://archion.co.jp/en/news/|ARCHION
+Kyokuto Kaihatsu Kogyo|Japan|Trucks and buses|https://www.kyokuto.com/|https://www.kyokuto.com/news/|Kyokuto Kaihatsu
+Nabtesco|Japan|Parts and systems|https://www.nabtesco.com/en/|-|Nabtesco
+Jatco|Japan|Parts and systems|https://www.jatco.co.jp/english/|https://www.jatco.co.jp/english/news/|JATCO
+Autobacs Seven|Japan|Distributors|https://www.autobacs.co.jp/en/|https://www.autobacs.co.jp/en/news.html|Autobacs Seven
+Hyundai Mobis|South Korea|Parts and systems|https://www.mobis.com/en/|-|Hyundai Mobis
+HL Mando|South Korea|Parts and systems|https://www.hlmando.com/en/|-|HL Mando
+Hanon Systems|South Korea|Parts and systems|https://www.hanonsystems.com/En|https://www.hanonsystems.com/En/Media/News|Hanon Systems
+Tata Daewoo|South Korea|Trucks and buses|https://www.tata-daewoo.com/|https://www.tata-daewoo.com/board/news|Tata Daewoo
+Nexen Tire|South Korea|Tyres|https://www.nexentire.com/|-|Nexen Tire
+Randoncorp|Brazil|Trucks and buses|https://www.randoncorp.com/pt|-|Randoncorp
+Marcopolo|Brazil|Trucks and buses|https://www.marcopolo.com.br/|-|Marcopolo ônibus;Marcopolo bus
+Volkswagen Truck & Bus (Brazil)|Brazil|Trucks and buses|https://www.vwco.com.br/|-|Volkswagen Caminhões e Ônibus
+Librelato|Brazil|Trucks and buses|https://librelato.com.br/|https://librelato.com.br/noticias|Librelato
+Facchini|Brazil|Trucks and buses|https://www.facchini.com.br/|https://www.facchini.com.br/noticias|Facchini implementos
+Frasle Mobility|Brazil|Parts and systems|https://www.fraslemobility.com/|-|Frasle Mobility
+Iochpe-Maxion|Brazil|Parts and systems|https://www.iochpe.com.br/|-|Iochpe-Maxion;Maxion Wheels
+Tupy|Brazil|Parts and systems|https://www.tupy.com.br/|-|Tupy S.A.
+Nemak|Mexico|Parts and systems|https://www.nemak.com/|https://www.nemak.com/blog|Nemak
+Rassini|Mexico|Parts and systems|https://www.rassini.com/|-|Rassini
+Metalsa|Mexico|Parts and systems|https://metalsa.com/|https://metalsa.com/newsroom/|Metalsa
+Kenworth Mexicana|Mexico|Trucks and buses|https://kenworth.com.mx/|-|Kenworth Mexicana
+Bell Equipment|South Africa|Farm and building machines|https://www.bellequipment.com/|https://www.bellequipment.com/news/|Bell Equipment
+Henred Fruehauf|South Africa|Trucks and buses|https://www.henredfruehauf.co.za/|https://www.henredfruehauf.co.za/news-and-events/|Henred Fruehauf
+Auto Hall|Morocco|Trucks and buses|https://www.autohall.ma/|-|Auto Hall Maroc

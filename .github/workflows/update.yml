@@ -17,7 +17,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: update-${{ github.event.schedule || inputs.job }}${{ inputs.countries }}
+  group: update-${{ github.event.schedule || inputs.job }}${{ inputs.countries && github.run_id }}
 jobs:
   recalls:
     if: github.event.schedule == '17 3 * * *' || inputs.job == 'daily' && !inputs.countries

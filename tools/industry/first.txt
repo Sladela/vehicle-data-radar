@@ -740,12 +740,10 @@ NLD|AST Suspension|https://www.ast-suspension.com/|P|car|suspension
 DEU|ATE|https://www.ate-brakes.com/|P|car|brakes
 NLD|AVA Cooling|https://www.ava-cooling.com/|P|car,truck|radiators and cooling
 ESP|Air-Fren|https://airfren.com/|P|truck,trailer|air brake parts
-JPN|Akebono|https://www.akebono-brake.com/english/|P|car|brakes
 ITA|Akron-Malò|https://malospa.it/|P|car|rubber parts,belts and hoses
 ITA|Alfa e-Parts|https://www.alfaeparts.com/|P|car|electronic parts
 ITA|Alfagomma|https://www.alfagomma.com/en/|P|truck,agri,off|hydraulic hoses
 ESP|Alkar|https://www.alkar.es/es/|P|car|mirrors and body parts
-JPN|Alpine|https://www.alpine-europe.com/alpine-europe.html|P|car|car audio
 ESP|Alyco|https://www.alycotools.com/|W|car|hand tools
 USA|Amalie Oil|https://www.amalie.com/|P|car,truck|lubricants
 USA|Arnott|https://www.arnotteurope.com/|P|car,moto|air suspension
@@ -783,7 +781,6 @@ ITA|Bottari|https://bottari.it/|P|car|car accessories
 ESP|Bralo|https://bralo.com/|P|car,truck|rivets and fixings
 DEU|Bremi|https://www.bremi.de/|P|car|ignition parts
 ITA|Bremsi|https://www.bremsi.com/|P|car|brakes
-JPN|Bridgestone|https://www.bridgestone.com/regional/north_america/united_states.html|P|car,van,truck,agri|tyres
 NLD|Brink|https://brink.eu/nl-nl|P|car|towing hitches
 CZE|Brisk|https://www.brisk.eu/|P|car,moto|spark plugs and glow plugs
 DNK|Budweg Caliper|https://www.budweg.com/|P|car,truck|remanufactured brake calipers
@@ -792,7 +789,6 @@ ITA|CEI|https://www.cei.it/|P|truck|gearbox and transmission parts for trucks
 ITA|COBO|https://www.cobogroup.net/|P|agri,off|lights,cabins and electronics
 USA|CRC Industries|https://crcind.com/|P|car,truck|maintenance chemicals
 TWN|CSB Battery|https://csb-battery.com/|P|car|batteries
-KOR|CTR|https://ctr.co.kr/|P|car|steering and suspension parts
 ESP|Car Repair System|https://carrepairsystem.eu/|W|car|body shop and paint supplies
 GBR|Carglass (Belron)|https://www.belron.com/|O|car|vehicle glass repair
 ESP|Carpriss|https://www.carpriss.com/es/|P|car|car accessories
@@ -875,7 +871,6 @@ DEU|Foliatec|https://www.foliatec.com/|P|car|styling accessories
 GBR|Forté|https://www.forteuk.co.uk/|P|car,truck|additives
 USA|Four Seasons (SMP)|https://www.smpcorp.com/|P|car|air conditioning parts
 ESP|Frain|https://recambiosfrain.com/web/|D|car,truck|spare parts
-BRA|Fras-le (Fremax)|https://www.fremax.com.br/|P|car,truck|brakes
 ITA|Freccia International|https://www.freccia.com/|P|car,truck|engine valves
 ESP|Frenkit|https://www.frenkit.es/|P|car,truck|brake caliper repair kits
 ITA|Frigair|https://www.frigair.com/|P|car,truck|air conditioning parts
@@ -884,7 +879,6 @@ DEU|Fulda|https://www.fulda.com/choose-your-country.html|P|car,truck|tyres
 FRA|Fulmen|https://fulmen.com/|P|car,truck|batteries
 ESP|Fuster|https://www.repuestosfuster.com/|D|agri|parts for tractors
 ESP|Futeco|https://www.futeco.com/|P|car,truck|cables and electrical parts
-JPN|GS Yuasa|https://www.gs-yuasa.com/en/|P|car,moto|batteries
 FRA|GYS|https://www.gys.fr/|W|car,truck|battery chargers,welding
 USA|Gabriel|https://gabriel.com/|P|car,truck|shock absorbers
 ESP|Galfer|https://galfer.com/|P|car,moto|brakes
@@ -899,7 +893,6 @@ ITA|Graf Industries|https://grafindustries.com/|P|car|water pumps
 GBR|Gripple|https://www.gripple.com/|P|truck|wire fixings
 GBR|Gulf Oil|https://www.gulfoilltd.com/|P|car,moto|lubricants
 DNK|HC-Cargo|https://hc-cargo.com/gb/en|P|car,truck,agri|starters and alternators
-KOR|Hankook|https://www.hankooktire.com/|P|car,truck|tyres
 ESP|Hegoplac|https://hegoplac.com/|P|car,truck|number plates
 DEU|Hella Pagid|https://pagid.com/|P|car|brakes
 DEU|Hepu|https://www.hepu.de/|P|car|water pumps and antifreeze
@@ -925,7 +918,6 @@ ESP|Itsa|https://www.itsa.es/|P|truck|composite and plastic parts
 ESP|Izar Cutting Tools|https://www.izartool.com/|W|car|cutting tools
 ESP|JBM|https://jbmcamp.com/|W|car,truck|workshop tools
 DEU|JOST|https://www.jost-world.com/|P|truck,trailer|fifth wheels and landing gear
-JPN|JVCKenwood|https://www.jvckenwood.com/en/|P|car|car audio and cameras
 ITA|Japanparts (Ashika, Japko)|https://japanparts.it/it/|P|car|parts for Asian cars
 USA|Jasper|https://www.jasperengines.com/|P|car,truck|remanufactured engines and transmissions
 GBR|John Guest|https://www.johnguest.com/|P|truck|pneumatic fittings
@@ -935,21 +927,16 @@ ESP|Juba|https://www.jubappe.com/|W|car|work gloves
 DEU|Jurid|https://www.jurid.com/|P|car,truck|brakes
 DEU|KS Tools|https://www.kstools.com/|W|car,truck|tools
 DEU|KW Automotive|https://www.kwsuspensions.com/de-en|P|car|suspension
-JPN|KYB (Kayaba)|https://kyb-europe.com/|P|car,moto,truck|shock absorbers
 POL|Kamoka|https://kamoka.pl/|P|car|filters and spare parts
 ITA|Kappa|https://www.kappamoto.com/|P|moto|top cases and helmets
-JPN|Kenwood|https://www.kenwood.com/|P|car|car audio
 USA|Kicker|https://www.kicker.com/|P|car|car audio
 DEU|Kienzle|https://kienzle.de/|P|truck,bus|tachographs
 TWN|King Tony|https://www.kingtony.com/|W|car,truck|hand tools
 GBR|Klarius|https://www.klarius.eu/|P|car|exhaust systems
-JPN|Koken Tool|https://www.koken-tool.co.jp/|W|car|socket tools
 ESP|Komunica Power|https://komunicapower.com/es/|P|car,truck|radio and power supplies
 NLD|Koni|https://www.koni.com/en-us|P|car,truck|shock absorbers
-JPN|Koyo (JTEKT Bearings)|https://jtekt-bearings.eu/|P|car,truck|bearings
 ESP|Krafft|https://www.krafft.es/|P|car,truck|lubricants and car chemicals
 ESP|Kripxe|https://kripxe.com/|W|car|paint shop equipment
-KOR|Kumho|https://kumhotireusa.com/|P|car,truck|tyres
 DEU|Kärcher|https://www.kaercher.com/int/|W|car,truck,bus|cleaning machines
 BEL|LAG Trailers|https://www.lag.eu/|B|trailer|tank trailers
 ESP|Lancar|https://www.lancar.es/|P|car,agri|lubricants
@@ -1006,10 +993,8 @@ USA|Motorcraft (Ford)|https://www.motorcraft.com/|P|car|spare parts
 CHE|Motorex|https://motorex.com/en-us|P|car,moto,truck|lubricants
 DEU|Motorservice (KS Kolbenschmidt, Pierburg)|https://www.ms-motorservice.com/|P|car,truck|pistons,pumps and engine parts
 FRA|Motul|https://www.motul.com/en-US|P|car,moto,truck|lubricants
-JPN|NGK and NTK (Niterra)|https://www.niterragroup.com/english/|P|car,moto|spark plugs and sensors
 DNK|NK (SBS Automotive)|https://nk-autoparts.com/|P|car|brakes and parts
 NLD|NRF|https://nrf.eu/|P|car,truck|radiators and cooling
-JPN|NSK|https://www.nsk.com/|P|car,truck|bearings
 DEU|Neolux|https://www.neolux-lighting.com/en/|P|car|bulbs
 ESP|Nertor|https://nertor.com/es/|P|car,truck|lights and signalling
 ITA|Nettuno|https://nettuno.net/|P|car|hand cleaners
@@ -1041,7 +1026,6 @@ USA|Permatex|https://www.permatex.com/|P|car|sealants and chemicals
 NLD|Philips Automotive (Lumileds)|https://lumileds.com/|P|car,truck|bulbs
 ESP|Phira|https://www.phira.es/|P|car|bumpers and body parts
 ITA|Phonocar|https://www.phonocar.it/|P|car|car audio and electronics
-JPN|Pioneer|https://pioneer-car.eu/|P|car|car audio
 ITA|Pirelli|https://www.pirelli.com/global/en-ww/homepage/|P|car,van,moto|tyres
 USA|Prestolite Electric|https://www.prestolite.com/|P|truck,bus,off|alternators and starters
 ESP|Proquisur|https://proquisur.com/es/|P|car|chemicals
@@ -1072,7 +1056,6 @@ ESP|SPJ|https://www.spj.es/|P|car|spare parts
 USA|STP|https://stp.com/|P|car|additives
 DEU|SW-Motech|https://sw-motech.com/|P|moto|motorcycle accessories
 DEU|SWAG|https://www.swag.de/|P|car|spare parts
-BRA|Sabó|https://www.sabo.com.br/|P|car,truck|seals and gaskets
 ESP|Sadira|https://sadira.es/|P|car|cleaning products for boats and engines
 ESP|Safetop|https://www.safetop.net/|W|car|safety equipment
 ESP|Sagola|https://sagola.com/es/|W|car|spray guns and booths
@@ -1156,7 +1139,6 @@ DEU|Wiha|https://wiha.com/|W|car|hand tools
 ESP|Woking|https://www.wokingbrakes.com/|P|car,truck|brakes
 DEU|Wunderlich|https://www.wunderlich.de/|P|moto|motorcycle accessories
 BEL|Wynn's|https://www.wynns.eu/|P|car,truck|additives
-JPN|Yokohama|https://www.y-yokohama.com/global/|P|car,truck,off|tyres
 CZE|ZKL|https://www.zkl.cz/cs/|P|truck,agri,off|bearings
 CHE|sia Abrasives|https://www.siaabrasives.com/en-us/|W|car|abrasives
 DEU|tesa|https://www.tesa.com/en|P|car|adhesive tapes
@@ -4134,3 +4116,1786 @@ USA|Jiffy Lube|https://www.jiffylube.com/|O|car|oil change workshops
 USA|Bardahl|https://www.bardahl.com/|P|car,truck|oils and additives
 USA|Joyson Safety Systems|https://www.joysonsafety.com/|P|car|airbags and seat belts
 USA|Henniges Automotive|https://www.hennigesautomotive.com/|P|car|rubber seals
+JPN|Alpine|https://www.alpine-europe.com/alpine-europe.html|P|car|car audio
+KOR|CTR|https://ctr.co.kr/|P|car|steering and suspension parts
+BRA|Fras-le (Fremax)|https://www.fremax.com.br/|P|car,truck|brakes
+JPN|GS Yuasa|https://www.gs-yuasa.com/en/|P|car,moto|batteries
+JPN|JVCKenwood|https://www.jvckenwood.com/en/|P|car|car audio and cameras
+JPN|KYB (Kayaba)|https://kyb-europe.com/|P|car,moto,truck|shock absorbers
+JPN|Kenwood|https://www.kenwood.com/|P|car|car audio
+JPN|Koken Tool|https://www.koken-tool.co.jp/|W|car|socket tools
+JPN|Koyo (JTEKT Bearings)|https://jtekt-bearings.eu/|P|car,truck|bearings
+KOR|Kumho|https://kumhotireusa.com/|P|car,truck|tyres
+JPN|NGK and NTK (Niterra)|https://www.niterragroup.com/english/|P|car,moto|spark plugs and sensors
+JPN|NSK|https://www.nsk.com/|P|car,truck|bearings
+JPN|Pioneer|https://pioneer-car.eu/|P|car|car audio
+BRA|Sabó|https://www.sabo.com.br/|P|car,truck|seals and gaskets
+JPN|Blitz|https://www.blitz.co.jp/|P|car|tuning parts
+JPN|Chikusui Canycom|http://www.canycom.jp|V|agri,off|mowers,crawler dumpers
+JPN|Clarion|http://www.clarion.com/|P|car|car audio
+JPN|GReddy|http://www.trust-power.com/|P|car|tuning parts
+JPN|Honda Auto Body|http://www.honda.co.jp/HABC/|V|car|cars
+JPN|HW Electro|https://hwelectro.co.jp/|V|van|electric vans
+JPN|Kanto Auto Works|http://www.kanto-aw.co.jp/|V|car|cars
+JPN|Mine's|http://www.mines-wave.com/|P|car|tuning parts
+JPN|Mitsuba Corporation|http://www.mitsuba.co.jp/|P|car,moto|electric motors,wipers
+JPN|NMKV|http://nmkv.com/|V|car|cars
+JPN|Rays Engineering|https://www.rayswheels.co.jp/|P|car|wheels
+JPN|Spoon Sports|http://www.spoon.jp|P|car|tuning parts
+JPN|Stellantis Japan|https://www.stellantis.jp/|I|car|cars
+JPN|Subaru Tecnica International|http://www.subaru-sti.co.jp/|P|car|tuning parts
+JPN|Sumitomo Rubber Industries|http://www.srigroup.co.jp|P|car,truck|tyres
+JPN|Tein|http://www.tein.co.jp/|P|car|suspension
+JPN|Toyo Seat|http://www.toyoseat.co.jp/|P|car|seats
+JPN|Veilside|http://www.veilsidejpn.com/|P|car|tuning parts
+JPN|Yasunaga|https://www.fine-yasunaga.co.jp/|P|car|engine parts
+JPN|Toyota Moter Hamura|https://www.toyota-hamura.co.jp/|D|car|cars
+JPN|Acura|https://www.acura.com/|V|car|cars
+JPN|Keihin Corporation|http://www.keihin-corp.co.jp/|P|moto,car|fuel systems
+JPN|PIVOT|https://pivotjp.com/|P|car|gauges
+JPN|Shimano|https://www.shimano.com/en/|P|bike|bicycle parts
+JPN|General Motors Japan|https://www.gmjapan.co.jp/|I|car|cars
+JPN|Teikoku Sen-i|http://www.teisen.co.jp/|B|truck|fire engines
+KOR|Hankook Tire & Technology|http://www.hankooktire.com|P|car,truck|tyres
+KOR|Hyundai IHL|http://www.ihl.co.kr/|P|car|lights
+KOR|Hyundai WIA|https://cn.hyundai-wia.com/main/main.asp|P|car|engines,axles
+KOR|KOLON Mobility Group|https://kolonmobilitygroup.com|D|car|cars
+KOR|SNT Dynamics|http://www.hisntd.com/cn/main/main.html|P|truck|gearboxes,axles
+KOR|Tyremore|https://www.tyremore.co.kr|D|car|tyres
+BRA|Ponteiras Rodrigues|https://www.grupopr.com.br/|P|car|exhaust tips
+MEX|VUHL|https://vuhl05.com/|V|car|sports cars
+ZAF|MellowVans|https://www.mellowvans.com/|V|quad|electric delivery vehicles
+ZAF|HDM Auto Electrical Parts|https://hdmparts.co.za/|D|car,truck|electrical parts
+ZAF|Dunlop Tyres|https://www.dunloptyres.co.z|P|car,truck|tyres
+BRA|Scania Brasil|https://www.scania.com/br/pt/home.html|V|truck,bus|trucks and buses
+BRA|Volvo do Brasil|https://www.volvotrucks.com.br/|V|truck,bus|trucks and buses
+BRA|Mercedes-Benz do Brasil|https://www.mercedes-benz-trucks.com.br/|V|truck,bus|trucks and buses
+BRA|Volkswagen Trucks and Buses|https://www.vwco.com.br/|V|truck,bus|trucks and buses
+BRA|Iveco Brazil|https://www.iveco.com/brasil|V|truck,van,bus|trucks and vans
+BRA|DAF Caminhões Brasil||V|truck|trucks
+BRA|Agrale|https://www.agrale.com.br/|V|truck,bus,agri|light trucks,chassis and tractors
+BRA|CAIO Induscar|https://www.caio.com.br/|B|bus|bus bodies
+BRA|Marcopolo|https://www.marcopolo.com.br/|B|bus|bus bodies
+BRA|Busscar|https://www.busscar.com.br/|B|bus|bus bodies
+BRA|Comil|https://www.comilonibus.com.br/|B|bus|bus bodies
+BRA|Mascarello|https://www.mascarello.com.br/|B|bus|bus bodies
+BRA|Irizar Brasil|https://www.irizar.com.br/|B|bus|coaches
+BRA|Fiat Brasil|https://www.fiat.com.br/|V|car,van|cars and vans
+BRA|Hyundai Motor Brasil|https://www.hyundai.com.br/|V|car|cars
+BRA|Toyota do Brasil|https://www.toyota.com.br/|V|car|cars
+BRA|BYD Brasil|https://www.byd.com/br|V|car,bus|electric cars and buses
+BRA|Randoncorp|https://www.randoncorp.com/|B|trailer,truck|trailers,axles and brakes
+BRA|Randon Implementos|https://www.randon.com.br/|B|trailer|trailers
+BRA|Librelato|https://www.librelato.com.br/|B|trailer|trailers
+BRA|Facchini|https://www.facchini.com.br/|B|trailer,truck|trailers and bodies
+BRA|Noma do Brasil|https://www.noma.com.br/|B|trailer|trailers
+BRA|Rodofort|https://www.rodofort.com.br/|B|trailer|trailers
+BRA|Truckvan|https://www.truckvan.com.br/|B|truck,trailer|bodies and trailers
+BRA|Master Sistemas Automotivos|https://www.freiosmaster.com/|P|truck,trailer|brakes
+BRA|Castertech|https://www.castertech.com.br/|P|truck,trailer|cast parts and hubs
+BRA|Jost Brasil|https://www.jost.com.br/|P|truck,trailer|fifth wheels
+BRA|Suspensys|https://www.suspensys.com/|P|truck,trailer,bus|axles and suspensions
+BRA|Fras-le (Frasle Mobility)|https://www.fraslemobility.com/|P|car,truck|brake linings and discs
+BRA|Nakata|https://www.nakata.com.br/|P|car,truck|suspension and driveline parts
+BRA|Cofap|https://www.cofap.com.br/|P|car,truck|shock absorbers
+BRA|Tupy|https://www.tupy.com.br/|P|truck,agri,off|engine blocks and heads
+BRA|MWM|https://www.mwm.com.br/|P|truck,agri|engines and generators
+BRA|Iochpe-Maxion|https://www.iochpe.com.br/|P|car,truck|wheels and frames
+BRA|DPaschoal|https://www.dpaschoal.com.br/|D|car,truck|tyres and workshops
+BRA|DPK|https://www.dpk.com.br/|D|car,truck|spare parts distribution
+BRA|Comolatti|https://www.comolatti.com.br/|D|car,truck|spare parts distribution
+BRA|Pellegrino|https://www.pellegrino.com.br/|D|car,truck|spare parts distribution
+BRA|Fortbras|https://www.fortbras.com.br/|D|car,truck|spare parts distribution
+BRA|Rede PitStop||D|car|network of parts shops and workshops
+BRA|Roles Distribuidora|https://www.roles.com.br/|D|car,truck|spare parts distribution
+BRA|Pacaembu Autopeças|https://www.pacaembuautopecas.com.br/|D|truck|truck parts
+BRA|Tecnomotor|https://www.tecnomotor.com.br/|W|car,truck|diagnostics
+BRA|Alfatest|https://www.alfatest.com.br/|W|car,truck|diagnostics
+BRA|TEXA do Brasil|https://www.texabrasil.com.br/|W|car,truck|diagnostics
+BRA|Raven Ferramentas|https://www.ravenferramentas.com.br/|W|car,truck|tools and diagnostics
+BRA|Planatc|https://www.planatc.com.br/|W|car|test equipment
+JPN|Isuzu|https://www.isuzu.co.jp/world/|V|truck,bus|trucks and buses
+JPN|Hino Motors|https://www.hino-global.com/|V|truck,bus|trucks and buses
+JPN|Mitsubishi Fuso Truck and Bus Corporation|https://www.mitsubishi-fuso.com/|V|truck,bus|trucks and buses
+JPN|UD Trucks|https://www.udtrucks.com/|V|truck,bus|trucks
+JPN|Archion|https://www.archion.co.jp/|V|truck,bus|group of Hino and Mitsubishi Fuso
+JPN|J-Bus||V|bus|buses
+JPN|Kubota|https://www.kubota.com/|V|agri,off|tractors and small machines
+JPN|Yanmar|https://www.yanmar.com/global/|V|agri,off|tractors,machines and engines
+JPN|Komatsu Limited|https://www.komatsu.jp/en/|V|off|construction machines
+JPN|Hitachi Construction Machinery|https://www.hitachicm.com/global/en/|V|off|excavators
+JPN|Kobelco Construction Machinery|https://www.kobelcocm-global.com/|V|off|excavators and cranes
+JPN|Tadano Limited|https://www.tadano.com/|V|off,truck|cranes
+JPN|ShinMaywa|https://www.shinmaywa.co.jp/english/|B|truck|dump trucks and waste trucks
+JPN|Kyokuto Kaihatsu Kogyo|https://www.kyokuto.com/|B|truck|dump trucks,waste trucks and tail lifts
+JPN|Nippon Trex|https://www.trex.co.jp/|B|trailer,truck|trailers and wing bodies
+JPN|Nippon Fruehauf|https://www.fruehauf.co.jp/|B|trailer,truck|trailers and van bodies
+JPN|Bosch Japan|https://www.bosch.co.jp/|I|car,truck|parts and diagnostics
+JPN|Autobacs|https://www.autobacs.co.jp/en/|D|car|parts shops and workshops
+JPN|Yellow Hat|https://www.yellowhat.jp/|D|car|parts shops and workshops
+JPN|SPK Corporation|https://www.spk.co.jp/|D|car,truck,off|spare parts distribution
+JPN|Transtron|https://www.transtron.com/en/|P|truck|digital tachographs and engine control
+JPN|Yazaki Energy System|https://www.yazaki-keiso.com/|P|truck|tachographs
+JPN|Banzai|https://www.banzai.co.jp/|W|car,truck|workshop equipment
+JPN|Iyasaka|https://www.iyasaka.co.jp/|W|car,truck|workshop equipment
+JPN|Altia|https://www.altia.co.jp/|W|car,truck|workshop equipment
+JPN|Tohnichi|https://tohnichi.com/|W|car,truck|torque tools
+JPN|KTC Kyoto Tool|https://ktc.jp/|W|car|hand tools
+KOR|Hyundai Motor Company (trucks and buses)|https://trucknbus.hyundai.com/global/en|V|truck,bus|trucks and buses
+KOR|Tata Daewoo|https://www.tata-daewoo.com/|V|truck|trucks
+KOR|Hyundai Mobis|https://www.mobis.com/|P|car,truck|modules and spare parts
+KOR|HL Mando|https://www.hlmando.com/|P|car,truck|brakes and steering
+KOR|Hanon Systems|https://www.hanonsystems.com/|P|car|air conditioning
+KOR|HD Hyundai Infracore|https://www.hd-infracore.com/|V|off|construction machines and engines
+KOR|LS Tractor|https://www.lstractor.co.kr/|V|agri|tractors
+KOR|TYM|https://tym.world/|V|agri|tractors
+KOR|Daedong (Kioti)|https://www.daedong.co.kr/|V|agri|tractors
+KOR|Soosan CSM||B|truck|truck cranes and vehicle bodies
+KOR|Horyong|https://www.horyong.co.kr/|B|truck|aerial lifts on trucks
+KOR|Kanglim|https://www.kanglim.com/|B|truck|truck cranes and special vehicles
+KOR|Dongyang Mechatronics||P|truck,off|cranes and hydraulics
+KOR|GIT|https://www.gitauto.com/|W|car,truck|diagnostics (G-scan)
+KOR|Nexen Tire|https://www.nexentire.com/|P|car|tyres
+KOR|KGM Commercial|http://kg-mobilitycommercial.com/|V|bus|electric buses
+KOR|Volvo Trucks Korea|https://www.volvotrucks.kr/|I|truck|trucks
+KOR|Scania Korea|https://www.scania.com/kr/ko/home.html|I|truck|trucks
+KOR|MAN Truck & Bus Korea||I|truck,bus|trucks and buses
+ZAF|Isuzu Motors South Africa|https://www.isuzu.co.za/|V|truck,van,bus|trucks and pick-ups
+ZAF|Toyota South Africa Motors|https://www.toyota.co.za/|V|car,van|cars and pick-ups
+ZAF|Hino South Africa|https://www.hino.co.za/|V|truck|trucks
+ZAF|Mercedes-Benz South Africa|https://www.mercedes-benz.co.za/|V|car|cars
+ZAF|Daimler Truck Southern Africa|https://www.daimlertruck.co.za/|V|truck,bus|trucks and buses
+ZAF|FUSO Trucks Southern Africa|https://www.fuso.co.za/|I|truck|trucks
+ZAF|MAN Automotive South Africa|https://www.man.eu/za/en/homepage.html|V|truck,bus|trucks and buses
+ZAF|Volvo Trucks South Africa|https://www.volvotrucks.co.za/|V|truck|trucks
+ZAF|UD Trucks Southern Africa|https://www.udtrucks.com/southafrica|V|truck|trucks
+ZAF|Scania South Africa|https://www.scania.com/za/en/home.html|V|truck,bus|trucks and buses
+ZAF|FAW Trucks South Africa|https://www.faw.co.za/|V|truck|trucks
+ZAF|Iveco South Africa|https://www.iveco.com/southafrica|I|truck,van|trucks and vans
+ZAF|Powerstar||V|truck|trucks
+ZAF|Tata Motors South Africa|https://www.tatamotors.co.za/|I|truck,bus|trucks and buses
+ZAF|Babcock (DAF)|https://www.babcock.co.za/|I|truck,off|DAF trucks and construction machines
+ZAF|BMW Group Plant Rosslyn||V|car|cars
+ZAF|Bell Equipment|https://www.bellequipment.com/|V|off,agri|dump trucks and machines
+ZAF|Busmark|https://www.busmark.co.za/|B|bus|bus bodies
+ZAF|Marcopolo South Africa|https://www.marcopolo.co.za/|B|bus|bus bodies
+ZAF|Afrit|https://www.afrit.co.za/|B|trailer|trailers
+ZAF|SA Truck Bodies|https://www.satruckbodies.co.za/|B|trailer,truck|trailers and bodies
+ZAF|Henred Fruehauf|https://www.henredfruehauf.co.za/|B|trailer|trailers
+ZAF|Serco|https://www.serco.co.za/|B|truck,trailer|refrigerated bodies and trailers
+ZAF|TFM Industries||B|truck|waste and tipper bodies
+ZAF|Paramount Trailers|https://www.paramounttrailers.co.za/|B|trailer|trailers
+ZAF|GRW|https://www.grw.co.za/|B|trailer|tankers and refrigerated trailers
+ZAF|Diesel Electric|https://www.dieselelectric.co.za/|D|car,truck|electrical and diesel parts
+ZAF|AutoZone South Africa|https://www.autozone.co.za/|D|car,truck|spare parts
+ZAF|Midas South Africa|https://www.midas.co.za/|D|car|spare parts
+ZAF|Goldwagen|https://www.goldwagen.com/|D|car|spare parts
+ZAF|Motus Aftermarket Parts|https://www.motus.co.za/|D|car,truck|spare parts and dealers
+ZAF|BPW Axles|https://www.bpw.co.za/|I|trailer|axles
+ZAF|Silverton Engineering||P|car,truck|radiators
+ZAF|Auto Supply|https://autosupply.co.za/|W|truck,bus|diagnostics,sells Jaltest
+ZAF|Snap-on Africa|https://www.snapon.co.za/|W|car,truck|tools and diagnostics
+ZAF|Bandag Southern Africa|https://www.bandag.co.za/|P|truck|retreading
+ZAF|Sumitomo Rubber South Africa (Dunlop)|https://www.srigroup.co.za/|P|car,truck|tyres
+ZAF|Continental Tyre South Africa|https://www.continental.co.za/|P|car,truck|tyres
+ZAF|Goodyear South Africa|https://www.goodyear.co.za/|P|car,truck|tyres
+ZAF|Supa Quick|https://www.supaquick.com/|D|car,truck|tyres and workshops
+ZAF|Ctrack|https://www.ctrack.co.za/|O|truck|fleet telematics
+ZAF|Cartrack|https://www.cartrack.co.za/|O|car,truck|fleet telematics
+MEX|Kenworth Mexicana|https://www.kenworth.com.mx/|V|truck|trucks
+MEX|Daimler Truck México||V|truck,bus|Freightliner trucks and Mercedes-Benz buses
+MEX|International Camiones México||V|truck,bus|trucks
+MEX|Volvo Group México|https://www.volvotrucks.mx/|V|truck,bus|trucks and buses
+MEX|Mack Trucks de México|https://www.macktrucks.com.mx/|I|truck|trucks
+MEX|Scania México|https://www.scania.com/mx/es/home.html|I|truck,bus|trucks and buses
+MEX|MAN Truck & Bus México||V|truck,bus|trucks and buses
+MEX|Volkswagen Camiones y Autobuses México|https://www.vwcamionesybuses.com.mx/|V|truck,bus|trucks and buses
+MEX|Isuzu Motors de México|https://www.isuzumex.com.mx/|V|truck|trucks
+MEX|Hino Motors México|https://www.hino.com.mx/|V|truck|trucks
+MEX|Foton México|https://www.foton.com.mx/|V|truck,bus,van|trucks
+MEX|JAC México|https://www.jac.mx/|V|car,truck|cars and trucks
+MEX|Shacman México|https://www.shacman.com.mx/|I|truck|trucks
+MEX|DINA|https://www.dina.com.mx/|V|bus|buses
+MEX|Irizar México||V|bus|coaches
+MEX|Marcopolo México||V|bus|buses
+MEX|Ayco|https://www.ayco.com.mx/|B|bus|bus bodies
+MEX|Beccar|https://www.beccar.com.mx/|B|bus|bus bodies
+MEX|Nissan Mexicana|https://www.nissan.com.mx/|V|car,van|cars and vans
+MEX|Toyota México|https://www.toyota.mx/|V|car,van|cars and pick-ups
+MEX|Mazda México|https://www.mazda.mx/|V|car|cars
+MEX|Honda de México|https://www.honda.mx/|V|car,moto|cars and motorcycles
+MEX|KIA México|https://www.kia.com/mx/main.html|V|car|cars
+MEX|Italika|https://www.italika.mx/|V|moto|motorcycles
+MEX|Fruehauf México|https://www.fruehauf.com.mx/|B|trailer|trailers
+MEX|Remolques Gallegos|https://www.gallegos.com.mx/|B|trailer|trailers
+MEX|Atro México|https://www.atro.com.mx/|B|trailer|tankers
+MEX|Tytal||B|trailer|tankers and trailers
+MEX|Altamirano Remolques|https://www.altamirano.com.mx/|B|trailer|trailers
+MEX|Hendrickson Mexicana|https://www.hendrickson-intl.com/es-mx|P|truck,trailer|suspensions
+MEX|Rassini|https://www.rassini.com/|P|car,van,truck|suspension springs and brake discs
+MEX|Nemak|https://www.nemak.com/|P|car|aluminium engine parts
+MEX|Metalsa|https://www.metalsa.com/|P|truck,car,bus|frames and chassis
+MEX|Bocar Group|https://www.bocar.com/|P|car|aluminium and plastic parts
+MEX|KUO Dacomsa|https://www.dacomsa.com/|D|car,truck|spare parts: engine,clutch,brakes
+MEX|Moresa||P|car,truck|engine parts
+MEX|TF Victor||P|car,truck|gaskets
+MEX|Fritec||P|car,truck|brake linings
+MEX|Vitro Automotriz|https://www.vitro.com/|P|car,truck|glass
+MEX|LTH Baterías|https://www.lth.com.mx/|P|car,truck|batteries
+MEX|Condumex Autopartes|https://www.condumex.com.mx/|P|car,truck|cables,shock absorbers and piston rings
+MEX|Gonher|https://www.gonher.com.mx/|P|car,truck|filters,batteries and oils
+MEX|Interfil|https://www.interfil.com/|P|car,truck|filters
+MEX|Grupo Bosch México|https://www.bosch.com.mx/|I|car,truck|parts and diagnostics
+MEX|ZF México|https://www.zf.com/mexico|I|car,truck|brakes and transmissions
+MEX|SKF México|https://www.skf.com/mx|I|car,truck|bearings
+MEX|Injectronic|https://www.injectronic.mx/|W|car,truck|diagnostics
+MEX|Autozone México|https://www.autozone.com.mx/|D|car|spare parts
+MEX|Refaccionaria California|https://www.refaccionariacalifornia.com.mx/|D|car|spare parts
+MEX|Apymsa|https://www.apymsa.com.mx/|D|car,truck|spare parts
+MEX|Rolcar|https://www.rolcar.com.mx/|D|car|spare parts
+MEX|Vazlo|https://www.vazlo.com.mx/|P|car|spare parts
+MEX|Tractopartes|https://www.tractopartes.com/|D|truck|truck parts
+MEX|TIP México|https://www.tipmexico.com/|O|truck,trailer|truck and trailer leasing
+MEX|Alessso||P|truck,trailer|truck suspension parts
+MEX|Tremec|https://www.tremec.com/|P|car|gearboxes
+MEX|JK Tyre Tornel||P|car,truck|tyres
+MEX|Michelin México|https://www.michelin.com.mx/|I|car,truck|tyres
+MEX|Bridgestone México|https://www.bridgestone.com.mx/|I|car,truck|tyres
+MEX|Continental Llantas México||I|car,truck|tyres
+MEX|Freno Industrial Bendix México||I|truck|air brakes
+MAR|Renault Group Maroc (Tanger)|https://www.renaultgroup.com/|V|car,van|cars
+MAR|Renault Commerce Maroc|https://www.renault.ma/|I|car,van|cars and vans
+MAR|Stellantis Kénitra|https://www.stellantis.com/|V|car|cars
+MAR|Neo Motors||V|car|cars
+MAR|Auto Hall|https://www.autohall.ma/|I|car,truck,agri|importer of Ford,Fuso and tractors
+MAR|SMEIA||I|car,truck|importer of BMW and others
+MAR|Sopriam||I|car|importer of Peugeot and Citroën
+MAR|CFAO Mobility Maroc||I|car|importer of Volkswagen and others
+MAR|Auto Nejma|https://www.autonejma.ma/|I|car,truck,bus|importer of Mercedes-Benz
+MAR|Volvo Maroc|https://www.volvotrucks.ma/|I|truck|trucks
+MAR|Scania Maroc|https://www.scania.com/ma/fr/home.html|I|truck,bus|trucks
+MAR|Iveco Maroc|https://www.iveco.com/morocco|I|truck,van|trucks
+MAR|Dacia Maroc|https://www.dacia.ma/|I|car|cars
+MAR|Toyota du Maroc||I|car,van|cars
+MAR|Hyundai Maroc|https://www.hyundai.ma/|I|car,truck|cars and trucks
+MAR|Kia Maroc|https://www.kia.ma/|I|car|cars
+MAR|Tractafric Equipment Maroc|https://www.tractafric-equipment.com/|D|off|Caterpillar machines
+MAR|Stokvis Nord Afrique|https://www.stokvis.ma/|D|agri,off|tractors and machines
+MAR|Comicom|https://www.comicom.ma/|D|agri|tractors
+MAR|Tuyauto Gestamp||P|car|pressed metal parts
+MAR|Afrique Cables||P|car,truck|batteries
+MAR|Yazaki Maroc|https://www.yazaki-europe.com/|P|car|cable harnesses
+MAR|Leoni Maroc|https://www.leoni.com/|P|car|cable harnesses
+MAR|Sews Maroc|https://www.sews-e.com/|P|car|cable harnesses
+MAR|Aptiv Maroc|https://www.aptiv.com/|P|car|cable harnesses and connectors
+MAR|Lear Maroc|https://www.lear.com/|P|car|seats and cable harnesses
+MAR|Copo Maroc|https://www.grupocopo.com/|P|car|seats
+MAR|Faurecia Maroc (Forvia)|https://www.forvia.com/|P|car|seats and interior
+MAR|Plastic Omnium Maroc (OPmobility)|https://www.opmobility.com/|P|car|bumpers
+MAR|Valeo Maroc|https://www.valeo.com/|P|car|wipers and electronics
+MAR|Citic Dicastal Morocco|https://www.dicastal.com/|P|car|wheels
+MAR|Hands Corporation Maroc|https://www.handscorp.co.kr/|P|car|wheels
+MAR|Nexteer Morocco|https://www.nexteer.com/|P|car|steering
+MAR|Adient Maroc|https://www.adient.com/|P|car|seats
+MAR|Snop Tanger|https://www.snop.eu/|P|car|pressed metal parts
+MAR|Teklas Maroc|https://www.teklas.com/|P|car|hoses
+MAR|Midas Maroc|https://www.midas.ma/|D|car|workshops
+MAR|Afriquia SMDC|https://www.afriquia.ma/|O|car,truck|oils and fuel
+MAR|Dekra Maroc|https://www.dekra.ma/|O|car,truck|vehicle inspection
+ZAF|Alert Engine Parts||D|car,truck,agri|engine parts
+ZAF|SAC Commercial Parts|https://www.sactrucks.co.za/|D|truck|parts for European trucks,new and used
+ZAF|Africa Truck Parts|https://www.africatruckparts.co.za/|D|truck|truck parts
+ZAF|Apollo 21|https://www.apollo21.co.za/|D|truck,bus,trailer|truck,bus and trailer parts
+ZAF|C&J Services||P|truck,trailer|heavy vehicle parts
+ZAF|Transportation Components (Transcom)|https://www.transcom.co.za/|D|truck,trailer|heavy vehicle parts
+MEX|Alliance Truck Parts México||D|truck|truck parts
+MEX|Refaccionaria Gastélum|https://www.gastelum.com.mx/|D|truck|truck parts
+MEX|Grupo Tractozone|https://www.tractozone.com.mx/|D|truck|truck parts
+MEX|Tracto Partes Lucinda|https://tractoparteslucinda.com/|D|truck|truck parts
+MAR|Tractafric Motors Maroc||I|truck,car|importer of FAW trucks
+MAR|SORIAC|https://www.soriac.ma/|B|bus,truck|bus bodies
+MAR|M-Automotiv|https://m-automotiv.ma/|I|car,truck|importer of JAC and other brands
+BRA|Spicer Brasil (Dana)|https://www.spicer.com.br/|P|truck,agri|axles and drive shafts
+BRA|Disape|https://www.disape.com.br/|D|truck|truck parts
+BRA|Universal Automotive|https://www.universalautomotive.com.br/|D|truck|truck parts
+BRA|Auto Linea|https://www.autolinea.com.br/|P|truck,trailer|truck body parts
+BRA|Gauss|https://www.gauss.ind.br/|P|car,truck|electrical parts
+BRA|Laguna|https://www.lagunaautopecas.com.br/|D|car,truck|spare parts distribution
+BRA|Embrepar|https://www.embrepar.com.br/|D|car,truck|spare parts distribution
+BRA|Sky Automotive|https://www.skyautomotive.com.br/|D|car|spare parts distribution
+BRA|Furacão Autopeças||D|car|spare parts
+BRA|Rede Âncora|https://www.redeancora.com.br/|D|car|network of parts shops
+KOR|Bosch Korea|https://www.bosch.co.kr/|I|car|parts and diagnostics
+KOR|Hansung Motor|https://www.hansung.co.kr/|I|car|Mercedes-Benz dealer
+KOR|Kumho|https://www.kumhotire.com/|P|car,truck|tyres
+KOR|Daimler Truck Korea|https://www.mercedes-benz-trucks.com/kr/ko/home.html|I|truck|trucks
+KOR|Iveco Korea|https://www.iveco.co.kr/|I|truck|trucks and vans
+JPN|Denso Ten|https://www.denso-ten.com/|P|car|electronics
+JPN|Nabtesco|https://www.nabtesco.com/|P|truck|air brakes for trucks
+JPN|ZF Japan|https://www.zf.com/japan|I|truck|brakes and transmissions
+JPN|Morita|https://www.morita119.com/|B|truck|fire engines
+JPN|Furukawa Unic|https://www.furukawaunic.co.jp/|B|truck|cranes
+JPN|Aichi Corporation|https://www.aichi-corp.co.jp/|B|truck|aerial lifts
+JPN|Pabco|https://www.pabco.co.jp/|B|truck|van bodies
+JPN|IAC INT (アイエーシーインターナショナル)|https://www.iac-int.com/|P||filters
+JPN|Aikoku (アイコクアルファ)|http://www.aikoku.co.jp|P||gearbox and driveline,forgings,engine parts
+JPN|Aisan Industry (愛三工業)|http://www.aisan-ind.co.jp|P||electronics and sensors,fuel system,engine parts
+JPN|Aisin (アイシン)||P|truck|gearbox and driveline,clutch parts,door and window parts,frames and chassis
+JPN|AT Takaoka (アイシン高丘)|http://www.at-takaoka.co.jp|P||brake parts,exhaust systems,door and window parts
+JPN|Aichi Hikaku Industry (愛知皮革工業)|http://www.ahknet.co.jp|P||
+JPN|IPF (ＩＰＦ)|http://www.ipf.co.jp|P||lights
+JPN|Akebono Brake Industry (曙ブレーキ工業)|http://www.akebono-brake.com|P||brake parts,clutch parts,electronics and sensors
+JPN|Aokiss (青木製作所)|http://www.aokiss.co.jp|P||lights
+JPN|Aoyama Seisakusho (青山製作所)|http://www.asj-fasteners.co.jp|P||bolts and nuts,forgings,plastic parts
+JPN|Aqua (アクア)|https://aqua-2010.co.jp/|P||paint and coatings
+JPN|Asakawa (浅川製作所)|http://www.asakawa-s.co.jp|P||bolts and nuts
+JPN|Asano Gear (浅野歯車工作所)|http://www.asanogear.co.jp|P||gearbox and driveline,axles
+JPN|Asahi Tekko (旭鉄工)|http://www.asahi-tekko.co.jp|P||engine parts,steering and suspension,gearbox and driveline
+JPN|Asahi Denso (朝日電装)|http://www.ad-asahidenso.co.jp|P||switches,door and window parts
+JPN|Ashimori (芦森工業)||P||seat belts and airbags,door and window parts
+JPN|Asuene (アスエネ)|https://earthene.com/|P||
+JPN|Asktechnica (アスクテクニカ)|http://www.asktechnica.co.jp|P||seals and gaskets,clutch parts,brake parts
+JPN|Asteer (アステア)|http://www.asteer.co.jp|P||pressed metal parts,body parts,fuel system,pipes
+JPN|Astemo|https://www.astemo.com/jp/|P||engine parts
+JPN|Hitachi Automotive HS (Astemo阪神)|https://www.hitachi-automotive-hs.co.jp/|P||electronics and sensors
+JPN|Adient (アディエント(同))|http://www.adient.com|P||seats
+JPN|Advics (アドヴィックス)|http://www.advics.co.jp|P||brake parts
+JPN|Appax (アパックス)|http://www.appax.com|P||
+JPN|Arai Seisakusho (荒井製作所)|http://www.arai-net.com/|P||seals and gaskets,engine parts
+JPN|Alps Alpine (アルプスアルパイン)|https://www.alpsalpine.com/j/|P||steering and suspension,door and window parts,switches
+JPN|Awaji PK (淡路パッキン)|http://www.awaji-pk.co.jp/|P||pressed metal parts,seals and gaskets
+JPN|Archem (アーケム)|https://www.archem.co.jp/|P||tyres,rubber parts and hoses,seats
+JPN|ART Piston (アート金属工業)||P||engine parts
+JPN|Ahresty (アーレスティ)|http://www.ahresty.co.jp|P|moto|engine parts,door and window parts
+JPN|Iidzka Seisakusho (飯塚製作所)|http://www.iidzka.com/|P||forgings,seat belts and airbags,steering and suspension
+JPN|Igarashi Electric Works (五十嵐電機製作所)|https://www.jp-igarashi.com/|P||electronics and sensors,engine parts,electric motors,door and window parts
+JPN|Ikuyo America (イクヨオートモーティブ)|https://www.ikuyo194-automotive.co.jp/company/|P||plastic parts,cooling and radiators,body parts,interior trim
+JPN|I GAS (石川ガスケット)|http://www.i-gas.co.jp|P||seals and gaskets
+JPN|ICHII (一井)|http://www.ichii-ind.com|P||pressed metal parts
+JPN|Ichikoh (市光工業)|http://www.ichikoh.com|P||lights,mirrors
+JPN|ISSI (一志)|http://www.isshi.co.jp|P||engine parts,steering and suspension,forgings,bolts and nuts
+JPN|Itoukinzoku (伊藤金属工業)|http://www.itoukinzoku.co.jp|P||bolts and nuts,pipes,engine parts
+JPN|INOAC (イノアックコーポレーション)|http://www.inoac.co.jp|P||seats,body parts,door and window parts,seals and gaskets
+JPN|Imasen Electric Industrial (今仙電機製作所)|http://www.imasen.co.jp|P||door and window parts,seats,horns,electronics and sensors
+JPN|Irie Sangyou (入江産業)||P||air conditioning
+JPN|Iriso Electronics (イリソ電子工業)|https://www.irisoele.com/jp|P||electronics and sensors,connectors
+JPN|Iwatabolt (イワタボルト)|http://www.iwatabolt.co.jp|P||bolts and nuts
+JPN|Ekkeagle (イーグル工業)|http://www.ekkeagle.com/jp/|P||seals and gaskets,engine parts
+JPN|Usui (臼井国際産業)|http://www.usui.co.jp|P||fuel system,pipes,brake parts,steering and suspension
+JPN|Uchida Spring MFG (内田スプリング製作所)|http://www.uchida-spring.com|P||springs
+JPN|UMC (内山工業)|http://www.umc-net.co.jp|P||seals and gaskets,bearings
+JPN|Eiken (エイケン工業)|http://www.eiken-kk.co.jp|P||filters
+JPN|Exedy (エクセディ)|http://www.exedy.com|P||clutch parts,door and window parts,gearbox and driveline,wheels
+JPN|Ezaki Industrial (江崎工業)|http://www.ezaki.co.jp|P||pipes
+JPN|SYS Lighting (エスワイエス)|http://www.sys-lighting.co.jp|P||lights
+JPN|SOC (エス・オー・シー)|http://www.socfuse.com/j/index.html|P||
+JPN|HKT (ＨＫＴ)||P||horns,engine parts,starters and alternators,switches
+JPN|NOK (ＮＯＫ)|http://www.nok.co.jp|P||seals and gaskets
+JPN|NTN (ＮＴＮ)|http://www.ntn.co.jp|P||bearings,gearbox and driveline
+JPN|NBC (エヌビーシー)|http://www.nbc-corp.co.jp|P||cable harnesses,electronics and sensors
+JPN|Nbase|https://nbase.co.jp/|P||
+JPN|Aisin (エフティテクノ)|https://www.aisin.com/jp/group/fttechno/|P||
+JPN|FTS COM (ＦＴＳ)|http://www.fts-com.co.jp/|P||fuel system,engine parts,steel
+JPN|F-TECH (エフテック)|http://www.ftech.co.jp|P||frames and chassis,axles,body parts,clutch parts
+JPN|FCC (エフ・シー・シー)|http://www.fcc-net.co.jp|P||clutch parts,castings,pressed metal parts,plastic parts
+JPN|Emanak (エマナック)|https://emanak.co.jp/ja/|P||
+JPN|Tenneco (MRSジャパン)|https://www.tenneco.com/|P||steering and suspension,brake parts
+JPN|MKG (エムケーカシヤマ)|http://www.mkg.co.jp/global/jp/|P||brake parts
+JPN|Elringklinger Thailand (エルリングクリンガー・マルサン)|https://www.elringklinger.jp/|P||seals and gaskets,filters,engine parts,electronics and sensors
+JPN|ENKEI (エンケイ)|http://www.enkei.co.jp|P||wheels,engine parts
+JPN|OILES (オイレス工業)|https://www.oiles.co.jp/|P||bearings
+JPN|Oosaka Furekishiburu Kougyou (大阪フレキシブル工業)||P||gearbox and driveline
+JPN|Otsuka Koki (大塚工機)|http://www.otsuka-koki.co.jp/|P||brake parts,pressed metal parts
+JPN|Ohno5825 (大野ゴム工業)|http://www.ohno5825.co.jp|P||rubber parts and hoses
+JPN|Ohashi Iron Works (大橋鉄工)|http://www.ohashi-tekko.co.jp|P||pipes,exhaust systems,tyres
+JPN|JP Ohmori (大森)|https://jp-ohmori.com/|P||filters
+JPN|Okamoto Glass (岡本硝子)|https://ogc-jp.com/|P||lights,glass
+JPN|Oki Engineering (沖エンジニアリング)|https://www.oeg.co.jp/|P||
+JPN|Oginokk (荻野工業)|http://oginokk.co.jp/|P||engine parts,brake parts
+JPN|OTICS (オティックス)|http://www.otics.co.jp|P||engine parts,gearbox and driveline,pipes
+JPN|Bushing (折橋製作所)|http://www.bushing.co.jp|P||
+JPN|Owariseiki (尾張精機)|http://www.owariseiki.co.jp|P||bolts and nuts,gearbox and driveline
+JPN|Ohtsuka JPN (オーツカ)|http://www.ohtsuka-jpn.co.jp|P||rubber parts and hoses
+JPN|Otsukacorp (オーツカ)|https://www.otsukacorp.co.jp/|P||body parts
+JPN|Autosplice Japan (オートスプライス)|http://www.autosplice.co.jp|P||electronics and sensors,connectors,cable harnesses
+JPN|Autonetworks (オートネットワーク技術研究所)|https://www.autonetworks.co.jp/|P||
+JPN|Autoliv (オートリブ)|http://www.autoliv.jp/|P||seat belts and airbags,steering and suspension,wheels
+JPN|Ohashi (オーハシテクニカ)|https://www.ohashi.co.jp/ja/index.html|P||pressed metal parts
+JPN|Kasai Kogyo (河西工業)|http://www.kasai.co.jp|P||interior trim,door and window parts
+JPN|Spectee|https://spectee.co.jp|P||
+JPN|KYB (カヤバ)|http://www.kyb.co.jp|B|truck|hydraulics,concrete mixers
+JPN|Kawasaki Industry (川﨑工業)|https://www.kawasaki-ind.co.jp/|P||engine parts
+JPN|K JK (川崎自動車工業)|http://k-jk.co.jp/index.html|P||engine parts,gearbox and driveline,springs,clutch parts
+JPN|Kanbishi (神菱)|http://www.kanbishi.co.jp/|P||castings,door and window parts,switches
+JPN|Carmate CAR Accessories (カーメイト)|http://www.carmate.co.jp|P||seats,engine parts,wipers
+JPN|Kiguchi Technics (キグチテクニクス)|https://kiguchitech.co.jp/|P||
+JPN|Keyster Precision Works (岸田精密工業)|http://www.keyster.jp|P||
+JPN|Kinugawa Rubber Industrial (鬼怒川ゴム工業)|http://www.kinugawa-rubber.co.jp|P|off|door and window parts,seals and gaskets,engine parts,rubber parts and hoses
+JPN|Cateye (キャットアイ)|http://www.cateye.com/jp/|P||
+JPN|KPG (協栄プリント技研)|http://www.kpg.jp/|P||fuel system,batteries,electric motors
+JPN|Kyoritsu Seiki (共立精機)|http://www.kyoritsu-seiki.com|P||steering and suspension,engine parts,seat belts and airbags
+JPN|Kyowa UJ (協和工業)|http://www.kyowa-uj.com|P||steering and suspension
+JPN|Kyowa Metal Works (協和合金)|http://www.kyowagokin.co.jp|P||gearbox and driveline
+JPN|Kyowa Industrial (共和産業)|http://www.kyowa-industrial.co.jp|P||steering and suspension,gearbox and driveline
+JPN|Kyowa Leather Cloth (共和レザー)|https://www.kyowale.co.jp/|P||plastic parts
+JPN|Kiriu (キリウ)|https://www.kiriu.co.jp/|P||brake parts
+JPN|Kiekert (キーケルトジャパン)|http://www.kiekert.com|P||door and window parts
+JPN|Keeper (キーパー)|http://www.keeper.co.jp|P||seals and gaskets
+JPN|Keylex (キーレックス)|http://www.keylex.jp|P|truck|fuel system,wheels,frames and chassis,pipes
+JPN|Qualcomm (クアルコムジャパン(同))|https://www.qualcomm.com/home|P||electronics and sensors
+JPN|Kushiro Brake (クシロブレーキ)|http://www.kushiro-brake.co.jp/|P||brake parts
+JPN|Kuzeh Thermo (クゼー)|http://kuzeh-thermo.com|P||electronics and sensors,engine parts
+JPN|Kunimotokogyo (国本工業)|http://www.kunimotokogyo.co.jp/|P||exhaust systems,pipes,steering and suspension
+JPN|Knorr Bremse (クノールブレムゼ商用車システムジャパン)|http://www.knorr-bremse.com|P||exhaust systems,brake parts,engine parts
+JPN|KUMI-KASEI (クミ化成)|http://www.kumi.co.jp/|P|moto|body parts
+JPN|Kuraka (倉敷化工)|http://www.kuraka.co.jp|P||rubber parts and hoses,engine parts,gearbox and driveline,bearings
+JPN|Faurecia Japan (クラリオンライフサイクルソリューションズ)|https://www.faurecia-japan.jp/clarion-lifecycle-solutions-co-ltd|P|bus|
+JPN|Chrysan (クリサンセマム)|http://www.chrysan.co.jp|P|off|cable harnesses,plastic parts
+JPN|Keiaisha (啓愛社)|http://www.keiaisha.co.jp|P||pressed metal parts
+JPN|KSK (京浜精密工業)|http://www.ksk-inc.co.jp|P||gearbox and driveline,engine parts,steering and suspension,axles
+JPN|Cable Industry (ケーブル工業)|http://www.cable-industry.co.jp|P||engine parts,switches,air conditioning,electronics and sensors
+JPN|Koito Manufacturing (小糸製作所)|http://www.koito.co.jp|P||lights,engine parts
+JPN|Kobemfg (神戸製作所)|http://www.kobemfg.com/|P||engine parts,fuel system
+JPN|Kohoku Kogyo (湖北工業)|https://www.kohokukogyo.co.jp/|P||connectors
+JPN|KBK K (国産部品工業)|http://www.kbk-k.co.jp|P||seals and gaskets
+JPN|Kokubun Products (国分プレス工業)|http://www.kokubun-press.co.jp/index.html|P||engine parts,cable harnesses,electronics and sensors
+JPN|Koshida (コシダテック)|http://www.koshida.co.jp|P|truck|air conditioning
+JPN|Kojima Industries (小島プレス工業)|http://www.kojima-tns.co.jp/|P||batteries
+JPN|KF K (寿屋フロンテ)||P||interior trim,seats
+JPN|Kobayashi (小林製作所)|http://www.kobayashicorp.co.jp|P||gearbox and driveline
+JPN|Combi (コンビ)|http://www.combi.co.jp|P||seats
+JPN|Goko Seisakusho (五光製作所)|http://www.go-ko.co.jp|P|bus|
+JPN|Saitama Kiki (埼玉機器)|http://www.saitamakiki.co.jp/|P||brake parts,clutch parts,steering and suspension
+JPN|Sakae Riken Kogyo (サカエ理研工業)|http://www.sakaeriken.co.jp|P||door and window parts,mirrors,body parts,wheels
+JPN|Saga Tekkohsho (佐賀鉄工所)|https://www.dextech.co.jp/|P||bolts and nuts
+JPN|Sakura Metal Industry (櫻金属工業)|http://www.sakura-metal.co.jp/|P||engine parts,gearbox and driveline,cooling and radiators
+JPN|Sawakyu (澤久工業)|http://www.sawakyu.co.jp/|P||gearbox and driveline,lights,cable harnesses
+JPN|Sawafuji (澤藤電機)|http://www.sawafuji.co.jp|P||starters and alternators
+JPN|SAN EN (三遠機材)|http://www.san-en.co.jp|P||gearbox and driveline,engine parts
+JPN|Sanoh Industrial (三桜工業)|http://www.sanoh.com|P||pipes,brake parts,fuel system,engine parts
+JPN|Sankei Giken Kogyo (三恵技研工業)|http://www.sankei-gk.co.jp/|P||pipes,exhaust systems,wheels,body parts
+JPN|KK Sankei (サンケイマニュファテック)|http://www.kk-sankei.jp/|P||hydraulics,electronics and sensors,switches
+JPN|Sanko Electric (三幸電機)|https://www.sanko-grp.co.jp/|P||cable harnesses,electronics and sensors
+JPN|SKO (サンコー)|http://www.sko.co.jp|P||
+JPN|SANGO (三五)|http://www.sango.jp|P||exhaust systems,door and window parts,pipes,steering and suspension
+JPN|Sanshu Electric Wire (三洲電線)|https://www.sanshu-ew.com/|P||electronics and sensors,cable harnesses
+JPN|Sunstar Engineering (サンスター技研)|http://www.sunstar-engineering.com|P||gearbox and driveline
+JPN|Sanden (サンデン)|https://www.sanden.co.jp/index.html|P||air conditioning,air compressors and valves
+JPN|Sunrise Industry (サンライズ工業)|http://www.sunrise-grp.com|P||rubber parts and hoses,fuel system,pipes
+JPN|Sanwa Kougyou (三和工業)||P||interior trim
+JPN|Sanwa Seiki (三輪精機)|http://www.sanwaseiki.co.jp|P||air compressors and valves,engine parts
+JPN|TNK Sanwa Precision (三和ニードルベアリング)|http://www.tnksanwa.co.jp/|P||electric motors,gearbox and driveline
+JPN|Sanwa Packing Industry (三和パッキング工業)|http://www.sanwa-packing.co.jp|P||seals and gaskets
+JPN|SiGMA (シグマ)|http://www.sigma-k.co.jp|P||machined parts,engine parts,plastic parts,seats
+JPN|SGRC Holdings (しげる工業)|http://www.sgrc.co.jp|P||seats,door and window parts,interior trim
+JPN|Shikokucable (四国電線)|https://www.shikokucable.co.jp/|P||
+JPN|Shibami Industry (芝実工業)|https://www.sbk-cable.co.jp/index.html|P||
+JPN|JP Shimano (島野精機)|https://www.jp-shimano.com/index.html|P||fuel system
+JPN|Showa Kinzoku Kogyo (昭和金属工業)|http://www.shokin.co.jp|P||
+JPN|Think Reed (シンク・リード)|http://www.think-reed.jp/|P||
+JPN|Kogyo.shinko GRP (新興工業)|http://www.kogyo.shinko-grp.co.jp|P||gearbox and driveline,brake parts,engine parts
+JPN|Shinsei Automotive Industry (新生製作所)|http://www.shinseiauto.com|P||clutch parts
+JPN|Sindai (シンダイ)|http://www.sindai.co.jp|P||seats,springs,frames and chassis
+JPN|Shindengen Electric Manufacturing (新電元工業)|http://www.shindengen.co.jp|P||
+JPN|Shinmei E (神明電機)|http://www.shinmei-e.co.jp|P||switches
+JPN|Shinwa Package (親和パッケージ)|https://shinwa-co.co.jp|P||
+JPN|Sealed Air Japan (シールドエアージャパン(同))|http://www.sealedair-japan.com/about/|P||
+JPN|JTEKT (ジェイテクト)|http://www.jtekt.co.jp|P||steering and suspension,hydraulics,bearings,gearbox and driveline
+JPN|Jvckenwood (JVCケンウッド)|https://www.jvckenwood.com/|P||
+JPN|Jeco (ジェコー)|http://www.jeco.co.jp|P||electric motors
+JPN|JATCO (ジヤトコ)|http://www.jatco.co.jp|P||gearbox and driveline
+JPN|Ningbo Joyson Electronic (Joyson Safety Systems Japan（同）)|http://joysonsafety.com/|P||seat belts and airbags,steering and suspension,wheels,seats
+JPN|Johnan Seisakusho (城南製作所)|http://www.johnan-seisakusho.co.jp|P||door and window parts
+JPN|GS Electech (ジーエスエレテック)|http://www.gs-electech.co.jp|P||cable harnesses
+JPN|GMB (ＧＭＢ)|http://www.gmb.jp|P||cooling and radiators,steering and suspension,bearings
+JPN|G-TEKT (ジーテクト)|https://www.g-tekt.jp/index.html|P||moulds and dies
+JPN|SSC LTD (杉浦製作所)|http://www.ssc-ltd.co.jp|P||bolts and nuts
+JPN|Staf (スタッフ)|https://www.staf.co.jp/|P||door and window parts
+JPN|Stanley Electric (スタンレー電気)|https://www.stanley-electric.com/jp/|P||lights
+JPN|SEI (住友電気工業)|http://www.sei.co.jp|P||cable harnesses
+JPN|SWS (住友電装)|http://www.sws.co.jp|P||cable harnesses
+JPN|Sumitomoriko (住友理工)|http://www.sumitomoriko.co.jp/|P||rubber parts and hoses,interior trim,seals and gaskets
+JPN|Seiken Chemical Industry (制研化学工業)|http://www.seiken.com|P||brake parts,engine parts,seals and gaskets
+JPN|Seikokogyo (精興工業)|http://www.seikokogyo.co.jp|P||
+JPN|Sekiso (セキソー)|http://www.sekiso.co.jp/|P||seats
+JPN|Cemedine (セメダイン)|https://www.cemedine.co.jp/index.html|P||brake parts,interior trim
+JPN|Cellstar (セルスター工業)|https://www.cellstar.co.jp/|P||batteries
+JPN|Sentoraru Jidousha Kougyou (セントラル自動車工業)||P||steering and suspension
+JPN|ZF Lifetec (ゼット・エフ・パッシブ・セーフティ・システムズ・ジャパン)|https://zf-lifetec.com/|P||seat belts and airbags,steering and suspension,wheels
+JPN|Wabco Auto (ゼット・エフ・CV ソリューションズ・ジャパン)|https://www.wabco-auto.com/emea/home|P||electronics and sensors,brake parts,steering and suspension,engine parts
+JPN|Zeroboard (ゼロボード)|https://www.zeroboard.jp/|P||
+JPN|Sony Semiconductor Solutions (ソニーセミコンダクタソリューションズ)|https://www.sony-semicon.com/|P||electronics and sensors
+JPN|Somic Ishikawa (ソミック石川)|http://www.somic.co.jp|P||steering and suspension
+JPN|Sowa Seal (ソーワ工業)|http://www.sowa-seal.co.jp|P||seals and gaskets
+JPN|Tiger Sash (タイガーサッシュ製作所)|http://www.tiger-sash.com|P||frames and chassis
+JPN|Pacific Industrial (太平洋工業)|http://www.pacific-ind.co.jp|P||tyres,engine parts,electronics and sensors,pressed metal parts
+JPN|Pecj (太平洋精工)|https://www.pecj.co.jp/|P||engine parts
+JPN|Taiho Kogyo (大豊工業)|http://www.taihonet.co.jp|P||engine parts,bearings,castings,exhaust systems
+JPN|Seamaster (太洋機工)|http://www.seamaster.co.jp|P||gearbox and driveline
+JPN|Taiyo NT (大洋ナット工業)|http://www.taiyo-nt.com|P||
+JPN|Takagi MFG (高木製作所)|http://www.takagi-mfg.co.jp|P||rubber parts and hoses,lights,pressed metal parts
+JPN|Takada Kogyo (髙田工業)|https://takada-industries.com/|B|truck,off|pressed metal parts
+JPN|Takaraglobal (タカラ)|http://www.takaraglobal.jp/index.html|P||brake parts,clutch parts
+JPN|Takeuchi Industrial (竹内工業)|http://sto-takeuchi.co.jp|P||steering and suspension
+JPN|TACHI-S (タチエス)|https://www.tachi-s.co.jp/|P|truck,bus|seats
+JPN|Daikyonishikawa (ダイキョーニシカワ)|http://www.daikyonishikawa.co.jp|P||body parts,engine parts,plastic parts
+JPN|Daiji Industry (大自工業)|http://www.daiji.co.jp|P||batteries,starters and alternators,hydraulics
+JPN|Daicel (ダイセル)|http://www.daicel.coｍ|P||plastic parts,seat belts and airbags
+JPN|Daito Press (大東プレス工業)|http://www.daito-press.co.jp|P||
+JPN|DID Daido (大同工業)|http://www.did-daido.co.jp|P||wheels
+JPN|Daido Metal (大同メタル工業)|https://www.daidometal.com/jp/|P||bearings,engine parts,castings
+JPN|Dainaga (ダイナガ)|http://www.dainaga-kk.co.jp|P||seals and gaskets
+JPN|Daiwa Sangyo (大和産業)|http://www.daiwa-sangyo.co.jp/|P||cable harnesses
+JPN|Chitakogyo (知多鋼業)|http://www.chitakogyo.co.jp|P||springs,pressed metal parts,pipes,machined parts
+JPN|Chuo Malleable Iron (中央可鍛工業)|http://www.chuokatan.co.jp/|P||axles,engine parts,starters and alternators,steering and suspension
+JPN|Chuoseiki (中央精機)|http://www.chuoseiki.co.jp|P||wheels,tyres
+JPN|Chkk (中央発條)|http://www.chkk.co.jp|P||springs,steering and suspension,brake parts,electronics and sensors
+JPN|CHUYO (中庸スプリング)|http://chuyo.tcp.jp|P||springs,moulds and dies,pressed metal parts
+JPN|Cydnet (千代田工業)|http://www.cydnet.com|P||
+JPN|Chiyoda Manufacturing (千代田製作所)|http://www.chiyoda-mc.co.jp|P||cable harnesses,plastic parts
+JPN|Tsuchiya (槌屋)|http://www.tsuchiya-group.co.jp|P||electronics and sensors,paint and coatings
+JPN|T.RAD (ティラド)|http://www.trad.co.jp|P||cooling and radiators,air conditioning
+JPN|TE (TE Connectivity Japan(同))|http://www.te.com/japan/|P||connectors,pipes,filters,electronics and sensors
+JPN|TBK (ＴＢＫ)|http://www.tbk-jp.com|P||brake parts,cooling and radiators,engine parts,gearbox and driveline
+JPN|TPR (ＴＰＲ)|http://www.tpr.co.jp|P||engine parts,seats,wheels
+JPN|TS Tech (テイ・エステック)|http://www.tstech.co.jp|P|moto|seats,interior trim,plastic parts
+JPN|Tenneco Japan (テネコジャパン)|http://www.tenneco.co.jp|P||shock absorbers,exhaust systems
+JPN|TENSHO Electric Industries (天昇電気工業)|https://www.tensho-plastic.co.jp/|P||body parts,plastic parts
+JPN|D ACT (ディーアクト)|https://www.d-act.co.jp/|P||fuel system,engine parts
+JPN|Denso (デンソー)|http://www.denso.com/jp/ja|P||air conditioning,exhaust systems,fuel system,electronics and sensors
+JPN|Denso Electronics (デンソーエレクトロニクス)|https://www.denso-electronics.com/index.php|P||electronics and sensors
+JPN|Densoo Sankyou (デンソー三共)||P||cooling and radiators
+JPN|TOA Industries (東亜工業)|http://www.toaweb.co.jp|P||steering and suspension
+JPN|Tokaidenso (東海電装)|http://www.tokaidenso.co.jp|P||lights,mirrors
+JPN|Tokai Rika (東海理化)|http://www.tokai-rika.co.jp|P||switches,door and window parts,seat belts and airbags,steering and suspension
+JPN|Tokai Riki (東海理機)|https://www.tokai-riki.co.jp/|P||springs
+JPN|TGK J (東京ガスケット工業)|http://www.tgk-j.co.jp|P||seals and gaskets,pressed metal parts,rubber parts and hoses,plastic parts
+JPN|Tokyo Radiator (東京ラヂエーター製造)|http://www.tokyo-radiator.co.jp|P||cooling and radiators,fuel system
+JPN|Filtration Tokyo Roka Kogyosho (東京濾過工業所)|http://www.tokyoroka.co.jp|P||filters,air conditioning
+JPN|Tokyo Roki (東京濾器)|http://www.roki.co.jp|P||filters,fuel system,plastic parts
+JPN|Toukei (東計電算)|https://www.toukei.co.jp/|P||
+JPN|Togo Seisakusyo (東郷製作所)|http://www.togoh.co.jp|P||springs,plastic parts
+JPN|Global.toshiba (東芝)|https://www.global.toshiba/jp/top.html|P||batteries
+JPN|Toyoelement (東洋エレメント工業)|http://www.toyoelement.co.jp|P|off|filters,fuel system,air conditioning
+JPN|SDD Toyo (東洋金属工業所)|http://sdd-toyo.com|P||hydraulics,rubber parts and hoses,fuel system,pipes
+JPN|Touyou Kougyou (東陽工業)||P||mirrors
+JPN|Toyodenso (東洋電装)|http://www.toyo-denso.co.jp|P||switches,engine parts,exhaust systems,electronics and sensors
+JPN|Web.tfcl (東洋ファスナー)|http://web.tfcl.co.jp|P||forgings,gearbox and driveline
+JPN|Topy (トピー工業)|http://www.topy.co.jp|P||
+JPN|Toyoda Gosei (豊田合成)|http://www.toyoda-gosei.co.jp|P||body parts
+JPN|Toyota Industries (豊田自動織機)|http://www.toyota-shokki.co.jp|B|truck|air conditioning,air compressors and valves,turbochargers,engine parts
+JPN|Toyoda Iron Works (豊田鉄工)|http://www.tiw.co.jp|P||cooling and radiators,brake parts,clutch parts,door and window parts
+JPN|Toyota Boshoku (トヨタ紡織)|https://www.toyota-boshoku.com|P||seats,body parts,interior trim,door and window parts
+JPN|TRIS (トライス)|http://www.tris.co.jp|P||
+JPN|Nssi (中川特殊鋼)|http://www.nssi.co.jp|P||steel,forgings
+JPN|Nagase (長瀬産業)|http://www.nagase.co.jp/|P||plastic parts
+JPN|Najico Spicer (ナジコ・スパイサー)|http://www.najicospicer.co.jp|P||gearbox and driveline,axles
+JPN|Nabtesco Automotive (ナブテスコオートモーティブ)|http://www.nabtesco-automotive.com/|P||brake parts,clutch parts
+JPN|Namitei (ナミテイ)|http://www.namitei.co.jp|P|bus|seat belts and airbags,seats,electronics and sensors,cable harnesses
+JPN|Nishioka Mountain (西岡可鍛工業)|http://www.nishioka-mountain.co.jp|P||engine parts,gearbox and driveline,brake parts
+JPN|Nishikawa RBR (西川ゴム工業)|http://www.nishikawa-rbr.co.jp|P||rubber parts and hoses,plastic parts,seals and gaskets,body parts
+JPN|Nichia (日亜化学工業)|https://www.nichia.co.jp/jp/index.html#content|P||
+JPN|Nichias (ニチアス)|http://www.nichias.co.jp|P||plastic parts,seals and gaskets
+JPN|Nichirin (ニチリン)|http://www.nichirin.co.jp/|P||brake parts,rubber parts and hoses,steering and suspension,air conditioning
+JPN|Nichiro (ＮＩＣＨＩＲＯ)|http://www.nichiro-inc.co.jp|P||filters,fuel system
+JPN|Nikki (ニッキ)|http://www.nikkinet.co.jp|P||electronics and sensors,fuel system
+JPN|Nikko Electric Industry (日興電機工業)|http://www.nikkodenki.co.jp|P||starters and alternators,electric motors,switches
+JPN|NIKKO (ニッコー)|http://www.nikko-corporation.co.jp|P|moto|horns,moulds and dies
+JPN|Gonpw (日産ポンプ製作所)|http://www.GoNPW.com|P||cooling and radiators,clutch parts
+JPN|Nissin Kogyo (日新工業)|http://nissin-kogyo.com|P||pipes,filters,exhaust systems
+JPN|Nisshinbo Brake (日清紡ブレーキ)|http://www.nisshinbo-brake.co.jp/index.html|P||brake parts
+JPN|Nittan|https://www.niv.co.jp|P||engine parts,gearbox and driveline
+JPN|NITTO-KOGYO (日東工業)|http://www.nitto-kogyo.co.jp|P||fuel system,filters,air conditioning
+JPN|Nisseiko (日発精密工業)|http://www.nisseiko.co.jp|P|moto|bolts and nuts,brake parts,springs,connectors
+JPN|NHK Flex (ニッパツフレックス)|https://www.nhkflex-co-ltd.co.jp|P||
+JPN|Nippon Kayaku (日本化薬)|http://www.nipponkayaku.co.jp|P||seat belts and airbags
+JPN|Nippon Gasket (日本ガスケット)|http://www.npgkt.co.jp|P||seals and gaskets,plastic parts,gearbox and driveline
+JPN|Nippon Seiki (日本精機)|http://www.nippon-seiki.co.jp/|P|moto|
+JPN|NSK (日本精工)|http://www.nsk.com/jp/|P||bearings
+JPN|JPN (日本電気)|https://jpn.nec.com|P||
+JPN|Ngkntk (日本特殊陶業)|http://www.ngkntk.co.jp|P||electronics and sensors
+JPN|NHK Spring (日本発条)|http://www.nhkspg.co.jp|P||springs,seats,steering and suspension,pipes
+JPN|Nifco (ニフコ)|http://www.nifco.co.jp|P||plastic parts,bolts and nuts
+JPN|Woodbridgegroup (日本ウッドブリッジ)|https://www.woodbridgegroup.com/|P||seats,interior trim
+JPN|Jcsaircon (日本クライメイトシステムズ)||P||air conditioning
+JPN|JAE (日本航空電子工業)|https://www.jae.com/|P||connectors
+JPN|Nippon Thermostat OF America (日本サーモスタット)|http://www.ntcl.co.jp|P||switches,engine parts,electronics and sensors
+JPN|Enginevalve (日本精機)|https://www.enginevalve.co.jp/japanese/index.html#|P||engine parts
+JPN|Nttoryo (日本特殊塗料)|https://www.nttoryo.co.jp/|P||interior trim
+JPN|Vilene (日本バイリーン)|http://www.vilene.co.jp/|P||interior trim,engine parts,filters,air conditioning
+JPN|Nippon Pakkingu Kougyou (日本パッキング工業)||P||seals and gaskets,pressed metal parts
+JPN|Nippon Flex Controls (日本フレックス工業)|http://www.nichifule.co.jp|P||
+JPN|Nihon Plast (日本プラスト)|http://www.n-plast.co.jp/|P||steering and suspension,wheels,air conditioning,seat belts and airbags
+JPN|Nippon Leakless (日本リークレス工業)|http://www.nlk.co.jp|P||seals and gaskets,seats
+JPN|NVT (日本ヴューテック)|https://www.nvt.co.jp/|P|truck|
+JPN|Newellbrands (ニューウェルブランズ・ジャパン(同))||P||seats
+JPN|Newera (ニューエラー)|http://www.newera.co.jp/|P||switches
+JPN|Nukabe (ヌカベ)|https://www.nukabe.co.jp/|P||gearbox and driveline,engine parts
+JPN|Jp.highly Marelli (ハイリマレリジャパン)|https://jp.highly-marelli.com/|P||air conditioning,air compressors and valves
+JPN|HI-LEX ACT (ハイレックスアクト)|http://www.act.mitsui-kinzoku.co.jp/|P||door and window parts
+JPN|HI-LEX (ハイレックスコーポレーション)|http://www.hi-lex.co.jp|P||door and window parts
+JPN|Hamanakodenso (浜名湖電装)|http://www.hamanakodenso.co.jp|P||horns,electronics and sensors,fuel system,hydraulics
+JPN|Valqua (バルカー)|http://www.valqua.co.jp|P||seals and gaskets,rubber parts and hoses,plastic parts
+JPN|Valeo (ヴァレオジャパン)|http://www.valeo.co.jp|P||air conditioning,air compressors and valves,cooling and radiators,wipers
+JPN|Pioneer (パイオニア)|http://pioneer.jp/|P||
+JPN|Piolax (パイオラックス)|https://www.piolax.co.jp|P||springs,cable harnesses,plastic parts,bolts and nuts
+JPN|PMC Filter (パシフィック工業)|http://www.pmc-filter.jp|P||filters
+JPN|Global Home PATLITE公式ソーシャルメディア PATLITE (パトライト)|http://www.patlite.co.jp|P||lights
+JPN|Panasonic (パナソニック オートモーティブシステムズ)|https://www.panasonic.com/jp/corporate/am.html|P||
+JPN|Hikari Seiko (光精工)|http://www.hikariseiko.com|P||bearings,gearbox and driveline,engine parts
+JPN|Hiruta Kogyo (ヒルタ工業)|http://www.hiruta-kogyo.co.jp|P||axles,brake parts,steering and suspension
+JPN|Piikokku Ko Utsuwa Kougyou (ピーコック濾器工業)||P||filters
+JPN|Feintool (ファインツール・ジャパン)|http://www.feintool.com|P||pressed metal parts,seats,gearbox and driveline,moulds and dies
+JPN|Faltec (ファルテック)|http://www.faltec.co.jp|P||cooling and radiators,body parts
+JPN|Fourin (フォーイン)|https://www.fourin.com/|P||
+JPN|Fukai (深井製作所)|http://www.fukai.co.jp/|P||
+JPN|Fukujukk (福寿工業)|http://www.fukujukk.co.jp|P||gearbox and driveline,electronics and sensors,seat belts and airbags
+JPN|Oozx Fujioozx (フジオーゼックス)|http://www.oozx.co.jp|P||engine parts,seats
+JPN|Fuji Machinery (富士機械)|http://www.fuji-machinery.co.jp|P||gearbox and driveline,steering and suspension
+JPN|Fujikura (フジクラ)|http://www.fujikura.co.jp|P||cable harnesses
+JPN|Fujikura Composites (藤倉コンポジット)|https://www.fujikuracomposites.jp/|P||seals and gaskets,rubber parts and hoses
+JPN|Fujigomu (富士ゴム工業)|https://fujigomu.com/|P||rubber parts and hoses,plastic parts
+JPN|Fuji Seiko (富士精工)|http://www.fuji-seiko.co.jp|P|agri|engine parts,switches,hydraulics
+JPN|Fujitsu (富士通)|http://www.fujitsu.com/jp/|P||
+JPN|Fujitsubo Giken Kogyo (藤壺技研工業)|http://www.fujitsubo.co.jp|P||exhaust systems
+JPN|Fuji Electric (富士電機)|https://www.fujielectric.co.jp/|P||
+JPN|Fuji Buhin Industries (富士部品工業)|http://www.fbk-fuji.co.jp|P||bolts and nuts,plastic parts
+JPN|Fuji Brake Industry (冨士ブレーキ工業)|http://www.fujibrake.co.jp|P||brake parts
+JPN|Fuserashi International Technology (フセラシ)|http://www.fuserashi.com|P||bolts and nuts,forgings
+JPN|Futaba Kogyo (双葉工業)|http://www.y-futaba.co.jp|P||steering and suspension,body parts,pressed metal parts
+JPN|Futaba Industrial (フタバ産業)|http://www.futabasangyo.com|P||exhaust systems,steering and suspension,pipes,axles
+JPN|Futaba S (双葉産業)|https://futaba-s.co.jp/|P||seats,door and window parts,interior trim
+JPN|Fudow (フドー)|https://fudow.co.jp/|P||
+JPN|Furukawa Seibyo (古川精鋲)|http://www.fs-furukawa.co.jp|P||springs,turbochargers,gearbox and driveline
+JPN|Furukawa Electric (古河電気工業)|http://www.furukawa.co.jp|P||cable harnesses,connectors,seat belts and airbags,electronics and sensors
+JPN|Booost|https://booost-tech.com/|P||
+JPN|Press Kogyo (プレス工業)|http://www.presskogyo.co.jp|P|off|frames and chassis,axles,steering and suspension
+JPN|Project MU (プロジェクト・ミュー)|http://www.project-mu.co.jp|P||brake parts
+JPN|Proterial (プロテリアルケーブルソリューションズ)|https://www.proterial.com/|P||brake parts,rubber parts and hoses,electronics and sensors,cable harnesses
+JPN|Penstone (ペンストン)|https://www.penstone.co.jp/index.html|P||glass,mirrors
+JPN|Hoeikogyo (宝栄工業)|http://hoeikogyo.com/|P||body parts,exhaust systems,fuel system,cooling and radiators
+JPN|Hohsei Industrial (豊盛工業)|http://www.hohsei.co.jp/|P||pipes,gearbox and driveline,bolts and nuts
+JPN|Houwa Kougyou (宝和工業)|http://www.houwa-gp.co.jp/|P|moto|seats,interior trim
+JPN|Hosiden America (ホシデン)|http://www.hosiden.co.jp/|P||
+JPN|Horiba (堀場製作所)|http://www.horiba.co.jp|P||
+JPN|HOWA|http://www.howatextile.com|P||interior trim,door and window parts
+JPN|Bonform (ボンフォーム)|https://www.bonform.co.jp/|P||seats
+JPN|Maxell (マクセル)|https://www.maxell.co.jp/|P||batteries,door and window parts
+JPN|Magna International (マグナ・インターナショナル・ジャパン)|http://www.magna.com|P||
+JPN|Yutakagiken (マザーサンユタカ技研)|https://www.yutakagiken.co.jp|P||exhaust systems
+JPN|Matsui Universal Joint (松井製作所)|http://www.matsui-uj.co.jp|P||gearbox and driveline,forgings
+JPN|Matsudadenki (松田電機工業所)|https://matsudadenki.co.jp/|P||switches,pressed metal parts
+JPN|MAENI|https://maeni.co.jp/|P||springs
+JPN|Mkknc (松本興産)|https://mkknc.co.jp|P||electronics and sensors
+JPN|Maftec (マフテック)|https://www.maftec.co.jp/|P||
+JPN|Mabuchi Motor (マブチモーター)|https://www.mabuchi-motor.co.jp/|P||electric motors
+JPN|Marui Industrial (マルイ工業)|http://www.marui-ind.co.jp|P||cooling and radiators
+JPN|Maruko Horn (丸子警報器)|http://www.maruko-horn.co.jp|P||horns
+JPN|Marugo Rubber (丸五ゴム工業)|http://www.marugo-rubber.co.jp|P||rubber parts and hoses,plastic parts
+JPN|Maruyasu Industries (マルヤス工業)|http://www.maruyasu.co.jp|P||brake parts,pipes,fuel system,engine parts
+JPN|Marelli Holdings (マレリ)|https://www.marelli-corporation.com/|P||interior trim,air conditioning,air compressors and valves,cooling and radiators
+JPN|Maromi (マロミ産業)|http://www.maromi.co.jp|P||filters,fuel system
+JPN|Mannoh Industrial (万能工業)|http://www.mannoh.co.jp|P||forgings,machined parts,wheels
+JPN|Jp.mahle (マーレジャパン)|http://www.jp.mahle.com|P||filters,fuel system,plastic parts
+JPN|Mikuni (ミクニ)|http://www.mikuni.co.jp|P||electronics and sensors,fuel system
+JPN|Company.mizushima Kiko (水島機工)|https://company.mizushima-kiko.co.jp/|P||
+JPN|MIK E (ミック電子工業)||P||switches
+JPN|Mitsuiya (三井屋工業)|http://mitsuiya.jp|P||interior trim,seats,plastic parts
+JPN|Mitsuba (ミツバ)||P|moto|wipers,door and window parts,mirrors,lights
+JPN|MHI MTH (三菱重工サーマルシステムズ)|http://www.mhi-mth.co.jp/index.html|P||air conditioning
+JPN|Mitsubishisteel (三菱製鋼)|http://www.mitsubishisteel.co.jp|P||springs,steering and suspension,gearbox and driveline,tyres
+JPN|Mitsubishi Electric (三菱電機)|http://www.MitsubishiElectric.co.jp|P||
+JPN|Mitsubishielectric Mobility (三菱電機モビリティ)|https://www.mitsubishielectric-mobility.com/jp/|P||
+JPN|Mitsubishi Cable (三菱電線工業)|http://www.mitsubishi-cable.co.jp|P||seals and gaskets,cable harnesses
+JPN|MMC (三菱マテリアル)|http://www.mmc.co.jp/|P||electronics and sensors
+JPN|Mitsuya Seiko (三矢精工)|http://www.mitsuya-seiko.co.jp|P||
+JPN|Mitoyonet (ミトヨ)|https://mitoyonet.com|P||air conditioning,rubber parts and hoses,pipes,interior trim
+JPN|Midori ALG (ミドリオートレザー)|https://www.midori-alg.com/|P||seats
+JPN|Minori Industry (三乗工業)|http://www.minori-kogyo.co.jp|P||door and window parts,interior trim,seats
+JPN|Miyaco Brake (ミヤコ自動車工業)|http://www.miyaco-brake.co.jp|P||brake parts,rubber parts and hoses
+JPN|Miyama Electric (ミヤマ電器)|http://www.miyama.co.jp/|P||switches
+JPN|Miyamoto Electric Horn (宮本警報器)|http://www.miyamoto-horn.jp|P||horns,switches,electronics and sensors
+JPN|Musashi OS (武蔵オイルシール工業)|https://www.musashi-os.co.jp/|P||seals and gaskets,engine parts
+JPN|Murakami (村上開明堂)|http://www.murakami-kaimeido.co.jp|P||mirrors
+JPN|Murotech Ohio (ムロコーポレーション)|http://www.muro.co.jp|P||electronics and sensors,seals and gaskets
+JPN|Meiji Flow Systems (メイジフローシステム)|http://www.meiji-rubber.co.jp/mfs|P||brake parts,rubber parts and hoses,fuel system,steering and suspension
+JPN|Meidensha (明電舎)|http://www.meidensha.co.jp/|P||
+JPN|Meidoh (メイドー)|http://www.meidoh.co.jp|P||bolts and nuts,forgings
+JPN|Meiwasangyo (盟和産業)|http://www.meiwasangyo.co.jp|P||interior trim
+JPN|Mems (メルコモビリティーソリューションズ)|https://www.mems.co.jp/|P||air conditioning
+JPN|Moriroku Chemicals (森六)|https://www.moriroku.co.jp/|P||interior trim,body parts
+JPN|Molten (モルテン)|http://www.molten.co.jp|P||rubber parts and hoses,plastic parts
+JPN|Yazaki (矢崎総業)|http://www.yazaki-group.com|P||cable harnesses,connectors
+JPN|Yajima Industry (矢島工業)|http://www.syms.co.jp|P||pressed metal parts
+JPN|Yachiyo (マザーサンヤチヨ・オートモーティブシステムズ)|http://www.yachiyo-ind.co.jp|P||fuel system,plastic parts
+JPN|Yecj (山口電機工業)|http://www.yecj.co.jp|P||switches,lights,plastic parts
+JPN|Yamato Industrial (やまと興業)|http://www.yamato-industrial.co.jp|P|moto|pipes,moulds and dies,lights,plastic parts
+JPN|Yamaha Music Japan (ヤマハ)|https://jp.yamaha.com/|P||
+JPN|UVC (ユニバンス)|https://www.uvc.co.jp|P||gearbox and driveline
+JPN|Unipres (ユニプレス)|http://www.unipres.co.jp|P||pressed metal parts,plastic parts,moulds and dies
+JPN|U Shin (ユーシン)||P||door and window parts,switches,electronics and sensors
+JPN|K Yoshikawa (ヨシカワ)|http://www.k-yoshikawa.net|P||body parts,seats
+JPN|Yorozu (ヨロズ)|http://www.yorozu-corp.co.jp|P||steering and suspension,frames and chassis,axles,brake parts
+JPN|NPR-RIKEN (リケンNPR)|https://www.npr-riken.co.jp/|P||engine parts,seals and gaskets,gearbox and driveline,seats
+JPN|Rhythm Automotive Japan (リズム・オートモーティブ・ジャパン)|http://www.rhythm-mp.co.jp|P||steering and suspension,electronics and sensors
+JPN|Ryobi Group (リョービ)|http://www.ryobi-group.co.jp|P||castings
+JPN|Lead (リード)|http://www.lead.co.jp|P||body parts,brake parts
+JPN|Recaro Automotive (レカロ)|https://www.recaro-automotive.jp/index.php?id=6563&amp;L=3|P||seats
+JPN|Resonac Holdings (レゾナック)|https://www.resonac.com/jp|P||batteries,plastic parts
+JPN|ROKI (ＲＯＫＩ)|http://www.roki-jp.com|P||steering and suspension,engine parts,filters,fuel system
+JPN|Y-tec (ワイテック)|http://www.ytec-gr.co.jp/index.html|P||body parts
+JPN|YP System (ワイピーシステム)|http://www.yp-system.co.jp|P||paint and coatings
+JPN|Waftec (和興フィルタテクノロジー)|http://www.waftec.jp|P||
+JPN|Sanyo Trading (三洋貿易)|https://www.sanyo-trading.co.jp/|P||seats
+JPN|Mitokogyo (水戸工業)|https://www.mitokogyo.co.jp|P||springs,body parts
+JPN|Yuhara (湯原製作所)|https://yuhara.co.jp/|P||pipes,machined parts
+JPN|Kaken ((一財)カケンテストセンター)|https://www.kaken.or.jp/|P||
+JPN|Fuji Press (富士プレス)|https://www.fuji-press.co.jp/|P||lights
+JPN|Nisseig (日精テクノロジー)|https://www.nisseig.com/|P||
+JPN|Mizushima Press (水島プレス工業)|https://www.mizushima-press.co.jp/|P||steering and suspension,gearbox and driveline,door and window parts
+JPN|YUASA (ユアサ工機)|https://www.yuasakk.co.jp/|P||engine parts,gearbox and driveline
+JPN|NOK Group|http://www.nokgrp.com/|P||seals and gaskets
+JPN|Nikkeikin ALMO (日軽金ALMO)|https://www.nikkeikinalmo.co.jp|P||cooling and radiators,castings,steering and suspension
+JPN|Thai Thai Ikeda Kakinuma (池田製作所)|https://www.ikeda-mfg.jp/|P||brake parts,steering and suspension
+JPN|Torii Industrial (鳥居工業)|https://torii-industrial.jp/|P||body parts,wheels,interior trim
+JPN|Sakamotonet (坂本工業)|https://www.sakamotonet.co.jp/|P||exhaust systems,fuel system
+JPN|O-WELL (オーウエル)|http://www.owell.co.jp|P||paint and coatings,electronics and sensors
+JPN|Schaeffler (シェフラージャパン)|http://www.schaeffler.co.jp|P||bearings
+JPN|SHINTO Industrial (滲透工業)|http://www.shinto-lance.co.jp|P||turbochargers
+JPN|JASTI (ジャスティ)|http://www.jasti.co.jp|P||
+JPN|Dana (デーナ・ジャパン)|http://www.dana.co.jp/|P||axles
+JPN|Nippan INC (ニッパン（日発販売）)|http://www.nippan-inc.co.jp|P||springs
+JPN|Eaton (日本イートン(同))|http://www.eaton.jp|P|truck|gearbox and driveline,clutch parts,fuel system,engine parts
+JPN|Hitachi Hightech (日立ハイテクネクサス)|https://www.hitachi-hightech.com/jp/ja/company/group/hnx/|P||electronics and sensors
+JPN|Faurecia (フォルシア・ジャパン)|http://www.faurecia.com|P||
+JPN|Yaskawa Electric (安川電機)|https://www.yaskawa.co.jp/|P||
+JPN|Yokohama Rubber (横浜ゴム)|http://www.yrc.co.jp|P||tyres,wheels,rubber parts and hoses
+JPN|Aoki Seisakujo (青木製作所)|http://www.aoki-seisakujo.co.jp/|B|truck|tankers
+JPN|Inasaka (稲坂歯車製作所)|http://www.inasaka.com/|B|truck|special vehicles
+JPN|INUTSUKA Manufacturing (犬塚製作所)|https://www.inutsuka.co.jp/|B|truck|cranes and lifts
+JPN|Iwasaki Kogyo (岩崎工業)|http://www.iwasaki-kogyo.co.jp/bin/home.php|B|truck|snow equipment
+JPN|Iwafuji Industrial (イワフジ工業)|https://www.iwafuji.co.jp/|B|truck|
+JPN|Kato Works (加藤製作所)|https://www.kato-works.co.jp/|B|truck|cranes and lifts
+JPN|Kanematsu Engineering (兼松エンジニアリング)|https://www.kanematsu-eng.jp/|B|truck|
+JPN|Kyoshin (協伸製作所)|https://kyoshin.com/|B|truck|special vehicles
+JPN|Kyowa Kikai (協和機械製作所)|http://www.kyowa-kikai.co.jp/|B|truck|snow equipment,wing and box bodies,special vehicles
+JPN|Gokou S (互幸産業)|http://www.gokou-s.com/|B|truck|
+JPN|Kodaira Sangyo (小平産業)|http://www.kodaira.co.jp/|B|truck,trailer|dump trucks,trailers,flatbed bodies
+JPN|Truckbus Seibi (彩北自動車整備工場)|https://truckbus-seibi.com/|B|truck|
+JPN|Sankyo MEC (三協メカニック)|http://www.sankyo-mec.jp/|B|truck|
+JPN|GM ICHIHARA Industrial (ジーエムいちはら工業)|https://www.gmichihara.com/|B|truck|fire engines
+JPN|J Seiko (自動車精工)|https://www.j-seiko.com/|B|truck|car carriers
+JPN|Jyonan HD (城南ホールディングス)|http://jyonan-hd.co.jp/|B|truck,trailer|trailers
+JPN|Showa Aircraft Industry (昭和飛行機工業)|http://www.showa-aircraft.co.jp/|B|truck,trailer|tankers,trailers,car carriers
+JPN|Shirakawa I (白川鉄工)|http://www.shirakawa-i.co.jp/|B|truck|
+JPN|Sunmore (サンモア)|http://www.sunmore.net/|B|truck|
+JPN|Suehirojiko (末広自動車工業)|http://www.suehirojiko.co.jp/|B|truck,trailer|dump trucks,trailers
+JPN|Tadano (タダノ)||B|truck|cranes and lifts
+JPN|Tani Kougyou (タニ工業)||B|truck,trailer|flatbed bodies,trailers
+JPN|Tokyosharyo (東京車輌)|http://tokyosharyo.com/index.html|B|truck|cranes and lifts
+JPN|Tonan Kosan (東南興産)||B|truck|tankers
+JPN|Tohatsu (トーハツ)|http://www.tohatsu.co.jp|B|truck|fire engines
+JPN|Nichijo|https://www.nichijo.jp|B|truck|
+JPN|Nikki (日本機械工業)|http://www.nikki-net.co.jp/|B|truck|fire engines
+JPN|Nihonlift (日本リフト)|http://www.nihonlift.jp/|B|truck|
+JPN|Norte (ノルテ)|https://www.norte.cc/|B|truck|waste trucks
+JPN|Hanamidai (花見台自動車)|http://www.hanamidai.co.jp/|B|truck,trailer|car carriers,trailers
+JPN|Hanta Machinery (範多機械)|http://www.hantak.co.jp/|B|truck|
+JPN|Hiab (ヒアブ・ジャパン)|https://www.hiab.com/ja|B|truck|cranes and lifts
+JPN|Fuji Car Manufacturing (富士車輌)|http://www.fujicar.com/|B|truck|waste trucks
+JPN|Howa (豊和工業)|http://www.howa.co.jp/|B|truck|hydraulics,electronics and sensors
+JPN|Maruma (マルマテクニカ)|https://www.maruma.co.jp|B|truck|
+JPN|Mizuho (瑞穂)|http://www.tumuzo.com/|B|truck|
+JPN|Morita Econos (モリタエコノス)|http://www.morita-econos.com/|B|truck|waste trucks
+JPN|Yano Special Vehicle (矢野特殊自動車)|http://www.yano-body.co.jp/|B|truck,trailer|refrigerated bodies,tankers,car carriers,special vehicles
+JPN|Yoshitani Kikai (吉谷機械製作所)|https://www.yoshitani-kikai.co.jp/|B|truck|fire engines
+JPN|Aska ACG (飛鳥特装)|https://www.aska-acg.com/aska-motor|B|truck|fire engines,snow equipment,special vehicles
+JPN|Isuzu Body (いすゞ車体)|https://www.isuzubody.co.jp|B|truck|special vehicles
+JPN|Izumishatai (イズミ車体製作所)|https://izumishatai.co.jp/|B|truck|ambulances,wheelchair vehicles,special vehicles
+JPN|Iwado (岩戸工業)|http://www.iwado.co.jp|B|truck|buses
+JPN|Vantech (ＶＡＮＴＥＣＨ)|https://www.vantech.jp/|B|truck,trailer|camper vans,trailers
+JPN|VI Crew (ヴィ・クルー)|http://vi-crew.co.jp/|B|truck|buses
+JPN|Elegant Design (エレガント デザイン)|https://elegant-design.co.jp/|B|truck|wing and box bodies,buses,special vehicles
+JPN|AWK (オートワークス京都)|http://www.awk.co.jp/|B|truck|ambulances,special vehicles
+JPN|Owarishatai (尾張車体工業)|http://www.owarishatai.jp/|B|truck|car carriers,special vehicles
+JPN|Kasutani Seisakusho (糟谷製作所)||B|truck|special vehicles
+JPN|Kansai Auto (関西オートサービス)|http://kansai-auto.co.jp/|B|truck|
+JPN|Kyowa FRP (キョーワ)|https://kyowa-frp.jp/|B|truck|car carriers
+JPN|Kurata (クラタ)|http://www.kurata-co.jp/|B|truck|ambulances
+JPN|KMO Body (ケイエムオー)|https://www.kmo-body.co.jp/|B|truck|
+JPN|Koushin CAR (光伸)|http://koushin-car.com/|B|truck|ambulances,special vehicles
+JPN|Konobody (河野ボデー製作所)|http://www.konobody.co.jp/|B|truck|fire engines,refrigerated bodies,wing and box bodies
+JPN|Kowatech (コーワテック)|http://www.kowatech.co.jp|B|truck|
+JPN|Sapporo Body (札幌ボデー工業)||B|truck|ambulances
+JPN|Sanypet (サニーペット)|http://www.sanypet.co.jp/|B|truck|
+JPN|Shisukomu (シスコム)||B|truck|car carriers
+JPN|Shoden (松電通信)|http://shoden.jp/|B|truck|
+JPN|R.goope (西南自動車工業)|https://r.goope.jp/seinan/|B|truck|
+JPN|T a k a n o w o r k  ’  s ( T A K A N O   W O R K ’ S ) (T A K A N O W O R K ’ S||B|truck|car carriers
+JPN|Takeuchi Body (竹内ボデー工場)|http://www.takeuchi-body.co.jp/|B|truck|wheelchair vehicles,special vehicles
+JPN|Syatai (中京車体工業)|http://www.syatai.jp/|B|truck|wheelchair vehicles,fire engines
+JPN|Tsb1972 (坪井特殊車体)|http://www.tsb1972.co.jp/|B|truck|fire engines
+JPN|DNK Nichibi (ディ・エヌ・ケー)|http://www.dnk-nichibi.co.jp/|B|truck|buses
+JPN|Develo Group (デベロテクノ)|https://develo-group.co.jp/|B|truck|
+JPN|TOY Factory (トイファクトリーインターナショナル)|http://www.toy-factory.jp/|B|truck|camper vans
+JPN|Toukai Utility Motor (東海特装車)|https://www.tum.co.jp/|B|truck|wing and box bodies,refrigerated bodies,wheelchair vehicles
+JPN|Tokyu Techno System (東急テクノシステム)|https://www.tokyu-techno.co.jp|B|truck|wheelchair vehicles
+JPN|Toutoku (東京特殊車体)|http://www.toutoku.co.jp/|B|truck|
+JPN|Tonox (トノックス)||B|truck|special vehicles,fire engines
+JPN|Toyota CD (トヨタカスタマイジング＆ディベロップメント)|http://www.toyota-cd.co.jp/|B|truck|ambulances
+JPN|Toyota Auto Body (トヨタ車体)|http://www.toyota-body.co.jp/|B|truck,bus|wing and box bodies,special vehicles,wheelchair vehicles
+JPN|Torabasu (トラバス)||B|truck|car carriers
+JPN|Nakakita Shatai Kousakusho (中北車体工作所)||B|truck|wheelchair vehicles
+JPN|Nutsrv (ナッツ)|https://nutsrv.co.jp/|B|truck|camper vans
+JPN|Nishitetsu Auto Body Tech (西鉄車体技術)|https://www.nabt.co.jp/|B|truck|buses
+JPN|Autech (日産モータースポーツ＆カスタマイズ)|http://www.autech.co.jp/|B|truck|wheelchair vehicles
+JPN|Nippon Tokushu Body (日本特種ボディー)|https://ntbcamp.co.jp/|B|truck|camper vans
+JPN|NO GU CHI (野口自動車)||B|truck|special vehicles
+JPN|Hayashida.p2.weblife.me (林田製作所)|http://hayashida.p2.weblife.me/|B|truck|
+JPN|Fuji Shiito (富士シート)||B|truck|special vehicles
+JPN|Fujishokai (不二商会)|http://www.fujishokai.jp/|B|truck|special vehicles
+JPN|TS F (マジカル・テクニカ)|https://www.ts-f.co.jp/|B|truck|wing and box bodies,buses,special vehicles
+JPN|Mazda Eandt (マツダＥ＆Ｔ)|https://www.mazda-eandt.co.jp/|B|truck|wheelchair vehicles,cranes and lifts
+JPN|Nissin APD (ミクニライフ＆オート)||B|truck|wheelchair vehicles
+JPN|Mei Kuuji Dousha (名空自動車)||B|truck|cranes and lifts
+JPN|Meijibody (名自車体)|http://meijibody.co.jp/|B|truck|
+JPN|Yashika (ヤシカ車体)|https://yashika.jp/|B|truck|special vehicles
+JPN|Yanasetech (ヤナセテック)||B|truck|special vehicles
+JPN|Yamakawa Jidousya (山川自動車)|http://yamakawa-jidousya.com/|B|truck|car carriers,fire engines
+JPN|119yamazaki (山﨑自動車)|http://119yamazaki.co.jp/|B|truck|fire engines
+JPN|Rotas RV Sales (ロータスＲＶ販売)|https://www.rotas-rv.co.jp/|B|truck|ambulances
+JPN|Wako Industry (和光工業)|https://wako-industry.co.jp/|B|truck|cranes and lifts
+JPN|Aizawa Body (相沢自動車ボデー工場)|http://www.aizawa-body.com/|B|truck|flatbed bodies,wing and box bodies
+JPN|Aibaworks (アイバワークス)|https://www.aibaworks.co.jp/|B|truck|car carriers,snow equipment
+JPN|IVIX (アイビックス)|http://www.ivix-body.co.jp/|B|truck|flatbed bodies,car carriers,refrigerated bodies,wing and box bodies
+JPN|Asia Industry (アジア工業)|http://www.asia-industry.jp/|B|truck|car carriers,flatbed bodies
+JPN|Atago-Body (愛宕自動車工業)|https://atago-body.co.jp/|B|truck|car carriers,flatbed bodies
+JPN|Alside1 (アルサイド工業)|https://www.alside1.com/|B|truck|flatbed bodies,wing and box bodies
+JPN|Awajibody (淡路ボデー工業)|http://awajibody.com/|B|truck|flatbed bodies
+JPN|Ikariya Jidousha Kougyou (碇谷自動車工業)||B|truck|flatbed bodies
+JPN|Isono Body (いそのボデー)|http://www.isono-body.co.jp/|B|truck|door and window parts
+JPN|Ichikawa Jidousha Bodee (市川自動車ボデー)||B|truck|flatbed bodies,wing and box bodies,refrigerated bodies,car carriers
+JPN|Izumi Automobile (いづみ自動車)|https://www.izumi-automobile.jp/|B|truck|flatbed bodies,tankers
+JPN|WING (ウイング)|https://wing-truck.com/|B|truck,trailer|flatbed bodies,wing and box bodies,car carriers,special vehicles
+JPN|Usuibody (ウスイ)|http://usuibody.jp/|B|truck|flatbed bodies
+JPN|Www5d.biglobe (エイシン車体工業)|http://www5d.biglobe.ne.jp/~eishin/|B|truck|
+JPN|Nittsushoji (ＮＸ商事)||B|truck,trailer|trailers,special vehicles
+JPN|Ohue Body (大上自動車工業)|http://www.ohue-body.jp/|B|truck|flatbed bodies
+JPN|Otsuka Jk.sakura (大塚自動車工業)|http://www.otsuka-jk.sakura.ne.jp/|B|truck|flatbed bodies,car carriers,cranes and lifts,special vehicles
+JPN|OTS TB (オーティーエス)|http://www.ots-tb.com/|B|truck|flatbed bodies,special vehicles,wing and box bodies
+JPN|Okayo (岡山熔接所)|http://www.okayo.net/|B|truck|flatbed bodies,wing and box bodies
+JPN|Osakabejikou (オサカベ自動車工業)|http://osakabejikou.com/|B|truck|flatbed bodies
+JPN|Odagiri Body (小田切車体)|https://www.odagiri-body.net/|B|truck|car carriers
+JPN|Kashima Asahi Car Body (鹿島旭自動車ボデー)|https://www.asahi-body.com/|B|truck|flatbed bodies,wing and box bodies,car carriers
+JPN|Kansha (カンシャ)|https://kanshabody.jp/|B|truck|flatbed bodies,car carriers
+JPN|Kitakantojikou (北関東自動車工業)|http://www.kitakantojikou.co.jp/|B|truck|flatbed bodies,wing and box bodies
+JPN|Kido Sharyou Kougyou (キド車輌工業)||B|truck|flatbed bodies,car carriers
+JPN|Truck Body (共立工業)|http://www.truck-body.jp/|B|truck|flatbed bodies,refrigerated bodies,wing and box bodies,car carriers
+JPN|Kyowa JK (協和自工)|https://kyowa-jk.com/|B|truck|
+JPN|Gunji Shatai (郡司車体)||B|truck|flatbed bodies,wing and box bodies,refrigerated bodies
+JPN|Gunma Shatai (群馬車体)||B|truck|flatbed bodies
+JPN|Kmwing (Ｋ・Ｍウイング)|http://www.kmwing.com/|B|truck,trailer|dump trucks,trailers
+JPN|Saitama Jidousha Kougyou (埼玉自動車工業)||B|truck|flatbed bodies
+JPN|Sagami Body (相模ボデー)|http://www.sagami-body.co.jp/|B|truck|flatbed bodies,wing and box bodies
+JPN|SATO (サトウ)|https://satou-wb.com/|B|truck|flatbed bodies
+JPN|Sanics Sendai (サニックス仙台)|https://sanics-sendai.com/|B|truck|flatbed bodies
+JPN|Hiratec (サンエー)|http://www.hiratec.co.jp/|B|truck|flatbed bodies
+JPN|Mitsuhisa Jidousha Kougyou (三久自動車工業)||B|truck|flatbed bodies
+JPN|Shinanosyatai (信濃車体製作所)|http://www.shinanosyatai.co.jp/|B|truck|flatbed bodies,wing and box bodies
+JPN|Shouwa Shatai Kougyou (昭和車体工業)||B|truck|flatbed bodies
+JPN|Shinseibody.sub (新生自動車工業)|https://shinseibody.sub.jp/|B|truck|flatbed bodies,car carriers,wing and box bodies
+JPN|Shinmei Industry (新明工業)|https://www.shinmei.co.jp/|B|truck|car carriers,special vehicles
+JPN|Sugawa (須河車体)|http://www.sugawa.co.jp/|B|truck|car carriers
+JPN|Sonoibody (園井ボデー工業)|http://sonoibody.info|B|truck|flatbed bodies,wing and box bodies,car carriers,wheelchair vehicles
+JPN|Takasaki Sharyou Seibi (高崎車輌整備)||B|truck|flatbed bodies
+JPN|Tsukasa Body (司工業)||B|truck|flatbed bodies
+JPN|T Trust.toyama (T.トラスト)|http://www.t-trust.toyama.jp|B|truck|flatbed bodies
+JPN|TBM Body (ティービーエム)|https://tbm-body.jp/|B|truck|flatbed bodies
+JPN|Toabody (東亜自動車工業)|http://www.toabody.co.jp/|B|truck,trailer|dump trucks,special vehicles,trailers
+JPN|Toyobody (東洋ボデー)|http://www.toyobody.co.jp/|B|truck|flatbed bodies,wing and box bodies
+JPN|Toowa・ Jikou (トーワ・自工)||B|truck,trailer|dump trucks,trailers,flatbed bodies
+JPN|Nagoya Body (名古屋ボデー)|http://nagoyabody.jp/|B|truck|
+JPN|Nissei Motors (日成自動車)|https://www.nissei-motors.co.jp/|B|truck|special vehicles
+JPN|Hashi Body (橋自動車工業所)|http://hashi-body.jp/|B|truck|flatbed bodies
+JPN|Hamana Works (浜名ワークス)|http://www.hamana-works.co.jp/|B|truck,trailer|wing and box bodies,car carriers,special vehicles,trailers
+JPN|Hara Jidousha Bodee Kougyou (原自動車ボデー工業)||B|truck|flatbed bodies
+JPN|Bigblack1904 (ビッグブラックス)|https://bigblack1904.com/|B|truck|flatbed bodies,special vehicles
+JPN|V BS (ビューテックバスサービス)|https://v-bs.co.jp/|B|truck|buses,special vehicles
+JPN|Phoenix (フェニックス工業)|https://www.phoenix-co.net/|B|truck|flatbed bodies
+JPN|Fujishatai (富士車体工業)|http://fujishatai.com/|B|truck|flatbed bodies,wing and box bodies
+JPN|Fujitabody (フジタ自動車工業)|http://fujitabody.co.jp/|B|truck|dump trucks
+JPN|Hosoyashatai (細谷車体工業)|http://hosoyashatai.co.jp/|B|truck|car carriers
+JPN|Honjo AUTO-BODY (本所自動車工業)|http://www.honjo-body.co.jp/|B|truck,trailer|flatbed bodies,car carriers,wing and box bodies,trailers
+JPN|Matsusaka Jidousha Kougyou (松阪自動車工業)||B|truck|flatbed bodies,car carriers
+JPN|Maruyasu G (丸安)|http://www.maruyasu-g.co.jp/|B|truck|wing and box bodies,flatbed bodies
+JPN|Maruyamass (丸山車体製作所)|https://www.maruyamass.co.jp/|B|truck|
+JPN|Navida (美川ボデー)|https://www.navida.ne.jp/snavi/100299_1.html|B|truck|flatbed bodies,wing and box bodies
+JPN|Meidai (メイダイ)|http://www.meidai-net.co.jp/|B|truck|flatbed bodies
+JPN|Motegi Tekkousho (茂木鉄工所)||B|truck|flatbed bodies
+JPN|Yaginuma Body (柳沼ボデー工場)|https://yaginuma-body.jp/|B|truck|car carriers,buses,wing and box bodies,special vehicles
+JPN|Yamamoto Body (山本車体工業)|http://www.yamamoto-body.co.jp/|B|truck|flatbed bodies,car carriers
+JPN|Yokohama Sharyo (横浜車輌工業)|https://yokohama-sharyo.co.jp/corporate/|B|truck|special vehicles
+JPN|Yokkaichi Body (四日市車体工業)|https://www.yokkaichi-body.com/|B|truck|flatbed bodies
+JPN|Retrus (リトラス)|http://www.retrus.co.jp/|B|truck|flatbed bodies,car carriers
+JPN|EA (永光自動車工業)|http://www.ea-net.co.jp/|B|truck|special vehicles
+JPN|SG Motors (ＳＧモータース)|https://www.sg-motors.co.jp/|B|truck|wing and box bodies
+JPN|Kamei Kuikkusaabisu (亀井クイックサービス)||B|truck|wing and box bodies
+JPN|Kantou (関東工業)|https://kantou-ind.co.jp/|B|truck|refrigerated bodies
+JPN|Kitamurass (北村製作所)|http://www.kitamurass.co.jp/|B|truck|wing and box bodies,refrigerated bodies,cranes and lifts
+JPN|Shinsei (シンセイ)|http://www.shinsei-no1.co.jp/|B|truck|flatbed bodies,wing and box bodies,car carriers,wheelchair vehicles
+JPN|Suzuvan (仙台鈴木自動車工業)|http://www.suzuvan.co.jp|B|truck|refrigerated bodies,wing and box bodies
+JPN|Daiichi-Body (第一ボデー)|http://www.daiichibody.co.jp/|B|truck|wheelchair vehicles
+JPN|Takekoshi Kougyou (竹腰工業)||B|truck|special vehicles,cranes and lifts
+JPN|Tama Tokusou Saabisu (多摩特装サービス)||B|truck|special vehicles
+JPN|Coldstar (東光冷熱エンジニアリング)|http://www.coldstar.co.jp/|B|truck|refrigerated bodies
+JPN|Topre (東プレ)|http://www.topre.co.jp/|B|truck|refrigerated bodies
+JPN|Tobishima Body Industry (飛島車体工業)|https://tobishima-body.jp/|B|truck|refrigerated bodies,wing and box bodies
+JPN|Trantechs (トランテックス)|http://www.trantechs.co.jp/|B|truck|wing and box bodies,refrigerated bodies,flatbed bodies
+JPN|NAKAMUMRA Body (中村ボデー)|http://www.nakamura-body.com/|B|truck|flatbed bodies,wing and box bodies,wheelchair vehicles
+JPN|Hokkaido Shatai (北海道車体)|https://hokusha.jp/|B|truck,trailer|wing and box bodies,refrigerated bodies,flatbed bodies,trailers
+JPN|Maeda Bodee Kougyou (前田ボデー工業)||B|truck|cranes and lifts,wing and box bodies
+JPN|Jabia (ヤイズボデー工業)||B|truck|refrigerated bodies,wing and box bodies
+JPN|Rccc (菱重コールドチェーン)|https://www.rccc.co.jp/|B|truck|refrigerated bodies
+JPN|Toyo Trailer (トーヨートレーラー)|http://www.toyo-trailer.co.jp/|B|trailer|trailers,car carriers,tankers
+JPN|Trailer House (トレーラーハウスデベロップメント)|http://www.trailer-house.co.jp/|B|trailer|trailers
+JPN|N Sharyo (日本車輌製造)|http://www.n-sharyo.co.jp/|B|trailer|tankers,trailers
+JPN|Gifubody (岐阜車体工業)|http://www.gifubody.co.jp/|B|bus|
+JPN|Toyota Kyushu (トヨタ自動車九州)|http://www.toyota-kyushu.com/|B|bus|
+JPN|Toyota EJ (トヨタ自動車東日本)|http://www.toyota-ej.co.jp/index_top.html|B|bus|
+JPN|Nissan Shatai (日産車体)|http://www.nissan-shatai.co.jp/|B|bus,truck|
+JPN|Fuso BUS|https://www.mfbm-bus.com/company.html|P|truck|buses
+KOR|Kunhwa (건화산업)|https://www.kunhwa.co.kr/|P||engine parts,rubber parts and hoses
+KOR|Kyungki (경기산업)|https://www.kyungki.co.kr/|P||frames and chassis
+KOR|Kyungshin (경신)|https://www.kyungshin.co.kr/|P||cable harnesses
+KOR|KC (경창산업)|https://www.kc.co.kr/|P||cable harnesses
+KOR|Keyyang (계양정밀)|https://www.keyyang.co.kr/|P||turbochargers
+KOR|Gwangseonggigong (광성기공)||P||exhaust systems,pipes
+KOR|Belite (광성기업)|https://www.belite.co.kr/|P||interior trim
+KOR|Kwangjin (광진상공)|https://www.kwangjin-kr.com/|P||door and window parts
+KOR|Guyoungtech (구영테크)|https://www.guyoungtech.com/|P||engine parts,rubber parts and hoses
+KOR|KDG (극동가스케트공업)|https://www.kdg.co.kr/|P||seals and gaskets
+KOR|Kumpa (금파)|https://www.kumpa.com/|P||air conditioning,pipes
+KOR|Kumhoht (금호에이치티)|https://www.kumhoht.co.kr/|P||lights
+KOR|Nynexmo (남양넥스모)|https://www.nynexmo.com/|P||steering and suspension
+KOR|Naceko (네이스코)|https://www.naceko.com/|P||batteries,cable harnesses
+KOR|Nifco Korea (니프코코리아)|https://www.nifco.co.kr/|P||plastic parts,bolts and nuts
+KOR|Da21c (다성)||P||cross member
+KOR|Daedongmetals (대동금속)|https://www.daedongmetals.co.kr/|P||engine parts
+KOR|HI LEX (대동도어)|https://www.hi-lex.co.kr/|P||door and window parts
+KOR|Ddmvs (대동모벨시스템)|https://www.ddmvs.com/|P||door and window parts,electric motors
+KOR|DDS (대동시스템)|https://www.dds.co.kr/|P||cable harnesses
+KOR|Daesolausys (대솔오시스)|https://www.daesolausys.com/|P||interior trim
+KOR|DAE Seung (대승)|https://www.dae-seung.co.kr/|P||gearbox and driveline
+KOR|Dwku (대원강업)|https://www.dwku.com/|P||springs,seats
+KOR|Dwsu (대원산업)|https://www.dwsu.co.kr/|P||seats
+KOR|Daewon Precision Industrial (대원정밀공업)|https://www.dwjm.co.kr/|P||seats
+KOR|Kores21 (대주코레스)||P||door and window parts
+KOR|Daeji (대지오토모티브)|https://www.daeji.co.kr/|P||catalytic converter
+KOR|Tcic (대철)|https://www.tcic.co.kr/|P||engine parts
+KOR|Dhsol (대한솔루션)|https://www.dhsol.com/|P||interior trim
+KOR|Korearing (대한이연)|https://www.korearing.com/|P||engine parts
+KOR|Van.daeho403.ck (대호기계공업)||P||wheels
+KOR|Dhrnt (대흥알앤티)|https://www.dhrnt.com/|P||steering and suspension,rubber parts and hoses
+KOR|Duckyang (덕양산업)|https://www.duckyang.co.kr/|P||cockpit module
+KOR|Duck IL Korea (덕일산업)|https://www.duck-il.com/|P||switches
+KOR|Deltacast (델타캐스트)|https://www.deltacast.co.kr/|P||brake parts,body parts
+KOR|Dongnamjeongmil (동남정밀)||P||engine parts,body parts
+KOR|Dongbo Industrial (동보)|https://www.dongbo.com/|P||gearbox and driveline,fuel system
+KOR|Dsmt (동서기공)|https://www.dsmt.co.kr/|P||engine parts,frames and chassis
+KOR|Dongseopedeoleolmogul (동서페더럴모굴)||P||engine parts
+KOR|Dongseonggeumsog (동성금속)||P||bearings
+KOR|Dongah Manufacturing (동아공업)|https://www.edmc.co.kr/|P||seals and gaskets
+KOR|Dongah21 (동아전장)||P||brush holder
+KOR|Dasco (동아특수정밀)|https://www.dasco.co.kr/|P||door and window parts
+KOR|Dascochem (동아특수화학)|https://www.dascochem.co.kr/|P||anti freeze
+KOR|Dacm (동아화성)|https://www.dacm.com/|P||seals and gaskets,rubber parts and hoses
+KOR|Dypiston (동양피스톤)|https://www.dypiston.co.kr/|P||engine parts
+KOR|Dongwon Mobility (동원금속)|https://www.dwmic.com/|P||door and window parts,frames and chassis
+KOR|Dongilsaneobsa (동일산업사)||P||seats
+KOR|Dongjinco (동진정공)|https://dongjinco.com/|P||wipers
+KOR|Dhmetal21 (동해금속)|https://www.dhmetal21.com/|P||frames and chassis,body parts
+KOR|Donghee Holdings (동희산업)|https://www.donghee.co.kr/|P||fuel system,steering and suspension
+KOR|Dssbt (두성에스비텍)|https://www.dssbt.com/|P||brake parts
+KOR|Idual (두올)|https://www.idual.co.kr/|P||seats
+KOR|DRB Automotive (디알비오토모티브)|https://www.drb-automotive.com/automotive/|P||w/strip, v-belt
+KOR|Draxion (디알액시온)|https://www.draxion.co.kr/|P||engine parts
+KOR|Dhautoware (디에이치오토웨어)|https://www.dhautoware.co.kr/|P||car audio
+KOR|Dmcmotors (디엠씨)|https://www.dmcmotors.co.kr/|P||rubber parts and hoses
+KOR|Dkmotors (디케이모터스)|https://www.dkmotors.kr/|P||gearbox and driveline
+KOR|Dkaustech (디케이오스텍)|https://www.dkaustech.com/|P||exh, manifold
+KOR|Luxconn (럭스콘테크놀로지)||P||door and window parts,connectors
+KOR|Leehan (리한)|https://www.leehan.com/|P||fuel system,filters
+KOR|Mann Hummel (만앤휴멜코리아)|https://www.mann-hummel.com/|P||filters
+KOR|Mjpc (명진정공)|https://www.mjpc.co.kr/|P||electronics and sensors
+KOR|Myunghwa (명화공업)|https://www.myunghwa.com/|P||brake parts
+KOR|Motonic (모토닉)|https://www.motonic.com/|P||lpi system, oil pump
+KOR|Miraemotors (미래)|https://www.miraemotors.com/|P||batteries
+KOR|Bandokorea (반도코리아)|https://www.bandokorea.co.kr/|P||timing belt
+KOR|KR-ko Webasto (베바스토코리아홀딩스)|https://www.webasto-comfort.com/ko-kr/|P||sun roof
+KOR|Benda (벤다선광공업)|https://www.benda.co.kr/|P||wheels,gearbox and driveline
+KOR|Bumi (부미)|https://bumi.co.kr/|P||seals and gaskets
+KOR|Bmfoundry (비엠금속)|https://www.bmfoundry.com/|P||brake parts
+KOR|Vitesco Technologies (비테스코테크놀로지스코리아)|https://www.vitesco-technologies.com/|P||fuel system
+KOR|Samkong (삼공전기공업)|https://www.samkong.co.kr/|P||lights
+KOR|Samkee (삼기)|https://www.samkee.com/|P||engine parts,body parts
+KOR|Samkijack.en.ec21 (삼기산업)|https://samkijack.en.ec21.com/|P||jack
+KOR|Sambomotors (삼보모터스)|https://www.sambomotors.co.kr/|P||air conditioning,pipes
+KOR|Samsungind (삼성공업)|https://www.samsungind.com/|P||inner race
+KOR|Samsong (삼송)|https://www.samsong.co.kr/|P||seat belts and airbags
+KOR|Esamshin (삼신화학공업)|https://esamshin.com/|P||cooling and radiators
+KOR|Swen (삼우기업)|https://www.swen.co.kr/|P||engine parts
+KOR|SW AFT (삼웅에이에프티)|https://www.sw-aft.com/|P||gearbox and driveline
+KOR|Swspring (삼원정공)|https://www.swspring.co.kr/|P||springs
+KOR|Samicklms (삼익키리우)||P||brake parts
+KOR|Samjinnut (삼진정공)|https://www.samjinnut.co.kr/|P||bolts and nuts
+KOR|Sangsin (상신브레이크)|https://www.sangsin.com/|P||brake parts
+KOR|Saehani (새한산업)|https://www.saehani.com/|P||under cover
+KOR|Seoyoneh (서연이화)|https://www.seoyoneh.com/|P||door and window parts,interior trim,seats
+KOR|Seoul Precision (서울정밀)|https://www.krsp.co.kr/|P||t/m case
+KOR|Sicast (서일캐스팅)||P||air compressors and valves,pressed metal parts
+KOR|Seojin (서진산업)|https://www.seojin.com/|P||frames and chassis
+KOR|Secoautomotive (서진오토모티브)|https://www.secoautomotive.com/|P||clutch parts,wheels
+KOR|Seojincam (서진캠)|https://www.seojincam.com/|P||gearbox and driveline
+KOR|Sunildyfas (선일다이파스)|https://www.sunildyfas.com/|P||bolts and nuts
+KOR|Swhitech (성우하이텍)|https://www.swhitech.com/|P||door and window parts,body parts
+KOR|Seonghyeobgongeob (성협공업)||P||pillar
+KOR|Saedong (세동)|https://www.saedong.co.kr/|P||door and window parts
+KOR|Smautoparts (세명기업)|https://www.smautoparts.com/|P||engine parts,rubber parts and hoses
+KOR|SE WON (세원정공)|https://www.se-won.co.kr/|P||cross member
+KOR|Sjku (세종공업)|https://www.sjku.co.kr/|P||exhaust systems,pipes
+KOR|Sehwamis (세화오토모티브)|https://www.sehwamis.com/|P||door and window parts
+KOR|Schaeffler (셰플러코리아)|https://www.schaeffler.kr/|P||bearings
+KOR|Cygnusltd (시그너스정공)|https://www.cygnusltd.com/|P||axles
+KOR|Dsmc (시스트로)|https://www.dsmc.co.kr/|P||gearbox and driveline
+KOR|Swmec (신우기전)|https://swmec.com/|P||lights
+KOR|Springfastners (신흥정공)|https://www.springfastners.com/|P||washer
+KOR|Cymyutec (씨와이뮤텍)|https://www.cymyutec.co.kr/|P||synchronizer ring
+KOR|CTR (씨티알)|https://www.ctr.co.kr/|P||tie rod & end
+KOR|Sinteron (씬터온)|https://www.sinteron.com/|P||connecting rod
+KOR|Aia21 (아이아)|https://www.aia21.co.kr/|P||body parts,engine parts,rubber parts and hoses
+KOR|Iwin (아이윈)||P||seats,air conditioning
+KOR|Wamc (아진산업)||P||fender apron
+KOR|Anjun (안전공업)|https://anjun.net/|P||engine parts
+KOR|Aenkeidissi (앤케이디씨)||P||rack housing
+KOR|Snsinc (에스앤에스아이앤씨)|https://www.snsinc.co.kr/|P||
+KOR|Slworld (에스엘)|https://www.slworld.com/|P||lights
+KOR|Smbexel (에스엠벡셀)|https://www.smbexel.com/|P||cooling and radiators
+KOR|SMR Automotive (에스엠알오토모티브모듈코리아)|https://www.smr-automotive.com/|P||mirrors
+KOR|SJM (에스제이엠)|https://www.sjmflex.com/|P||bellows
+KOR|Splautom (에스피엘)|https://www.splautom.com/|P||air conditioning
+KOR|ECO Plastic (에코플라스틱)|https://www.eco-plastic.com/|P||body parts
+KOR|Nvhkorea (엔브이에이치코리아)|https://www.nvhkorea.co.kr/|P||interior trim
+KOR|Nsat (엔에스오토텍)|https://www.nsat.co.kr/|P||body parts
+KOR|LS Automotive Technologies (엘에스오토모티브테크놀로지스)|https://www.lsautomotive.com/|P||switches
+KOR|Infraauto (엠알인프라오토)|https://www.infraauto.com/|P||seats
+KOR|YS (영신정공)|https://www.ys-kr.com/|P||
+KOR|Youngshinautomotive (영신오토모티브)|https://www.youngshinautomotive.com/|P||seals and gaskets
+KOR|Youngwan (영완)|https://www.youngwan.com/|P||bolts and nuts
+KOR|Yjmobility (영진정공)|https://yjmobility.com/|P||synchronizer ring
+KOR|Y Poong (영풍기계)|https://www.y-poong.co.kr/|P||body parts
+KOR|Youngwire (영흥)|https://www.youngwire.com/|P||springs
+KOR|OTO (오토인더스트리)|https://www.oto.kr/|P||gearbox and driveline
+KOR|Autogen (오토젠)|https://www.autogen.kr/|P||center pillar
+KOR|Coldforging (온이스)|https://www.coldforging.co.kr/|P||engine parts,springs,gearbox and driveline
+KOR|Waiem (와이엠)||P||bolts and nuts
+KOR|Woory (우리산업)|https://www.woory.com/|P||shock absorbers
+KOR|Wooshin (우신공업)|https://www.wooshin.net/|P||exhaust systems,pipes
+KOR|Wwooshin (우신산업)|https://www.wwooshin.co.kr/|P||fuel system
+KOR|Wooshinss (우신세이프티시스템)|https://www.wooshinss.com/|P||seat belts and airbags
+KOR|Wooyoung (우영산업)|https://www.wooyoung-ind.co.kr/|P||door and window parts
+KOR|Wojmec (우주기전)||P||body parts,gearbox and driveline
+KOR|Wooju (우주산업)||P||brake parts
+KOR|Ngkntk (우진공업)|https://www.ngkntk.co.kr/|P||electronics and sensors
+KOR|WOO Chang (우창정기)|https://www.woo-chang.com/|P||key set
+KOR|Unick (유니크)|https://www.unick.co.kr/|P||engine parts
+KOR|Unitech (유니테크)|https://unitechcorp.com/|P||sealant
+KOR|YURA (유라코퍼레이션)|https://www.yuracorp.co.kr/index.jsp/|P||cable harnesses
+KOR|Yuratech (유라테크)|https://www.yuratech.co.kr/|P||spark plug, ignition coil
+KOR|Yuraharness (유라하네스)|https://www.yuraharness.co.kr/|P||cable harnesses
+KOR|YPR (유성기업)|https://www.ypr.co.kr/|P||engine parts
+KOR|Ysptech (유신정밀공업)|https://www.ysptech.com/|P||retainer ring, drive plate
+KOR|Yooilrubber (유일고무)|https://www.yooilrubber.com/|P||seals and gaskets
+KOR|Yungjin (융진기업)|https://www.yungjin.net/|P||exhaust systems
+KOR|21gear (이십일세기기업)||P||engine parts,gearbox and driveline
+KOR|Shinwootoptech (이원 머티리얼즈)||P||engine parts
+KOR|E Wons (이원솔루텍)|https://www.e-wons.com/|P||gearbox and driveline
+KOR|LWP (이원정공)|https://www.lwp.co.kr/|P||auto tensioner
+KOR|Ewonseat (이원컴포텍)|https://www.ewonseat.com/|P||seats
+KOR|Inzi (인지컨트롤스)|https://www.inzi.co.kr/|P||electronics and sensors
+KOR|INFAC (인팩)|https://www.infac.com/|P||cable harnesses,batteries,antenna,horns
+KOR|IL K (일륭기공)|https://www.il-k.kr/|P||steering and suspension
+KOR|Iljin (일진)|https://www.iljin.com/|P||steering and suspension,wheels,bearings
+KOR|IL Heung (일흥)|https://www.il-heung.co.kr/|P||switches,lights
+KOR|Jeijeikei (제이제이케이)||P||door and window parts,interior trim
+KOR|Jwpre (제이피씨오토모티브)|https://www.jwpre.com/|P||air outlet, consol box
+KOR|Kdfinechem (케이디파인켐)|https://www.kdfinechem.com/|P||brake parts
+KOR|Gnsauto (지엔에스케이텍)|https://www.gnsauto.co.kr/|P||body parts
+KOR|GMB Korea (지엠비코리아)|https://www.gmb.co.kr/|P||bearings,cooling and radiators
+KOR|Jinyoung (진영산업)|https://www.jinyoungind.com/|P||connecting rod
+KOR|JEM Techno (진영전기)|https://www.jem-techno.co.kr/|P||relay
+KOR|Jinhap (진합)|https://www.jinhap.com/|P||bolts and nuts
+KOR|Cheongbo (청보산업)|https://cheongbo.co.kr/|P||rocker arm
+KOR|Kapec (카펙발레오)||P||torque converter
+KOR|CK Korea (칼소닉칸세이코리아)||P||exhaust systems
+KOR|Kcmotors (케이씨모터스)|https://www.kcmotors.co.kr/|P||
+KOR|Korens (코렌스)|https://www.korens.co.kr/|P||cooling and radiators
+KOR|Kftec (코리아에프티)|https://www.kftec.com/|P||canister, filler neck
+KOR|Kowheel (코리아휠)|https://www.kowheel.co.kr/|P||wheels
+KOR|Secokomos (코모스)|https://www.secokomos.com/|P||steering and suspension
+KOR|Keuleaeien (크레아에이엔)||P||body parts
+KOR|Tecstar (태성전장)|https://www.tecstar.co.kr/|P||batteries,cable harnesses
+KOR|Taeyang Metal (태양금속공업)|https://www.taeyangmetal.com/|P||bolts and nuts
+KOR|Twms (태원물산)|https://www.twms.co.kr/|P||cooling and radiators
+KOR|TJP (태진정공)|https://www.tjp.kr/|P||gearbox and driveline
+KOR|Taechang EC (태창기업)|https://taechang-ec.co.kr/|P||gearbox and driveline
+KOR|Taeheung (태흥테크)|https://www.taeheung.co.kr/|P||handle
+KOR|Ticg (티아이씨)|https://www.ticg.co.kr/|P||gearbox and driveline
+KOR|TH (티에이치엔)|https://www.th-net.co.kr/|P||cable harnesses
+KOR|TAK (티에이케이)|https://www.tak-ind.com/|P||tensoner
+KOR|Packardkorea (패커드코리아)|https://www.packardkorea.co.kr/|P||cable harnesses
+KOR|FM Korea (페더럴모굴세종)|https://www.fm-korea.co.kr/|P||bearings
+KOR|VPH (평화발레오)|https://www.vph.co.kr/|P||clutch parts
+KOR|PH (평화산업)|https://www.ph.co.kr/|P||rubber parts and hoses
+KOR|POS (평화오일씰공업)|https://www.pos.co.kr/|P||seals and gaskets
+KOR|Faurecia (포레시아코리아)|https://www.faurecia.com/|P||catalyst converter
+KOR|Pungkang (풍강)|https://www.pungkang.co.kr/|P||bolts and nuts
+KOR|Theprimax (프라이맥스)|https://www.theprimax.com/|P||steering and suspension
+KOR|피PHC||P||pulley
+KOR|Phakr (피에이치에이)|https://www.phakr.com/|P||door and window parts
+KOR|PH Global (피에이치지)|https://www.ph-global.co.kr/|P||seals and gaskets
+KOR|KET (한국단자공업)|https://www.ket.com/|P||connectors
+KOR|Hangugbogeuwoneotieseu (한국보그워너티에스)||P||clutch parts
+KOR|Korpm (한국분말야금)|https://www.korpm.co.kr/|P||engine parts,seats
+KOR|Itwkorea (한국아이티더블유)|https://www.itwkorea.com/|P||bolts and nuts
+KOR|Umicore (한국유미코아촉매)|https://www.umicore.kr/|P||catalyst converter
+KOR|Hksm (한국특수메탈공업)|https://www.hksm.co.kr/|P||bushing
+KOR|PIM Korea (한국피PIM)|https://www.pimkorea.com/|P||seats
+KOR|Fukoku Korea (한국후꼬꾸)|https://fukokukorea.com/|P||shock absorbers
+KOR|Hanminat (한민내장)|https://www.hanminat.com/|P||interior trim
+KOR|Hanilpre (한일정공)|https://www.hanilpre.co.kr/|P||wheel hub
+KOR|HAN HO (한호)|https://www.han-ho.co.kr/|P||mat
+KOR|Hanhoinc (한호산업)|https://www.hanhoinc.com/|P||gearbox and driveline
+KOR|HANDS (핸즈코퍼레이션)|https://www.handscorp.co.kr/|P||wheels
+KOR|Hdi21 (현대공업)|https://www.hdi21.co.kr/|P||seats
+KOR|Mobis (현대모비스)|https://www.mobis.co.kr/|P||module & system
+KOR|Hyundai WIA (현대위아)|https://www.hyundai-wia.com/|P||gearbox and driveline,axles
+KOR|Hyundai Transys (현대트랜시스)|https://www.hyundai-transys.com/|P||axles,seats
+KOR|Hdhs (현대합성공업)|https://www.hdhs.co.kr/|P||side protector, air duct
+KOR|Howon (호원오토)|http://howon.com/|P||cross member
+KOR|Hwaseongsaneob (화성산업)||P||blower moulding
+KOR|Hsrna (화승알앤에이)|https://www.hsrna.com/|P||rubber parts and hoses
+KOR|Hwashin (화신)|http://hwashin.co.kr|P||cross member
+KOR|Hyoseong Electric (효성전기)|https://www.hyoseong.co.kr/|P||electric motors
+BRA|3-RHO Interruptores Automotivos|https://www.3rho.com.br/|P|car,van,truck,bus,agri|switches,pressed metal parts,brake parts,air compressors and valves
+BRA|A Raymond Brasil|https://www.araymond.com/|P|car,van,truck,bus|plastic parts,connectors
+BRA|AAM|https://www.aam.com/|P|car,van,truck,bus,agri,off,moto|gearbox and driveline,axles,connectors,clutch parts
+BRA|ABR|https://www.abr.ind.br/|P|car,van,truck,bus,agri,off|engine parts,seals and gaskets,rubber parts and hoses
+BRA|Açopeças Indústria de Peças de Aço|https://www.acopecas.com.br/|P|car,van,truck,bus,agri|air compressors and valves,pressed metal parts,air conditioning,axles
+BRA|Aços Aliança|https://www.acosalianca.com.br/|P|car|
+BRA|Açotubo|https://www.acotubo.com.br/|P|car,van,truck,bus,agri,off,moto|steel,pipes
+BRA|Acument Brasil Sistemas de Fixação|https://www.gruppofontana.it/latam/|P|car,van,truck,bus,agri,off,moto|bolts and nuts
+BRA|Acumuladores Moura|https://www.moura.com/|P|car,van,bus,agri,off,moto|batteries
+BRA|Adient do Brasil Bancos Automotivos|https://www.adient.com/|P|car|
+BRA|Adler PTI||P|car,van,truck,agri,off|interior trim
+BRA|Advics Automotiva Latin America||P|car|brake parts
+BRA|Aethra Sistemas Automotivos|https://www.aethra.com.br/|P|car,van,truck|body parts,frames and chassis,axles,pressed metal parts
+BRA|Agrostahl|https://www.stahl.com.br/|P|car,van,truck,bus,agri,off|gearbox and driveline,steering and suspension,seals and gaskets,forgings
+BRA|Airzap Anest Iwata|https://www.airzap.com.br/|P|car,van,truck,bus,agri,moto|air compressors and valves,pressed metal parts,brake parts,paint and coatings
+BRA|Aisin Automotive|https://www.aisin.com/|P|car,van|glass,door and window parts,pressed metal parts,seats
+BRA|Alka3 Indústria de Autopeças|https://www.cabovel.com.br/|P|car,van,truck,bus,agri,off|cable harnesses,body parts,clutch parts,brake parts
+BRA|Allison Brasil|https://www.allisontransmission.com/|P|van,truck,bus,agri,off|
+BRA|Alpha Indústria Metalúrgica|https://www.alphametalurgica.com.br/|P|car,van,truck,agri|pressed metal parts,machined parts
+BRA|Alpha Plast|https://www.alphaplast.com.br/|P|car,agri|interior trim,plastic parts
+BRA|Alpino Indústria Metalúrgica|https://www.alpino.com.br/|P|car,van,truck,bus,agri,off|body parts,frames and chassis,pipes,cooling and radiators
+BRA|AMS|https://www.amscomponentes.com.br/|P|car,truck,bus|cable harnesses,batteries
+BRA|Amvian|https://www.camaco.com/|P|car|
+BRA|Anroi|https://www.anroi.com.br/|P|car,van,truck,bus,agri|bolts and nuts
+BRA|Aplic|https://www.aplicresolit.com.br/|P|car,van,truck,bus|axles,engine parts,gearbox and driveline
+BRA|Arca|https://www.arcaretentores.com.br/|P|car,van,truck,bus,agri,off,moto|steering and suspension,seals and gaskets
+BRA|Arco Forjado Exportação|https://www.arcoforjado.com.br/|P|car,truck,agri|steering and suspension,wheels
+BRA|ASF Indústria de Autopeças|https://www.ninofarois.com.br/|P|car,van,truck|wheels,lights
+BRA|ASK do Brasil Componentes de Áudio e Comunicação||P|car,van,truck,bus|cable harnesses
+BRA|Aspock|https://www.aspock.com.br/|P|car,van,truck,bus,agri,off,moto|cable harnesses,lights
+BRA|Associated Spring|https://www.amft.com/|P|car,van,truck,bus,agri,off,moto|springs,air compressors and valves,pressed metal parts
+BRA|Astemo Campinas||P|car,van,moto|brake parts
+BRA|Astemo Manaus Powertrain Systems|https://www.am.astemo.com/|P|car,moto|fuel system,hydraulics,pressed metal parts,pipes
+BRA|Atemis Sistemas de Segurança|https://www.atemis.com.br/|P|car,van,truck|door and window parts,glass
+BRA|Atmus Filtration Brasil|https://www.fleetguard.com/|P|car,van,truck,bus,agri,off|cooling and radiators,fuel system,filters,hydraulics
+BRA|Aumovio Advanced Antenna|https://www.aumovio.com/|P|car,van,truck,bus,agri,off,moto|cable harnesses,electronics and sensors,fuel system,wheels,brake parts
+BRA|Aumovio Brazil|https://www.continental.com/en/|P||brake parts,electronics and sensors,wheels
+BRA|Aunde Brasil|https://www.aunde.com.br/|P|car,van,truck,bus,agri|
+BRA|Aurora Indústria||P|car,truck,agri,off|turbochargers,air compressors and valves,pressed metal parts
+BRA|Autocam do Brasil Usinagem|https://www.nninc.com/|P|car,van,truck,bus,agri,moto|axles,starters and alternators,steering and suspension,air compressors and valves
+BRA|Autoflex|https://www.autoflexautopecas.com/|P|car,van,truck,bus|cable harnesses,brake parts,body parts,clutch parts
+BRA|Autoliv|https://www.autoliv.com/|P|car,van,truck,bus|seat belts and airbags,steering and suspension
+BRA|Autometal|https://www.autometal.com.br/|P|car,van,truck,bus|steering and suspension,glass,clutch parts,body parts
+BRA|Automotiv do Brasil Industrial|https://www.automotivdobrasil.com.br/|P|truck,bus,agri|fuel system,filters,hydraulics
+BRA|Autoneum Brasil Têxteis Acústicos|https://www.autoneum.com/|P|car,van,truck,bus,agri|interior trim,wheels
+BRA|Autopoli|https://www.autopoli.com.br/|P|car|lights
+BRA|Belfran Freios e Componentes|https://www.bel-ar.com.br/|P||engine parts,air compressors and valves,pressed metal parts,clutch parts
+BRA|Benteler Componentes Automotivos|https://www.benteler.com.br/|P|car,van|axles,pressed metal parts,wheels,steering and suspension
+BRA|BercoSul Campo Limpo||P|car,van,truck,bus,agri,off,moto|wheels
+BRA|BercoSul Santa Luzia||P|car,van,truck,bus,agri,off,moto|engine parts
+BRA|Binsit Componentes Automotivos|https://www.binsit.com.br/|P|car,van|steering and suspension,axles,gearbox and driveline,rubber parts and hoses
+BRA|Bleistahl Brasil Metalurgia|https://www.bleistahl.com.br/|P|car,van,truck,bus,agri,off,moto|engine parts
+BRA|Bollhoff Service Center|https://www.bollhoff.com.br/|P|car,van,truck,bus,agri|steering and suspension,plastic parts,springs,bolts and nuts
+BRA|Bomboleo Brasil Comércio de Autopeças e Serviços|https://www.bomboleobrasil.com.br/|P|van,truck,agri,off|fuel system
+BRA|Bontaz Centre|https://www.bontaz.com/|P||
+BRA|Borghetti Turbos e Sistemas Automotivos|https://www.masterpower.com.br/|P|car,van,truck,bus,agri,off|turbochargers,air compressors and valves,pressed metal parts
+BRA|BorgWarner Brasil|https://www.borgwarner.com/|P|car,van,truck,bus,agri,off|clutch parts,turbochargers,air compressors and valves,pressed metal parts
+BRA|Bosal|https://www.bosal.com/|P|car,van,truck,bus,agri,off,moto|wheels,exhaust systems,tools,fuel system
+BRA|Bozza Junior|https://www.indisa.com.br/|P|car,van,truck,bus,agri,off|shock absorbers,steering and suspension,hydraulics,fuel system
+BRA|Brasfit|https://www.brasfit.com.br/|P|car,van,truck,bus,agri,off,moto|pressed metal parts,brake parts,rubber parts and hoses,pipes
+BRA|Braslux Indústria de Auto Peças|https://www.braslux.com.br/|P|truck,bus,agri,off|lights
+BRA|Brembo|https://www.brembo.it/|P|car,van|brake parts
+BRA|Brose|https://www.brose.com/|P|car,van,truck|door and window parts,glass,electronics and sensors,cooling and radiators
+BRA|Brubon Comércio||P|car,van,agri,moto|engine parts,brake parts
+BRA|Bruning Tecnometal|https://www.bruning.com.br/|P|car,truck,bus,agri,off|electronics and sensors,axles
+BRA|Butuem Indústria Auto Peças|https://www.butuem.com.br/|P|car,van,truck,bus|steering and suspension
+BRA|Cabo MAX|https://www.cabomax.com.br/|P|car,van|fuel system,cable harnesses,pressed metal parts
+BRA|Câmara de Comércio Italia Brasil Para o Centro-Sul|https://www.italiabrasil.com.br/|P|car,van,truck,bus,agri,off,moto|
+BRA|Cardoso Indústria Automotiva|https://www.pecascardoso.com.br/|P|truck|
+BRA|Caribor Tecnologia da Borracha|https://www.caribor.com.br/|P|car,van,truck,bus,agri,moto|rubber parts and hoses
+BRA|Casco|https://www.cascoauto.com/|P|car,van,truck,bus,agri,moto|cable harnesses,plastic parts
+BRA|Cebi Brasil|https://www.cebi.com/|P|car,van,truck|air conditioning,lights,glass,interior trim
+BRA|Centralsul|https://www.centralsulquimica.com.br/|P|car,van,truck,bus,moto|wipers
+BRA|Cercena S/A - Indústria Metalúrgica|https://www.cercena.com.br/|P|truck,bus,agri,off|wheels,brake parts
+BRA|Cestari Industrial e Comercial|https://www.cestari.com.br/|P|car,van,truck,bus,agri|bearings,machined parts,brake parts,electric motors
+BRA|CGR Brazil|https://www.cgr-international.com/|P|car,van,truck,bus,agri,off,moto|cable harnesses,seat belts and airbags,springs,pressed metal parts
+BRA|Chiptronic Eletronica|https://www.chiptronic.com.br/|P|car,van,truck,bus,agri,moto|fuel system,electronics and sensors
+BRA|Chris Cintos de Segurança|https://www.chriscintos.com.br/|P|car,van,truck,bus,agri|seat belts and airbags
+BRA|Ciamet||P|car,van,truck,bus,agri,off|fuel system,electronics and sensors,steering and suspension,pressed metal parts
+BRA|CIE Engrecon|https://www.cieautomotive.com/|P|car,van,truck,bus,agri,off,moto|axles,electronics and sensors,gearbox and driveline,wheels,seals and gaskets
+BRA|Cilex Techmetals|https://www.neoparts.com.br/|P|car,van,truck|castings,pressed metal parts
+BRA|Cinpal Companhia Industrial de Peças Para Automóveis|https://www.cinpal.com/|P|van,truck,bus,agri,off|engine parts,wheels,steering and suspension,axles
+BRA|CIP Companhia Industrial de Peças|https://www.cip-gears.com.br/|P|truck,bus,agri,off|gearbox and driveline,axles
+BRA|Cipatex Impregnadora de Papéis e Tecidos||P|car,truck,bus,off,moto|interior trim,steering and suspension
+BRA|Ciser Fixadores Automotivos|https://www.ciser.com.br/|P|car,van,truck,bus,agri,off,moto|bolts and nuts,wheels,steering and suspension
+BRA|Clarios Energy Solutions Brasil|https://www.clarios.com/|P|car,van,truck,bus,agri,off,moto|batteries
+BRA|Conex||P|car,van,truck,bus,agri,off,moto|steel,brake parts,hydraulics,rubber parts and hoses
+BRA|Conimel Empresa de Material Elétrico||P|car,van,truck,bus,agri,off|cable harnesses,batteries
+BRA|Contec|https://www.contecconexoes.com.br/|P|truck,bus,agri|connectors,pressed metal parts,steel,brake parts
+BRA|Continental do Brasil Produtos Automotivos||P|car,van,truck,bus,agri,off,moto|wheels,rubber parts and hoses,brake parts
+BRA|Continental Parafusos|https://www.continentalparafusos.com.br/|P|car,van,truck,moto|bolts and nuts,wheels,steering and suspension
+BRA|Contitech do Brasil Produtos Automotivos e Industriais||P||rubber parts and hoses,electric motors
+BRA|Controlflex Indústria de Cabos de Comando|https://www.controlflex.com.br/|P|car,van,truck,bus,agri,off,moto|gearbox and driveline,cable harnesses,fuel system,mirrors
+BRA|Cooper Standard Automotive Brasil Sealing|https://www.cooperstandard.com/|P|car,van|rubber parts and hoses,plastic parts,seals and gaskets
+BRA|Coplatex|https://www.protecta.net.br/|P|car|seat belts and airbags,seals and gaskets
+BRA|Cosma do Brasil Produtos e Serviços Automotivos|https://www.magna.com/|P|car,van,truck,bus|body parts,frames and chassis,mirrors,lights,door and window parts
+BRA|CR Bluecast Indústria Mecânica|https://www.crbluecast.com/|P|car,van,truck,bus,agri,off,moto|rubber parts and hoses,pressed metal parts
+BRA|CRA Indústria||P|car|steering and suspension,hydraulics
+BRA|Cummins Brasil|https://www.cummins.com.br/|P|van,truck,bus,agri,off|engine parts,filters,fuel system
+BRA|D.S. Schiavetto & Cia|https://www.ds.ind.br/|P|car,van,truck,bus,agri,off|electronics and sensors,fuel system,bolts and nuts,pressed metal parts
+BRA|Dana Indústrias|https://www.dana.com.br/|P|car,van,truck,bus,agri,off|shock absorbers,steering and suspension,gearbox and driveline,axles
+BRA|Dana Sac South America||P|agri,off|axles,gearbox and driveline
+BRA|Dani Condutores Elétricos||P|car,van,truck,bus,agri,off,moto|starters and alternators,cable harnesses,batteries,lights
+BRA|Das Fabricação de Auto Peças Brasil|https://www.i-das.com/|P|car|
+BRA|Datwyler|https://www.datwyler.com/|P|car,van,truck,bus,agri,off,moto|shock absorbers,steering and suspension,rubber parts and hoses,brake parts
+BRA|Dayco Power Transmission|https://www.dayco.com/|P|car,van,truck,bus,agri,off,moto|steering and suspension,rubber parts and hoses,cooling and radiators
+BRA|Delga|https://www.grupodelga.com.br/|P|car,van,truck,bus,agri,off|steering and suspension,batteries,body parts,pressed metal parts
+BRA|Denso|https://www.denso.com.br/|P|car,van,truck,bus,agri,moto|starters and alternators,air conditioning,air compressors and valves,pressed metal parts
+BRA|Dialp|https://www.dialp.com.br/|P|car,van,truck,bus,agri|brake parts,lights,seat belts and airbags
+BRA|Discap|https://www.engatesbrucke.com.br/|P|car,van|
+BRA|Doga|https://www.doga.es/|P|van,truck,bus,agri,off|wipers,electronics and sensors,glass,mirrors
+BRA|Donaldson do Brasil Equipamentos Industriais|https://www.donaldson.com/|P|truck,bus,agri,off|filters,fuel system,hydraulics
+BRA|Driv Brasil Soluções Automotivas|https://www.driv.com/|P|car,van,truck,bus|shock absorbers,steering and suspension,rubber parts and hoses
+BRA|Driventic|https://www.driventic.com/|P|truck,bus,agri|shock absorbers,air compressors and valves,pressed metal parts,brake parts
+BRA|Driveway Indústria Brasileira de Auto Peças|https://www.driveway.com.br/|P|car,van,truck,bus|steering and suspension
+BRA|Durametal|https://www.durametal.com.br/|P|truck,bus|wheels,brake parts,castings
+BRA|Durferrit do Brasil Química|https://www.hef-durferrit.com.br/|P|car,van,truck,agri|steering and suspension
+BRA|Duroline|https://www.duroline.com.br/|P|truck,bus|brake parts
+BRA|Dyna|https://www.dyna.com.br/|P|car,van,truck,bus,agri|wipers
+BRA|Eaton|https://www.eaton.com.br/|P|car,van,truck,bus,agri,off|connectors,gearbox and driveline,clutch parts,engine parts
+BRA|Eckisil Freios Sistemas Automotivos|https://www.eckisil.com.br/|P|truck,bus|brake parts
+BRA|Eco|https://www.ecopads.com.br/|P|car,van,truck,bus,agri,off,moto|brake parts
+BRA|Edreaza Indústria de Autopeças|https://www.edreaza.com.br/|P|truck|door and window parts,bolts and nuts
+BRA|Edscha|https://www.edscha.com/|P|car,van,truck|brake parts,door and window parts,body parts
+BRA|Efrari|https://www.efrari.com.br/|P|car,van,truck,bus|cable harnesses,body parts,clutch parts,brake parts
+BRA|Eldor do Brasil Componentes Automotivos|https://www.eldorgroup.com/|P|car,van|
+BRA|ElringKlinger|https://www.elringklinger.com.br/|P|car,van,truck,bus,agri,off|seals and gaskets,electronics and sensors,plastic parts,engine parts
+BRA|Emblemax Acessórios para Autos|https://www.emblemax.com.br/|P|car|wheels,paint and coatings,bolts and nuts
+BRA|Emicol Eletro Eletrônica|https://www.emicol.com.br/|P|car,van,agri,moto|starters and alternators,axles,fuel system,electronics and sensors
+BRA|Enerbrax - Acumuladores|https://www.enerbrax.com.br/|P|moto|batteries
+BRA|Engatcar Indústria de Auto Peças|https://www.engatcar.com.br/|P|car,van,truck,bus,agri|brake parts,pipes,seals and gaskets,electronics and sensors
+BRA|Esperança||P|car,van,truck,bus,agri,off,moto|bolts and nuts,wheels,forgings,cable harnesses
+BRA|Estampo Tec|https://www.estampotec.com.br/|P|car,van,truck|tools
+BRA|Etessadahniar|https://www.rainhadassete.com.br/|P|car,van,truck,bus,agri,off,moto|fuel system,cable harnesses,connectors,batteries
+BRA|Evoluttion Automotive|https://www.evlautomotive.com.br/|P|car,van,truck,bus,agri|clutch parts,brake parts,wheels
+BRA|F2J Brasil Faróis e Sistemas Automotivos|https://www.f2jindustry.com/|P|car,truck|lights
+BRA|Fabaraço Indústria de Arames e Molas|https://www.fabaraco.com.br/|P|car,van,truck,bus,agri,off,moto|springs
+BRA|Facobras|https://www.facobras.com.br/|P|car,van,truck,bus,agri|fuel system,cable harnesses,switches,starters and alternators
+BRA|Fama Metals Indústria de Artefatos e Fundidos|https://www.molasfama.com.br/|P|car,van,truck,bus,agri,off|springs
+BRA|Fania|https://www.fania.com.br/|P|car,van,truck,bus,agri,off,moto|cable harnesses,body parts,gearbox and driveline,clutch parts
+BRA|Faróis Vinco|https://www.faroisvinco.com.br/|P|car,van,truck,bus,agri,off|lights
+BRA|Faurecia Automotive|https://www.forvia.com/en/|P|car,van,truck|exhaust systems,seats,plastic parts
+BRA|Fect Indústria||P|car,van|wheels
+BRA|Feeder Industrial|https://www.feeder.com.br/|P|car,van,truck,agri,moto|cable harnesses,plastic parts,pressed metal parts,body parts
+BRA|Ferdinand Bilstein do Brasil Comércio de Autopeças|https://www.bilsteingroup.com/|P||
+BRA|Ferplast|https://www.ferplast.com.br/|P|car,agri|plastic parts,gearbox and driveline,axles,cable harnesses
+BRA|Ferrosider Componentes||P|car,van,truck,bus,agri,off|pressed metal parts
+BRA|Ferrosider Produtos Metalúrgicos||P|car,off|pipes
+BRA|Fiamm Latin America Componentes Automobilísticos|https://automotive.horien.com/|P|car,van,truck,bus,agri,off,moto|horns
+BRA|Ficosa|https://www.ficosa.com/|P|car,van,truck,bus,agri,moto|gearbox and driveline,cable harnesses,brake parts,body parts
+BRA|Flexfab South America|https://www.flexfab.com/|P|car,van,truck,bus,agri,off|rubber parts and hoses,pipes,cooling and radiators
+BRA|Flexitech|https://www.flexitech.com/|P|car,van,truck,bus|brake parts,hydraulics,rubber parts and hoses,pipes
+BRA|Flexmetal Componentes Metálicos|https://www.flex-metal.com/|P|car,van,truck,bus,agri|springs
+BRA|Flextronics International Tecnologia|https://www.flex.com/|P|car,agri,moto|electronics and sensors
+BRA|Fomeco do Brasil Indústria Metalúrgica|https://www.fomeco.com.br/|P|van,truck,bus,agri|pipes,exhaust systems
+BRA|Formtap|https://www.formtap.com.br/|P|car,van,truck,bus,agri,off|wheels,interior trim
+BRA|FPT Industrial Brasil|https://www.fptindustrial.com/|P|van,truck,bus,agri,off|engine parts
+BRA|Freios Farj|https://www.farj.com.br/|P|van,truck,bus,agri,off|clutch parts,air compressors and valves,pressed metal parts,brake parts
+BRA|Freudenberg-NOK Componentes Brasil|https://www.fst.com/|P|car,van,truck,bus,agri,off,moto|engine parts,seals and gaskets,rubber parts and hoses,gearbox and driveline
+BRA|Fundição B.B|https://www.fundicaobb.com.br/|P|car,van,truck,agri,off|fuel system,wheels,axles,wipers
+BRA|Fundição Batatais|https://www.fundicaobatatais.com.br/|P|van,truck,bus,agri|brake parts
+BRA|Fundição Ciron|https://www.ciron.com.br/|P|car,van,truck,bus,agri,off|brake parts,wheels,axles,castings
+BRA|Fundipress Indústria Metalúrgica||P|car,van,truck,agri|rubber parts and hoses,cooling and radiators
+BRA|Fupresa|https://www.fupresa.com.br/|P|car,van,truck,bus,agri,off,moto|clutch parts,gearbox and driveline,frames and chassis,machined parts
+BRA|G-KT|https://www.g-ktbrasil.com.br/|P|car,van,moto|pressed metal parts
+BRA|Gabb Indústria de Escapamentos|https://www.fado.com.br/|P|truck,bus,agri|wheels,brake parts,exhaust systems,rubber parts and hoses
+BRA|Garrett Motion Indústria Automotiva Brasil|https://www.garrettmotion.com/|P|car,van,truck,bus,agri,off|turbochargers,air compressors and valves,pressed metal parts
+BRA|Gates|https://www.gatesbrasil.com.br/|P|car,van,truck,bus,agri,off,moto|rubber parts and hoses
+BRA|Gcabe Produtos Elétricos|https://www.gcabegroup.com.br/|P|car|cable harnesses,batteries
+BRA|GDBR|https://www.toyoda-gosei.com/|P||seat belts and airbags,seals and gaskets,glass
+BRA|GDX3 Participações Societárias||P|car,van,truck,bus|pressed metal parts,filters
+BRA|General Products Internacional-Exportação e|https://www.generalproducts.com.br/|P|car,van,truck,bus,agri,off|fuel system,hydraulics,cable harnesses,brake parts
+BRA|Genesis Devices e Equipment|https://www.gde.com.br/|P|car,van,truck,bus,moto|brake parts,lights,steering and suspension,electronics and sensors
+BRA|Gestamp Brasil Indústria de Autopeças|https://www.gestamp.com/|P|car,van,truck|steering and suspension,axles,pressed metal parts,tools
+BRA|GGB Brasil Indústria de Mancais e Componentes|https://www.ggbearings.com/|P|car,van,truck,bus,agri,off,moto|engine parts,steering and suspension
+BRA|GK 108 Industrial de Partes de Auto Peças|https://www.syl.com.br/|P|car,van,truck,bus|brake parts
+BRA|GKN|https://www.gknautomotive.com/|P|car,van|seals and gaskets,gearbox and driveline,axles
+BRA|GKN Sinter Metals|https://www.dauch.com/|P|car,van,truck,moto|engine parts,gearbox and driveline,steering and suspension
+BRA|Globalflex|https://www.globalflex.com.br/|P|car,van,truck,bus,off,moto|brake parts,fuel system,rubber parts and hoses,filters
+BRA|Godks Indústria de Plásticos||P|car,van|lights,plastic parts
+BRA|Gonel|https://www.gonel.com.br/|P|car,van|wipers,starters and alternators,plastic parts
+BRA|GPS Gueparts|https://www.gpspecas.com.br/|P|car,van,truck,agri|rubber parts and hoses,gearbox and driveline
+BRA|Grammer||P|car,van,truck,bus,agri,off|seats
+BRA|Granero Limpadores de Parabrisas|https://www.lpgranero.com.br/|P|car,van,truck,bus,agri|wipers,gearbox and driveline,steering and suspension
+BRA|Grua||P|bus,agri,moto|cable harnesses
+BRA|Guilherme Busch||P|car,van,truck,bus,agri,off|bearings,cable harnesses,starters and alternators,springs
+BRA|H.F. Sistemas de Freio|https://www.hipperfreios.com.br/|P|car,van|wheels,brake parts
+BRA|Haldex|https://www.haldex.com.br/|P|truck,bus|brake parts,steering and suspension,air compressors and valves
+BRA|Hand Craft Sistemas de Embreagens||P|car,van,truck,bus,agri|clutch parts
+BRA|Hanon Systems Climatização||P|car|air conditioning,air compressors and valves,pressed metal parts,engine parts
+BRA|Harman do Brasil Indústria Eletrônica e Participações|https://www.harmanaudio.com.br/|P|car,van,truck,bus,agri,moto|electronics and sensors
+BRA|HBR Brasil Industria, Exportação e||P|car,van|wheels,steering and suspension,bearings
+BRA|HDS Mecpar|https://www.mecpar.com/|P|truck,bus|axles,gearbox and driveline,bearings,pipes
+BRA|Hella do Brasil Automotive||P|car,van,truck,bus,agri,off,moto|electronics and sensors,starters and alternators,horns,connectors
+BRA|Hengst Indústria de Filtros||P|car,van,truck,bus,agri,off|fuel system,filters,hydraulics
+BRA|Hescher - Dell Group|https://www.hescher.com.br/|P|car,van,agri|engine parts
+BRA|Hi-Lex||P|car,van,truck|cable harnesses,fuel system,brake parts,body parts
+BRA|HL Mando Corporation|https://www.hlmando.com/|P|car,van|brake parts,electronics and sensors
+BRA|Honda Componentes da Amazônia|https://www.honda.com.br/|P|moto|exhaust systems,wheels
+BRA|Horse Brasil|https://www.horse-powertrain.com/|P|car,van|engine parts
+BRA|Howmet Rodas de Alumínio||P|truck,bus|wheels,forgings
+BRA|Hubner Componentes e Sistemas Automotivos|https://www.hubner.com.br/|P|car,van,truck,bus,agri,off|
+BRA|Huf|https://www.huf-group.com/|P|car,van,truck,bus|door and window parts,steering and suspension
+BRA|IABV Indústria de Artefatos de Borracha Vencedora|https://www.iabv.com.br/|P|car,truck,bus,agri|steering and suspension,rubber parts and hoses
+BRA|IBBA - Indústria Brasileira de Bombas Automotivas|https://www.fluidsystem.com.br/|P|car,van,truck,bus,agri,off|
+BRA|Igasa||P|car,van,truck,bus|pressed metal parts,fuel system
+BRA|IGP Soluções Automotivas||P|car,van,truck,bus,agri,off,moto|steering and suspension,body parts,pressed metal parts
+BRA|Igpecograph Indústria Metalúrgica||P|car,van,truck,bus,agri,moto|body parts,pressed metal parts,steering and suspension,frames and chassis
+BRA|IKS Indústria de Cabos|https://www.iks.com.br/|P|car,van,truck,bus,agri,moto|cable harnesses
+BRA|Ilpea|https://www.ilpea.com.br/|P|car,van,truck|rubber parts and hoses,interior trim,plastic parts,pipes
+BRA|Incodiesel|https://www.incodiesel.com.br/|P|van,truck,bus,agri,off,moto|connectors,pipes,clutch parts,brake parts
+BRA|Indab Indústria Metalúrgica|https://www.indab.com.br/|P|car,van,truck,bus,agri,off,moto|pressed metal parts,machined parts
+BRA|Indústria Auto Metalúrgica|https://www.iam.com.br/|P|car,van,truck,bus,agri,off|mirrors,lights
+BRA|Indústria Marília de Auto Peças|https://www.marilia-sa.com.br/|P|car,van,truck,bus,agri,off|starters and alternators,switches,pressed metal parts,brake parts
+BRA|Indústria Mecânica Néia||P|car,van,truck,bus,agri,off,moto|engine parts,seals and gaskets
+BRA|Indústria Mecânica São Carlos|https://www.indsaocarlos.com.br/|P|truck,bus|forgings,castings,pressed metal parts,machined parts
+BRA|Indústria Metalúrgica Alli|https://www.ima.ind.br/|P|car,van,truck,bus,agri|steering and suspension,gearbox and driveline,wheels,clutch parts
+BRA|Indústrias Arteb||P|car,van,truck,bus|lights,brake parts,steering and suspension
+BRA|Indústrias Colombo|https://www.industriascolombo.com.br/|P||gearbox and driveline,seals and gaskets,connectors
+BRA|Indústrias Mangotex||P|car,van,truck,bus,agri,moto|plastic parts,rubber parts and hoses,fuel system,cooling and radiators
+BRA|Indústrias Tudor S.P. de Baterias|https://www.tudor.com.br/|P|car,van,truck,bus,agri,off,moto|batteries
+BRA|Intercast|https://www.intercast.com.br/|P|van,truck,agri,off|steering and suspension,gearbox and driveline,bearings,axles
+BRA|Intermec Automotive|https://www.intermecautomotive.com.br/|P|car,van,truck,bus,agri|switches,pressed metal parts,brake parts
+BRA|Iramec Autopeças|https://www.antolin.com/|P|car,van,truck|glass
+BRA|IRC Automotiva|https://www.irmacestari.com.br/|P||steering and suspension,axles,springs
+BRA|Irmãos Parasmo S/A Indústria Mecânica|https://www.parasmo.com.br/|P|car,van,truck,bus,agri,moto|bolts and nuts
+BRA|Isoespuma||P|car,van,truck,bus,agri,off,moto|pipes,plastic parts
+BRA|Isringhausen Industrial|https://www.isri.com.br/|P|car,van,truck,bus,agri,off|steering and suspension
+BRA|Italspeed Automotive|https://www.italspeed.com.br/|P|truck|wheels
+BRA|ITM Latin America Indústria de Peças para Tratores|https://www.group-itm.com/|P|agri,off|
+BRA|IVA Indústria de Componentes Automotivos|https://www.ivaautopecas.com.br/|P|truck,bus|lights,steering and suspension
+BRA|JCA Indústria de Moldes, Matrizes e Peças||P|car,van,truck,agri,moto|moulds and dies
+BRA|Jocan Indústria Mecânica|https://www.jocan.com.br/|P|truck,agri,off|wheels,rubber parts and hoses,steering and suspension,axles
+BRA|Johnson Electric Automotivo Brasil|https://www.johnsonelectric.com/|P|car,van|air conditioning,lights,electronics and sensors,glass
+BRA|Jointech Industrial|https://www.tecnofibras.com.br/|P|car,truck,bus,agri,off|body parts
+BRA|Joyson Safety Systems Brasil|https://www.joysonsafety.com/|P|car,van,truck,bus,agri|horns,seat belts and airbags,gearbox and driveline,plastic parts
+BRA|JTEKT Brasil|https://www.jtekt.com.br/|P|car,van,agri,off|steering and suspension,bearings
+BRA|K Parts|https://www.lontra.com.br/|P|van,truck,bus,agri,off|steering and suspension,gearbox and driveline,axles
+BRA|Kaplan Equipamentos Mecânicos e Hidráulicos||P|car,van,truck,bus,agri,off|filters,pressed metal parts,plastic parts
+BRA|Kautex Textron|https://www.kautex.com/en/|P|car,van|fuel system,pipes
+BRA|Keko Acessórios|https://www.keko.com.br/|P|car,van|body parts,glass,seals and gaskets
+BRA|KGM Indústria Metalúrgica|https://www.kgmcompressores.com.br/|P|truck,bus,agri|engine parts,air compressors and valves,pressed metal parts,brake parts
+BRA|Knorr-Bremse Sistemas para Veículos Comerciais Brasil|https://www.knorr-bremse.com.br/|P|truck,bus,agri|brake parts,steering and suspension,air compressors and valves,pressed metal parts
+BRA|Koide Autopeças|https://www.koidebrasil.com/|P|car,van,truck,bus,agri,moto|steering and suspension,machined parts,axles,pipes
+BRA|Kolbenschmidt Pistons Brazil|https://www.kolbenschmidt-pistons.com/|P|car,van,truck,bus,agri,off|engine parts
+BRA|Kongsberg Automotive|https://www.kongsbergautomotive.com/|P|car,van,truck,bus,agri,off|brake parts,cable harnesses,gearbox and driveline,steering and suspension
+BRA|Kostal Eletromecânica|https://www.kostal.com/|P|car,van,truck,bus,moto|switches,wipers,mirrors,lights
+BRA|Krah|https://www.krah.com.br/|P|car,van,truck,bus,agri,moto|
+BRA|Kromberg & Schubert|https://www.kroschu.com/|P|car,van,truck,bus,off|cable harnesses
+BRA|KSPG Automotive Brazil|https://www.ms-motorservice.com.br/|P|car,van,truck,bus,agri,off,moto|engine parts
+BRA|Lear|https://www.lear.com/|P|car,van,truck,bus|cable harnesses
+BRA|Leax|https://www.leaxdobrasil.com.br/|P|van,truck,bus,agri,off|gearbox and driveline,axles,machined parts
+BRA|Lighting do Brasil Produtos e Serviços||P|car|lights
+BRA|Limer-Stamp Estamparia, Ferramentaria e Usinagem|https://www.limerstamp.com.br/|P|car,van,truck,bus,agri|rubber parts and hoses,pipes
+BRA|Litens Automotive|https://www.litens.com/|P|car,van|
+BRA|Logigo Connected Mobility|https://www.logigo.com/|P|car,van,truck|
+BRA|Lopsa|https://www.lopsa.com.br/|P|car,van,truck,bus,agri,moto|steering and suspension,steel,axles,gearbox and driveline
+BRA|M. Cardoso Automotive|https://www.mzkrolamentos.com.br/|P|truck,bus|clutch parts
+BRA|M.R. Indústria|https://www.marflex.ind.br/|P|car,van,truck,bus,agri|switches,brake parts,electronics and sensors
+BRA|Magno Peças Indústria Comércio|https://www.magnopecas.com.br/|P|truck,bus,agri,off|frames and chassis,pressed metal parts
+BRA|Mahle Compressores|https://www.mahle.com/|P|car,van|air compressors and valves,pressed metal parts
+BRA|Mahle Metal Leve||P|car,van,truck,bus,agri,off,moto|engine parts,bearings,axles,filters
+BRA|Mahle Thermal And Fluid Systems Brazil|https://www.br.mahle.com/|P|car,van,truck,bus,agri,off|air conditioning,electronics and sensors,cooling and radiators,fuel system
+BRA|Mangels Industrial|https://www.mangels.com.br/|P|car,van,truck,bus,agri,off,moto|axles,wheels
+BRA|MANN+HUMMEL Brasil|https://www.mann-hummel.com/|P|car,van,truck,bus,agri,off,moto|filters,fuel system
+BRA|Máquinas Agrícolas Jacto|https://www.unipac.com.br/|P|car,van,truck,bus,agri|fuel system,plastic parts
+BRA|Marelli Cofap|https://www.marelli.com/|P|car,van,truck,bus,agri,off,moto|shock absorbers,steering and suspension,engine parts,air conditioning
+BRA|Marelli Sistemas Automotivos||P|car,van,truck,bus,agri,off,moto|fuel system,gearbox and driveline,electronics and sensors,hydraulics
+BRA|Maringá Soldas|https://www.maringasoldas.com.br/|P|truck,bus,agri,off|engine parts
+BRA|Marks Peças Industriais|https://www.marks.ind.br/|P|car,van,truck,bus,agri,off,moto|steering and suspension,air conditioning
+BRA|Mastra|https://www.mastra.com.br/|P|car,van,truck,bus,agri|exhaust systems,pressed metal parts,machined parts,pipes
+BRA|Max Gear||P|van,truck,bus,agri,off|forgings,castings,machined parts,axles
+BRA|Maxiforja Componentes Automotivos||P|car,van,truck,bus,agri,off|steering and suspension,axles
+BRA|Maxion Montich|https://www.maxionmontich.com.ar/|P|van,truck|frames and chassis
+BRA|Maxion Wheels|https://www.maxionwheels.com/|P|car,van,truck,bus,agri|wheels
+BRA|Mecânica Industrial Centro||P|truck,bus|exhaust systems,engine parts,wheels,seals and gaskets
+BRA|Mekra Lang|https://www.mekratronics.com.br/|P|car,van,truck,bus,agri,off|mirrors
+BRA|Meritor do Brasil Sistemas Automotivos|https://www.meritorbrasil.com.br/|P|van,truck,bus,agri,off|shock absorbers,steering and suspension,axles,gearbox and driveline
+BRA|Metagal|https://www.metagal.com.br/|P|car,van,truck,bus,agri,off,moto|mirrors
+BRA|Metal Stamp||P|car,van,truck,bus,agri|pressed metal parts
+BRA|Metalcoop - Cooperativa de Produção Industrial de Trabalhadores em Conformação d|https://www.metalcoop.ind.br/|P|van,truck,bus,agri,off|steering and suspension,axles,gearbox and driveline,forgings
+BRA|Metalkraft Sistemas Automotivos|https://www.metalkraft.com.br/|P|car,van,truck|steering and suspension,frames and chassis,gearbox and driveline
+BRA|Metalmatrix Indústria Metalúrgica|https://www.metalmatrix.com.br/|P|car,van,truck,bus,agri,moto|
+BRA|Metalpó||P|car,van,truck,bus,agri,off,moto|steering and suspension
+BRA|Metalsa Brasil||P|truck,bus|frames and chassis,electronics and sensors,batteries
+BRA|Metalsider|https://www.metalsider.com.br/|P|car,van,truck,bus,agri,off|gearbox and driveline,brake parts,axles
+BRA|Metalúrgica Cartec||P|van,truck,bus,agri,off|pipes,exhaust systems,hydraulics,fuel system
+BRA|Metalúrgica Confor Ltda. - Scapex|https://www.scapex.com.br/|P|car,van|exhaust systems,pipes
+BRA|Metalúrgica Della Rosa||P|truck,bus,agri,off|steering and suspension,connectors
+BRA|Metalúrgica Fey|https://www.fey.com.br/|P||springs,bolts and nuts
+BRA|Metalúrgica Frenobras|https://www.frenobras.com.br/|P|car,agri|engine parts
+BRA|Metalúrgica Iguaçu|https://www.iguacu.ind.br/|P|car,van,truck,bus,agri,off,moto|fuel system,electronics and sensors,cooling and radiators,starters and alternators
+BRA|Metalúrgica Nakayone||P|car,van,truck,agri|body parts,frames and chassis,pressed metal parts
+BRA|Metalúrgica Paschoal|https://www.paschoal.com.br/|P|car,van,truck,bus,agri,off|pressed metal parts,frames and chassis,gearbox and driveline,body parts
+BRA|Metalúrgica Riosulense||P|car,van,truck,bus,agri,moto|engine parts,fuel system,steering and suspension,axles
+BRA|Metalúrgica Rivertec|https://www.rivertec.com.br/|P|van,truck,bus,agri|steering and suspension,springs,pressed metal parts,body parts
+BRA|Metalúrgica Saraiva|https://www.saraivaretrovisores.com.br/|P|truck,bus,agri,off|mirrors
+BRA|Metalúrgica Schadek|https://www.schadek.com.br/|P|car,van,truck,bus,agri,off|axles,cooling and radiators,bearings,rubber parts and hoses
+BRA|Metalúrgica Suprens||P|car,van,truck,bus,agri,off,moto|pressed metal parts
+BRA|Metalúrgica Tuba||P|car,van,truck,bus,agri,moto|cable harnesses,gearbox and driveline,clutch parts,brake parts
+BRA|Metalúrgica Tubocat||P|car,van|exhaust systems,pipes
+BRA|Metisa - Metalúrgica Timboense|https://www.metisa.com.br/|P|car,truck,agri,off|electronics and sensors,door and window parts
+BRA|MG Mangueiras||P|car,van|rubber parts and hoses,filters,pipes
+BRA|MG Vidros Automotivos|https://www.autoglass.com.br/|P|car,van,truck|cooling and radiators,body parts,mirrors,lights
+BRA|MHT|https://www.ampri.com.br/|P|car,van,truck,bus|steering and suspension,hydraulics
+BRA|Miba Sinter Brasil||P|car,van,agri,moto|bearings,gearbox and driveline
+BRA|Milbra Artefatos Metálicos|https://www.milbra.com.br/|P|car,van,truck,bus,agri,off,moto|pressed metal parts,machined parts
+BRA|Miroal|https://www.miroal.com.br/|P|car,van,truck,bus,agri|pressed metal parts,filters,door and window parts,body parts
+BRA|Mobi Componentes||P|car,van,truck,bus,agri,off|rubber parts and hoses,steering and suspension
+BRA|Modefer Indústria de Auto Peças|https://www.modefer.com.br/|P||clutch parts
+BRA|Moto Peças Transmissões|https://www.motopecas.com.br/|P|van,truck,bus,agri,off|gearbox and driveline,axles
+BRA|MTA Brasil|https://www.mta.it/|P|car,van,truck,bus,agri,moto|connectors,cooling and radiators,batteries
+BRA|MTE - Thomson|https://www.mte-thomson.com.br/|P|car,van,truck,bus,agri,off,moto|switches,electronics and sensors,pressed metal parts,exhaust systems
+BRA|Mult Point||P||fuel system
+BRA|Musashi|https://www.musashi.com.br/|P|car,van,truck,agri,moto|gearbox and driveline,brake parts,axles
+BRA|Muviq Brasil Fabricação de Peças e Acessórios|https://www.muviqofficial.com/|P|car,van,truck,bus,agri,off|electronics and sensors,engine parts,shock absorbers,starters and alternators
+BRA|Nachi Brasil|https://www.nachi.com.br/|P|agri,off,moto|axles,bearings
+BRA|Nal|https://www.koito.co.jp/english/|P|car,van,truck,moto|lights
+BRA|NAT|https://www.natindustria.com.br/|P|car,van|body parts
+BRA|Nemak Alumínio|https://www.nemak.com/|P|car,van|castings
+BRA|Neo Polímeros|https://www.neopolimeros.com.br/|P|car,van,truck|plastic parts,wipers
+BRA|Neo PWT||P|car|electronics and sensors
+BRA|Neo Resil Comercial Industrial|https://www.resil.com.br/|P|car,van,truck,bus,agri,off|
+BRA|Neo Rodas|https://www.neorodas.com.br/|P|car,van,truck,bus|wheels
+BRA|Neo Steel|https://www.neosteel.com.br/|P|car,van,truck,bus,agri,off,moto|pressed metal parts
+BRA|New Oldany Indústria Metalúrgica|https://www.newoldany.com.br/|P|truck,agri,moto|pressed metal parts,forgings,machined parts,clutch parts
+BRA|Nexteer||P|car|steering and suspension,axles
+BRA|Nidec Mobilidade Brasil Indústria de Autopeças|https://www.omron.com/|P|car,van,truck|lights,switches,starters and alternators,glass
+BRA|Niken|https://www.grupociclope.com.br/|P|car,van,truck,agri|pressed metal parts
+BRA|Niterra|https://www.ngkntk.com.br/|P|car,van,agri,moto|cable harnesses,switches,pressed metal parts,electronics and sensors
+BRA|Nitto Denko América Latina||P|car,van,agri|paint and coatings,plastic parts
+BRA|Norma do Brasil Sistemas de Conexão|https://www.normagroup.com/|P|car,van,truck,bus,agri,off|plastic parts
+BRA|Normen||P|car,van,truck|steel,brake parts,hydraulics,rubber parts and hoses
+BRA|Norplast - Injeção de Termoplásticos||P|car,van|interior trim,rubber parts and hoses,plastic parts
+BRA|Notria||P||filters,fuel system,hydraulics
+BRA|Novares do Brasil Indústria Automotiva||P|car,van,truck|batteries,interior trim,plastic parts,engine parts
+BRA|NSK Brasil|https://www.nsk.com/am-pt/|P|car,van,truck,bus,agri,off,moto|bearings
+BRA|NTN Rolamentos||P|car,van,truck,agri,off,moto|wheels,bearings,clutch parts,steering and suspension
+BRA|Nylok Tecnologia em Fixação|https://www.nylok.com.br/|P|car,van,truck,bus,agri,off,moto|bolts and nuts
+BRA|Obenaus|https://www.molasobenaus.com.br/|P|car,van,truck,bus,agri|steering and suspension,springs,bolts and nuts
+BRA|Olimpic Indústria de AutoPeças||P|car,van,truck|plastic parts,cable harnesses,switches,pressed metal parts
+BRA|Orgus||P|car,van,truck,bus|lights
+BRA|Ori Truck||P|car,van,truck|switches,door and window parts,glass,steering and suspension
+BRA|Osram Comércio de Soluções de Iluminação||P|car,van,truck,bus,agri,off,moto|lights
+BRA|Paranoá Indústria de Borracha|https://www.paranoa.com.br/|P|car,van,truck,bus|rubber parts and hoses,interior trim,pipes
+BRA|Parker Hannifin||P|car,van,truck,bus,agri,off,moto|hydraulics,paint and coatings,rubber parts and hoses,air compressors and valves
+BRA|Partium Comercial e Industrial de Autopeças||P|car,van,truck,bus,agri|engine parts,electric motors
+BRA|Partner Industrial||P|car,van,truck|rubber parts and hoses,gearbox and driveline,seals and gaskets
+BRA|PG Products|https://www.pgproducts.com.br/|P|car,van,truck,bus,agri,moto|glass
+BRA|Phinia Delphi Brasil||P|car,van,agri|starters and alternators,electronics and sensors,fuel system
+BRA|PHINIA do Brasil Produtos Automotivos|https://www.phinia.com/|P|car,van,truck,bus,agri,off,moto|starters and alternators,electronics and sensors
+BRA|Pilkington Brasil||P|car,van,truck,bus|glass
+BRA|Plascar Indústria de Componentes Plásticos|https://www.plascar.com.br/|P|car,van,truck,bus|brake parts,lights,door and window parts,glass
+BRA|Plast-Car||P|car,van,truck,bus,agri|plastic parts,bolts and nuts
+BRA|Plasticomp||P|car,van,truck,bus,agri|fuel system,steering and suspension,hydraulics,cooling and radiators
+BRA|Platina||P|car,van,truck,bus,agri,off|engine parts,air compressors and valves,pressed metal parts,brake parts
+BRA|Platodiesel|https://www.platodiesel.com.br/|P|truck,bus,agri|clutch parts
+BRA|PMC Automotiva||P|car,van|pressed metal parts
+BRA|Policon Produtos Elétricos|https://www.policonchicotes.com.br/|P|car,van,truck,bus,agri,moto|cable harnesses,batteries
+BRA|Polirim do Brasil Indústria de Peças||P||body parts,interior trim
+BRA|Polistampo Indústria Metalúrgica||P|car,van,truck,bus,agri|pressed metal parts,body parts,rubber parts and hoses
+BRA|Ponteiras Rodrigues Indústria de Autopeças|https://www.ponteirasrodrigues.com.br/|P|car,van|body parts
+BRA|Pradolux|https://www.pradolux.com.br/|P|car,van,truck,bus,agri,off|cable harnesses,connectors,lights
+BRA|Prima Sole Componentes Automotivos|https://www.pscomponents.eu/|P|car,van,truck,agri|body parts,wheels,cooling and radiators
+BRA|Pro-Metal Industrial|https://www.prometal.ind.br/|P|car,van,truck,bus,agri,off,moto|pressed metal parts
+BRA|Produmaster Nordeste|https://www.produmaster.com.br/|P|car,truck,agri|
+BRA|Progeral Indústria de Artefatos Plásticos|https://www.progeral.com.br/|P|car,van,truck,bus,agri,off,moto|exhaust systems,seals and gaskets,gearbox and driveline,springs
+BRA|Proma Brasil Automotiva|https://www.promagroup.com/|P|car,van,truck|frames and chassis,axles,steering and suspension,pressed metal parts
+BRA|Prometeon Tyre Group Indústria Brasil||P|truck,bus,agri,off|air compressors and valves,rubber parts and hoses,wheels
+BRA|Proturbo Usinagem de Precisão||P|car,truck,agri,off|castings,machined parts
+BRA|PST Eletrônica|https://www.positron.com.br/|P|car,van,truck,bus,agri,off,moto|electronics and sensors,glass
+BRA|Purem Automotive Technology Sorocaba||P|car,van,truck,bus,agri,off|exhaust systems,pipes
+BRA|Quinelato||P|truck,bus|pressed metal parts,brake parts,clutch parts
+BRA|Ranalle Componentes Automotivos|https://www.ranalle.com.br/|P|car,van,truck,bus,agri,off|rubber parts and hoses
+BRA|Rassini-NHK Autopeças|https://www.rassini-nhk.com.br/|P|car,van,truck,bus,off,moto|springs
+BRA|RCN Indústrias Metalúrgicas||P|car,van,truck|engine parts,forgings
+BRA|Reserplastic|https://www.reserplastic.com.br/|P|car,van,truck,bus,agri,off|rubber parts and hoses,interior trim,plastic parts,steering and suspension
+BRA|Retin|https://www.riccomponentes.com.br/|P|car,van,truck,bus,agri,off,moto|engine parts
+BRA|Retrovex||P|car,van|mirrors,cooling and radiators,plastic parts
+BRA|RGR Conexões||P|truck,bus,agri|cable harnesses,steel,filters,pipes
+BRA|Robert Bosch Direção Automotiva||P|van,truck,bus|steering and suspension,hydraulics
+BRA|Robert Bosch||P|car,van,truck,bus,agri,moto|seat belts and airbags,starters and alternators,batteries,fuel system
+BRA|Robiel||P|car,van,truck,bus,agri,off|engine parts,fuel system,axles,gearbox and driveline
+BRA|Rochling Automotive|https://www.roechling.com/|P|car,van|batteries,filters
+BRA|Roltens Indústria de Peças Automotivas||P|car,truck|engine parts,gearbox and driveline,wheels,rubber parts and hoses
+BRA|Rudolph Usinados|https://www.rudolph.com.br/|P|car,van,truck,bus,agri,off|steering and suspension,brake parts,gearbox and driveline,axles
+BRA|S Riko Automotive Hose||P|car,van,truck,bus,moto|rubber parts and hoses,air conditioning,pipes,fuel system
+BRA|Sabó|https://www.sabo.com.br/|P|car,van,truck,bus,agri,off,moto|engine parts,seals and gaskets,rubber parts and hoses,gearbox and driveline
+BRA|Saint-Gobain do Brasil Produtos Industriais e para Construção|https://www.saint-gobain.com.br/|P|car,van,truck|glass
+BRA|Sampel|https://www.sampel.com.br/|P|car|steering and suspension,shock absorbers,seals and gaskets,gearbox and driveline
+BRA|Sanoh||P|car|pipes,brake parts
+BRA|Schaeffler Brasil|https://www.schaeffler.com.br/|P|car,van,truck,bus,agri,off,moto|engine parts,clutch parts,bearings,wheels
+BRA|Scherdel||P|car,van,truck,bus,agri,off,moto|springs,pressed metal parts,engine parts,seals and gaskets
+BRA|Schulz|https://www.schulz.com.br/|P|van,truck,bus,agri,off|castings,machined parts,wheels,brake parts
+BRA|Schunk do Brasil Eletrografites||P|car,van,bus,moto|starters and alternators
+BRA|Sears Seating|https://www.searsseating.com/|P|truck,bus,agri,off|steering and suspension,seats
+BRA|SEG Automotive Components Brazil||P|car,van,truck,bus,agri,off|starters and alternators
+BRA|Selco Tecnologia e Indústria||P|car,van,truck,bus,agri,moto|pressed metal parts
+BRA|Sete||P|car,van,truck,bus,agri,off,moto|cooling and radiators,plastic parts
+BRA|Shana|https://www.shanapecas.com.br/|P|car,van,moto|brake parts
+BRA|Sila||P|car,van,truck,bus,moto|gearbox and driveline,cable harnesses,body parts,clutch parts
+BRA|Sinalsul Indústria de Auto Peças|https://www.sinalsul.com.br/|P|truck,bus,agri|lights,body parts,steering and suspension
+BRA|SM Sistemas Modulares||P|car,van|axles
+BRA|SMP Automotive Produtos Automotivos|https://www.smp-automotive.com/|P|car,van|interior trim,body parts
+BRA|SMR Automotive Brasil|https://www.smr-automotive.com/|P|car|mirrors,seals and gaskets
+BRA|SMRC Fabricação e Comércio de Produtos Automotivos||P||interior trim,seat belts and airbags,moulds and dies,plastic parts
+BRA|Sodecia Automotive Minas Gerais||P||brake parts,batteries
+BRA|Sodecia Automotive São Paulo||P|car,van,truck|exhaust systems,pressed metal parts,frames and chassis,clutch parts
+BRA|Sofape Fabricante de Filtros|https://www.tecfil.com.br/|P|car,van,truck,bus,agri,off,moto|filters,cooling and radiators,fuel system,hydraulics
+BRA|Sogefi Suspension Brasil||P|car,van,truck,bus|springs
+BRA|Solopes|https://www.solopes.com.br/|P|car,van|steering and suspension
+BRA|Southco Brasil Componentes Industriais|https://www.southco.com.br/|P|car,van,truck,bus,agri,off|door and window parts
+BRA|Spaal|https://www.spaal.com.br/|P|car,van,truck,bus,agri,off|seals and gaskets,bolts and nuts
+BRA|Spal do Brasil Comércio de Componentes Automotivos||P|car,van,truck,bus,agri,off,moto|cooling and radiators,electric motors
+BRA|Stampline Metais Estampados||P|car,van,moto|springs,bolts and nuts,pressed metal parts
+BRA|Stamptec|https://www.stamptec.com.br/|P|car,van,truck,bus,moto|pressed metal parts
+BRA|Stanley Electric||P|car,van|lights
+BRA|Stanley-Angstrom Electric da Amazônia||P|car|lights,steering and suspension,brake parts
+BRA|Starcast Industrial||P|car,van,truck,bus,agri,off,moto|hydraulics,rubber parts and hoses,pressed metal parts,air compressors and valves
+BRA|Streparava Componentes Automotivos||P|car|brake parts,steering and suspension
+BRA|Sultécnica Indústria Mecânica||P|car,van,truck,bus,agri,off,moto|axles,machined parts
+BRA|Sumidenso do Brasil Indústrias Elétricas||P|car,van,moto|cable harnesses
+BRA|Sumiriko do Brasil Indústria de Borrachas||P|car|engine parts,seals and gaskets,steering and suspension,rubber parts and hoses
+BRA|Susin Francescutti Metalúrgica||P|car,van,truck,bus,agri,off|axles,engine parts
+BRA|Suspentech Indústria de Componentes Automotivos|https://www.suspentech.com.br/|P|truck,bus,agri|shock absorbers,springs,air compressors and valves
+BRA|Taranto Comercial Importadora e Exportadora|https://www.taranto.com.br/|P|car,van,truck,bus,agri,off|hydraulics,axles,engine parts,clutch parts
+BRA|TC Auto Técnica||P|car,van,truck,agri|cable harnesses,connectors,tools,electronics and sensors
+BRA|TE Connectivity Brasil Indústria de Eletrônicos||P|car,van,truck,bus,agri,off,moto|connectors,plastic parts,electronics and sensors,cable harnesses
+BRA|Tecnocurva Indústria de Peças Automobilísticas|https://www.tecnocurva.com.br/|P|car,van,truck,bus,agri,off|frames and chassis,exhaust systems,pressed metal parts
+BRA|Tecnologia de Bombas Automotivas||P|car,van,truck,bus|hydraulics
+BRA|Tenneco Automotive Brasil|https://www.monroe.com.br/|P|car,van,truck,bus|shock absorbers,steering and suspension,rubber parts and hoses,exhaust systems
+BRA|Tenneco Sistemas Automotivos||P|car,van,truck,bus,agri,off,moto|engine parts,exhaust systems,axles
+BRA|Tex Fibras||P|car,truck,bus|exhaust systems
+BRA|Thermal Management Solutions Brazil|https://www.thermansol.com/|P|car,van,truck,bus,agri|electronics and sensors,switches
+BRA|Thor Componentes Automotivos||P|truck,agri|steering and suspension,rubber parts and hoses,axles,springs
+BRA|thyssenkrupp Brasil|https://www.thyssenkrupp-automotive-technology.com/|P|car,van|steering and suspension
+BRA|thyssenkrupp Metalúrgica Campo Limpo||P|car,van,truck,bus,agri,off,moto|engine parts,wheels,gearbox and driveline,forgings
+BRA|thyssenkrupp Springs & Stabilizers Brasil||P|car,van,truck,bus,off|shock absorbers,springs
+BRA|TI Brasil||P|car,van|air conditioning,rubber parts and hoses,pipes,brake parts
+BRA|Tiberina Automotive MG - Componentes Metálicos Para Indústria Automotiva||P|car|pressed metal parts,body parts,frames and chassis
+BRA|Tila Indústria de Artefatos de Borracha|https://www.tila.com.br/|P|car,van,truck,bus,agri,off,moto|engine parts,seals and gaskets,rubber parts and hoses,steering and suspension
+BRA|Timken do Brasil Comercial Importadora|https://www.timken.com/|P|car,van,truck,bus,agri,off|engine parts,bearings,gearbox and driveline,wheels
+BRA|TMD Friction|https://www.tmdfriction.com/|P|car,van,truck,bus,moto|brake parts
+BRA|Top Relay Eletrônica||P|car,van,truck,bus,agri,moto|paint and coatings,lights,electronics and sensors,pipes
+BRA|Tower Automotive||P|car,van,truck|steering and suspension,wheels,frames and chassis,pressed metal parts
+BRA|TPR Indústria de Peças Automotivas|https://www.tprbr.com.br/|P|car,van|engine parts
+BRA|Track Automotive|https://www.trackautomotive.com.br/|P|car,van|body parts,glass
+BRA|TRBR|https://www.tokairika.com.br/|P|car,van,truck,bus,moto|interior trim,wipers
+BRA|Treves||P|car,van,truck|wheels,interior trim
+BRA|Triade||P|car,van,truck,bus,agri,off|shock absorbers,engine parts,wheels,clutch parts
+BRA|TS Tech||P|car,van|interior trim
+BRA|TSA - Tecnologia em Sistemas Automotivos|https://www.tsadobrasil.com.br/|P|car,van,truck,bus,agri|pressed metal parts,electronics and sensors,fuel system
+BRA|TTB|https://www.ttb.com.br/|P|car,van,truck,bus,agri,off,moto|exhaust systems,engine parts,seals and gaskets,pressed metal parts
+BRA|Tuopu do Brasil Autopeças||P|car,van|rubber parts and hoses,electric motors
+BRA|Tup - Tecnologia em Usinagem de Precisão||P|truck,agri,moto|springs,brake parts
+BRA|Tuper|https://www.tuper.com.br/|P|car,van,truck,bus,agri,off,moto|exhaust systems,pipes,cooling and radiators
+BRA|Tury|https://www.tury.com.br/|P|car,van,truck|electronics and sensors,mirrors,glass
+BRA|Tuzzi Sistemas Automotivos||P|agri,off|hydraulics,forgings,machined parts
+BRA|UFI Filters||P|car,van,truck,bus,agri,off|filters,fuel system,hydraulics
+BRA|Uliana Indústria Metalúrgica|https://www.uliana.com.br/|P|car,van,truck,bus|pressed metal parts
+BRA|Umicore Brasil|https://www.umicore.com.br/|P|car,van,truck,bus,agri,off,moto|exhaust systems
+BRA|Univel Indústria Metalúrgica||P|car,van,truck,bus,off|rubber parts and hoses,steering and suspension,door and window parts,glass
+BRA|Urepol Polímeros||P|car,van,truck,bus,moto|steering and suspension
+BRA|Usimaster Peças de Precisão|https://www.freiosbrex.com/|P|off|seals and gaskets,pressed metal parts,electronics and sensors
+BRA|Valbormida Brasil Metalúrgica|https://www.valbormida.com/|P|truck,bus,agri|engine parts,gearbox and driveline
+BRA|Valclei|https://www.valclei.com.br/|P|car|plastic parts,switches,cooling and radiators,electronics and sensors
+BRA|Valeo Sistemas Automotivos||P|car,van,truck,bus,agri|starters and alternators,air conditioning,clutch parts,cooling and radiators
+BRA|Venturoso, Valentini & Cia|https://www.vv.com.br/|P|car,van,truck,bus,agri,off,moto|clutch parts,axles,gearbox and driveline,pressed metal parts
+BRA|Vetore|https://www.vetore.com/|P|car,van,truck,bus,agri|gearbox and driveline,clutch parts,cooling and radiators
+BRA|Vidroforte||P|car,van,truck,bus,agri|glass
+BRA|Viemar||P|car,van,truck,bus,agri,off|steering and suspension,brake parts,seals and gaskets,connectors
+BRA|Vika Indústria de Auto Peças e Comércio||P|truck,bus|brake parts
+BRA|Visteon Amazonas|https://www.visteon.com/|P|car,van,truck,moto|air conditioning
+BRA|VMG Indústria Metalúrgica||P|car,van,truck,bus|pressed metal parts
+BRA|VOSS Automotive|https://www.voss.com.br/|P|car,van,truck,bus,agri,off|brake parts,connectors,plastic parts,rubber parts and hoses
+BRA|W1 Indústria de Auto Peças||P|car,van|mirrors,lights
+BRA|WEG Equipamentos Elétricos|https://www.weg.net/|P|car,van,truck,bus,agri,off|starters and alternators,batteries
+BRA|Wegmann Automotive Brasil||P|car,van,truck,bus,moto|wheels,batteries
+BRA|Wetzel||P|car,van,truck,bus,agri|clutch parts,steering and suspension,filters,electric motors
+BRA|WGK Indústria Mecânica||P|moto|engine parts,steering and suspension,clutch parts,axles
+BRA|Willtec|https://www.willtec.com.br/|P|car,van,truck,bus,agri,off|seat belts and airbags,brake parts,electronics and sensors,pressed metal parts
+BRA|Yazaki||P|car,van,truck,bus,moto|cable harnesses,electronics and sensors,air conditioning,electric motors
+BRA|Yutaka||P|car|exhaust systems
+BRA|Zanettini Barossi|https://www.zb.com.br/|P|car,van|brake parts,frames and chassis,door and window parts,wipers
+BRA|Zanini||P|car,van|plastic parts,wheels
+BRA|Zen S/A Indústria Metalúrgica||P|car,van,truck,bus,agri,off,moto|starters and alternators,rubber parts and hoses,forgings,machined parts
+BRA|ZF Automotive Brasil||P|car,van,truck,bus,agri,off|seat belts and airbags,shock absorbers,steering and suspension,brake parts
+BRA|ZF Passive Safety System Brazil|https://www.zf-lifetec.com/|P|car|seat belts and airbags,steering and suspension
+BRA|Zinni & Guell Indústria de Auto Peças||P|car,van,truck|door and window parts,body parts,glass
+ZAF|Acoustex Trim|https://www.acoustex.co.za|P||interior trim,plastic parts,moulds and dies,seats
+ZAF|Adient P Pather Capital|https://www.crh-africa.co.za|P||seats,frames and chassis,paint and coatings,pressed metal parts,steel
+ZAF|Adient South Africa|https://www.adient.com|P||seats,plastic parts,body parts,door and window parts
+ZAF|ADR Distributors|https://www.adrdistributors.co.za|P||tools
+ZAF|Adventure Automotive Products 4|https://www.ventureglobal.biz|P||plastic parts,moulds and dies
+ZAF|Advics South Africa|https://www.advics.co.jp|P||brake parts
+ZAF|Algoa Components Manufacturers|https://www.algoacm.co.za|P||steel,pipes,pressed metal parts,machined parts
+ZAF|Alliance Oil|https://www.allianceoil.co.za|P|agri|
+ZAF|Antolin South Africa|https://www.antolin.com|P||interior trim,door and window parts,body parts
+ZAF|Atlantis Foundries|https://www.daimlertruck.com|P||castings,engine parts
+ZAF|Aunde TAP|https://www.aunde.com|P||seats,interior trim,springs
+ZAF|Auria South Africa|https://www.auriasolutions.com|P||interior trim,body parts
+ZAF|Auto Industrial Group|https://www.autoindustrial.co.za|P||castings,forgings,machined parts
+ZAF|Autoliv Southern Africa|https://www.autoliv.com|P||seat belts and airbags,steering and suspension,pressed metal parts,plastic parts
+ZAF|Automould|https://www.automould.co.za|P||plastic parts,interior trim,paint and coatings,engine parts
+ZAF|Auto X|https://www.auto-x.co.za|P||batteries,lights
+ZAF|Axalta Plascon|https://www.axaltaplascon.co.za|P||paint and coatings
+ZAF|Basf Catalysts South Africa|https://www.basf.com|P||exhaust systems,paint and coatings
+ZAF|Benteler South Africa|https://www.benteler.com|P||frames and chassis,engine parts,exhaust systems,axles
+ZAF|Bidvest Afcom|https://www.bidvestafcom.co.za|P|off,agri|bolts and nuts
+ZAF|Bidvest Buffalo Tapes|http://www.buffalotapes.co.za|P||body parts,cable harnesses
+ZAF|Bleistahl Manufacturing South Africa|https://www.bleistahl.com|P||engine parts,seats
+ZAF|Borbet SA|http://www.borbet.de|P||wheels
+ZAF|Bosal Afrika|https://www.bosal.com|P||exhaust systems,engine parts,paint and coatings
+ZAF|Boysen Exhaust Technology RSA|https://www.boysen-online.de/en/sites/south-africa/east-london|P||exhaust systems
+ZAF|Brace Able Manufacturing|https://www.braceable.co.za|P||pressed metal parts,pipes,axles,engine parts
+ZAF|Bridgestone SA|https://www.bridgestone.co.za|P|off,agri|tyres
+ZAF|Brink Towing Systems|https://www.brink.eu|P||
+ZAF|Cataler South Africa|https://www.cataler.co.jp|P||exhaust systems
+ZAF|CGI Creative Graphics International|https://www.cgi-visual.com|P||moulds and dies
+ZAF|Columbus Stainless|https://www.columbusstainless.co.za|P||steel
+ZAF|Continental Engineering Compounds|https://www.compounders.co.za|P||plastic parts,engine parts
+ZAF|Daliff Precision Engineering|https://www.daliff.co.za|P||machined parts,plastic parts,moulds and dies,engine parts
+ZAF|Dana Spicer Axle South Africa|https://www.dana.com|P||axles,gearbox and driveline,lights
+ZAF|D & B Interiors||P||body parts,pipes,plastic parts
+ZAF|Delta Automotive Technologies|https://www.pasdec.co.za|P||cable harnesses
+ZAF|Dynafoam Converters|https://www.dynafoam.co.za|P||pressed metal parts,cable harnesses,interior trim,door and window parts
+ZAF|East Cape Manufacturing|https://www.ecman.com|P||pressed metal parts,steel,tools
+ZAF|Ebor Automotive Systems|https://www.ebor.co.za|P||plastic parts,batteries,body parts,interior trim
+ZAF|Eguchi Iwao South Africa|https://www.eguchi-iwao.com|P||paint and coatings
+ZAF|Elringklinger South Africa|https://www.elringklinger.de|P||body parts,engine parts
+ZAF|Enermous Tapes|https://www.enermous.co.za|P||pressed metal parts,cable harnesses,bolts and nuts
+ZAF|Expert Automotive Trim|https://www.expertautotrim.co.za|P||interior trim,pressed metal parts,seats,door and window parts
+ZAF|Feltex Automotive - A Division Of KAP Automotive|https://www.feltex.co.za|P||interior trim
+ZAF|FEZ Simplicity|https://fezsimplicity.com/|P||seats,interior trim
+ZAF|First Battery|https://www.battery.co.za|P|off|batteries
+ZAF|Firstpro Engineering|https://www.firstpro.co.za|P|trailer|plastic parts,paint and coatings,bolts and nuts,axles
+ZAF|Formex Industries|https://www.formex.co.za|P||pressed metal parts,steel,fuel system,clutch parts
+ZAF|Forvia|https://www.faurecia.com|P||exhaust systems,interior trim,plastic parts,moulds and dies
+ZAF|Ghering Engineering||P||gearbox and driveline,hydraulics,engine parts,seals and gaskets
+ZAF|G.u.d. Holdings|https://www.gudholdings.co.za|P|truck|filters,brake parts,pressed metal parts
+ZAF|Hellermanntyton|https://www.hellermanntyton.co.za|P||bolts and nuts,connectors,cable harnesses,plastic parts
+ZAF|Henkel SA|https://www.henkel.com|P||engine parts,body parts,paint and coatings,interior trim
+ZAF|Heraeus South Africa|https://www.heraeus-precious-metals.com|P||exhaust systems
+ZAF|Hesto Harnesses|https://www.hesto.com|P||cable harnesses
+ZAF|Hudson Rubber|https://www.hudson-rubber.co.za|P||rubber parts and hoses,plastic parts,moulds and dies,pressed metal parts
+ZAF|Hulamin Operations|https://www.hulamin.co.za|P||
+ZAF|Inteva Products|https://www.intevaproducts.com|P||interior trim,body parts
+ZAF|Isomoulders Africa|https://www.isomoulders.co.za|P||moulds and dies,body parts,door and window parts
+ZAF|Isondo Precious Metals|https://www.isondopm.com|P||electronics and sensors,fuel system
+ZAF|Jendamark Automation|https://www.jendamark.io|P||
+ZAF|John Moffat Prolock|https://www.jmp.co.za|P||rubber parts and hoses
+ZAF|Kromberg & Schubert South Africa|https://www.Kromberg-Schubert.com|P||cable harnesses
+ZAF|L and J Tool and Engineering Works|https://www.ljtools.co.za|P||paint and coatings,body parts,steel,door and window parts
+ZAF|Lear Corporation|https://www.lear.com|P||
+ZAF|Linde And Wiemann RSA|https://www.linde-wiemann.com|P||body parts,bolts and nuts,paint and coatings
+ZAF|Lumotech|https://www.lumotech.co.za|P||lights,plastic parts,moulds and dies,cooling and radiators
+ZAF|MA Automotive Tool And DIE|https://www.gruppocln.com|P||body parts,frames and chassis,fuel system,pressed metal parts,steel
+ZAF|MAHLE Thermal and Fluid Systems South Africa|https://www.mahle.com|P||fuel system,engine parts
+ZAF|Malben Engineering|https://www.malben.co.za|P||air conditioning,engine parts,cooling and radiators
+ZAF|Mann + Hummel Filters South Africa|https://www.mann-hummel.com|P||
+ZAF|Maxe, A Division Of KAP Automotive|https://www.maxe.co.za|P|truck|
+ZAF|Maxion Wheels South Africa|https://www.maxionwheels.com|P||wheels
+ZAF|MCR Manufacturing Company|https://www.mcrmanufacturing.co.za|P||castings,machined parts,steel,brake parts
+ZAF|Metair Investments|https://www.metair.co.za|P||brake parts,springs,plastic parts,electric motors
+ZAF|Mssl Global RSA Module Engineering|https://www.motherson.com|P||engine parts
+ZAF|Naicker Toolmakers|https://www.ntoolmakers.co.za|P||tools,moulds and dies,pressed metal parts,engine parts
+ZAF|NewBreed Holdings|https://www.newbreedholdings.co.za|P||plastic parts,rubber parts and hoses,machined parts,cable harnesses
+ZAF|Niterra South Africa|https://www.ngksparkplugs.co.za|P||shock absorbers,springs
+ZAF|OP Mobility|https://www.opmobility.com/en/|P||plastic parts,fuel system,lights,batteries
+ZAF|Peacock Precision Moulding||P||plastic parts
+ZAF|Polytec Composites South Africa|https://www.polytech-group.com|P||body parts,pressed metal parts,moulds and dies,plastic parts
+ZAF|PPG South Africa|https://www.ppg.com|P||paint and coatings
+ZAF|Purem Port Elizabeth|https://www.purem.com/en/|P||steel,exhaust systems
+ZAF|Qplas|https://www.q-plas.co.za|P||plastic parts,moulds and dies,interior trim,mirrors
+ZAF|Ramsay Engineering|https://www.ramsay.co.za|P||engine parts,plastic parts,pressed metal parts,paint and coatings
+ZAF|Rand York Castings|https://randyork.com/|P|off|machined parts,castings,forgings,steel
+ZAF|Resrg Automotive ZA|http://www.rehau.com|P||body parts,paint and coatings
+ZAF|RG Brose Automotive Components|https://www.brose.com|P||door and window parts,seats,engine parts,cooling and radiators
+ZAF|Robert Bosch|https://www.bosch.africa|P||starters and alternators,wipers,electronics and sensors,brake parts
+ZAF|S4 Integration|https://www.s4.co.za|P||engine parts,pressed metal parts
+ZAF|Schaeffler South Africa|https://www.schaeffler.de/en|P||gearbox and driveline,clutch parts,frames and chassis,engine parts
+ZAF|Selago Industries|https://www.selagoindustries.co.za|P||machined parts,pressed metal parts,tyres,brake parts
+ZAF|Senior Flexonics|http://www.flexonics.co.za|P||
+ZAF|SFC Solutions Climate South Africa|https://sfc-solutions.com/sfc-solutions-climate/|P||air conditioning,engine parts,cooling and radiators,pipes
+ZAF|Shatterprufe|https://www.shatterprufe.co.za|P||door and window parts,glass
+ZAF|SJM Flex SA|https://www.sjmflex.com|P||steel,exhaust systems
+ZAF|Smiths|http://www.smiths.co.za|P||pipes,rubber parts and hoses,air compressors and valves,pressed metal parts
+ZAF|Sodecia Automotive Pretoria|https://www.sodecia.com|P||body parts
+ZAF|Sondor Performance Foams|https://www.sondor.co.za|P||
+ZAF|SP Automotive Profile Sealing Systems S.A|https://www.standardprofil.com|P||interior trim,rubber parts and hoses,seals and gaskets
+ZAF|SP Metal Forgings Boksburg|https://www.spforge.co.za|P||forgings,machined parts,steering and suspension,engine parts
+ZAF|SP Metal Forgings Uitenhage||P||forgings,machined parts,steering and suspension,engine parts
+ZAF|Supreme Spring|https://www.supremespring.co.za|P||steering and suspension,springs
+ZAF|Takata South Africa|https://www.joysonsafety.com|P||steering and suspension,seat belts and airbags
+ZAF|TENNECO EMISSION CONTROL Pty|https://www.tenneco.com|P|off|exhaust systems,filters,lights,engine parts,body parts
+ZAF|Thai Summit Autoparts Industry South Africa CO|https://www.thaisummit.co.th|P||body parts,frames and chassis,pressed metal parts
+ZAF|Thekwini Wire & Fastners|https://www.thekwiniwire.co.za|P||exhaust systems,tyres,bolts and nuts
+ZAF|TI Fluid Systems FCS||P||plastic parts,pipes,pressed metal parts,steel
+ZAF|TNV Plastic||P||seats
+ZAF|Toyota Boshoku South Africa||P||seats,door and window parts,body parts
+ZAF|Trident Steel|https://www.tridentsteel.co.za|P||steel,pipes,body parts,frames and chassis
+ZAF|Ubumbano Operating Company|https://ubumbanopco.co.za/|P||cable harnesses
+ZAF|Umicore Catalyst South Africa|https://www.umicore.com|P||plastic parts,lights
+ZAF|Unitrade 745|https://www.unitrade745.co.za|P||cable harnesses,electronics and sensors
+ZAF|VM Automotive|https://www.vmautomotive.co.za|P||body parts,door and window parts,connectors,batteries
+ZAF|Weidplas South Africa|https://www.techniplas.com|P||paint and coatings,lights
+ZAF|Wekaba Enigineering|https://www.wekaba.com|P|off|engine parts,machined parts,steering and suspension,hydraulics
+ZAF|Widney Transport Components|https://www.widney.co.za|P||door and window parts
+ZAF|WRC Automotive Components|https://www.wrcautomotive.co.za|P||seats,frames and chassis,plastic parts,moulds and dies
+ZAF|Xuba Compounders|https://www.xuba.co.za|P||plastic parts
+ZAF|Yanfeng International Automotive Technology South Africa|https://www.yanfeng.com|P||interior trim,electronics and sensors,engine parts,lights
+ZAF|ZF Commercial Vehicle Distribution South Africa (wabco)||P|truck,trailer,off|brake parts
+ZAF|ZF Lemforder SA|https://www.zf.com|P||axles
