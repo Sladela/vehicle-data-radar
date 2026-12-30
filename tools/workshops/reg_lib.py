@@ -60,9 +60,23 @@ def save(cc,f,rows,label,lic,url,date,B,dup):
         k=(nz(n),nz(t),nz(a))
         if k in seen: continue
         seen.add(k); O.append([n,P.setdefault(t,len(P)),0,v,y,N.setdefault(net,len(N)) if net else -1,'','a'+a])
+    if os.environ.get('REFRESH'):   # automatic update: a list that is suddenly much shorter is not published
+        q=D+'r/'+f+'.json'; was=len(json.load(open(q))['w']) if os.path.exists(q) else 0; date=__import__('datetime').date.today().strftime('%B %Y')
+        if len(O)<.85*was: sys.exit(f'{f}: only {len(O)} rows and before {was}')
     O.sort(key=lambda o:o[0].lower()); json.dump(dict(p=list(P),n=list(N),w=O),open(D+'r/'+f+'.json','w'),ensure_ascii=False,separators=(',',':')); print(f,'new',len(O),'already on the map',same,'without name',sum(o[0].startswith(('MOT test','Tachograph work','Workshop,','Inspection station,')) for o in O))
     return O,[f,label,lic,url,date]
 def total(cc,L):
     c=I['c'][cc]
     for O in L: c[0]+=len(O); c[1]=[z+sum(i in o[3] for o in O) for i,z in enumerate(c[1])]; c[2]=[z+sum(i in o[4] for o in O) for i,z in enumerate(c[2])]
     print(cc,c)
+def can(raw,f): return os.path.exists(raw+'/'+f)
+def finish(cc,B,refs):
+    """Writes the country and counts it again. Registers that were not read this time stay as they are."""
+    json.dump(B,open(D+cc+'.json','w'),ensure_ascii=False,separators=(',',':')); L=I.setdefault('r',{}).setdefault(cc,[])
+    for r in refs:
+        i=next((i for i,x in enumerate(L) if x[0]==r[0]),None)
+        if i is None: L.append(r)
+        else: L[i]=r
+    W=B['w']+[o for r in L for o in json.load(open(D+'r/'+r[0]+'.json'))['w']]
+    I['c'][cc]=[len(W),[sum(i in o[3] for o in W) for i in range(len(I['v']))],[sum(i in o[4] for o in W) for i in range(len(I['t']))]]
+    json.dump(I,open(D+'index.json','w'),ensure_ascii=False,separators=(',',':')); print(cc,I['c'][cc])

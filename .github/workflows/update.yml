@@ -1,0 +1,92 @@
+name: Update the data
+on:
+  schedule:
+    - cron: "17 3 * * *"
+    - cron: "37 4 * * 1"
+    - cron: "57 4 3 * *"
+  workflow_dispatch:
+    inputs:
+      job:
+        description: What to update
+        type: choice
+        options: [daily, weekly, monthly]
+        default: daily
+permissions:
+  contents: write
+concurrency:
+  group: update-${{ github.event.schedule || inputs.job }}
+jobs:
+  recalls:
+    if: github.event.schedule == '17 3 * * *' || inputs.job == 'daily'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - {name: recalls, notebook: Vehicle_Recall_Radar_v6.ipynb}
+          - {name: parts, notebook: Vehicle_Parts_Recalls_v1.ipynb}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pandas requests beautifulsoup4 lxml matplotlib
+      - uses: actions/cache@v4
+        with:
+          path: work/data/eu_reports
+          key: eu-${{ matrix.name }}-${{ github.run_id }}
+          restore-keys: eu-${{ matrix.name }}-
+      - run: |
+          mkdir -p work/previous
+          cp data/recalls/brands.json work/previous/
+          python3 tools/update/run_notebook.py notebooks/${{ matrix.notebook }} work
+          python3 tools/update/publish_data.py work/output/data/${{ matrix.name }} data/${{ matrix.name }}
+      - run: bash tools/update/save.sh "Update the ${{ matrix.name }}" data/${{ matrix.name }}
+  workshops:
+    if: github.event.schedule == '17 3 * * *' || inputs.job == 'daily'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    concurrency: workshops
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          mkdir -p work/raw
+          curl -sSL --fail --retry 5 -o work/raw/cities500.zip https://download.geonames.org/export/dump/cities500.zip
+          python3 tools/workshops/refresh.py osm 4 work
+      - run: bash tools/update/save.sh "Update the workshops" data/workshops
+  registrations:
+    if: github.event.schedule == '37 4 * * 1' || inputs.job == 'weekly'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pandas requests beautifulsoup4 lxml matplotlib
+      - run: |
+          python3 tools/update/run_notebook.py notebooks/Vehicle_Registrations_v1.ipynb work
+          python3 tools/update/publish_data.py work/output/data/registrations data/registrations
+      - run: bash tools/update/save.sh "Update the registrations" data/registrations
+  companies:
+    if: github.event.schedule == '37 4 * * 1' || inputs.job == 'weekly'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/update/check_sites.py
+      - run: bash tools/update/save.sh "Check the company websites" data/industry tools/update/sites.json
+  registers:
+    if: github.event.schedule == '57 4 3 * *' || inputs.job == 'monthly'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    concurrency: workshops
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q openpyxl
+      - run: python3 tools/workshops/refresh.py registers work
+      - run: bash tools/update/save.sh "Update the official workshop registers" data/workshops

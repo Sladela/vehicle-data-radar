@@ -30,8 +30,10 @@ for k,e in E.items():
     v=([0] if l or q or x else [])+([1] if z or t else [])+([2,3] if z else [])+([5] if g else [])
     R.append((n,cap(r['plaats']),s+', '+r['postcode_numeriek']+' '+r['postcode_alfanumeriek'],v,sorted(set(([10] if l or z or g else [])+([5] if t or x else [])+([11] if q else [])+(h[2] if h else []))),h[1] if h else ''))
 o1,r1=save('NLD','NLD-RD',R,'Companies recognised by the RDW (inspection, tachographs, gas)','Open data of the RDW, public domain','https://opendata.rdw.nl/Erkende-bedrijven/Open-Data-RDW-Erkende-Bedrijven/5k74-3jha','December 2026',B,dup)
-BE={'Grobbendonk','Weelde','Houthalen','Melsele','Loppem','Peer','Saint-Mard','Kehlen','Putte'}   # Belgium and Luxembourg
-R=[(cap(re.sub(r'\s*\(SP\)','',n)),cap(t),a,[1,3],[0],'TruckXL') for n,a,t in json.load(open(RAW+'/nets.json'))['TruckXL'] if t not in BE]
-o2,r2=save('NLD','NLD-NE',R,'Page of the network TruckXL','Workshop finder of the network','https://truckxl.eu/vestigingen/','December 2026',B,dup)
-base('NLD',B); json.dump(B,open(D+'NLD.json','w'),ensure_ascii=False,separators=(',',':')); total('NLD',[o1,o2])
-I['r']['NLD']=[r1,r2]; json.dump(I,open(D+'index.json','w'),ensure_ascii=False,separators=(',',':'))
+REF=[r1]
+if can(RAW,'nets.json'):
+    BE={'Grobbendonk','Weelde','Houthalen','Melsele','Loppem','Peer','Saint-Mard','Kehlen','Putte'}   # Belgium and Luxembourg
+    R=[(cap(re.sub(r'\s*\(SP\)','',n)),cap(t),a,[1,3],[0],'TruckXL') for n,a,t in json.load(open(RAW+'/nets.json'))['TruckXL'] if t not in BE]
+    o2,r2=save('NLD','NLD-NE',R,'Page of the network TruckXL','Workshop finder of the network','https://truckxl.eu/vestigingen/','December 2026',B,dup)
+    REF.append(r2)
+finish('NLD',B,REF)

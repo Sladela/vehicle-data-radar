@@ -47,9 +47,22 @@ In preparation: real fuel use compared with the official figure.
 
 ## Update the data
 
-1. Open a notebook in Google Colab and choose **Runtime > Run all**.
-2. Download the zip file from the `output` folder: `recalls_data.zip`, `parts_data.zip` or `registrations_data.zip`.
-3. Unzip it and replace the folder `data/recalls`, `data/parts` or `data/registrations` of this project.
+GitHub updates most of the data by itself (`.github/workflows`):
+
+| Data | When |
+|---|---|
+| Industry news | Several times a day |
+| Vehicle recalls, part recalls | Every day |
+| Workshops from OpenStreetMap | Four countries every day, so every country comes round in about two weeks |
+| Registrations | Every Monday, when the source has new figures |
+| Websites of the companies | Every Monday. A link that is not found for four weeks is taken away |
+| Official registers of workshops: United Kingdom, Netherlands, Sweden | On the 3rd of each month |
+
+New data goes online only if it is complete. If a source fails, the last good data stays.
+
+By hand, now and then: the part numbers, the networks of workshops and the registers of other countries, because they have no file that a program can download.
+
+You can also run a notebook in Google Colab and replace the folder `data/recalls`, `data/parts` or `data/registrations` with its output.
 
 For the part numbers, download PUB LOG from the US Defense Logistics Agency and run the scripts in `tools/cross`.
 

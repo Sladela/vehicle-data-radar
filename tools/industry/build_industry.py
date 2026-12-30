@@ -89,6 +89,9 @@ for x in DIRS['oica']:
     if cc: asc.append([cc,c[1][:110].strip(),'National association of the vehicle industry',x['w'].replace('%20','').strip()])
 have=set(); asc=[a for a in asc if not(a[3] in have or have.add(a[3]))]
 cn=[[k,'China' if 0 else m['n'],m['reg'] or 'Other',m['sub'] or ''] for k,m in sorted(M.items(),key=lambda z:z[1]['n'].replace('Å','A'))]; n=collections.Counter(r['cc'] for r in rows)
+GONE=HERE+'/../update/sites.json'; GONE={v['of']:u for u,v in json.load(open(GONE)).items() if v.get('out')} if os.path.exists(GONE) else {}   # websites that no longer exist
+for c in co:
+    if GONE.get(c[1]+'|'+c[0])==c[5]: c[5]=''
 J=dict(u=TODAY,done=DONE,cn=cn,cats=CATS,k=K,s=SR,co=co,news=sorted(news,reverse=True),a=asc,f=[list(f) for f in F])
 PR=json.load(open(HERE+'/products.json',encoding='utf8')); ix={(c[1],c[0]):i for i,c in enumerate(co)}; J['pr']={}
 for k,v in PR.items():
