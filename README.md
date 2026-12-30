@@ -12,7 +12,7 @@ Free tools with official open data about vehicles. No account and no cookies. Vi
 | New registrations | Compare new vehicles by country, year and type of energy | `registrations.html` |
 | Industry news | What the makers of vehicles and parts publish on their own pages, and what the press writes. Follow only the companies you choose | `news.html` |
 | Industry directory | Companies by country and by official type of vehicle, with associations, trade fairs and news with a short summary | `industry.html` |
-| Workshops | Workshops of Europe by country, type of vehicle, type of work, town and network | `workshops.html` |
+| Workshops | Workshops by country, type of vehicle, type of work, town and network | `workshops.html` |
 
 In preparation: real fuel use compared with the official figure.
 
@@ -53,7 +53,7 @@ GitHub updates most of the data by itself (`.github/workflows`):
 |---|---|
 | Industry news | Several times a day |
 | Vehicle recalls, part recalls | Every day |
-| Workshops from OpenStreetMap | Four countries every day, so every country comes round in about two weeks |
+| Workshops from OpenStreetMap | Twelve countries every day, so every country comes round in about three weeks |
 | Registrations | Every Monday, when the source has new figures |
 | Websites of the companies | Every Monday. A link that is not found for four weeks is taken away |
 | Official registers of workshops: United Kingdom, Netherlands, Sweden | On the 3rd of each month |

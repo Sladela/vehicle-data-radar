@@ -9,6 +9,9 @@ NV=[(2,r(W+r'(lkw|nutzfahrzeug|nfz|trucks?|poids.?lourds?|camion|vehicul\w* indu
 NT=[(2,r(W+r'(reifen|neum[aá]tic|pneu|gomm|tyre|tire|banden|opon|шин|gume|dekk|däck|pneus?ervis|premio|vergölst|euromaster|first stop|kwik.?fit|point.?s\b|vulco|confortauto|rodi)')),(3,r(W+r'(karosserie|lackier|unfall|carrocer|chapa|pintura|carrozz|carross|body ?(shop|work)|schade|blachar|lakier|кузов|покрас|limarija|smash|beulen|dent)')),(4,r(W+r'(autoglas|glas\b|carglass|glassdrive|vetri|cristal|lunas|pare.?brise|windscreen|szyb|стекл|junited|wintec|belron)')),(5,r(W+r'(elektr|elettr|electric|[ée]lectr|diagnos|bosch|автоэлектр)')),(6,r(W+r'(brems|freno|frein|brake|auspuff|escape|marmitt|echappement|exhaust|amortiguad|suspensi|speedy|midas)')),(7,r(W+r'(motoren|getriebe|cambio automatic|cajas? de cambio|gearbox|transmission|turbo|inyecci|inject|diesel|dieselservice|rettific|rectific|motorinstand)')),(8,r(W+r'(klima|aire acond|clima\b|climatis|air.?con)')),(9,r(W+r'(ölwechsel|oil change|lubric|cambio de aceite|vidange|a\.?t\.?u\b|pitstop|pit-stop|norauto|feu vert|quick)')),(10,r(W+r'(t[üu]v|dekra|gt[üu]|küs|itv\b|contr[ôo]le technique|revisioni|apk|inspecci[óo]n t|техосмотр|technical inspection|mot (test|centre)|stk\b)')),(11,r(W+r'(autogas|gnc|glp|gpl|lpg|metano|elektroauto|hybrid|tesla)'))]
 TRV=[(2,r(r'(kamyon|\btır\b|ağ[ıi]r vas[ıi]ta)')),(3,r(r'(otob[üu]s)')),(4,r(r'(dorse|treyler|römork)')),(6,r(r'(trakt[öo]r|tar[ıi]m|ziraat)')),(7,r(r'([iİ]ş mak[iı]n|forklift|hidrolik)')),(8,r(r'(moto(r)?siklet)'))]   # Turkish words
 TRT=[(2,r(r'(lasti[kğ]|rot.?balans|jant)')),(3,r(r'(kaporta|boya|g[öo]çük)')),(4,r(r'(oto ?cam|\bcam\b)')),(5,r(r'(elektri|akü|beyin)')),(6,r(r'(fren|balata|egzo[zs]|amortisör|makas)')),(7,r(r'(rekt[iı]f[iı]ye|motor yenile|şanz[ıi]man|turbo|enjekt[öo]r|dizel)')),(8,r(r'klima')),(9,r(r'(yağ(cı|lama)?\b)')),(10,r(r'(muayene|ekspertiz)')),(11,r(r'\blpg\b'))]
+USV=[(2,r(r'(\bdiesel\b|heavy.?duty|\bfleet|freightliner|kenworth|peterbilt|\bmack\b|navistar|speedco|semi.?truck|big.?rig|\bhgv\b)')),(5,r(r'(\brvs?\b|motorhome|camping world)')),(3,r(r'\bbus(es)? (repair|service|sales|garage)'))]   # words of North America and other countries that speak English
+USB=r(r'^(gmc|chrysler|dodge|ram|buick|cadillac|lincoln|acura|infiniti|genesis|chevy|scion|holden|mahindra|tata|maruti|proton|perodua|daihatsu|chery|geely|haval|changan|jac|foton|gac|great wall|jetour|omoda|baic|saic|wuling)\b'); UTB=r(r'^(freightliner|kenworth|peterbilt|mack|international|western star|hino|fuso|ud trucks|isuzu|tata motors commercial|ashok leyland|eicher|bharatbenz|sinotruk|howo|shacman|faw|dongfeng|cummins|thermo king|carrier)\b')
+ENG={'USA','CAN','IND','AUS','NZL','ZAF','KEN','NGA','GHA','UGA','TZA','ZMB','ZWE','BWA','NAM','PHL','SGP','MYS','PAK','BGD','LKA','JAM','TTO','PRI','HKG','ARE'}; NLAT=re.compile(r'[^\u0000-\u024F\u1E00-\u1EFF\u2000-\u206F]')
 SV={'tyres':2,'tyre':2,'wheels':2,'tyres_repair':2,'alignment':2,'wheel_repair':2,'body_repair':3,'painting':3,'body':3,'paint':3,'bodywork':3,'glass':4,'glass_repair':4,'windscreen':4,'electrical':5,'electronics':5,'diagnostics':5,'batteries':5,'brakes':6,'muffler':6,'suspension':6,'exhaust':6,'motor':7,'engine':7,'transmission':7,'transmission_repair':7,'air_conditioning':8,'oil_change':9,'oil':9,'inspection':10,'revision':10,'lpg':11,'cng':11,'electric':11,'repair':0,'repairs':0,'car_repair':0,'truck_repair':0,'service':0}
 TRB=r(r'^(man|scania|daf|iveco|volvo trucks|renault trucks|mercedes-benz trucks|isuzu trucks|ford trucks|setra|neoplan|schmitz cargobull|krone|thermo king|knorr|wabco|bpw)\b'); MOB=r(r'^(honda|yamaha|kawasaki|ktm|ducati|piaggio|vespa|harley|triumph|aprilia|bmw motorrad|husqvarna|kymco|sym|peugeot moto|suzuki moto|royal enfield|moto guzzi)'); AGB=r(r'^(john deere|claas|fendt|new holland|case ih|massey|deutz|kubota|same|valtra|landini|steyr|stihl|husqvarna constr)')
 CARB=r(r'^(volkswagen|vw\b|ford|mercedes|opel|vauxhall|toyota|bmw|renault|audi|škoda|skoda|mazda|peugeot|hyundai|suzuki|honda|citro|mitsubishi|fiat|subaru|seat|cupra|volvo|nissan|kia|dacia|porsche|mini|jeep|alfa|lancia|lexus|land rover|jaguar|tesla|smart|ds\b|mg\b|byd|lada|chevrolet|dfsk|isuzu|ssangyong|kgm|polestar|abarth)')
@@ -30,6 +33,7 @@ def near(k,a,b):
     return best[1] if best and best[0]<18 else ''
 def one(e,k):
     t=e['tags']; nm=(t.get('name') or t.get('operator') or t.get('brand') or '').strip(); sh=t.get('shop','')
+    if M[k]['reg']!='Europe' and NLAT.search(nm) and t.get('name:en') and not NLAT.search(t['name:en']): nm=t['name:en'].strip()
     if not nm or len(nm)<2 or 'disused:shop' in t or t.get('access')=='private': return None
     if sh=='craft' or t.get('amenity')=='fuel' and 'repair' not in str(t.get('service','')): return None
     S={x.strip().lower() for x in re.split(r'[;,]',t.get('service',''))}|{a.split(':')[-1] for a,v in t.items() if a.startswith('service:vehicle:') and OK(v)}|{a.split(':')[-1] for a,v in t.items() if a.startswith('service:tyres') and OK(v)}
@@ -37,6 +41,8 @@ def one(e,k):
     if sh=='bicycle': return nm,{9},{12},br
     for i,p in NV:
         if p.search(nm): v.add(i)
+    if k in ENG: v|={i for i,p in USV if p.search(nm)}
+    if M[k]['reg']!='Europe' and UTB.search(br or nm) and (sh.startswith('truck') or not re.search('isuzu|international|carrier',(br or nm).lower())): v.add(2)
     if k in('TUR','CYP'): v|={i for i,p in TRV if p.search(nm)}; y|={i for i,p in TRT if p.search(nm)}
     if k in('GBR','IRL','MLT') and re.search('autocar',nm,re.I): v.discard(3)
     if 6 in v and not re.search('baumasch|stapler|carretilla|excavador|mak[iı]n',nm,re.I): v.discard(7)
@@ -52,6 +58,7 @@ def one(e,k):
     if t.get('car_repair') in('yes','car') or 'car_repair' in S and sh!='truck_repair' or sh=='car' or sh in('car_repair','tyres') and not v&{2,3,4,5,6,7,8,9} or t.get('amenity')=='vehicle_inspection' and not v: v.add(0)
     if t.get('amenity')=='vehicle_inspection': y.add(10)
     if sh=='tyres': y.add(2)
+    if M[k]['reg']!='Europe' and USB.search(br) and sh in('car','car_repair'): y.add(1)
     if sh in('car','truck','motorcycle') and (S&{'dealer','new_car_sales'} or CARB.search(br) or TRB.search(br) or MOB.search(br)) or sh=='car_repair' and (CARB.search(br) or TRB.search(br)): y.add(1)
     if 9 in v and not v-{9}: y={12}
     if not y or (sh in('car_repair','truck_repair','motorcycle_repair') and not y-{1}) or y=={1}: y.add(0)

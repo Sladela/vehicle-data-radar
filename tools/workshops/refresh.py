@@ -30,10 +30,13 @@ def osm(which,raw):
     known=rd(H+'/osm_left_out.json'); I=rd(D+'index.json'); T=I.setdefault('o',{})
     Z=sorted(I['c'],key=lambda c:(T.get(c,''),c)); k=int(which) if which.isdigit() else 0; day=datetime.date.today().toordinal()
     L=which.split(',') if not k else list(dict.fromkeys(Z[:k-k//2]+[sorted(Z)[(day*(k//2)+i)%len(Z)] for i in range(k//2)]))   # half: the oldest ones; half: in turn, so that one that never answers does not stop the rest
+    again=which.startswith('again:'); L=L if not again else which[6:].split(',')   # again: read the country as if it were new
     for cc in L:
         R=ask(cc,M[cc]['iso2'])
         if R is None: print(cc,'the map did not answer: nothing changes'); continue
-        B=rd(D+cc+'.json') if os.path.exists(D+cc+'.json') else dict(p=[],n=[],w=[]); old={o[7]:o for o in B['w'] if re.match(r'[nwr]\d+$',o[7])}; gone=[k for k in old if k not in R]
+        B=rd(D+cc+'.json') if os.path.exists(D+cc+'.json') else dict(p=[],n=[],w=[])
+        if again: B['w']=[o for o in B['w'] if not re.match(r'[nwr]\d+$',o[7])]
+        old={o[7]:o for o in B['w'] if re.match(r'[nwr]\d+$',o[7])}; gone=[k for k in old if k not in R]
         if len(gone)>max(8,.12*len(old)): print(cc,'too many are missing, nothing changes',len(gone),'of',len(old)); continue
         B['w']=[o for o in B['w'] if o[7] not in gone]; P={x:i for i,x in enumerate(B['p'])}; N={x:i for i,x in enumerate(B['n'])}; ix=lambda A,x:A.setdefault(x,len(A))
         pl=lambda o,B:nz(B['p'][o[1]]) if 0<=o[1]<len(B['p']) else ''; HAVE={(nz(o[0]),pl(o,B)) for o in B['w'] if o[7] not in old}

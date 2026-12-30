@@ -49,7 +49,7 @@ jobs:
   workshops:
     if: github.event.schedule == '17 3 * * *' || inputs.job == 'daily'
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 340
     concurrency: workshops
     steps:
       - uses: actions/checkout@v4
@@ -58,7 +58,7 @@ jobs:
       - run: |
           mkdir -p work/raw
           curl -sSL --fail --retry 5 -o work/raw/cities500.zip https://download.geonames.org/export/dump/cities500.zip
-          python3 tools/workshops/refresh.py osm ${{ inputs.countries || 4 }} work
+          python3 tools/workshops/refresh.py osm ${{ inputs.countries || 12 }} work
       - run: bash tools/update/save.sh "Update the workshops" data/workshops
   registrations:
     if: github.event.schedule == '37 4 * * 1' || inputs.job == 'weekly'
