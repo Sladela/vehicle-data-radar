@@ -423,3 +423,9 @@ Allur|Kazakhstan|Cars|https://allur.kz/|-|Allur Kazakhstan
 Panther Tyres|Pakistan|Tyres|https://panthertyres.com/|-|Panther Tyres Pakistan
 UzAuto Motors|Uzbekistan|Cars|https://uzautomotors.com/|-|UzAuto Motors
 Improtex|Azerbaijan|Trucks and buses|https://improtex.az/|-|Improtex MAN Azerbaijan
+Truck Depot|Guatemala|Distributors|https://truckdepot.com.gt/|-|"Truck Depot" repuestos
+Grupo Q|El Salvador|Cars|https://www.grupoq.com/|-|"Grupo Q" vehiculos
+Grupo Purdy|Costa Rica|Cars|https://www.grupopurdy.com/|-|"Grupo Purdy"
+Casa Pellas|Nicaragua|Cars|https://casapellas.com/|-|"Casa Pellas" vehiculos
+Nibol|Bolivia|Trucks and buses|https://www.nibol.com.bo/|-|Nibol Volvo Bolivia
+Rieder|Paraguay|Trucks and buses|https://www.rieder.com.py/|-|Rieder Volvo Paraguay

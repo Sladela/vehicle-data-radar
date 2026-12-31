@@ -8504,3 +8504,263 @@ GEO|Elgro Motors|https://elgromotors.ge/|D|truck,agri,off|tyres and machines
 GEO|Bosch Georgia|https://www.bosch.ge/|I|car,truck|parts
 GEO|Emex Georgia|http://www.emex.ge/|D|car,truck|vehicle parts
 PAK|Al-Haj FAW Motors|https://alhajfaw.com/|V|truck,car|trucks and cars
+PRY|ACE|https://www.landrover.com.py/|I|car|Land Rover cars
+PRY|ACISA|https://www.acisa.com.py/|I|truck,off|trucks and machines
+PRY|Automaq|https://automaq.com.py/|I|car,truck,agri,off|vehicles and John Deere machines
+PRY|Hino Paraguay|https://www.hino.com.py/|I|truck|trucks
+PRY|Chacomer Automotores|https://www.chacomer.com.py/|I|car,truck,moto|vehicles motorcycles and parts
+PRY|Ciabay|https://www.ciabay.com/|I|agri,off|Case IH machines
+PRY|Condor|https://condor.com.py/|I|car,truck,bus|Mercedes-Benz vehicles
+PRY|Cuevas Hermanos|https://www.nissan.com.py/|I|car|Nissan cars
+PRY|De La Sobera|https://delasobera.com.py/|I|car,truck,agri|vehicles and farm machines
+PRY|Diesa|https://www.diesa.com.py/|I|car,truck|Volkswagen and Audi vehicles
+PRY|Divisa|https://divisa.autos/|I|car,truck|vehicles
+PRY|Grupo Garden|http://www.garden.com.py/|I|car,truck|Kia Chevrolet and other vehicles
+PRY|Prestigio Group|https://prestigio.com.py/|I|car|cars
+PRY|Rieder|https://www.rieder.com.py/|I|truck,bus,car,off|Volvo and Renault vehicles
+PRY|Rodomaq|https://rodomaq.com.py/|I|truck,off|trucks and machines
+PRY|Tape Ruvicha|https://www.taperuvicha.com/|I|car,truck,agri,off|Ford vehicles and New Holland machines
+PRY|Target International Trading|https://targetsa.com.py/|D|off|machines
+PRY|Tokyo Motors|https://www.subaru.com.py/|I|car|Subaru cars
+PRY|Toyotoshi|https://www.toyotoshi.com.py/|I|car,truck|Toyota vehicles
+PRY|Scandinavia Paraguay|https://www.scania.com/py/es/home.html|I|truck,bus|Scania trucks
+PRY|Grupo Faustino|https://www.grupofaustino.com.py/|D|truck,trailer|parts for Scania Volvo and Mercedes-Benz trucks
+PRY|Tavares Group|https://tavaresgroup.com.py/|D|truck,trailer|parts for trucks and trailers
+PRY|LV Repuestos|https://lvrepuestos.com.py/|D|truck,trailer|parts for Scania and Volvo trucks
+PRY|Euroimport|https://euroimport.com.py/|D|truck,car|parts for Mercedes-Benz cars and Scania trucks
+PRY|Launch Paraguay|https://launchparaguay.com/|W|car,truck|diagnostic tools
+PRY|Timbo|https://timbo.com.py/|I|car,truck|vehicles
+PRY|Kurosu|https://www.kurosu.com.py/|D|agri|John Deere machines
+BOL|Hansa|https://www.hansa.com.bo/|I|car,truck,bus|Volkswagen and MAN vehicles
+BOL|SACI|https://www.saci.com.bo/|I|car,truck,off|vehicles and machines
+BOL|Toyosa|https://www.toyosa.com/|I|car,truck,agri,moto|Toyota and Hino vehicles
+BOL|Imcruz|https://www.imcruz.com/|I|car,truck|Suzuki JAC and other vehicles
+BOL|Nibol|https://www.nibol.com.bo/|I|truck,bus,car,agri,off|Volvo and Mack trucks Nissan and John Deere
+BOL|JM Repuestos Automotores|https://jm-ltda.com/|D|truck|parts for Volvo Mercedes-Benz and Scania trucks
+BOL|El Detalle|https://gnb-bolivia.com/2024/03/18/el-detalle-srl/|B|trailer,truck|trailers and tankers
+BOL|Aerofurgones|https://aerofurgones.com/|B|truck|box bodies
+BOL|Baterias Toyo|https://www.bateriastoyo.com/|P|car,truck|batteries
+VEN|Eurotecnica 2024|https://www.eurotecnica24.com/|D|truck,off|parts for Iveco and Mack trucks
+VEN|Tracto Partes Import|https://tractopartesimport.com/|D|truck|truck parts
+VEN|PAI Venezuela|https://paidevenezuela.com/|D|truck|parts for Mack and Volvo trucks
+VEN|Magna Partes|https://magnapartes.com/|D|truck,off|truck parts
+VEN|Remolques Orinoco|https://remolquesorinoco.com/|B|trailer,truck|trailers and tippers
+VEN|Toyota de Venezuela|https://www.toyota.com.ve/|V|car|cars
+VEN|Ford Motor de Venezuela|https://www.ford.com.ve/|I|car,truck|vehicles
+VEN|Chery Venezuela|https://www.cheryvenezuela.com/|V|car|cars
+VEN|Venequip|https://venequip.com/|I|off|Caterpillar machines
+GTM|Grupo Q Guatemala|https://www.grupoq.com/|I|car,truck|cars and light trucks
+GTM|Canella|https://canella.com.gt/|I|truck,car,moto|Isuzu trucks and motorcycles
+GTM|Isuzu Guatemala|https://isuzu.gt/|I|truck|trucks
+GTM|Continental Motores|https://continentalmotores.com/|I|car,van,truck|Volkswagen vehicles
+GTM|Autos Suzuki|https://autossuzuki.com.gt/|I|car|Suzuki cars
+GTM|Mercedes-Benz Guatemala|https://www.mercedes-benz.com.gt/|I|car|cars
+GTM|Hino Guatemala|https://hino.com.gt/|I|truck,bus|trucks
+GTM|Scania Guatemala|https://www.scania.com/gt/es/home.html|I|truck,bus|trucks and buses
+GTM|Grupo Los Tres|https://www.grupolostres.com/|I|car,truck|vehicles
+GTM|Excel Automotriz|https://excelautomotriz.com/|I|car,truck|Ford Mitsubishi and Fuso vehicles
+GTM|Truck Depot|https://truckdepot.com.gt/|D|truck,bus|truck and bus parts
+GTM|GuateRepuesto|https://www.guaterepuesto.com/|D|truck,car|vehicle parts
+GTM|Internacional de Repuestos|https://repuestosinternaci.wixsite.com/repuestos|D|truck|parts for heavy trucks
+GTM|Grupo Master|https://www.masterauto.com.gt/|D|car,truck|parts and diagnostics
+GTM|Repuestos Maldonado|http://www.repuestosmaldonadogt.com/|D|truck,car|exhaust parts
+GTM|Servicat|https://servicat.com.gt/|D|truck,bus|truck and bus parts
+GTM|Gentrac|https://gentrac.com.gt/|I|off|Caterpillar machines
+GTM|Llantas y Reencauches|https://www.llantasyreencauches.com/|D|truck,car|tyres and retreading
+SLV|Truck Depot El Salvador|https://truckdepot.com.sv/|D|truck,bus|truck and bus parts
+SLV|La Furgonera|https://lafurgonera.com/|B|truck,van|truck bodies
+SLV|CEMCOL|https://www.cemcol.com.sv/|I|off,truck|machines and trucks
+SLV|Conauto|https://www.conauto.com.sv/|I|car|cars
+SLV|BYD El Salvador|https://bydelsalvador.com/|I|car|cars
+SLV|Grupo Q El Salvador|https://www.hyundaielsalvador.com/|I|car,truck|Hyundai vehicles
+SLV|Excel Fuso|https://excelfuso.com/el-salvador/|I|truck|Fuso trucks
+SLV|Toyota El Salvador|https://www.toyota.com.sv/|I|car,truck|Toyota and Hino vehicles
+SLV|Isuzu El Salvador|https://isuzusv.com/|I|truck|trucks
+SLV|Forland El Salvador|https://www.forlandelsalvador.com/|I|truck|trucks
+SLV|Chery El Salvador|https://cheryelsalvador.com/|I|car|cars
+SLV|GWM El Salvador|https://gwmelsalvador.com/|I|car|cars
+SLV|Suzuki El Salvador|https://suzukisv.com/|I|car,moto|cars and motorcycles
+SLV|Honda El Salvador|https://www.hondaelsalvador.com/|I|car|cars
+SLV|Kia El Salvador|https://kia.com.sv/|I|car|cars
+SLV|Nissan El Salvador|https://www.nissanelsalvador.com/|I|car|cars
+SLV|Mercedes-Benz El Salvador|https://www.mercedes-benz.com.sv/|I|car|cars
+SLV|Yamaha El Salvador|https://yamaha-motor.com.sv/|I|moto|motorcycles
+SLV|Hero El Salvador|https://heromotos.com.sv/|I|moto|motorcycles
+SLV|Grupo UMA|https://grupouma.com/|I|moto|motorcycles
+SLV|Super Repuestos|https://www.superrepuestos.com/|D|car|vehicle parts
+SLV|General de Equipos|https://generaldeequipos.com/|I|off|Caterpillar machines
+HND|Truck Depot Honduras|https://truckdepot.com.hn/|D|truck,bus|truck and bus parts
+HND|Empresa Barjum|https://empresabarjum.com/|D|truck|parts for Mack Freightliner and International trucks
+HND|Camosa|https://www.camosa.com/|I|agri,off,truck|John Deere machines and trucks
+HND|Grupo Q Honduras|https://www.grupoq.com/hn|I|car,truck|Hyundai vehicles
+CRI|Auto Cori|https://www.autocoricr.com/|I|truck|Iveco trucks
+CRI|Grupo Q Costa Rica|https://www.grupoq.com/cr|I|car,truck|Hyundai vehicles
+CRI|Matra|https://www.matra.co.cr/|I|off,truck,agri|Caterpillar machines and Mack trucks
+CRI|Purdy Motor|https://www.toyotacr.com/|I|car,truck|Toyota and Hino vehicles
+CRI|Scania Costa Rica|https://www.scania.com/cr/es/home.html|I|truck,bus|trucks and buses
+CRI|El Camionero|https://elcamionero.co.cr/|D|truck,bus|parts for trucks and tractors
+CRI|MPJ Repuestos|https://mpjrepuestos.com/|D|truck,bus,off|parts for buses and trucks
+CRI|Importadora Queara|https://www.grupoqueara.com/|D|truck,bus|used truck and bus parts
+CRI|NKR Motors Group|https://www.nkrmotorsgroup.cr/|D|truck|Isuzu trucks and parts
+CRI|Repuestos Belen|https://repuestosbelen.com/|D|truck|truck parts
+CRI|Remaq|https://repuestosremaq.com/|D|truck,off|truck parts
+CRI|Sivisa|https://sivisacr.com/|D|bus|bus parts
+CRI|Coybo|https://coybo.com/|D|truck,car|hoses and parts
+CRI|JM Repuestos y Servicios Tecnicos|https://repuestosyserviciostecnicosjm.net/|D|truck|truck parts and service
+CRI|Cetsa Repuestos|https://cetsacr.com/|D|truck,bus|parts for Mercedes-Benz and Scania trucks and buses
+CRI|Carrocerias del Sur|https://carroceriasdelsur.com/|B|truck|truck bodies
+CRI|Carrocerias y Remolques El Veloz|https://www.grupoelveloz.com/|B|truck,trailer|bodies and trailers
+CRI|Repuestos Gigante|https://repuestosgigante.com/|D|car|vehicle parts
+CRI|Bridgestone de Costa Rica|https://tires.bridgestone.co.cr/es-cr/inicio|P|car,truck|tyres
+CRI|Truck Depot Costa Rica|https://truckdepot.cr/|D|truck,bus|truck and bus parts
+PAN|Ricardo Perez|https://www.toyotarp.com/|I|car,truck|Toyota and Hino vehicles
+PAN|Bahia Motors|https://www.bahiamotors.com/|I|car,truck|cars
+PAN|Petroautos|https://www.petroautos.com/|I|car,truck|Hyundai vehicles
+PAN|Melo Motor|https://www.grupomelo.com/|I|car,truck,agri,off|Isuzu trucks and John Deere machines
+NIC|Casa Pellas|https://casapellas.com/|I|car,truck,moto|Toyota Hino and Yamaha vehicles
+NIC|Grupo Q Nicaragua|https://www.grupoq.com/ni|I|car,truck|Hyundai vehicles
+NIC|Nimac|https://www.nimac.com.ni/|I|off,truck|Caterpillar machines and Mack trucks
+NIC|Comasa|https://comasa.com.ni/|I|agri|John Deere machines
+BLZ|Caribbean Tire|https://www.caribbeantire.com/|D|car,truck|tyres
+PAN|Repuestos Marcos|https://repuestosmarcos.com/|D|truck|parts for Mack and International trucks
+PAN|Magna Partes Panama|https://magnapartespanama.com/|D|truck|truck parts
+PAN|Cardoze y Lindo|https://cardozeylindo.com/|I|truck,off,agri|International trucks JCB and New Holland machines
+BLZ|Belize Diesel and Equipment|https://www.belizediesel.com/|I|car,truck,agri|Toyota vehicles Hino trucks and Massey Ferguson tractors
+BLZ|BEC|https://bec.bz/|I|car,truck|Ford Kia and Foton vehicles and NAPA parts
+NIC|Hino Nicaragua|https://hinonic.com/|I|truck|Hino trucks and parts
+GTM|FAW Camiones Guatemala|https://fawcamiones.com.gt/|I|truck|FAW trucks
+GTM|Volkswagen Buses Guatemala|https://vwbuses.com.gt/|I|bus|buses
+PRY|Mercotec|https://www.mercotec.com.py/|D|car|vehicle parts
+PRY|Idicon|https://idicon.com.py/|I|car,van,truck|Maxus and MG vehicles and FAW trucks
+PRY|Autologic|https://autologic.com.py/|I|car,truck|Tata trucks and pick-ups
+PRY|Santa Rosa|https://santarosa.com.py/|I|car,truck|Renault Mitsubishi and JAC vehicles
+PRY|Nipon Automotores|https://www.nipon.com.py/|I|car|Mitsubishi cars
+PRY|Automotor|https://www.automotor.com.py/|I|car,truck|Hyundai Geely and Isuzu vehicles
+PRY|Agro Silo Santa Catalina|https://www.cadam.com.py/institucional#agro-silo-santa-catalina|D|agri|farm machines
+PRY|Chispa|https://www.cadam.com.py/institucional#chispa|D|agri|farm machines
+PRY|Vicar|https://www.cadam.com.py/institucional#vicar|I|car|Honda cars
+PRY|Tracto Agro Vial|https://www.cadam.com.py/institucional#tracto-agro-vial|I|agri,off|farm and building machines
+PRY|Perfecta Automotores|https://www.cadam.com.py/institucional#perfecta-automotores|I|car,moto|BMW cars
+PRY|Tema Automotores|https://chevrolet.tema.com.py/|I|car|Chevrolet cars
+BOL|Sinotruk Bolivia|https://www.sinotruk.com.bo/|I|truck|trucks
+BOL|Finning Bolivia|https://www.finning.com/es_BO.html|I|off|Caterpillar machines
+GTM|Codaca|https://www.international.com.gt/|I|truck|International trucks
+GTM|Vagsa|https://www.aidva.org/miembros/#vagsa|I|car,truck|JIM and Bestune vehicles
+GTM|Vehtrab|https://www.aidva.org/miembros/#vehtrab|I|car|Forthing cars
+GTM|JCN Motors|https://www.aidva.org/miembros/#jcn-motors|I|car,van|Maxus vehicles
+GTM|Ivesa|https://www.aidva.org/miembros/#ivesa|I|car|Mazda and Great Wall cars
+GTM|Grupo Cofiño|https://www.aidva.org/miembros/#grupo-cofino|I|car,truck|Toyota Chevrolet and Renault vehicles
+GTM|Eurobus|https://www.aidva.org/miembros/#eurobus|I|bus|buses
+GTM|Bograd|https://radiadoresbograd.com/|D|car,truck,off|radiators
+GTM|Repuestos Mack|https://www.repuestosmack.com/|D|truck|parts for Japanese and Korean trucks
+GTM|Global Tech|http://www.globaltech.la/|W|car,truck|workshop equipment and tools
+SLV|Active Motors|https://www.asalve.org/socios#active-motors|I|car|cars
+SLV|Cofiño Stahl El Salvador|https://www.asalve.org/socios#cofino-stahl-el-salvador|I|car|cars
+SLV|Grupo Los Tres El Salvador|https://changan.com.sv/|I|car|Changan cars
+SLV|Continental Motores El Salvador|https://www.continentalmotores.com/sv|I|car,truck|Volkswagen vehicles
+SLV|Irepa|https://www.asalve.org/socios#irepa|I|car|cars
+SLV|Inchcape El Salvador|https://www.asalve.org/socios#inchcape-el-salvador|I|car|Geely and Mercedes-Benz cars
+SLV|Motores del Asia|https://www.asalve.org/socios#motores-del-asia|I|car|cars
+SLV|Trader|https://www.asalve.org/socios#trader|I|car|cars
+SLV|Motocity|https://www.motocity.com.sv/|D|moto|motorcycles
+HND|Active Motors Honduras|https://ahdiva.org/socios#active-motors-honduras|I|car|cars
+HND|Advance Honduras|https://ahdiva.org/socios#advance-honduras|I|car|cars
+HND|Asian Cars|https://ahdiva.org/socios#asian-cars|I|car|cars
+HND|Autoexcel|https://ahdiva.org/socios#autoexcel|I|car,truck|vehicles
+HND|Automundo|https://ahdiva.org/socios#automundo|I|car|cars
+HND|Isuzu Honduras|https://isuzu.hn/|I|car,truck|Isuzu trucks and pick-ups
+HND|Corporacion Flores|https://ahdiva.org/socios#corporacion-flores|I|car,truck|vehicles
+HND|Corporacion Jaar|https://ahdiva.org/socios#corporacion-jaar|I|car|cars
+HND|Dimotos|https://ahdiva.org/socios#dimotos|I|moto|motorcycles
+HND|Dimasa|https://ahdiva.org/socios#dimasa|I|car,truck|vehicles
+HND|Dimocesa|https://ahdiva.org/socios#dimocesa|I|moto|motorcycles
+HND|GMG Comercial Honduras|https://ahdiva.org/socios#gmg-comercial-honduras|D|moto|motorcycles
+HND|Grupo UMA Honduras|https://ahdiva.org/socios#grupo-uma-honduras|I|moto|Bajaj motorcycles
+HND|Grupo Yude Canahuati|https://ahdiva.org/socios#grupo-yude-canahuati|D|car,truck|vehicles and parts
+HND|Inchcape Honduras|https://ahdiva.org/socios#inchcape-honduras|I|car|cars
+CRI|Agencia Datsun|https://aivemacr.com/quienes-somos/#agencia-datsun|I|car,truck|Nissan vehicles
+CRI|Active Motors Costa Rica|https://aivemacr.com/quienes-somos/#active-motors-costa-rica|I|car|cars
+CRI|Autostar|https://www.autostar.cr/|I|car,truck,bus|Mercedes-Benz and Freightliner vehicles
+CRI|Automotriz Alemana|https://aivemacr.com/quienes-somos/#automotriz-alemana|I|car|Porsche cars
+CRI|Automotriz CR CA|https://aivemacr.com/quienes-somos/#automotriz-cr-ca|I|car,van,truck|Volkswagen vehicles
+CRI|Veinsa|https://aivemacr.com/quienes-somos/#veinsa|I|car,truck|vehicles
+CRI|Cori Motors|https://aivemacr.com/quienes-somos/#cori-motors|I|car|BYD cars
+CRI|Motortec|https://aivemacr.com/quienes-somos/#motortec|I|car|Audi cars
+CRI|Craisa|https://aivemacr.com/quienes-somos/#craisa|I|off,agri|machines
+CRI|Euro Advance|https://aivemacr.com/quienes-somos/#euro-advance|I|car,van|Renault vehicles
+CRI|Faco|https://aivemacr.com/quienes-somos/#faco|I|car|cars
+CRI|Gildemeister Costa Rica|https://aivemacr.com/quienes-somos/#gildemeister-costa-rica|I|car|Volvo cars
+CRI|Ambacar Costa Rica|https://aivemacr.com/quienes-somos/#ambacar-costa-rica|I|car|Great Wall cars
+CRI|Magma|https://aivemacr.com/quienes-somos/#magma|I|truck,van|Dongfeng trucks
+CRI|Maintsa|https://aivemacr.com/quienes-somos/#maintsa|I|off|machines
+CRI|Motores Britanicos|https://aivemacr.com/quienes-somos/#motores-britanicos|I|car|cars
+CRI|MPC|https://aivemacr.com/quienes-somos/#mpc|I|off,truck|machines
+CRI|Pacific Motors|https://aivemacr.com/quienes-somos/#pacific-motors|I|car,van|Maxus vehicles
+CRI|Quality Motors|https://aivemacr.com/quienes-somos/#quality-motors|I|car|Kia cars
+CRI|Royal Motors|https://aivemacr.com/quienes-somos/#royal-motors|I|car|MG cars
+CRI|Sava|https://aivemacr.com/quienes-somos/#sava|I|moto|Honda motorcycles
+CRI|Moto Sport|https://aivemacr.com/quienes-somos/#moto-sport|I|moto|Freedom motorcycles
+CRI|Solo Cuadras|https://aivemacr.com/quienes-somos/#solo-cuadras|I|quad|quadricycles
+CRI|Sun Motors|https://aivemacr.com/quienes-somos/#sun-motors|I|car,truck|JAC vehicles
+CRI|Vetrasa|https://aivemacr.com/quienes-somos/#vetrasa|I|car|Suzuki cars
+CRI|Tecnoagricola de Centroamerica|https://aivemacr.com/quienes-somos/#tecnoagricola-de-centroamerica|I|agri|farm machines
+CRI|TMT Tractomotriz|https://tmt.cr/|I|off|forklifts and machines
+CRI|Capris|https://www.capris.cr/|W|car,truck|tools and workshop equipment
+PAN|Panatrading|https://panatrading.net/|W|truck,car|diagnostic tools
+PAN|Alemautos|https://adap.com.pa/sobre-nosotros/#alemautos|I|car|cars
+PAN|Automotora Autostar|https://adap.com.pa/sobre-nosotros/#automotora-autostar|I|car|cars
+PAN|Bavarian Motors|https://adap.com.pa/sobre-nosotros/#bavarian-motors|I|car|BMW cars
+PAN|Consultenos|https://adap.com.pa/sobre-nosotros/#consultenos|I|car|Audi cars
+PAN|Distribuidora David|https://www.distribuidoradavid.com/|I|car,truck|vehicles
+PAN|First Truck|https://adap.com.pa/sobre-nosotros/#first-truck|I|truck|trucks
+PAN|Petromotors|https://adap.com.pa/sobre-nosotros/#petromotors|I|car|cars
+PAN|Silver Motors|https://adap.com.pa/sobre-nosotros/#silver-motors|I|car|Kia cars
+PAN|VV Autos Panama|https://adap.com.pa/sobre-nosotros/#vv-autos-panama|I|car|Volvo cars
+PAN|CTS del Istmo|https://adap.com.pa/sobre-nosotros/#cts-del-istmo|I|car|cars
+PAN|Distribuidora Fortune|https://adap.com.pa/sobre-nosotros/#distribuidora-fortune|I|car|cars
+PAN|Motores Japoneses|https://adap.com.pa/sobre-nosotros/#motores-japoneses|I|car|cars
+PAN|Subaru El Canal|https://adap.com.pa/sobre-nosotros/#subaru-el-canal|I|car|Subaru cars
+PAN|Cincuentenario Mobility|https://adap.com.pa/sobre-nosotros/#cincuentenario-mobility|I|car,truck|JIM vehicles
+PAN|Excel Automotriz Panama|https://adap.com.pa/sobre-nosotros/#excel-automotriz-panama|I|car,truck|Foton and other vehicles
+PAN|Grupo Silaba|https://www.gruposilaba.com/|I|car,truck|vehicles
+PAN|Oxford Motors|https://adap.com.pa/sobre-nosotros/#oxford-motors|I|car|cars
+PAN|Turin Motor|https://adap.com.pa/sobre-nosotros/#turin-motor|I|car|cars
+PAN|Coastal Motors|https://adap.com.pa/sobre-nosotros/#coastal-motors|I|car|cars
+PAN|Bay Motors|https://adap.com.pa/sobre-nosotros/#bay-motors|I|car|cars
+PAN|Copama|https://www.copama.com/|I|car,truck,off|vehicles and machines
+PAN|Pacific Motors Panama|https://adap.com.pa/sobre-nosotros/#pacific-motors-panama|I|car|cars
+PAN|United Cars|https://adap.com.pa/sobre-nosotros/#united-cars|I|car|cars
+PAN|Panamotor|https://adap.com.pa/sobre-nosotros/#panamotor|I|car,truck|Nissan vehicles
+NIC|Velosa|https://www.velosa.com.ni/|I|car|cars
+BLZ|Westrac|https://westrac.bz/|D|car,truck,agri|vehicle parts
+VEN|Acumuladores Duncan|https://favenpa.org/images/Directorio-Empresas-Asociadas-Noviembre-2024.pdf#acumuladores-duncan|P|car,truck|batteries
+VEN|Akron Gomas de Venezuela|https://www.akrongomas.com/|P|car|brake cylinder cups,boots,diaphragms,rubber parts
+VEN|Alice Neumaticos de Venezuela|https://alice.com.ve/|P|car,truck,moto,agri|tyres
+VEN|Cablesca|https://favenpa.org/images/Directorio-Empresas-Asociadas-Noviembre-2024.pdf#cablesca|P|car|vehicle cables
+VEN|Driff|http://driffgroup.com/|P|car|brake pads
+VEN|Ecofilca|http://www.ecofil.com.ve/|P|truck,off|air filters
+VEN|Franar|https://franar.com/|P|car|silencers and exhaust parts
+VEN|Fundicion del Centro|https://favenpa.org/images/Directorio-Empresas-Asociadas-Noviembre-2024.pdf#fundicion-del-centro|P|car|lead alloys for batteries
+VEN|Fimaca|https://fimaca.com/|P|car,truck|brake drums,brake discs
+VEN|Gagocar|https://favenpa.org/images/Directorio-Empresas-Asociadas-Noviembre-2024.pdf#gagocar|P|car|seat covers,accessories
+VEN|Goma|https://favenpa.org/images/Directorio-Empresas-Asociadas-Noviembre-2024.pdf#goma|P|car|engine and gearbox mounts
+VEN|Gonreca|http://www.gonreca.com/|P|car,moto|compressor mounts,aluminium plugs
+VEN|Industria Incapeca Goma|https://www.incapecagomas.com/|P|car,bus|weatherstrips,rubber parts
+VEN|Infra|https://www.infrarad.com/|P|car,truck|radiators,heaters
+VEN|Ivica|https://favenpa.org/images/Directorio-Empresas-Asociadas-Noviembre-2024.pdf#ivica|P|truck,car|headlights
+VEN|Industrias Cosmo Partes|https://industriascosmopartes.com.ve/|P|car,bus|seats
+VEN|Infil|https://favenpa.org/images/Directorio-Empresas-Asociadas-Noviembre-2024.pdf#infil|P|car|oil and air filters
+VEN|Jet-Filter|https://webfiltros.com/|P|car,truck|oil fuel and air filters
+VEN|Mamidel|https://favenpa.org/images/Directorio-Empresas-Asociadas-Noviembre-2024.pdf#mamidel|P|car,truck|stamped parts,chassis
+VEN|Manufacturas de Aluminio|http://www.pc-pistons.com.ve/|P|car|pistons
+VEN|Metalpartes Esposito|https://favenpa.org/images/Directorio-Empresas-Asociadas-Noviembre-2024.pdf#metalpartes-esposito|P|car|pedals,fuel tanks,suspension arms
+VEN|Metalcar|https://www.metalcar.com.ve/|P|truck,car|leaf and coil springs
+VEN|Metur|http://metur.com/|P|car|exhaust systems
+VEN|Mamusa|https://www.mamusa.com/|P|car,truck|brake pads,brake linings
+VEN|Negociadora Anmaga|https://drcareautomotriz.com/|P|car|coolant,brake fluid,oils
+VEN|Race AG|https://www.yukkazo.com/|P|car|spark plug cables
+VEN|Releansa|https://favenpa.org/images/Directorio-Empresas-Asociadas-Noviembre-2024.pdf#releansa|P|truck|leaf springs
+VEN|Sealing Products|https://fraco.net.ve/|P|car,truck|gaskets,seals
+VEN|Tuboauto|https://favenpa.org/images/Directorio-Empresas-Asociadas-Noviembre-2024.pdf#tuboauto|P|car|steel tubes
+VEN|Uniparts|https://favenpa.org/images/Directorio-Empresas-Asociadas-Noviembre-2024.pdf#uniparts|P|car,truck|fasteners
+VEN|Venefaro|https://favenpa.org/images/Directorio-Empresas-Asociadas-Noviembre-2024.pdf#venefaro|P|car,bus|headlights,safety triangles
