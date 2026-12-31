@@ -1,6 +1,6 @@
 """Write the same menu, and the right version of the shared style, in all pages. Run it from the main folder, after the page makers."""
 import re,glob,hashlib
-MENU=[('news.html','Industry news'),('fairs.html','Trade fairs'),('recalls.html','Vehicle recalls'),('parts.html','Part recalls'),('cross.html','Part numbers'),('registrations.html','Registrations'),('industry.html','Industry directory'),('workshops.html','Workshops')]
+MENU=[('news.html','Industry news'),('fairs.html','Trade fairs'),('recalls.html','Vehicle recalls'),('parts.html','Part recalls'),('cross.html','Part numbers'),('registrations.html','Registrations'),('countries.html','Countries'),('industry.html','Industry directory'),('workshops.html','Workshops')]
 C=hashlib.md5(open('country.js','rb').read()).hexdigest()[:8]; V=hashlib.md5(open('style.css','rb').read()).hexdigest()[:8]
 for f in glob.glob('*.html'):
     s=open(f,encoding='utf8').read(); cur=lambda u:' aria-current="page"' if u==f else ''

@@ -11,6 +11,8 @@ Free tools with official open data about vehicles. No account and no cookies. Vi
 | Part numbers | Write a part number, see the numbers of other manufacturers for the same part, and search it in their official catalogues | `cross.html` |
 | New registrations | Compare new vehicles by country, year and type of energy | `registrations.html` |
 | Industry news | What the makers of vehicles and parts publish on their own pages, and what the press writes. Follow only the companies you choose | `news.html` |
+| Trade fairs | Fairs of the industry by month, type of vehicle and country | `fairs.html` |
+| Countries | A sheet for each country: people, economy, trade in vehicles and parts, import duties, agreements, approval and barriers | `countries.html` |
 | Industry directory | Companies by country and by official type of vehicle, with associations, trade fairs and news with a short summary | `industry.html` |
 | Workshops | Workshops by country, type of vehicle, type of work, town and network | `workshops.html` |
 
