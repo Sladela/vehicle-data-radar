@@ -1,7 +1,7 @@
 """Write industry.html and put its link in the menu of every page."""
 import re,os; os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../..'))
 r=open('recalls.html',encoding='utf8').read(); head=r[:r.index('<nav')]; count=r[r.index('<!--count-->'):r.index('<!--/count-->')+13]
-D_='Directory of the vehicle industry by country and by type of vehicle: makers of vehicles and parts, associations, trade fairs and news with a short summary. Make your own list. Free, no account.'
+D_='Directory of the vehicle industry by country and by type of vehicle: makers of vehicles and parts, associations and news with a short summary. Make your own list. Free, no account.'
 head=re.sub(r'<title>.*?</title>','<title>Vehicle industry directory by country · Vehicle Data Radar</title>',head); head=re.sub(r'(name="description" content=")[^"]*',lambda m:m[1]+D_,head)
 LINK='<a href="industry.html">Industry directory</a>'
 for f in('index','recalls','parts','cross','registrations','news','workshops'):
@@ -41,11 +41,11 @@ details.cat h3{font-size:clamp(23px,4vw,28px)}details.cat summary p{grid-column:
 </style>
 <header class="band hero"><div class="in">
   <h1>Vehicle industry directory</h1>
-  <p>Who makes vehicles and parts in each country, sorted by type of vehicle. With associations, trade fairs and news.</p>
+  <p>Who makes vehicles and parts in each country, sorted by type of vehicle. With associations and news.</p>
   <div class="pick"><label for="country">Country</label><select id="country"><option value="">All countries</option></select></div>
 </div></header>
 <main><div class="band"><div class="in">
-  <div class="tabs" id="tabs" role="group" aria-label="What to see"><button data-t="co" aria-pressed="true">Companies</button><button data-t="news" aria-pressed="false">News</button><button data-t="as" aria-pressed="false">Associations</button><button data-t="fa" aria-pressed="false">Trade fairs</button><button data-t="my" aria-pressed="false">My list</button></div>
+  <div class="tabs" id="tabs" role="group" aria-label="What to see"><button data-t="co" aria-pressed="true">Companies</button><button data-t="news" aria-pressed="false">News</button><button data-t="as" aria-pressed="false">Associations</button><button data-t="my" aria-pressed="false">My list</button></div>
   <div class="head"><div><h2 id="title">Loading…</h2><p id="sub" aria-live="polite"></p></div><button class="ghost" id="csv" hidden>Download this list (CSV)</button></div>
   <div class="tools" id="tools">
     <label>Company or word<input id="word" type="text" autocomplete="off" placeholder="e.g. brakes"></label>
@@ -123,4 +123,4 @@ fetch('data/industry/industry.json').then(r=>{if(!r.ok)throw 0;return r.json()})
 open('industry.html','w',encoding='utf8').write(head+nav+B+count+'</body>\n</html>\n')
 s=open('index.html',encoding='utf8').read()
 if 'href="industry.html" class' not in s:
-    s=s.replace('  </div>\n  <section class="band facts">','    <a href="industry.html" class="wide"><h2>Industry directory</h2><p>Who makes vehicles and parts in each country, sorted by the official types of vehicle. With associations, trade fairs and news.</p></a>\n  </div>\n  <section class="band facts">',1); open('index.html','w',encoding='utf8').write(s)
+    s=s.replace('  </div>\n  <section class="band facts">','    <a href="industry.html" class="wide"><h2>Industry directory</h2><p>Who makes vehicles and parts in each country, sorted by the official types of vehicle. With associations and news.</p></a>\n  </div>\n  <section class="band facts">',1); open('index.html','w',encoding='utf8').write(s)

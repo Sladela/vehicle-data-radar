@@ -8,9 +8,7 @@ for f in('index','recalls','parts','cross','registrations'):
     s=open(f+'.html',encoding='utf8').read()
     if LINK not in s: s=s.replace('</div></nav>',LINK+'</div></nav>',1); open(f+'.html','w',encoding='utf8').write(s)
 nav=re.search(r'<nav.*?</nav>',open('recalls.html',encoding='utf8').read(),re.S)[0].replace(' aria-current="page"','').replace(LINK,LINK.replace('>',' aria-current="page">',1))
-import hashlib; V=hashlib.md5(open('now.css','rb').read()+open('now.js','rb').read()).hexdigest()[:8]
 B=r'''
-<link rel="stylesheet" href="now.css?v=@V@">
 <style>
 .which{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .which button{border:3px solid #fff;background:none;color:#fff;border-radius:10px;min-height:52px;padding:4px 20px;font:700 23px/1.1 "Barlow Condensed","Arial Narrow",Arial,sans-serif}
@@ -33,7 +31,7 @@ B=r'''
 .cos .ln{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:15px}.cos .ln a{padding:5px 0}
 .cos .no{font-size:14px;color:var(--soft)}
 @media(max-width:760px){.news li{grid-template-columns:44px minmax(0,1fr)}.news li>div{grid-column:2;margin-top:4px}.news a.t{font-size:17px}.cos ul{grid-template-columns:minmax(0,1fr)}}
-.last{display:flex;gap:18px;align-items:center;margin-top:24px;background:#12a87b;color:#0e1830;border-radius:14px;padding:16px 18px;max-width:640px}.hero .last p{font-size:17px;font-weight:500;margin-top:4px}
+.last{display:flex;gap:18px;align-items:center;margin-top:24px;background:var(--plate);color:#0e1830;border-radius:14px;padding:16px 18px;max-width:640px}.hero .last p{font-size:17px;font-weight:500;margin-top:4px}
 </style>
 <header class="band hero"><div class="in">
   <h1>News of the vehicle industry</h1>
@@ -43,7 +41,7 @@ B=r'''
     <button data-k="t" aria-pressed="true">Today</button><button data-k="0" aria-pressed="false">From the companies</button><button data-k="1" aria-pressed="false">In the press</button><button data-k="m" aria-pressed="false">My list</button>
   </div>
 </div></header>
-<main><section class="now one" id="now" data-show="fairs" aria-label="Trade fairs"></section><div class="band"><div class="in">
+<main><div class="band"><div class="in">
   <div class="head"><div><h2 id="title">Loading the news…</h2><p id="sub" aria-live="polite"></p></div><button class="ghost" id="clear" hidden>Clear the filters</button></div>
   <div class="tools">
     <label>Word<input id="word" type="text" placeholder="e.g. battery, brake" autocomplete="off"></label>
@@ -109,9 +107,8 @@ fetch('data/news/news.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=
 }).catch(()=>{$('title').textContent='The news did not load';$('sub').textContent='Check your connection and open the page again.'});
 }
 </script>
-<script src="now.js?v=@V@"></script>
 '''
-open('news.html','w',encoding='utf8').write(head+nav+B.replace('@V@',V)+count+'</body>\n</html>\n')
+open('news.html','w',encoding='utf8').write(head+nav+B+count+'</body>\n</html>\n')
 s=open('index.html',encoding='utf8').read()
 if 'href="news.html" class' not in s:
     tile='''    <a href="news.html" class="wide"><h2>Industry news</h2><p>What the makers of trucks, buses, cars, machines and parts publish on their own pages, and what the press writes. Follow only the companies you choose.</p></a>\n  </div>\n  <section class="band facts">'''
