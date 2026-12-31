@@ -380,3 +380,19 @@ FTZ|Denmark|Distributors|https://www.ftz.dk/|https://www.ftz.dk/presse/|FTZ auto
 Hydrema|Denmark|Farm and building machines|https://www.hydrema.com/|https://www.hydrema.com/news/|Hydrema
 Banke|Denmark|Parts and systems|https://banke.pro/|https://banke.pro/news/|Banke e-PTO
 Combilift|Ireland|Farm and building machines|https://combilift.com/|https://combilift.com/news/|Combilift
+CAREP|Chile|Distributors|https://www.carep.cl/|https://www.carep.cl/|CAREP repuestos
+Reborn Electric Motors|Chile|Trucks and buses|https://rebornelectric.cl/|-|Reborn Electric Motors
+Marcopolo Superpolo|Colombia|Trucks and buses|https://superpolo.com.co/|https://superpolo.com.co/noticias-marcopolo-superpolo/|Superpolo buses
+Kenworth Colombia|Colombia|Trucks and buses|https://kenworthcolombia.com/|https://kenworthcolombia.com/blog/|Kenworth Colombia
+ASOPARTES|Colombia|Distributors|https://asopartes.com/|https://asopartes.com/noticias/|Asopartes
+Modasa|Peru|Trucks and buses|https://www.modasa.com.pe/|-|Modasa buses
+AAP Peru|Peru|Cars|https://aap.org.pe/|https://aap.org.pe/prensa|Asociación Automotriz del Perú
+AEADE|Ecuador|Cars|https://www.aeade.net/|-|AEADE Ecuador
+Omega Ukraine|Ukraine|Distributors|https://omega.page/|https://omega.page/news|Омега автозапчастини
+Etalon Corporation|Ukraine|Trucks and buses|https://etalon.ua/|-|корпорація Еталон автобус
+Ikarbus|Serbia|Trucks and buses|https://www.ikarbus.rs/|-|Ikarbus
+FAP|Serbia|Trucks and buses|https://www.fap.co.rs/|-|FAP Priboj kamioni
+Hidria|Slovenia|Parts and systems|https://www.hidria.com/|https://www.hidria.com/int/sl/aktualno/|Hidria
+Elaphe|Slovenia|Parts and systems|https://in-wheel.com/en/|-|Elaphe in-wheel
+TPV|Slovenia|Parts and systems|https://www.tpv.si/|-|TPV Automotive
+Dinex|Latvia|Parts and systems|https://www.dinex.net/|https://www.dinex.net/news-archive/|Dinex exhaust

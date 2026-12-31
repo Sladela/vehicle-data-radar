@@ -6581,3 +6581,434 @@ FIN|Helkama|http://www.helkama.com/|O|bike|bicycles
 NOR|Bussbygg|http://www.bussbygg.no/|B|bus|bus bodies
 GRC|BMW Hellas|https://www.bmw.gr/|I|car|cars
 IRL|Fiat Ireland|https://www.fiat.ie/|I|car,van|cars and vans
+CHL|Volvo Chile|https://www.volvotrucks.cl/|I|truck,bus|Volvo and Mack trucks
+CHL|Scania Chile|https://www.scania.com/cl/es/home.html|I|truck,bus|trucks and buses
+CHL|Kaufmann|https://www.kaufmann.cl/|I|truck,bus,van,car|importer of Mercedes-Benz, Freightliner and Fuso
+CHL|Salfa|https://www.salfa.cl/|I|truck,off,agri,car|importer of trucks, machines and tractors
+CHL|Gildemeister|https://www.gildemeister.cl/|I|car,truck|importer of Hyundai, Mahindra and others
+CHL|Porsche Chile|https://www.camionesybusesvolkswagen.cl/|I|truck,bus|MAN and Volkswagen trucks
+CHL|Andes Motor|https://www.andesmotor.cl/|I|truck,bus,van|importer of Iveco, Foton, Maxus and Hyundai trucks
+CHL|Derco Chile|https://www.derco.cl/|I|car,van|cars
+CHL|Indumotora One|https://www.indumotoraone.cl/|I|car|importer of Kia and others
+CHL|SKBergé Chile||I|car,van|importer
+CHL|Toyota Chile|https://www.toyota.cl/|I|car,van|cars and pick-ups
+CHL|Hino Chile|https://www.hino.cl/|I|truck,bus|trucks
+CHL|International Camiones Chile||I|truck|trucks
+CHL|Cummins Chile|https://www.cummins.cl/|I|truck,off|engines
+CHL|Implementos|https://www.implementos.cl/|D|truck,bus,trailer|truck and bus parts
+CHL|Emasa|https://emasachile.cl/|D|car,truck|spare parts, Bosch service
+CHL|Autoplanet|https://www.autoplanet.cl/|D|car,truck|spare parts
+CHL|Curifor|https://www.curifor.cl/|D|car,truck|dealer and parts
+CHL|Autotruck|https://www.autotruck.cl/|D|truck|truck parts
+CHL|Repuestos Suazo (JSW)|https://www.jsw.cl/|D|car|spare parts
+CHL|RIHE|https://www.rihe.cl/|D|car,truck|spare parts
+CHL|Noriega Vanzulli|https://www.noriegavanzulli.cl/|D|car,truck|spare parts
+CHL|Mannheim|https://www.mannheim.cl/|D|truck|parts for trucks
+CHL|Centro Diesel|https://www.centrodiesel.cl/|D|truck,off|diesel injection
+CHL|Turbodal|https://www.turbodal.cl/|D|truck,off|turbos
+CHL|Unión Técnica|https://www.uniontecnica.cl/|D|truck|parts
+CHL|Transervi|https://www.transervi.cl/|D|truck|parts
+CHL|Transver|https://www.transver.cl/|D|truck|parts
+CHL|Transagro|https://www.transagro.cl/|D|truck,agri|parts
+CHL|Agroparts|https://www.agroparts.cl/|D|agri|farm machine parts
+CHL|Repuesto Center|https://www.repuestocenter.cl/|D|car|spare parts
+CHL|Redpar|https://www.redpar.cl/|D|car,truck|spare parts
+CHL|Cuatro Ruedas|https://www.cuatroruedas.cl/|D|car|spare parts
+CHL|Alsacia Repuestos|https://www.alsaciarepuestos.cl/|D|car|spare parts
+CHL|Bicimoto|https://www.bicimoto.cl/|D|moto,bike|motorcycle and bicycle parts
+CHL|Caren|https://www.caren.cl/|D|car|spare parts
+CHL|Ciper|https://www.ciper.cl/|D|car|spare parts
+CHL|Dimac|https://www.dimac.cl/|D|car|spare parts
+CHL|Repuestos Don Pepe|https://www.repuestosdonpepe.cl/|D|car|spare parts
+CHL|Automarco|https://www.automarco.cl/|D|car|spare parts
+CHL|Bolomey|https://www.bolomey.cl/|D|car|spare parts
+CHL|Adriazola Repuestos|https://www.adriazolarepuestos.com/|D|car|spare parts
+CHL|Bustamante y Cía|https://www.bustamanteycia.cl/|D|car|spare parts
+CHL|Becker y Cía|https://www.beckercia.cl/|D|car|spare parts
+CHL|Representaciones Austral|https://www.representacionesaustral.cl/|D|car|spare parts
+CHL|Euroespecialista|https://www.euroespecialista.cl/|D|car|spare parts
+CHL|Ian Marc|https://www.ianmarc.cl/|D|car|spare parts
+CHL|Comercial IMB|https://www.comercialimb.cl/|D|car|spare parts
+CHL|Indra|https://www.indra.cl/|D|car|spare parts
+CHL|Landeros e Hijo|https://www.landerosehijo.cl/|D|car|spare parts
+CHL|Importadora Marín|https://www.importadoramarin.cl/|D|car|spare parts
+CHL|MW Chile|https://www.mwchile.cl/|D|car|spare parts
+CHL|Importadora MEC|https://www.importadoramec.cl/|D|car|spare parts
+CHL|Pascal|https://www.pascal.cl/|D|car|spare parts
+CHL|Pernostock|https://www.pernostockltda.cl/|D|car,truck|bolts
+CHL|Recimat|https://www.recimat.cl/|O|car,truck|battery recycling
+CHL|Repacc|https://www.repacc.cl/|D|car|spare parts
+CHL|Repuestos del Sol|https://www.repuestosdelsol.cl/|D|car|spare parts
+CHL|Repuestos Susana|https://www.repuestossusana.cl/|D|car|spare parts
+CHL|SKC Maquinarias|https://www.mocskc.com/|I|off,truck|machines
+CHL|Finning Chile|https://www.finning.com/es_CL.html|I|off|Caterpillar machines
+CHL|Komatsu Cummins Chile|https://www.komatsulatinoamerica.com/chile/|I|off|machines
+CHL|Goren|https://www.goren.cl/|B|trailer,truck|trailers and bodies
+CHL|Tremac||B|trailer,truck|trailers and bodies
+CHL|Reborn Electric Motors|https://www.rebornelectric.cl/|V|bus|electric buses
+CHL|Launch Chile|https://www.launchchile.cl/|W|car,truck|diagnostics
+CHL|Bosch Chile|https://www.bosch.cl/|I|car,truck|parts and diagnostics
+COL|Colmotores|https://www.chevrolet.com.co/|V|car,truck,bus|cars, trucks and buses
+COL|Navitrans|https://www.navitrans.com.co/|I|truck,off|International trucks and machines
+COL|Kenworth de la Montaña|https://www.kenworthcolombia.com/|I|truck,off|Kenworth and DAF trucks
+COL|Inchcape Colombia (Praco Didacol)|https://www.pracodidacol.com.co/|I|truck,bus,car|importer of trucks, buses and cars
+COL|Hino Colombia|https://www.hino.com.co/|V|truck,bus|trucks and buses
+COL|Scania Colombia|https://www.scania.com/co/es/home.html|I|truck,bus|trucks and buses
+COL|Volvo Trucks Colombia|https://www.volvotrucks.com.co/|I|truck,bus|trucks and buses
+COL|Daimler Colombia|https://www.mercedes-benz.com.co/|I|truck,bus,car|Mercedes-Benz and Freightliner
+COL|Foton Colombia|https://www.foton.com.co/|V|truck,bus|trucks
+COL|Marcopolo Superpolo|https://www.superpolo.com.co/|B|bus|bus bodies
+COL|Incolbest|https://www.incolbest.com/|P|car,truck|brake linings
+COL|Gabriel de Colombia|https://www.gabriel.com.co/|P|car,truck|shock absorbers
+COL|Dana Transejes Colombia|https://www.transejes.com/|P|truck,car|axles and drive shafts
+COL|MAC Baterías||P|car,truck|batteries
+COL|Willard Baterías Colombia|https://www.bateriaswillard.com/|P|car,truck|batteries
+COL|Imal|https://www.imal.com.co/|P|truck|leaf springs
+COL|Partmo Filtros|https://www.partmo.com/|P|car,truck|filters
+COL|Premium Filters|https://www.premiumfilters.com.co/|P|car,truck|filters
+COL|Rines y Aluminio Madeal|https://www.madeal.com.co/|P|car|wheels
+COL|AGP Glass|https://www.agpglass.com/|P|car|armoured glass
+COL|Inca Fruehauf|https://www.incafruehauf.com/|B|trailer|trailers
+COL|Carrocerías El Sol|https://www.carroceriaselsol.com/|B|truck|bodies
+COL|GSM Internacional|https://gsminternacional.com/|D|off|parts for heavy machines
+COL|Nissan Colombia|https://www.nissan.com.co/|I|car,van|cars
+COL|Yokomotor|https://www.yokomotor.com.co/|D|car|Toyota dealer
+COL|Imporfrenos|https://www.imporfrenos.com/|D|truck|brakes
+COL|Bosch Colombia|https://www.bosch.com.co/|I|car,truck|parts and diagnostics
+PER|Volvo Perú||I|truck,bus|trucks and buses
+PER|Scania Perú|https://www.scania.com/pe/es/home.html|I|truck,bus|trucks and buses
+PER|Divemotor|https://www.divemotor.com/|I|truck,bus|Freightliner and Mercedes-Benz
+PER|Motored (Ferreycorp)||I|truck|Kenworth and DAF trucks and parts
+PER|Ferreyros|https://www.ferreyros.com.pe/|I|off|Caterpillar machines
+PER|Euromotors|https://www.euromotors.com.pe/|I|car,truck|MAN, Volkswagen and Audi
+PER|Hino Perú||I|truck,bus|trucks
+PER|Toyota del Perú|https://www.toyotaperu.com.pe/|I|car,van|cars and pick-ups
+PER|Derco Perú|https://www.derco.com.pe/|I|car,truck,off|importer
+PER|San Bartolomé|https://www.sanbartolome.com.pe/|B|truck,trailer|bodies and trailers
+PER|Andes Motor Perú|https://www.andesmotor.pe/|I|truck,bus|trucks
+PER|Autorex Peruana||D|car,truck|spare parts, Bosch and others
+PER|Mannucci Diesel|https://mannuccidiesel.pe/|D|truck|dealer and parts
+PER|Filtros Lys|https://www.filtroslys.com.pe/|P|car,truck|filters
+PER|Frenosa||P|car,truck|brake linings
+PER|Etna|https://www.etna.com.pe/|P|car,truck|batteries
+PER|Capsa||P|car,truck|batteries
+PER|Soltrak|https://www.soltrak.com.pe/|D|truck,off|parts and consumables
+PER|Goodyear Perú|https://www.goodyear.com.pe/|I|car,truck|tyres
+PER|Fameca||B|trailer,truck|trailers
+PER|L&S Nassi||B|trailer,truck|trailers
+PER|Bosch Perú|https://www.bosch.com.pe/|I|car,truck|parts and diagnostics
+ECU|Aekia||I|car|importer of Kia
+ECU|Álvarez Barba|https://www.bmw.com.ec/|I|car,moto|importer of BMW and Porsche
+ECU|Ambacar|https://www.ambacar.ec/|I|car,truck|importer of GWM and JMC trucks
+ECU|Autec|https://www.autec.ec/|I|truck,bus|importer of Kenworth and DAF trucks
+ECU|Autolíder Ecuador|https://www.autoliderecuador.com.ec/|I|car,truck,bus|importer of Mercedes-Benz
+ECU|Automekano|https://www.automekano.com/|I|truck,off|importer of UD trucks and machines
+ECU|Ayasa||I|car,van|importer of Nissan and Renault
+ECU|Camioneq (Scaneq)|https://www.scaneq.com.ec/|I|truck,bus|importer of Scania
+ECU|Central Motors||I|truck|importer of Tata and Daewoo trucks
+ECU|Corasa||I|truck,bus|importer of Fuso
+ECU|Maresa|https://www.corpmaresa.com.ec/|V|car,truck|assembly and import of vehicles
+ECU|Ecuayutong||I|bus,truck|importer of Yutong
+ECU|Fisum||I|car,truck|importer of Volkswagen and MAN
+ECU|Foton del Ecuador||I|truck,bus,van|importer of Foton
+ECU|Garner Espinosa|https://www.garner.com.ec/|D|truck,car|turbos and diesel injection
+ECU|GM Isuzu Camiones Andinos del Ecuador||I|truck,bus|Chevrolet and Isuzu trucks
+ECU|Indusur|https://www.indusur.com/|I|truck|trucks and parts
+ECU|Macasa|https://www.macasa.com.ec/|I|truck,bus|importer of Volvo and Mack
+ECU|Mavesa|https://www.grupomavesa.com.ec/|I|truck,bus,car|importer of Hino and Citroën
+ECU|Maxdrive|https://www.maxdrive.com.ec/|I|truck,bus|importer of Freightliner and Western Star
+ECU|Motransa|https://www.motransa.com/|I|truck,car|importer of International and Mitsubishi
+ECU|Neohyundai|https://www.hyundai.com.ec/|I|car|importer of Hyundai
+ECU|Orgu Costa|https://www.orgu.com.ec/|D|car,van|Ford dealer
+ECU|Salcedo Motors|https://www.salcedomotors.com/|I|truck,bus,off|importer of Sinotruk
+ECU|Teojama Comercial|https://www.teojama.com/|I|truck,bus|Hino trucks and parts
+ECU|Toyota del Ecuador|https://www.toyota.com.ec/|I|car,van|cars and pick-ups
+ECU|Casabaca|https://www.casabaca.com/|D|car,truck|Toyota and Hino dealer
+ECU|Assa|https://www.assa.com.ec/|D|truck,car|dealer and parts
+ECU|Proauto|https://www.proauto.com.ec/|D|car,truck|Chevrolet dealer
+ECU|Hivimar|https://www.hivimar.com/|D|car,truck|spare parts and bearings
+ECU|Importadora Alvarado Vásconez|https://www.iav.com.ec/|D|car,truck|spare parts
+ECU|Promesa|https://www.promesa.com.ec/|D|car,truck|spare parts and oils
+ECU|Servifreno|https://www.servifreno.com/|D|car,truck|brakes and spare parts
+ECU|Frenoseguro|https://www.frenoseguro.com/|D|car,truck|tyres and spare parts
+ECU|Tecnova|https://www.tecnova.com.ec/|D|car,truck|Bosch parts and batteries
+ECU|Tayfusa||D|car,truck|tyres and spare parts
+ECU|Autoeastern|https://www.autoeastern.com.ec/|D|car|parts for Kia and Hyundai
+ECU|Autodinsa||P|car|spare parts and accessories
+ECU|Dacar|https://www.bateriasdacar.com/|P|car,truck|batteries
+ECU|Baterías Ecuador|https://www.bateriasecuador.com/|P|car,truck|batteries
+ECU|Continental Tire Andina|https://www.continental-tires.com/ec/es/|P|car,truck|tyres
+ECU|Durallanta|https://www.durallanta.com/|D|truck|tyres and retreading
+ECU|Antonio Pino Ycaza|https://www.apy.com.ec/|D|car,truck|tyres, batteries and retreading
+ECU|Cepsa Ecuador||D|car,truck|oils, tyres and filters
+ECU|Rejapón||D|truck,off|tyres
+ECU|Columbec|https://www.columbec.com/|W|car,truck|workshop equipment
+ECU|Aymesa||V|car,truck|assembly of vehicles
+ECU|Ciauto|https://www.ciauto.ec/|V|car|assembly of vehicles
+ECU|BYD Ecuador||I|car,truck|electric vehicles
+ECU|Crilamyt|https://www.crilamyt.com/|P|car,bus|glass
+ECU|Tecnividrio||P|car,bus|glass
+ECU|Imfrisa|https://www.imfrisa.com.ec/|P|car,truck|brake linings
+ECU|Indima|https://www.indima.com.ec/|P|car,truck|leaf springs
+ECU|Metalcar|https://www.industriasmetalcar.com/|P|car|metal parts
+ECU|IMAP|https://www.imapcomposites.com/|P|car,bus|composite parts
+ECU|PF Group|https://www.pfgroupsa.com/|P|car|exhausts
+URY|Tramotur||I|car,truck|importer of Chery and Dongfeng
+URY|Autolider Uruguay|https://www.autolider.com.uy/|I|car,truck,bus|importer of Mercedes-Benz, Freightliner and Fuso
+URY|Automotores & Servicios||I|car,van|importer of Ford
+URY|Motor Haus||I|car|importer of Volvo, Mini and Mahindra
+URY|Ayax|https://www.ayax.com.uy/|I|car,van|importer of Toyota and Suzuki
+URY|Ciruy||I|truck,bus|importer of Volvo trucks
+URY|Bor||I|car,truck|importer of JAC
+URY|Ditamerica||I|truck,car|importer of FAW
+URY|General Motors Uruguay|https://www.chevrolet.com.uy/|I|car,van|Chevrolet
+URY|Fiancar||I|car,truck|importer of Geely, GWM and Tata
+URY|Homero de León||I|car,truck|importer of Foton and DFSK
+URY|Hyundai Fidocar|https://www.hyundai.com.uy/|I|car,truck|importer of Hyundai
+URY|José María Durán||I|truck,bus|importer of Scania
+URY|Julio César Lestido|https://www.lestido.com.uy/|I|car,truck,bus|importer of Volkswagen, Audi and MAN
+URY|KMU Corp||I|car|importer of Kia
+URY|Ralitor||I|car,van|importer of Nissan
+URY|Santa Rosa Motors||I|car,truck|importer of Renault, Iveco and Volvo
+URY|Abriley||I|car,van|importer of Maxus
+URY|Remol||I|car|importer of BYD and Riddara
+URY|Lodinem||I|car|importer of BMW
+URY|Darkinel||I|car|importer of Mazda
+URY|Teosan||I|car,truck|importer of Dongfeng
+URY|Weichai Mobility Uruguay||I|truck,van|importer of Weichai and Keyton
+URY|Cymaco|https://www.cymaco.com.uy/|D|car,truck|spare parts and tyres
+URY|Interagrovial|https://www.interagrovial.com.uy/|I|agri,off|tractors and machines
+URY|Bosch Uruguay|https://www.bosch.com.uy/|I|car,truck|parts and diagnostics
+SVN|TPV Automotive|https://www.tpv.si/|P|car|seat and chassis parts
+SVN|TPV Prikolice|https://www.tpv-prikolice.si/|B|trailer|car trailers
+SVN|LTH Castings|https://www.lthcastings.com/|P|car|aluminium castings
+SVN|Kolektor Mobility|https://www.kolektor.com/|P|car,truck|electric motor parts
+SVN|Mahle Electric Drives Slovenija|https://www.mahle.com/|P|truck,agri,off|starters, alternators and electric motors
+SVN|Iskra Mehanizmi|https://www.im.si/|P|car|mechatronic parts
+SVN|Elaphe|https://in-wheel.com/|P|car|in-wheel motors
+SVN|Elvez|https://www.elvez.si/|P|car|cable harnesses and plastic parts
+SVN|SFC Automotive|https://www.sfc-automotive.com/|P|truck,trailer|brake parts
+SVN|Siliko|https://www.siliko.si/|P|car|rubber and silicone parts
+SVN|Magneti Ljubljana|https://www.magneti.si/|P|car|magnets
+SVN|Impol|https://www.impol.com/|P|car|aluminium
+SVN|Talum|https://www.talum.si/|P|car|aluminium parts
+SVN|SIJ Acroni|https://sij.acroni.si/|P|truck|steel
+SVN|Cestel|https://www.cestel.eu/|O|truck|weighing of trucks in motion
+SVN|Precision Resource Slovenija|https://www.precisionresource.com/|P|car|pressed metal parts
+SVN|TBP|https://www.tbp.si/|P|car,truck|control cables
+SVN|VIP-Virant|https://www.vip-virant.si/|P|car|metal parts
+SVN|Prima Plast|https://www.primaplast.si/|P|car|plastic parts
+SVN|Domel|https://www.domel.com/|P|car,truck|electric motors
+SVN|KGL|https://www.kgl.si/|P|car|metal parts
+SVN|AMZS|https://www.amzs.si/|O|car|motoring club and vehicle inspection
+SVN|Avant Car|https://www.avantcar.si/|O|car,van|car hire
+SVN|Scania Slovenija|https://www.scania.com/si/sl/home.html|I|truck,bus|trucks and buses
+SVN|Volvo Trucks Slovenija|https://www.volvotrucks.si/|I|truck,bus|trucks and buses
+SVN|MAN Truck & Bus Slovenija|https://www.man.eu/si/sl/homepage.html|I|truck,bus|trucks and buses
+SVN|Autocommerce|https://www.autocommerce.si/|I|truck,bus|Mercedes-Benz trucks
+SVN|Porsche Slovenija|https://www.porsche.si/|I|car,van|importer of Volkswagen, Audi and others
+SVN|Renault Slovenija|https://www.renault.si/|I|car,van|cars and vans
+SVN|Toyota Adria|https://www.toyota.si/|I|car,van|cars
+SVN|Bartog|https://www.bartog.si/|D|car,truck|spare parts, tyres and equipment
+SVN|Inter Cars Slovenija|https://www.intercars.si/|D|car,truck|spare parts distribution
+SVN|Riko Ribnica|https://rikoribnica.com/|B|truck|winter service equipment
+SVN|Creina|https://www.creina.com/|B|agri,trailer|tank trailers
+SRB|FCA Srbija (Stellantis Kragujevac)|https://www.stellantis.com/|V|car|cars
+SRB|Ikarbus|https://www.ikarbus.rs/|V|bus|buses
+SRB|Bosch Srbija|https://www.bosch.rs/|I|car,truck|parts and diagnostics
+SRB|ZF Serbia|https://www.zf.com/|P|car|electric motors and electronics
+SRB|21. Oktobar|https://www.21oktobar.co.rs/|P|car,truck|aluminium parts and pumps
+SRB|ADP Mladenovac||P|car,truck,agri|clutches and shock absorbers
+SRB|Auto-Kabel Srbija|https://www.autokabel.com/|P|car|battery cables
+SRB|Brose Srbija|https://www.brose.com/|P|car|electric motors
+SRB|Elmetal|https://www.elmetal.co.rs/|P|car|metal parts
+SRB|Eurosjaj|https://www.eurosjaj.com/|P|car|metal finishing
+SRB|Golaš|https://www.golas.rs/|P|car|rubber parts
+SRB|IGB Automotive Comp|https://www.bauerhin.com/|P|car|seat heating
+SRB|Koenig Metall Srbija|https://www.koenigmetall.com/|P|car|pressed metal parts
+SRB|Lira||P|car|castings
+SRB|Metalac FAD|https://www.metalac.com/|P|car,truck|steering and suspension joints
+SRB|PKC Wiring Systems|https://www.pkcgroup.com/|P|truck|cable harnesses for trucks
+SRB|PMC Automotive|https://www.promagroup.com/|P|car|pressed metal parts
+SRB|Streit Nova|https://www.groupe-streit.com/|P|car|clutch parts
+SRB|Teknia Kragujevac|https://www.tekniagroup.com/|P|car|metal and plastic parts
+SRB|Tisza Automotive|https://tiszaautomotive.eu/|P|car|cable harnesses
+SRB|TPV Automotive Serbia|https://www.tpv.si/|P|car|metal parts
+SRB|Vorwerk Autotec Serbia|https://www.vorwerk-sohn-group.rs/|P|car|rubber parts
+SRB|EWES Europe East|https://www.ewes.rs/|P|car|springs
+SRB|Elopar Automotive|https://www.elopar.com.tr/en/|P|car|cable harnesses
+SRB|Becchis Osiride|https://www.becchisosiride.it/|P|car|castings
+SRB|Turbo Servis|https://www.turboservis.rs/|D|car,truck|turbos
+SRB|SSA Pana Foamtec|https://www.ssapanafoamtec.com/|P|car|foam parts
+SRB|Volvo Trucks Srbija|https://www.volvotrucks.rs/|I|truck,bus|trucks and buses
+SRB|Scania Srbija|https://www.scania.com/rs/sr/home.html|I|truck,bus|trucks and buses
+SRB|MAN Importer Srbija||I|truck,bus|trucks and buses
+SRB|Mercedes-Benz Srbija|https://www.mercedes-benz.rs/|I|car,truck|cars and trucks
+SRB|Porsche SCG|https://www.porschescg.rs/|I|car,van|importer of Volkswagen, Audi and others
+SRB|Auto Čačak||I|car,truck|importer of Opel and others
+SRB|Delta Auto Srbija|https://deltaautogroup.rs/|I|car|BMW and Honda
+SRB|Inter Cars Srbija||D|car,truck|spare parts distribution
+SRB|Zavarivač Vranje|https://www.zavarivac.rs/|B|trailer,truck|trailers and tanks
+SRB|Feniks BB||B|bus|bus bodies
+SRB|AMSS|https://www.amss.org.rs/|O|car,truck|motoring club and vehicle inspection
+UKR|LAZ||V|bus|buses
+UKR|Electron Corporation||V|bus|trams and electric buses
+UKR|Etalon Corporation|https://etalon.ua/|V|bus|buses
+UKR|Scania Ukraine|https://www.scania.com/ua/uk/home.html|I|truck,bus|trucks and buses
+UKR|Volvo Trucks Ukraine||I|truck,bus|trucks and buses
+UKR|MAN Truck & Bus Ukraine|https://www.man.eu/ua/uk/homepage.html|I|truck,bus|trucks and buses
+UKR|Renault Trucks Ukraine||I|truck|trucks
+UKR|DAF Trucks Ukraine|https://www.daf.ua/|I|truck|trucks
+UKR|Iveco Ukraine||I|truck,van|trucks and vans
+UKR|Ford Trucks Ukraine|https://www.ford-trucks.com.ua/|I|truck|trucks
+UKR|Mercedes-Benz Ukraine|https://www.mercedes-benz.ua/|I|car,van|cars and vans
+UKR|Winner Automotive|https://winner.ua/|I|car,van|importer of Ford, Volvo and Land Rover
+UKR|NIKO|https://www.niko.ua/|I|car|importer of Mitsubishi
+UKR|Toyota Ukraine|https://www.toyota.ua/|I|car,van|cars
+UKR|AIS Group|https://www.ais.ua/|D|car|dealer
+UKR|Inter Cars Ukraine|https://intercars.com.ua/|D|car,truck,trailer|spare parts distribution
+UKR|Elit Ukraine|https://elit.ua/|D|car,truck|spare parts distribution
+UKR|Omega|https://omega.page/|D|car,truck|spare parts distribution
+UKR|BusMarket Group|https://bm.parts/|D|van,car|parts for vans
+UKR|Autotechnics|https://www.autotechnics.ua/|D|car,truck|spare parts distribution
+UKR|Unique Trade (UTR)||D|car,truck|spare parts distribution
+UKR|Tehnomir|https://tehnomir.com.ua/|D|car|spare parts
+UKR|Exist Ukraine|https://exist.ua/|D|car|spare parts
+UKR|Avtopro|https://avto.pro/|D|car,truck|marketplace of spare parts
+UKR|Truckmarket|https://truckmarket.com.ua/|D|truck,trailer|marketplace of trucks and trailers
+UKR|Everlast|https://everlast.ua/|B|trailer|tankers
+UKR|Varz||B|trailer|trailers
+UKR|Pavam||B|trailer|car trailers
+UKR|Budshlyakhmash|https://bshm.com.ua/|B|truck|road service vehicles
+UKR|Rosava||P|car,truck,agri|tyres
+UKR|Westa|https://westa.com.ua/|P|car,truck|batteries
+UKR|MSG Equipment|https://msgequipment.com/|W|car,truck|testers for alternators and steering
+UKR|Bosch Ukraine|https://www.bosch.ua/|I|car,truck|parts and diagnostics
+EST|Scania Eesti|https://www.scania.com/ee/et/home.html|I|truck,bus|trucks and buses
+EST|Volvo Estonia|https://www.volvotrucks.ee/|I|truck,bus|trucks and buses
+EST|Keil M.A.||I|truck,bus|MAN trucks and buses
+EST|FTrucks|https://www.fordtrucks.ee/|I|truck|Ford trucks
+EST|Veho Baltics|https://www.veho.ee/|I|car,truck,van|Mercedes-Benz
+EST|Toyota Baltic|https://www.toyota.ee/|I|car,van|cars
+EST|KIA Auto|https://www.kia.ee/|I|car|cars
+EST|Bassadone Baltic|https://www.hyundai.ee/|I|car|Hyundai
+EST|Auto-Bon Baltic|https://www.peugeot.ee/|I|car,van|Peugeot and others
+EST|NCG Import Baltics|https://www.honda.ee/|I|car|Honda
+EST|Inchcape Motors Estonia|https://www.inchcape.ee/|I|car|importer of BMW and others
+EST|Moller Auto|https://www.mollerauto.ee/|I|car,van|Volkswagen and Audi
+EST|Autospirit|https://www.autospirit.ee/|D|car|dealer
+EST|Amserv|https://www.amserv.ee/|D|car|dealer
+EST|Elke Auto|https://www.elke.ee/|D|car|Toyota dealer
+EST|Catwees||D|car|dealer
+EST|Viking Motors||D|car|dealer
+EST|United Motors|https://www.unitedmotors.ee/|D|car|BMW dealer
+EST|Info-Auto|https://www.infoauto.ee/|D|car|dealer
+EST|Auto 100|https://www.auto100.ee/|D|car|dealer
+EST|ABC Motors|https://www.abcmotors.ee/|D|car|dealer
+EST|Topauto|https://www.topauto.ee/|D|car|dealer
+EST|Kasu Grupp|https://www.kasu.ee/|D|car|dealer
+EST|Kerespets|https://www.kerespets.ee/|D|car|body repairs
+EST|Värvaltrans|https://www.varvaltrans.ee/|D|truck,bus|body repairs of trucks
+EST|Auto24|https://www.auto24.ee/|O|car|vehicle ads
+EST|Balti Autoosad||D|car,truck|spare parts distribution
+EST|AD Baltic Eesti|https://www.adbaltic.ee/|D|car,truck|spare parts distribution
+EST|Inter Cars Eesti|https://www.intercars.ee/|D|car,truck|spare parts distribution
+EST|KG Knutsson Eesti|https://www.kgk.ee/|D|car,truck|spare parts and equipment
+EST|Bestnet (Respo)|https://www.respo.ee/|B|trailer|car trailers
+EST|Tiki Treiler|https://www.tiki.ee/|B|trailer|car trailers
+EST|Stokker|https://www.stokker.ee/|D|off,agri,car|tools and machines
+EST|Norma (Autoliv)|https://www.autoliv.com/|P|car|seat belts
+LVA|Scania Latvia|https://www.scania.com/lv/lv/home.html|I|truck,bus|trucks and buses
+LVA|Volvo Truck Latvia|https://www.volvotrucks.lv/|I|truck,bus|trucks and buses
+LVA|Veho Latvia|https://www.veho.lv/|I|car,truck|Mercedes-Benz
+LVA|KG Knutsson Latvia|https://www.kgk.lv/|D|car,truck|spare parts and equipment
+LVA|Norde|https://www.norde.lv/|D|car|Renault and Dacia dealer
+LVA|WESS Motors|https://www.wess.lv/|D|car|Toyota dealer
+LVA|Inchcape Motors Latvia|https://www.inchcape.lv/|I|car|dealer and importer
+LVA|MML Imports||I|car|Mitsubishi
+LVA|Mūsa Motors Rīga|https://www.musamotors.lv/|D|car|dealer
+LVA|Forum Auto|https://www.forumauto.lv/|D|car|Honda and Nissan dealer
+LVA|Green Motors|https://www.greenmotors.lv/|D|car|dealer
+LVA|Skandi Motors|https://www.skandimotors.lv/|D|car|Hyundai dealer
+LVA|TC Motors|https://www.tcm.lv/|D|car|dealer
+LVA|Verte Auto|https://www.verteauto.lv/|D|car|dealer
+LVA|Andre Motors|https://www.andremotors.lv/|D|car|dealer
+LVA|Avar Auto|https://avar.lv/|I|truck,bus,car|MAN trucks and buses
+LVA|Auto Bassadone|https://www.autobassadone.lv/|D|car|dealer
+LVA|BRC Auto Latvia|https://lv.brcauto.eu/|D|car|used cars
+LVA|Inter Cars Latvija|https://www.intercars.lv/|D|car,truck|spare parts distribution
+LVA|AD Baltic Latvija|https://www.adbaltic.lv/|D|car,truck|spare parts distribution
+LVA|Auto Kada|https://www.autokada.lv/|D|car,truck|spare parts distribution
+LVA|Ferrus|https://www.ferrus.lv/|B|truck,off|equipment for trucks and tractors
+LVA|Dinex Latvia|https://www.dinex.net/|P|truck,bus|exhaust systems
+LVA|CSDD||O|car,truck|vehicle inspection and register
+LTU|Scania Lietuva|https://www.scania.com/lt/lt/home.html|I|truck,bus|trucks and buses
+LTU|Volvo Lietuva|https://www.volvotrucks.lt/|I|truck,bus|trucks and buses
+LTU|Adampolis|https://www.adampolis.lt/|I|truck,bus|MAN trucks and buses
+LTU|Sostena|https://www.sostena.lt/|D|car|Renault dealer
+LTU|Moller Auto Lietuva|https://www.mollerauto.lt/|D|car|Volkswagen dealer
+LTU|Veho Lietuva|https://www.veho.lt/|I|car,truck|Mercedes-Benz
+LTU|Inter Cars Lietuva|https://www.intercars.lt/|D|car,truck|spare parts distribution
+LTU|AD Baltic|https://www.adbaltic.lt/|D|car,truck|spare parts distribution
+LTU|Autoaibė|https://www.autoaibe.lt/|D|car|spare parts
+LTU|Rovaltra|https://www.rovaltra.lt/|D|truck,agri|parts and machines
+LTU|Skuba|https://www.skuba.lt/|D|truck,trailer|parts for trucks and trailers
+LTU|Baltic Diagnostic Servisas|https://balticdiag.lt/|W|car,truck,agri|diagnostics and workshop equipment
+LTU|Balticdiag|https://www.balticdiag.com/|W|truck,car,agri|diagnostics
+LTU|Altas Auto||B|bus|minibuses
+LTU|Dancerbus||V|bus|electric buses
+LTU|Hella Lithuania|https://www.hella.com/|P|car|sensors and electronics
+LTU|Continental Automotive Lithuania|https://www.continental.com/|P|car|electronics
+LTU|Umega||B|agri,trailer|farm trailers
+LTU|Regitra|https://www.regitra.lt/|O|car,truck|vehicle register
+COL|American Diesel Parts||D|truck|truck parts
+COL|Ankara Trucks Parts||D|truck|truck parts
+COL|Comercializadora de Partes de Camión & Buses||D|truck|truck parts
+COL|Comercializadora de Repuestos Diesel||D|truck|truck parts
+COL|Comercializadora Truck Parts||D|truck|truck parts
+COL|Compañía Colombiana de Repuestos Diesel||D|truck|truck parts
+COL|Colombiana de Tractomulas||D|truck|truck parts
+COL|Americana de Tractomulas||D|truck|truck parts
+COL|Cardan y Repuestos||D|truck|truck parts
+COL|Diesel Andina||D|truck|truck parts
+COL|Diesel Tractomulas||D|truck|truck parts
+COL|Distribuidora de Autopartes para Camiones||D|truck|truck parts
+COL|Distrimuelles||D|truck|truck parts
+COL|Federal Diesel||D|truck|truck parts
+COL|Fontimuelles y Frenos||D|truck|truck parts
+COL|GPS Truck Store Colombia||D|truck|truck parts
+COL|Hidrofrenos||D|truck|truck parts
+COL|Impo Retenes y Rodamientos||D|truck|truck parts
+COL|Import Repuestos Diesel||D|truck|truck parts
+COL|Importaciones Tractobuses||D|truck|truck parts
+COL|Importaciones Truck||D|truck|truck parts
+COL|Importadora Cardiesel de Colombia||D|truck|truck parts
+COL|Imcoldiesel||D|truck|truck parts
+COL|Importadora Diesel Trucks||D|truck|truck parts
+COL|Importadora Diesel y Frenos||D|truck|truck parts
+COL|Importadora Todo Diesel||D|truck|truck parts
+COL|Importruck de Colombia||D|truck|truck parts
+COL|León Truck Parts||D|truck|truck parts
+COL|Max Diesel y Turbos||D|truck|truck parts
+COL|Multidiesel||D|truck|truck parts
+COL|Mundial de Repuestos para Trailers y Tractomulas||D|truck|truck parts
+COL|Repuestos Diesel de Pereira||D|truck|truck parts
+COL|Retenes y Balineras||D|truck|truck parts
+COL|Rodamientos y Crucetas JD||D|truck|truck parts
+COL|Solo Camiones||D|truck|truck parts
+COL|Solo Turbos||D|truck|truck parts
+COL|Somos Truck Parts||D|truck|truck parts
+COL|Tracto Parts||D|truck|truck parts
+COL|Tractorepuestos y Cardanes RC||D|truck|truck parts
+COL|Turbo Partes Diesel||D|truck|truck parts
+COL|Voith Turbo Colombia||I|truck,bus|retarders and gearboxes
+PER|Isuzu Perú|https://www.isuzu.com.pe/|I|truck|trucks
+COL|Auteco|http://www.auteco.com.co|V|moto|motorcycles
+COL|Busscar de Colombia|http://www.busscar.com.co|B|bus|bus bodies
+SVN|Bravia Mobil|https://www.bravia-mobil.com/|B|van|campervans
+SVN|Robeta|https://www.robeta-campervans.com|B|van|campervans
+SVN|TAM-Europe|https://www.tam-motors.eu|V|bus|buses
+UKR|Cherkasy Autobus (company)|http://bus.ck.ua|V|bus,truck|buses and trucks
+UKR|Dnipro Bus Plant|http://4759.ua.all.biz/|V|bus|buses
+UKR|Electrontrans|http://ru.eltrans.electron.ua/|V|bus|trams and electric buses
+URY|Sevel Uruguay|https://www.sevel.com.uy/|I|car,van|cars and vans
