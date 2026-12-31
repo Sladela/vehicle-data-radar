@@ -7842,3 +7842,665 @@ RUS|Sollers Alabuga|https://sollers-cargo.ru/|V|van|vans
 RUS|Omsktransmash|http://www.kbtm-omsk.ru/en|V|off|heavy machines
 RUS|Russian Machines|http://www.rm.ru/|V|van,truck,bus|vehicle group
 RUS|Votour|https://votour.com/|B|van|minibuses
+PAK|A-One Techniques|https://www.aonetechniques.com/|P||vehicle parts
+PAK|2K Industries|https://paapam.com/members-a-e#2k-industries|P||fuel tanks
+PAK|A & A Metal Industries|https://paapam.com/members-a-e#a-a-metal-industries|P|truck,bus|leaf springs
+PAK|A.E.K. Industries|https://paapam.com/members-a-e#a-e-k-industries|P|car,truck,moto|body and chassis parts,sheet metal parts
+PAK|Abdul Rasheed & Sons|https://paapam.com/members-a-e#abdul-rasheed-sons|P||vehicle parts
+PAK|A.H. Engineering|https://paapam.com/members-a-e#a-h-engineering|P||exhaust parts,wheel hubs
+PAK|Alico Industries|https://paapam.com/members-a-e#alico-industries|P||rubber parts
+PAK|A.N. Engineering Industries|https://paapam.com/members-a-e#a-n-engineering-industries|P|moto|brake parts,gears,wheel hubs,engine parts
+PAK|A.R. Engineering Works|https://paapam.com/members-a-e#a-r-engineering-works|P|truck,bus|body and chassis parts
+PAK|Abdullah & Hurts Casters|https://paapam.com/members-a-e#abdullah-hurts-casters|P||brake parts,wheel hubs,engine parts
+PAK|AB Engineering|https://paapam.com/members-a-e#ab-engineering|P||sheet metal parts
+PAK|Adamjee Engineering|https://www.adamjee-engg.com/|P||gears,fasteners,hoses and seals
+PAK|Advance Concern Tech|https://paapam.com/members-a-e#advance-concern-tech|P||brake parts,lights,hoses and seals
+PAK|Affaq Corporation|https://paapam.com/members-a-e#affaq-corporation|P|moto|steering parts,forged parts
+PAK|Aftab Engineering Services|http://www.aftabengg.com/|P||body and chassis parts,sheet metal parts
+PAK|Afzal Agro Industries|https://paapam.com/members-a-e#afzal-agro-industries|P||fuel tanks,steering parts,seats
+PAK|Agriauto Industries|https://www.agriauto.com.pk/|P|moto|shock absorbers,steering parts,engine parts,hoses and seals
+PAK|Agriauto Stamping Company|https://paapam.com/members-a-e#agriauto-stamping-company|P|car,moto|shock absorbers,steering parts,locks and handles
+PAK|Agrocraft|https://paapam.com/members-a-e#agrocraft|P|agri|sheet metal parts
+PAK|Ahmed Moulds & Engineering|https://paapam.com/members-a-e#ahmed-moulds-engineering|P||wheel hubs
+PAK|AJR Metal Febricators|https://paapam.com/members-a-e#ajr-metal-febricators|P|agri|axle parts,seats
+PAK|Al-aftab Metals Engineering Industries|https://paapam.com/members-a-e#al-aftab-metals-engineering-industries|P||brake parts,glass,body and chassis parts
+PAK|Al–fatah Industries|https://paapam.com/members-a-e#al-fatah-industries|P||steering parts,lights,locks and handles
+PAK|Al-Badar Engineering|https://www.albadarengg.com/|P|car,agri,moto,quad|axle parts
+PAK|Al-Badar Engineering Works|https://paapam.com/members-a-e#al-badar-engineering-works|P||exhaust parts,lights
+PAK|Al-hadeed|https://paapam.com/members-a-e#al-hadeed|P||vehicle parts
+PAK|Al-huda Engineering|https://paapam.com/members-a-e#al-huda-engineering|P||vehicle parts
+PAK|Al-Rehmeem Forging and Engineering Industries|https://paapam.com/members-a-e#al-rehmeem-forging-engineering-industries|P||forged parts
+PAK|Alba Engineering Company|https://paapam.com/members-a-e#alba-engineering-company|P|car,truck,agri|brake parts
+PAK|Ali Brothers Forging|https://paapam.com/members-a-e#ali-brothers-forging-paamap|P||vehicle parts
+PAK|Ali Machine Tool Company|https://amtcdiecasting.com/|P|car,moto,quad|cast parts
+PAK|All Casting Engineering|https://paapam.com/members-a-e#all-casting-engineering|P|moto,quad|vehicle parts
+PAK|Allco Transfer Printers|http://allco.com.pk/|P||vehicle parts
+PAK|Allied Engineering Works|https://www.allied-engg.com/|P|moto|brake parts,gears,steering parts,fasteners
+PAK|Allied Precision Engineering Products|https://paapam.com/members-a-e#allied-precision-engg-products|P|agri|gears,steering parts,wheel hubs,forged parts
+PAK|Atlas Engineering|https://ael.atlas.pk/|P||engine parts,cast parts
+PAK|Attlas Battery|https://paapam.com/members-a-e#attlas-battery|P||batteries
+PAK|Alpha Engineering|https://paapam.com/members-a-e#alpha-engineering|P||rubber parts,plastic parts
+PAK|Alsons Auto Parts|http://www.alsonsgroup.com/|P||plastic parts,sheet metal parts
+PAK|Aluminium and Light Industries|https://paapam.com/members-a-e#aluminium-and-light-industries|P||cast parts
+PAK|Asia Rubber Works|https://paapam.com/members-a-e#asia-rubber-works|P|car|rubber parts
+PAK|Asian Rubber Works|https://paapam.com/members-a-e#asian-rubber-works|P|car|rubber parts
+PAK|Aska Engineering|https://paapam.com/members-a-e#aska-engineering|P|car|gears,forged parts
+PAK|Atlas|https://paapam.com/members-a-e#atlas|P||electrical parts
+PAK|Ata Muhammad Enterprises|https://paapam.com/members-a-e#ata-muhammad-enterprises|P|car,truck,bus,agri,moto|gears,engine parts
+PAK|Atlas Battery|https://paapam.com/members-a-e#atlas-battery|P||batteries
+PAK|Autogic|https://paapam.com/members-a-e#autogic|P||wiring harnesses,electrical parts,instruments
+PAK|Autofab Company|https://paapam.com/members-a-e#autofab-company|P||rubber parts,plastic parts,sheet metal parts
+PAK|Automate Industries|https://paapam.com/members-a-e#automate-industries|P||vehicle parts
+PAK|Automotive Component|https://paapam.com/members-a-e#automotive-component|P||instruments
+PAK|Automotive Engineering|https://paapam.com/members-a-e#automotive-engineering|P|quad|brake parts,axle parts,steering parts,wheel hubs
+PAK|Automotive Plastics|https://paapam.com/members-a-e#automotive-plastics|P||plastic parts
+PAK|Automotive Spares & Accessories|https://paapam.com/members-a-e#automotive-spares-accessories|P||wheels,interior parts
+PAK|Auvitronics|https://auvitronics.com/|P||steering parts,lights,mirrors
+PAK|Babas Engineering|https://paapam.com/members-a-e#babas-engineering|P||axle parts
+PAK|Badar-e-tausif Engineering|https://paapam.com/members-a-e#badar-e-tausif-engineering|P||sheet metal parts
+PAK|Bahawalpur Engineering|https://paapam.com/members-a-e#bahawalpur-engineering|P|car|wiring harnesses
+PAK|Bajwa Agro Industries|https://www.bajwagroup.com/|P||gears,axle parts,cast parts
+PAK|Balochistan Engineering Works|https://paapam.com/members-a-e#balochistan-engineering-works|P||body and chassis parts,sheet metal parts,forged parts,cast parts
+PAK|Baluchistan Wheels|https://bwheels.com/|P|car,truck,agri|wheels
+PAK|Bolan Castings|https://www.bolancastings.com/|P||brake parts,gears,axle parts,wheel hubs
+PAK|Bright Star Engineering|https://paapam.com/members-a-e#bright-star-engineering|P||vehicle parts
+PAK|Briter Engineering Company|https://www.briter.com.pk/|P||fuel tanks,exhaust parts,brake parts,steering parts
+PAK|Brothers Engineering Works|https://paapam.com/members-a-e#brothers-engineering-works|P||exhaust parts,sheet metal parts
+PAK|Burraq Engineering|https://paapam.com/members-a-e#burraq-engineering|P|moto|sheet metal parts,cast parts
+PAK|Capital Industries|https://paapam.com/members-a-e#capital-industries|P|moto|brake parts,wheels,body and chassis parts,locks and handles
+PAK|Chenab Engineering Works & Foundries|https://paapam.com/members-a-e#chenab-engineering-works-foundries|P||engine parts
+PAK|Chicago Metal Working|https://paapam.com/members-a-e#chicago-metal-working|P||sheet metal parts,cast parts
+PAK|Ciba Enterprises|https://paapam.com/members-a-e#ciba-enterprises|P|agri|fuel tanks,axle parts,seats,body and chassis parts
+PAK|Compmughal Engineering|https://paapam.com/members-a-e#compmughal-engineering|P||vehicle parts
+PAK|Cosmos Engineering|https://paapam.com/members-a-e#cosmos-engineering|P||vehicle parts
+PAK|Covico Engineering|https://paapam.com/members-a-e#covico-engineering|P||sheet metal parts
+PAK|Crystal Corporation|https://paapam.com/members-a-e#crystal-corporation|P||vehicle parts
+PAK|Dynamova Pakistan|https://paapam.com/members-a-e#dynamova-pakistan|P||vehicle parts
+PAK|D.S. Engineering|https://paapam.com/members-a-e#d-s-engineering|P||vehicle parts
+PAK|Darson Industries|https://paapam.com/members-a-e#darson-industries|P||rubber parts,hoses and seals
+PAK|Dawn Precision Engineering|https://paapam.com/members-a-e#dawn-precision-engineering|P||vehicle parts
+PAK|Dawood Engineering|https://paapam.com/members-a-e#dawood-engineering|P||vehicle parts
+PAK|Dendrite Metal Processing|https://paapam.com/members-a-e#dendrite-metal-processing|P|agri,moto|vehicle parts
+PAK|Diamond Tyres|https://www.diamondtyres.com/|P||tyres
+PAK|EAC Engineering|https://paapam.com/members-a-e#eac-engineering|P|car|wheel hubs,engine parts,cast parts
+PAK|Eehabs Engineering|https://eehabsengineering.com/|P|car,agri,moto,quad|brake parts,clutch parts,axle parts,body and chassis parts
+PAK|Electropolymers|https://paapam.com/members-a-e#electropolymers|P|truck|lights,mirrors
+PAK|Engineering Excellence|https://paapam.com/members-a-e#engineering-excellence-co|P||sheet metal parts
+PAK|Emen Engineering & Fabrication Works|https://paapam.com/members-a-e#emen-engineering-fabrication-works|P|agri|vehicle parts
+PAK|Enterprising Manufacturing|https://paapam.com/members-a-e#enterprising-manufacturing|P||tyres
+PAK|Essa Engineering Ind|https://paapam.com/members-a-e#essa-engineering-ind|P||filters
+PAK|Excel Engineering|https://paapam.com/members-a-e#excel-engineering|P||clutch parts,gears,axle parts,cast parts
+PAK|Exide Pakistan|http://exide.com.pk/|P|moto|batteries
+PAK|Fabman Engineers|https://paapam.com/members-f-j#fabman-engineers|P|moto|shock absorbers,axle parts,locks and handles
+PAK|Faco Industries|https://paapam.com/members-f-j#faco-industries|P||vehicle parts
+PAK|Faraz Industries|http://www.farazindustries.com/|P||lights,locks and handles,sheet metal parts,cast parts
+PAK|Faith Metal Industries|https://paapam.com/members-f-j#faith-metal-industries|P||vehicle parts
+PAK|Fawad Industries|https://paapam.com/members-f-j#fawad-industries|P||vehicle parts
+PAK|Febcon Engineering|https://paapam.com/members-f-j#febcon-engineering|P|moto|rubber parts,locks and handles
+PAK|Feroz Industries|https://paapam.com/members-f-j#feroz-industries|P||sheet metal parts
+PAK|G.I. Enterprises|https://paapam.com/members-f-j#g-i-enterprises|P||plastic parts,sheet metal parts
+PAK|Galaxy Engineering|https://paapam.com/members-f-j#galaxy-engineering|P||wheels,lights,body and chassis parts,plastic parts
+PAK|Galaxy Enterprises|https://paapam.com/members-f-j#galaxy-enterprises|P||vehicle parts
+PAK|General Engineering Industries|https://paapam.com/members-f-j#general-engineering-industries|P||brake parts,gears,engine parts,body and chassis parts
+PAK|Ghauri Tyre & Tube|https://paapam.com/members-f-j#ghauri-tyre-tube|P|moto|tyres
+PAK|Ghulam Muhammad & Sons|https://www.gmsforgings.com/|P||gears,axle parts,steering parts
+PAK|Gohar Industries|https://paapam.com/members-f-j#gohar-industries|P||gears,cast parts,hoses and seals
+PAK|Goraya Engineering|https://paapam.com/members-f-j#goraya-engineering|P|agri|vehicle parts
+PAK|Grand Engineering|https://paapam.com/members-f-j#grand-engineering|P||vehicle parts
+PAK|G.S. Foundries & Engineering Services|https://paapam.com/members-f-j#g-s-foundries-engineering-services|P||forged parts
+PAK|H.S. Engineering Works|https://paapam.com/members-f-j#h-s-engineering-works|P||vehicle parts
+PAK|Haddied Crafts|https://paapam.com/members-f-j#haddied-crafts|P||vehicle parts
+PAK|Halcyon Global|https://paapam.com/members-f-j#halcyon-global|P||vehicle parts
+PAK|Halcyon Pakistan|https://paapam.com/members-f-j#halcyon-pakistan|P|moto|exhaust parts,wheels
+PAK|Half Man|https://paapam.com/members-f-j#half-man|P|car,agri|body and chassis parts,sheet metal parts
+PAK|Hamza Enterprises|https://paapam.com/members-f-j#hamza-enterprises|P|quad|lights,plastic parts,sheet metal parts
+PAK|Haq Tyres & Rubber Industries|https://paapam.com/members-f-j#haq-tyres-rubberindustries|P||tyres
+PAK|Harris Silicones & Glass|http://harris.com.pk/|P|car|hoses and seals
+PAK|Hawks Engineering|http://www.hawksengg.com/|P|agri|locks and handles
+PAK|HI – Tech Engineering|https://paapam.com/members-f-j#hi-tech-engineering|P||vehicle parts
+PAK|Hussain Engineers|http://www.hussaineng.com/|P||exhaust parts,engine parts
+PAK|Hussein Engineering Works|https://paapam.com/members-f-j#hussein-engineering-works|P||exhaust parts,brake parts,axle parts,engine parts
+PAK|Hybrid Technics|https://paapam.com/members-f-j#hybrid-technics|P||lights,electrical parts
+PAK|Imperial Enterprises|https://paapam.com/members-f-j#imperial-enterprises|P||vehicle parts
+PAK|International Industries|https://paapam.com/members-f-j#international-industries|P||vehicle parts
+PAK|Indus Engineering|https://paapam.com/members-f-j#indus-engineering|P||sheet metal parts
+PAK|Infinity Engineering|https://www.infinityengg.com/|P||gears,axle parts,wheel hubs,forged parts
+PAK|International Automotive Engg|https://paapam.com/members-f-j#international-automotive-engg|P||gears
+PAK|International Polymer Industries|https://paapam.com/members-f-j#international-polymer-industries|P|car|rubber parts,hoses and seals
+PAK|Irfan & Company|https://paapam.com/members-f-j#irfan-company|P||interior parts
+PAK|Ishaq Sons Auto Industries|https://paapam.com/members-f-j#ishaq-sons-auto-industries|P|moto,quad|brake parts,clutch parts,gears,starters and alternators
+PAK|Islam Engineering|https://paapam.com/members-f-j#islam-engineering|P||vehicle parts
+PAK|Jamal Engineering|https://paapam.com/members-f-j#jamal-engineering|P|quad|vehicle parts
+PAK|Jameh Enginerring|https://paapam.com/members-f-j#jameh-enginerring|P|agri|vehicle parts
+PAK|Javed Steel Manufacturing Works|http://www.javedsteel.com/|P||radiators,exhaust parts,mirrors
+PAK|Jamshed & Sons|https://paapam.com/members-f-j#jamshed-sons|P||vehicle parts
+PAK|Jinkwang Jaz|https://paapam.com/members-f-j#jinkwang-jaz|P||vehicle parts
+PAK|Jodhala Complex|https://paapam.com/members-f-j#jodhala-complex|P||exhaust parts,brake parts,clutch parts
+PAK|Karachi Tool & Dies Moulds Centre|https://ktdmc.com/|P||vehicle parts
+PAK|KSB Pumps|http://www.ksbpak.com/|P||cast parts
+PAK|Kad Kam Technology|https://www.kadkamparts.com/|P||brake parts,clutch parts,axle parts
+PAK|Kamran Engineering Industries|https://paapam.com/members-k-o#kamran-engineering-industries|P|moto|vehicle parts
+PAK|Karmamat & Sons Engineering Works|https://paapam.com/members-k-o#karmamat-sons-engineering-works|P||sheet metal parts
+PAK|Kaya Industries|https://paapam.com/members-k-o#kaya-industries|P|moto|wiring harnesses,instruments
+PAK|Khan and Company|https://paapam.com/members-k-o#khan-and-company|P|moto|vehicle parts
+PAK|Khan Engineering Works|https://paapam.com/members-k-o#khan-engineering-works|P||vehicle parts
+PAK|Kissan Engineering|https://paapam.com/members-k-o#kissan-engineering|P||vehicle parts
+PAK|Kor Tech Auto Industries|https://www.kortechradiator.com/|P||radiators
+PAK|Lahore Engineering Works|https://paapam.com/members-k-o#lahore-engineering-works|P||fuel tanks
+PAK|Lal Din Engineering|https://paapam.com/members-k-o#lal-din-engineering|P||vehicle parts
+PAK|Landhi Engineering Works|https://paapam.com/members-k-o#landhi-engineering-works|P|car|leaf springs,radiators
+PAK|Loads|https://paapam.com/members-k-o#loads|P||radiators,exhaust parts,seats,sheet metal parts
+PAK|LR Pak|https://paapam.com/members-k-o#lr-pak|P||vehicle parts
+PAK|Lucky Steel Casting|https://paapam.com/members-k-o#lucky-steel-casting|P||vehicle parts
+PAK|M. B. Engineering|https://paapam.com/members-k-o#m-b-engineering|P||vehicle parts
+PAK|M. J. Brothers|https://paapam.com/members-k-o#m-j-brothers|P||gears,steering parts
+PAK|M. A. Nawaz & Brothers|https://www.manbrospk.com/|P|quad|fuel tanks,radiators,wheels,seats
+PAK|M. G. A. Industries|https://www.mgaautos.com/|P||exhaust parts,brake parts,sheet metal parts
+PAK|M. Iqbal Brothers|https://paapam.com/members-k-o#m-iqbal-brothers|P|moto|gears,lights,body and chassis parts,starters and alternators
+PAK|Millennium Engineering|https://paapam.com/members-k-o#millennium-engineering|P||vehicle parts
+PAK|M. N. Engineering|https://paapam.com/members-k-o#m-n-engineering|P||vehicle parts
+PAK|M. Siddique & Sons|https://paapam.com/members-k-o#m-siddique-sons|P|agri|exhaust parts
+PAK|M. Usman & Sons|https://paapam.com/members-k-o#m-usman-sons|P||clutch parts,steering parts,wheel hubs,forged parts
+PAK|M. Yousaf Engineering Works|https://paapam.com/members-k-o#m-yousaf-engg-works|P|car,moto,quad|body and chassis parts
+PAK|Machinecrafts|https://paapam.com/members-k-o#machinecrafts|P||vehicle parts
+PAK|Malik Auto & Agricultural Industries|https://paapam.com/members-k-o#malik-auto-agricultural-industries|P|car,truck,bus,agri|filters
+PAK|Malta Auto Industries|https://paapam.com/members-k-o#malta-auto-industries|P||plastic parts
+PAK|Mannan Shahid Forgings|https://www.msforgings.com/|P|moto|gears,axle parts,steering parts,wheel hubs
+PAK|Manzoor Sons|https://paapam.com/members-k-o#manzoor-sons|P||locks and handles,fasteners
+PAK|Masood Engineering Works|https://paapam.com/members-k-o#masood-engineering-works|P||vehicle parts
+PAK|Master Engineering Company|https://paapam.com/members-k-o#master-engineering-company|P||brake parts,gears,axle parts,steering parts
+PAK|Matchless Engineering|https://paapam.com/members-k-o#matchless-engineering|P|agri|vehicle parts
+PAK|Mega Corporation|https://paapam.com/members-k-o#mega-corporation|P||vehicle parts
+PAK|MBI Industries|http://www.mbi-fasteners.com/|P||fasteners
+PAK|Mecas Engineering|https://mecasengineering.com/|P||brake parts,wheel hubs,engine parts,locks and handles
+PAK|Mehran Commercial Enterprises|https://www.mce.com.pk/|P||wheels,glass,plastic parts,interior parts
+PAK|Mehran Engineering Associates|https://paapam.com/members-k-o#mehran-engineering-associates|P||vehicle parts
+PAK|Meraj Industries|https://paapam.com/members-k-o#meraj-industries|P||vehicle parts
+PAK|Meralastik Rubber & Engineering Products|https://meralastik.com/|P||vehicle parts
+PAK|Metal Art|https://paapam.com/members-k-o#metal-art|P|moto|wheels,lights,sheet metal parts
+PAK|Metal Care|https://paapam.com/members-k-o#metal-care|P||wiring harnesses
+PAK|Metaline Industries|https://metalinegroup.com/|P||fuel tanks,seats
+PAK|Mian Tyre & Rubber|http://www.miantyre.com/|P|moto,bike|tyres and tubes
+PAK|Millat Equipment|https://paapam.com/members-k-o#millat-equipment|P||gears
+PAK|Mirza Younas & Company|https://paapam.com/members-k-o#mirza-younas-company|P||forged parts
+PAK|M.M. Engineering|https://paapam.com/members-k-o#m-m-engineering|P||vehicle parts
+PAK|MIB Engineering|https://paapam.com/members-k-o#mib-engineering-co|P||vehicle parts
+PAK|Modern Plastic Industries|https://paapam.com/members-k-o#modern-plastic-industries|P||plastic parts
+PAK|Movetech Engineering Works|https://paapam.com/members-k-o#movetech-engineering-works|P||steering parts,wheels,engine parts,lights
+PAK|MRF|https://paapam.com/members-k-o#mrf|P||vehicle parts
+PAK|Mughal Engineering Works|https://paapam.com/members-k-o#mughal-engineering-works|P|moto|brake parts,gears,steering parts
+PAK|Mumtaz Engineering|https://paapam.com/members-k-o#mumtaz-engineering|P||lights,seats,sheet metal parts,cast parts
+PAK|Muhammadi Engineering Service|https://paapam.com/members-k-o#muhammadi-engineering-service|P|car|vehicle parts
+PAK|Mullakatiar Industries|https://paapam.com/members-k-o#mullakatiar-industries|P||exhaust parts,brake parts,gears,axle parts
+PAK|Multi Tech Engineering|https://paapam.com/members-k-o#multi-tech-engineering|P||vehicle parts
+PAK|Millat Polymer & Rubber|https://paapam.com/members-k-o#millat-polymer-rubber|P||rubber parts,plastic parts
+PAK|Nasir Engineering Works|https://paapam.com/members-k-o#nasir-engineering-works|P|moto|axle parts,fasteners
+PAK|N.R Plastics|https://paapam.com/members-k-o#n-r-plastics|P||plastic parts
+PAK|National Automotive Components|https://www.nac.com.pk/|P|moto|fuel tanks,leaf springs,gears,axle parts
+PAK|Nextec Engineering|https://nextec.com.pk/|P||steering parts,engine parts
+PAK|Novaplast Custom Molders|https://novaplast.pk/|P||vehicle parts
+PAK|NCB Corporation|https://paapam.com/members-k-o#ncb-corporation|P||cast parts
+PAK|National Plastic Industries|https://paapam.com/members-k-o#national-plastic-industries|P||vehicle parts
+PAK|Nobel Pak Industries|https://paapam.com/members-k-o#nobel-pak-industries|P|agri|vehicle parts
+PAK|Noor Engineering Services|https://nes.com.pk/|P||gears
+PAK|Novelty Engineers|https://paapam.com/members-k-o#novelty-engineers|P|moto,quad|wheels,seats,glass,body and chassis parts
+PAK|N Stars Corporation|https://paapam.com/members-k-o#n-stars-corporation|P||vehicle parts
+PAK|Omar Jibran Engineering Industries|https://www.ojengg.com/|P||radiators,wheels,lights,locks and handles
+PAK|PC Corporation|https://paapam.com/members-p-t#pc-corporation|P||vehicle parts
+PAK|P.R. Industries|https://paapam.com/members-p-t#p-r-industries|P||vehicle parts
+PAK|Pacific International|https://paapam.com/members-p-t#pacific-international|P||vehicle parts
+PAK|Precision Mates|https://paapam.com/members-p-t#precision-mates|P||vehicle parts
+PAK|Pak Euro Engineering|https://paapam.com/members-p-t#pak-euro-engineering|P||vehicle parts
+PAK|Pak Orient Engineering Company|https://paapam.com/members-p-t#pak-orient-engineering-company|P||vehicle parts
+PAK|Pak Precise Engineering|https://paapam.com/members-p-t#pak-precise-engineering|P||wheels,engine parts,body and chassis parts
+PAK|Pakistan Machine Tool Factory|https://pmtfl.com/|P||gears,axle parts
+PAK|Pakistan Safety Glass Works|https://paapam.com/members-p-t#pakistan-safety-glass-works|P||glass
+PAK|Pakistan Spring & Engineering Company|http://www.pakspring.com/|P||sheet metal parts
+PAK|Panther Sports|https://paapam.com/members-p-t#panther-sports|P|car|exhaust parts,rubber parts
+PAK|Pecs Industries|https://paapam.com/members-p-t#pecs-industries|P||wiring harnesses,electrical parts
+PAK|Peracha Engineering|https://paapam.com/members-p-t#peracha-engineering|P||vehicle parts
+PAK|Pervez Engineering Industries|https://paapam.com/members-p-t#pervez-engineering-industries|P||sheet metal parts
+PAK|PF Auto Parts Industries|http://www.pfautoparts.com.pk/|P||gears
+PAK|Pirani Engineering|https://paapam.com/members-p-t#pirani-engineering|P||fuel tanks,shock absorbers,wheel hubs,engine parts
+PAK|Plastech Autosafe|https://paapam.com/members-p-t#plastech-autosafe|P||seat belts,seats
+PAK|Polycrafts|https://paapam.com/members-p-t#polycrafts|P||exhaust parts,rubber parts
+PAK|Power Vision System|https://paapam.com/members-p-t#power-vision-system|P||vehicle parts
+PAK|Power Wheels|https://paapam.com/members-p-t#power-wheels|P|agri|vehicle parts
+PAK|Precision Forging|https://paapam.com/members-p-t#precision-forging|P||forged parts
+PAK|Precision Products Enterprises (P.P.E.)|https://paapam.com/members-p-t#precision-products-enterprises-p-p-e|P|agri|lights,instruments
+PAK|Premire Metal Industry|https://paapam.com/members-p-t#premire-metal-industry|P|moto|body and chassis parts
+PAK|Pressed Steel Industries|https://paapam.com/members-p-t#pressed-steel-industries|P||exhaust parts
+PAK|Prime Engineering|https://paapam.com/members-p-t#prime-engineering|P||vehicle parts
+PAK|Prime Engineering Works|https://paapam.com/members-p-t#prime-engineering-works|P|moto|wheels,locks and handles
+PAK|Procon Engineering|https://procon.com.pk/|P|car|seats,interior parts
+PAK|Progressive Auto Engineering|https://paapam.com/members-p-t#progressive-auto-engineering|P||vehicle parts
+PAK|Qadir Engineering|https://paapam.com/members-p-t#qadir-engineering|P|moto,quad|cast parts
+PAK|Qaim Automotive MFG|https://paapam.com/members-p-t#qaim-automotive-mfg|P|car|filters
+PAK|Quality Castings|https://paapam.com/members-p-t#quality-castings|P||cast parts
+PAK|Razi Metal Engineering Works|https://paapam.com/members-p-t#razi-metal-engineering-works|P||vehicle parts
+PAK|R.K. Gears|https://paapam.com/members-p-t#r-k-gears|P||gears,axle parts
+PAK|Rahat Enterprises|https://paapam.com/members-p-t#rahat-enterprises|P||gears,steering parts,wheels,locks and handles
+PAK|Rakson Engineers|https://paapam.com/members-p-t#rakson-engineers|P||wheels,lights,plastic parts,sheet metal parts
+PAK|Rastgar Engineering|https://www.rastgar.com/|P||brake parts,axle parts,steering parts,wheel hubs
+PAK|Ravi Autos|https://www.raviautos.com/|P||fuel tanks,brake parts,clutch parts,gears
+PAK|Razi Sons|http://www.razisons.com.pk/|P|moto|brake parts,wheels,seats,locks and handles
+PAK|Razzaq Engineering Work|https://paapam.com/members-p-t#razzaq-engineering-work|P||gears,axle parts
+PAK|Risan Engineering Industries|https://paapam.com/members-p-t#risan-engineering-industries|P|moto|locks and handles
+PAK|Risan Synthetic Technic|https://paapam.com/members-p-t#risan-synthetic-technic|P|moto|locks and handles
+PAK|Royal Tech|https://paapam.com/members-p-t#royal-tech|P||vehicle parts
+PAK|Rubatech Manufacturing Company|https://rubatech.com/|P||hoses and seals
+PAK|S. A. Brothers|https://paapam.com/members-p-t#s-a-brothers-sab|P|agri|vehicle parts
+PAK|S.S Enterprises|https://paapam.com/members-p-t#s-s-enterprises|P||vehicle parts
+PAK|S.T. Engineering Services|https://stengineeringservices.com/|P||body and chassis parts,sheet metal parts
+PAK|S.T. Hi-Tech Engineering|http://sthitech.com/|P||engine parts,cast parts
+PAK|Saira Industries|https://paapam.com/members-p-t#saira-industries|P|moto|wheels
+PAK|Sanpak Engineering Industries|http://www.sanpak.com.pk/|P||air conditioning,hoses and seals
+PAK|Sardar Enterprises|https://paapam.com/members-p-t#sardar-enterprises|P|truck|shock absorbers,gears,axle parts,body and chassis parts
+PAK|Sarwar & Sons|https://paapam.com/members-p-t#sarwar-sons|P|agri|vehicle parts
+PAK|Sazgar Engineering Works|https://www.sazgar.com.pk/|P|agri|fuel tanks,axle parts,wheels,body and chassis parts
+PAK|Shabir Brothers|https://paapam.com/members-p-t#shabir-brothers|P||vehicle parts
+PAK|Shafiq Automotive Industries|https://paapam.com/members-p-t#shafiq-automotive-industries|P||filters
+PAK|Shah Rubber Products|https://paapam.com/members-p-t#shah-rubber-products|P||rubber parts
+PAK|Shah Zubair Engineering|https://paapam.com/members-p-t#shah-zubair-engineering|P||vehicle parts
+PAK|Shaheen Engineering|https://shaheen-engineering.com/|P||gears,axle parts
+PAK|Shaheen Engineering Works|https://paapam.com/members-p-t#shaheen-engineering-works|P|car|radiators,exhaust parts,brake parts,sheet metal parts
+PAK|Shahid Brothers|https://paapam.com/members-p-t#shahid-brothers|P||body and chassis parts,sheet metal parts
+PAK|Shahid Engineering Works|https://paapam.com/members-p-t#shahid-engineering-works|P||sheet metal parts
+PAK|Shahsons Pakistan|http://www.shahsons.com.pk/|P||body and chassis parts,hoses and seals
+PAK|Sherani Engineering|http://www.sheraniengg.com/|P||body and chassis parts,sheet metal parts
+PAK|Siddique Brothers|https://paapam.com/members-p-t#siddique-brothers|P|agri|gears
+PAK|Igma Industries|https://paapam.com/members-p-t#igma-industries|P|agri|brake parts,cast parts
+PAK|Silver Falcon Engineering Corporation|https://paapam.com/members-p-t#silver-falcon-engineering-corporation|P||exhaust parts,locks and handles,sheet metal parts
+PAK|Sir Engineering Enterprises|https://paapam.com/members-p-t#sir-engineering-enterprises|P||vehicle parts
+PAK|Skyhigh Industries|https://paapam.com/members-p-t#skyhigh-industries|P||lights
+PAK|Sky Mac Industries|http://www.skymacindustries.com/|P||gears,wheel hubs,forged parts
+PAK|Skyways Manufacturers|https://paapam.com/members-p-t#skyways-manufacturers|P||filters
+PAK|Sohail Engineering Corporation|https://paapam.com/members-p-t#sohail-engineering-corporation|P||exhaust parts,engine parts
+PAK|Solotech|https://paapam.com/members-p-t#solotech|P||wiring harnesses,electrical parts,instruments
+PAK|Splended Sealing Industry|https://paapam.com/members-p-t#splended-sealing-industry|P||rubber parts,plastic parts,sheet metal parts
+PAK|Standard Engineering Works|https://standardenggworks.com/|P||axle parts,wheel hubs,engine parts
+PAK|Star Mot|http://www.startmot.com.pk/|P||starters and alternators
+PAK|Steel Craft|https://paapam.com/members-p-t#steel-craft|P|car,moto|exhaust parts
+PAK|Suleman &|https://paapam.com/members-p-t#suleman-co|P|car|gears,steering parts,wheel hubs,starters and alternators
+PAK|Sultan & Kamil Int|https://paapam.com/members-p-t#sultan-kamil-int|P||vehicle parts
+PAK|Super Engineering Company|https://paapam.com/members-p-t#super-engineering-company|P||mirrors,plastic parts,electrical parts,locks and handles
+PAK|Super Star Metal Finishing|https://paapam.com/members-p-t#super-star-metal-finishing|P||exhaust parts,brake parts,steering parts,wheels
+PAK|Super Tech Autoparts|https://paapam.com/members-p-t#super-tech-autoparts|P|moto|exhaust parts,steering parts,wheels,locks and handles
+PAK|Super Tech Industries|https://paapam.com/members-p-t#super-tech-industries|P|agri|brake parts,axle parts
+PAK|Syed Bhais|https://paapam.com/members-p-t#syed-bhais|P||plastic parts,sheet metal parts,cast parts
+PAK|Sayyed Machinery|https://paapam.com/members-p-t#sayyed-machinery|P|agri|vehicle parts
+PAK|Synthetic Products Enterprises|https://spelgroup.com/|P||radiators,steering parts,wheels,locks and handles
+PAK|Symbul Industrial Enterprises|https://paapam.com/members-p-t#symbul-industrial-enterprises|P||vehicle parts
+PAK|Thal Boshoku Pakistan|https://paapam.com/members-p-t#thal-boshoku-pakistan|P|agri|leaf springs,hoses and seals
+PAK|T.M. Enterprises|https://paapam.com/members-p-t#t-m-enterprises|P|agri|leaf springs,hoses and seals
+PAK|T.N. W. Engineering|https://paapam.com/members-p-t#t-n-w-engineering|P||cast parts
+PAK|Taha Industrial Corporation|https://paapam.com/members-p-t#taha-industrial-corporation|P||vehicle parts
+PAK|Tariq & Sons Engineering|https://paapam.com/members-p-t#tariq-sons-engineering|P||plastic parts,sheet metal parts
+PAK|Taiba Industries|https://paapam.com/members-p-t#taiba-industries|P||clutch parts,lights,locks and handles,sheet metal parts
+PAK|Tariq Engineering Products|https://paapam.com/members-p-t#tariq-engineering-products|P||fuel tanks,sheet metal parts
+PAK|Techmen|https://paapam.com/members-p-t#techmen|P||vehicle parts
+PAK|Techno Fabrik|https://paapam.com/members-p-t#techno-fabrik|P||sheet metal parts
+PAK|Tecno Pack Industries|https://www.tpi.com.pk/|P||sheet metal parts,cast parts
+PAK|Tecno Pack Telecom|https://paapam.com/members-p-t#tecno-pack-telecom|P|car|seat belts,seats
+PAK|Teel Electronics|https://paapam.com/members-p-t#teel-electronics|P||vehicle parts
+PAK|Teletronix Industries|https://www.teletronix.com.pk/|P|car|brake parts,electrical parts,locks and handles
+PAK|Thal Engineering|https://thalengg.com/|P||wiring harnesses,air conditioning
+PAK|The General Tyre & Rubber Company of Pakistan|https://paapam.com/members-p-t#the-general-tyre-rubber-co-pakistan|P|car,truck,bus,agri|tyres
+PAK|The Marker’s Enterprises|https://paapam.com/members-p-t#the-marker-s-enterprises|P||vehicle parts
+PAK|The Searock Industries|https://paapam.com/members-p-t#the-searock-industries|P||fasteners
+PAK|Thermosole Industries|https://thermosole.com/|P||vehicle parts
+PAK|Transfigure Auto Engineering Services|https://paapam.com/members-p-t#transfigure-auto-engineering-services|P|moto|lights,mirrors,sheet metal parts
+PAK|Transmission Engineering Industries|https://paapam.com/members-p-t#transmission-engineering-industries|P|car|gears,axle parts,wheel hubs,forged parts
+PAK|Unik Fabrics|https://paapam.com/members-u-z#unik-fabrics|P||vehicle parts
+PAK|United Techniks|https://paapam.com/members-u-z#united-techniks|P||starters and alternators
+PAK|United Industrial Aid|https://paapam.com/members-u-z#united-industrial-aid|P||vehicle parts
+PAK|United Mechanical Industries|https://paapam.com/members-u-z#united-mechanical-industries|P||vehicle parts
+PAK|United Screw Industries|https://paapam.com/members-u-z#united-screw-industries|P||vehicle parts
+PAK|United Techno Parts|https://paapam.com/members-u-z#united-techno-parts|P||vehicle parts
+PAK|Volta Dies & Moulds|https://paapam.com/members-u-z#volta-dies-moulds|P||vehicle parts
+PAK|Wahdat Industrial Liaison Services|https://paapam.com/members-u-z#wahdat-industrial-liaison-services|P||vehicle parts
+PAK|Wahid Industry|https://paapam.com/members-u-z#wahid-industry|P||vehicle parts
+PAK|Western Industries|http://www.westerninds.com/|P||vehicle parts
+PAK|Wahdat Industrial Services|https://paapam.com/members-u-z#wahdat-industrial-services|P||vehicle parts
+PAK|Yusuf Auto Industries|https://www.yusufgroup.com/|P||vehicle parts
+PAK|Yousaf Engineering Works|https://paapam.com/members-u-z#yousaf-engineering-works|P|car,moto,quad|body and chassis parts
+PAK|Z.A. Engineering|https://paapam.com/members-u-z#z-a-engineering|P||vehicle parts
+PAK|Zahoor Die Casting|https://paapam.com/members-u-z#zahoor-die-casting-co|P||cast parts
+PAK|Zaib Engineering|https://paapam.com/members-u-z#zaib-engineering|P||vehicle parts
+PAK|Zia Engineering Works|https://paapam.com/members-u-z#zia-engineering-works|P||vehicle parts
+PAK|Zubair Engineering Company|https://paapam.com/members-u-z#zubair-engineering-company|P||vehicle parts
+SGP|Auto Moto Resources|https://scmta.org.sg/members/#auto-moto-resources|D|car|vehicle parts
+SGP|Bando (Singapore)|https://bando.com.sg/|I|car|parts of Bando
+SGP|Cycle & Carriage|https://www.cyclecarriage.com/|I|car,van,truck,bus|cars vans buses and Sitrak trucks
+SGP|Paraut Singapore|http://www.paraut.com/|D|car|parts of Paraut
+SGP|Robert Bosch (S.E.A)|https://www.bosch.com.sg/products-and-services/mobility/|I|car|parts of Bosch
+SGP|Alltrade Enterprises|https://alltradeenterprises.com/|D|car|parts for Nissan Infiniti and Toyota
+SGP|Aumovio Singapore|https://scmta.org.sg/members/#aumovio-singapore|I|car|parts of ATE and VDO
+SGP|Euroasia Link|https://scmta.org.sg/members/#euroasia-link|D|car|parts of ULO BBT and Optimal
+SGP|Exedy Singapore|https://scmta.org.sg/members/#exedy-singapore|I|car|parts of Exedy
+SGP|Goldbell Engineering|https://www.goldbell.com.sg/|I|truck|parts for Fuso and Iveco
+SGP|Hengst Asia Pacific|https://scmta.org.sg/members/#hengst-asia-pacific|I|car|parts of Hengst
+SGP|Karexparts|https://www.karexparts.com/|D|car|parts for Audi and Volkswagen
+SGP|Leader Autoparts Singapore|https://www.leader-autoparts.com.sg/|D|car|parts for Audi and Volkswagen
+SGP|Lintrex|https://lintrex.com/|D|car|parts of Arnott Bosch and Brembo
+SGP|NPR Singapore|https://scmta.org.sg/members/#npr-singapore|I|car|parts of NPR
+SGP|Schaeffler (Singapore)|http://www.schaeffler.sg/|I|car|parts of LUK INA and FAG
+SGP|SPK Singapore|https://spk.sg/|D|car|parts of Asahi(agc) D.i.d. and Dokuro
+SGP|Triangle Auto|https://scmta.org.sg/members/#triangle-auto|I|truck|parts for Isuzu
+SGP|Aik Kiong Engineering|https://www.aikkiong.com.sg/|D|car|vehicle parts
+SGP|Aik Lee Auto Parts|https://scmta.org.sg/members/#aik-lee-auto-parts|D|car,truck|parts for Fuso Hino and Isuzu
+SGP|Allnew Autoparts|https://allnewautoparts.sg/|D|car|vehicle parts
+SGP|AP Oil International|https://www.apoil.com.sg/|P|car|parts of Sino
+SGP|Automate Genuine Parts|https://www.automate.com.sg/|D|car|vehicle parts
+SGP|Ban Hock Hin|https://www.bhh.com.sg/|D|moto|motorcycles and parts
+SGP|Banly Spare Parts|https://scmta.org.sg/members/#banly-spare-parts|D|truck|parts for Fuso
+SGP|Capco|https://scmta.org.sg/members/#capco|D|car|vehicle parts
+SGP|Chin Aik|https://www.chinaik.com.sg/|D|car|vehicle parts
+SGP|Chin Hon Motor & Trading|https://chinhongroup.com/|D|car|parts for Ford KIA and Mazda
+SGP|Chip Soon Auto Supply|https://www.chipsoonauto.com.sg/|D|car|vehicle parts
+SGP|Chop Aik Huat|https://scmta.org.sg/members/#chop-aik-huat|D|car|parts for Daihatsu and Ford
+SGP|Chop Hock Hong|https://www.chh.com.sg/|D|car|vehicle parts
+SGP|Connald Motor|https://scmta.org.sg/members/#connald-motor|D|car|parts for Mitsubishi and Toyota
+SGP|Dafong Trading|https://www.dafongtrading.com/|D|car|vehicle parts
+SGP|Diesel Truck|https://www.dieseltruck.co/|D|truck|parts for Scania Volvo and MAN
+SGP|Energy Motor Accessories|https://scmta.org.sg/members/#energy-motor-accessories|D|car|parts for Toyota
+SGP|Eng Soon Auto|https://www.engsoonauto.sg/|D|car|parts for BMW Mercedes-Benz and Mini
+SGP|Eversure Motor|https://scmta.org.sg/members/#eversure-motor|D|car|parts of Fuji and NOK
+SGP|Filtration Solution|https://www.filtrationsolution.com.sg/|D|truck|parts of Sure Filter Donaldson and Fleetguard
+SGP|Fon Hin Auto|https://fonhin.com/|D|car|vehicle parts
+SGP|Fortuna Automotive|https://scmta.org.sg/members/#fortuna-automotive|D|car|vehicle parts
+SGP|G S Auto Supply|https://scmta.org.sg/members/#g-s-auto-supply|D|car|parts for Toyota
+SGP|GFA (Singapore)|https://scmta.org.sg/members/#gfa-singapore|D|car|parts for Korean
+SGP|Golden Spring Export|https://scmta.org.sg/members/#golden-spring-export|D|car|parts of Asuki Inasa and HL Mando
+SGP|Greatway Autoparts|https://scmta.org.sg/members/#greatway-autoparts|D|car|parts of NKN Daruma and Tokico
+SGP|Handsome Machinery|https://handsome.com.sg/|D|car|parts for Toyota
+SGP|Highline Enterprise|https://scmta.org.sg/members/#highline-enterprise|D|car|parts of Bando
+SGP|Hup Leck Auto Part|https://hupleckautopart.com.sg/|D|car|parts of NPR RIK and Izumi
+SGP|Hwa Kong Trading|https://scmta.org.sg/members/#hwa-kong-trading-co|D|car|parts of Varta
+SGP|Hwa Yew Auto|https://scmta.org.sg/members/#hwa-yew-auto|D|car|parts of Narva Korsa and Varta
+SGP|Inneova Automotive|https://scmta.org.sg/members/#inneova-automotive|D|car,truck|parts for Fuso Hino and Isuzu
+SGP|Inneova Industrial|https://www.inneova.co/|D|truck|parts of Fleetguard Donaldson and Baldwin
+SGP|International Bearings|https://www.intbearing.com/|D|car|bearings
+SGP|Inwah|https://www.inwah.com/|D|car|parts for Land Rover and Range Rover
+SGP|Jackspeed Automobile|https://scmta.org.sg/members/#jackspeed-automobile-s|D|car|vehicle parts
+SGP|Jeep Seng Motor|https://www.jeepseng.com/|D|car|parts for Ford
+SGP|Jurid Enterprise|https://www.jurid.com.sg/|D|car,truck|parts for Mitsubishi Hino and Isuzu
+SGP|Kee Beng Filters|http://www.keebeng.com/|D|truck|filters
+SGP|Kian Chue Hwa (Industries)|https://kch-ind.com/|D|truck|parts for Mercedes-Benz Volvo and Scania
+SGP|Kian Ho|http://www.kianho.com.sg/|D|car|bearings
+SGP|Kian Hua Motor|https://www.kianhuamotor.com/|D|car|parts for Audi Volkswagen and Skoda
+SGP|Komura Trading|https://scmta.org.sg/members/#komura-trading|D|car|parts of Bando and NKN
+SGP|Koon Sing Enterprise|https://scmta.org.sg/members/#koon-sing-enterprise|D|car|parts for Honda
+SGP|Lee Equipment Services|https://craneparts.blogspot.com/|D|car|parts for Kobelco
+SGP|Leeco|https://scmta.org.sg/members/#leeco|D|car|parts for Fiat Lada and Seat
+SGP|Lesun Auto Parts|https://scmta.org.sg/members/#lesun-auto-parts|D|car|parts for Nissan and Subaru
+SGP|Lian Hoe Motor|https://scmta.org.sg/members/#lian-hoe-motor|D|truck|parts of Narva Zeeman and Guide WIN
+SGP|Lim Teck Auto|https://scmta.org.sg/members/#lim-teck-auto|D|car|parts of Monroe
+SGP|LKH Industry & Automotive|https://www.lkh.com.sg/|D|car|parts of Mitsuboshi and Kobei
+SGP|LSJ Industrial Trading|https://scmta.org.sg/members/#lsj-industrial-trading|D|car|parts of Koyoroki Nitco and Trestor
+SGP|Mandarin Auto|https://scmta.org.sg/members/#mandarin-auto|D|car|parts for Nissan Toyota and Mitsubishi
+SGP|Maxindo Enterprises|https://maxindoenterprise.com/|D|truck|parts for Nissan Diesel and Renault
+SGP|Metropolitan Machinery|https://www.metropolitan-machinery.com.sg/|D|truck|parts for Mitsubishi Fuso Isuzu and Nissan UD
+SGP|Min Ghee Auto|https://www.minghee.com/|D|car|parts for Honda Toyota and Mitsubishi
+SGP|Min Huat Auto|https://scmta.org.sg/members/#min-huat-auto|D|car|parts for Mercedes-Benz
+SGP|Min Seng Auto|https://scmta.org.sg/members/#min-seng-auto|D|car|vehicle parts
+SGP|NUK Auto Parts|https://www.nukparts.com.sg/|D|car,truck|parts for Toyota Honda and Mazda
+SGP|Ong Ban Hong Leong|https://scmta.org.sg/members/#ong-ban-hong-leong|D|car|parts for Ford
+SGP|P K Auto Parts|https://scmta.org.sg/members/#p-k-auto-parts|D|car|parts of PKS Super and Toyo
+SGP|Pacific Autocom Enterprise|https://scmta.org.sg/members/#pacific-autocom-enterprise|D|car|parts of ACM Behr and Bosch
+SGP|Pelikan &|https://scmta.org.sg/members/#pelikan|D|moto|vehicle parts
+SGP|Pioneer Automotive|https://www.pioneerauto.com.sg/|D|car|parts for Land Rover
+SGP|Popular Motor|https://scmta.org.sg/members/#popular-motor-co|D|car|parts for Suzuki Land Rover and Jaguar
+SGP|PPI (Singapore)|http://ppisg.com/|D|car|vehicle parts
+SGP|Rimbunan Kuasa|https://www.rimbunankuasa.com.my/|D|car|vehicle parts
+SGP|Royal Auto & General Agencies|https://scmta.org.sg/members/#royal-auto-general-agencies|D|car|parts of Mitsubishi Nikko and Dixie
+SGP|Saga Pacific|https://scmta.org.sg/members/#saga-pacific|D|car|vehicle parts
+SGP|Sealand Turbo-diesel Asia|https://www.slturbodiesel.com/|D|car,truck|parts of Bosch Zexel and Denso
+SGP|Sin Guan Hin Auto Parts|https://scmta.org.sg/members/#sin-guan-hin-auto-parts|D|car|parts for Mazda
+SGP|Sin Kian Wah Trading|http://www.truckmart.com.sg/|D|truck,bus|parts for Volvo Scania and MAN
+SGP|Sintec Auto Trade|https://www.sintecauto.com/|D|car|vehicle parts
+SGP|Siong Auto|https://scmta.org.sg/members/#siong-auto|D|car|vehicle parts
+SGP|SLS Bearings|https://www.slsbearings.com/|D|car|bearings
+SGP|Smooth Ways Autoparts|https://www.swautopartsonline.com.sg/|D|car,truck|parts for Toyota Lexus and Fuso
+SGP|STE Automotive|https://steautomotivesg.com/|D|car,truck|parts for Toyota Mitsubishi and Mazda
+SGP|Tai Tiong|https://scmta.org.sg/members/#tai-tiong-co|D|car|vehicle parts
+SGP|Teck Guan Motor Supply|https://scmta.org.sg/members/#teck-guan-motor-supply-co|D|car|parts for Toyota and Nissan
+SGP|Teck Soon Lee Auto Supply|https://scmta.org.sg/members/#teck-soon-lee-auto-supply|D|car|parts for Nissan and Subaru
+SGP|Thian Seng Motors|https://thianseng.com/|D|car|parts for Honda
+SGP|TMY Singapore|https://scmta.org.sg/members/#tmy-singapore|D|car|vehicle parts
+SGP|Transport Machinery|https://scmta.org.sg/members/#transport-machinery|D|truck|parts for Fuso Isuzu and Hino
+SGP|Tye Soon|https://www.tyesoon.com/|D|car|parts for Audi BMW and Mazda
+SGP|Unicla International|https://unicla.com.sg/|D|car|parts of Bosch Expert and Delphi
+SGP|Unico Motor|https://scmta.org.sg/members/#unico-motor|D|car|parts for Volvo Jaguar and Land Rover
+SGP|Union Auto Supply|https://scmta.org.sg/members/#union-auto-supply-s|D|car|vehicle parts
+SGP|United Auto|https://unitedauto.com.sg/|D|truck|parts for Mitsubishi Isuzu and Nissan
+SGP|United Automobile Services|https://www.united-automobile.com/|D|car|parts of 3M and Castrol
+SGP|United Motor Trading|https://www.unitedmotor.com.sg/|D|car|parts for Alfa Romeo Audi and Citroen
+SGP|Woodlands Auto Spare|https://www.woodlandsautospare.com/|D|truck|parts for Fuso Isuzu and Hino
+SGP|Xinzhong Autoparts|https://xinzhongautoparts.com/|D|car|parts for Volkswagen Audi and Skoda
+SGP|Yee Fong Auto|https://scmta.org.sg/members/#yee-fong-auto-co|D|car|parts for Audi Volkswagen and Seat
+SGP|Yew Eng Trading|https://scmta.org.sg/members/#yew-eng-trading|D|car|vehicle parts
+SGP|Yong Sheng Auto|https://www.ysa.com.sg/|D|car|vehicle parts
+SGP|Yuen Thong &|https://yuenthong.com/|D|car|parts of KYB Toyoko (tk) and Yiseimei (ysm)
+SGP|Autoacc Trading|https://scmta.org.sg/members/#autoacc-trading|D|car|vehicle parts
+SGP|Concorde Auto Accessories|http://www.concordeauto.com.sg/|D|car|parts of Racing Acessories
+SGP|Nan Hwa Enterprise|https://scmta.org.sg/members/#nan-hwa-enterprise|D|bike|bicycles and parts
+LKA|A.E. De Silva Saha Puthrayo|https://www.slacma.lk/members/#a-e-de-silva-saha-puthrayo|P||plastic parts
+LKA|Accolade Engineering|https://www.slacma.lk/members/#accolade-engineering|P||wiring harnesses
+LKA|Auto Foam|https://www.slacma.lk/members/#auto-foam|P|car|seats
+LKA|Avant Seating Systems|https://www.slacma.lk/members/#avant-seating-systems|P|car,moto|seats
+LKA|Abans Electricals|https://www.slacma.lk/members/#abans-electricals|P|moto|plastic parts
+LKA|Bopitiya Auto Enterprises|https://www.slacma.lk/members/#bopitiya-auto-enterprises|P|car|suspension parts
+LKA|Browns Thermal Engineering|https://www.slacma.lk/members/#browns-thermal-engineering|P|car,truck,moto|radiators,coolant
+LKA|Clinco Rubber Mouldings|https://www.slacma.lk/members/#clinco-rubber-mouldings|P||rubber parts
+LKA|Dyno Innovations|https://www.slacma.lk/members/#dyno-innovations|P|moto|plastic parts,scooters
+LKA|FRP Technologies|https://www.slacma.lk/members/#frp-technologies|P|car,bus|body parts
+LKA|KLN Lanka|https://www.slacma.lk/members/#kln-lanka|P|car,truck|filters
+LKA|L P G Rubber Industries|https://www.slacma.lk/members/#l-p-g-rubber-industries|P||rubber profiles
+LKA|Leader Kaijie Battery|https://www.slacma.lk/members/#leader-kaijie-battery|P|moto,quad|batteries
+LKA|Lanka Harness|https://www.slacma.lk/members/#lanka-harness|P|car|sensor harnesses,sun visor arms
+LKA|Modicon Automotive|https://www.slacma.lk/members/#modicon-automotive|P|car|exhaust parts,fuel tanks
+LKA|M.V. Electronic|https://www.slacma.lk/members/#m-v-electronic|P|car|electrical parts
+LKA|Mighty Rubber Tech|https://www.slacma.lk/members/#mighty-rubber-tech|P|car|rubber parts
+LKA|Orel Corporation|https://www.slacma.lk/members/#orel-corporation|P|car|batteries for electric vehicles
+LKA|Polymer Products Impex|https://www.slacma.lk/members/#polymer-products-impex|P|car,truck|rubber and metal parts
+LKA|Rex Industries|https://www.slacma.lk/members/#rex-industries|P|agri,car|machines,vehicle parts
+LKA|Shamini Rubber Industries|https://www.slacma.lk/members/#shamini-rubber-industries|P|car|rubber parts
+LKA|St. Anne Rubber Goods|https://www.slacma.lk/members/#st-anne-rubber-goods|P|car|rubber parts
+LKA|Tos Lanka|https://www.slacma.lk/members/#tos-lanka|P|car|electronics,wiring harnesses
+LKA|Thimark Technocreations|https://www.slacma.lk/members/#thimark-technocreations|P|car|vehicle parts
+LKA|Variosystems Lanka|https://www.slacma.lk/members/#variosystems-lanka|P|car|wiring harnesses,electronics
+LKA|Associated Battery Manufacturers|https://www.slacma.lk/members/#associated-battery-manufacturers|P|car,truck,moto|batteries
+PAK|Hinopak Motors|https://hinopak.com/|V|truck,bus|trucks and buses
+PAK|Ghandhara Industries|https://www.gil.com.pk/|V|truck,bus|Isuzu trucks and buses
+PAK|Master Motor|https://mmcl.com.pk/|V|truck,bus|trucks and buses
+PAK|Master Changan Motors|https://www.changan.com.pk/|V|car,van|cars and vans
+PAK|VPL Limited|https://vpl.com.pk/|I|truck,bus,off|Volvo trucks
+PAK|Indus Motor Company|https://toyota-indus.com/|V|car|cars
+PAK|Honda Atlas Cars|https://www.honda.com.pk/|V|car|cars
+PAK|Atlas Honda|https://www.atlashonda.com.pk/|V|moto|motorcycles
+PAK|Hyundai Nishat Motor|https://hyundai-nishat.com/|V|car,van|cars and light trucks
+PAK|MG Motor Pakistan|https://mgmotors.com.pk/|I|car|cars
+PAK|Al-Ghazi Tractors|https://www.alghazitractors.com/|V|agri|tractors
+PAK|NLC|https://www.nlc.com.pk/|V|truck|Mercedes-Benz trucks
+PAK|Autolink|https://autolinkpk.net/|D|truck,car|engine parts for European and Japanese trucks
+PAK|GermanSpares.pk|https://germanspares.pk/|D|truck,car|parts for European trucks and cars
+PAK|Universal Autos Group|https://universalautos.pk/|D|truck,bus,trailer|parts for trucks buses and trailers
+PAK|Servis Tyres|https://www.servistyres.com/|P|moto,car,truck|tyres
+PAK|Panther Tyres|https://panthertyres.com/|P|car,truck,moto,agri|tyres
+PAK|Service Long March Tyres|https://slmtires.com/|P|truck,bus|truck tyres
+PAK|Phoenix Battery|https://www.phoenixbattery.com.pk/|P|car,truck|batteries
+PAK|Volta Batteries|https://www.voltabatteries.com/|P|car,truck|batteries
+PAK|Metro Hi-Tech|https://metro.com.pk/|V|moto|motorcycles
+PAK|Ravi Automobile|https://www.ravimotorcycles.com/|V|moto|motorcycles
+PAK|Auto Store|https://www.autostore.pk/|D|car|car parts
+PAK|Millat Industrial Products|https://millatbatteries.com/|P|car,truck,agri|batteries
+BGD|IFAD Autos|https://www.ifadgroup.com/|V|truck,bus|Ashok Leyland trucks and buses
+BGD|Runner Motors|https://runnermotors.com.bd/|I|truck,van|Eicher trucks
+BGD|Runner Automobiles|https://runnerautomobiles.com/|V|moto,quad|motorcycles and three-wheelers
+BGD|Rangs Motors|https://www.rangsmotors.com/|I|truck,bus,van|trucks and buses
+BGD|Rancon Auto Industries|https://rancon.com.bd/|V|car,truck,bus|vehicles
+BGD|Aftab Automobiles|https://www.aftabautomobiles.com/|V|truck,bus|trucks and buses
+BGD|Navana|https://navana.com/|I|car,truck|Toyota vehicles
+BGD|Uttara Motors|https://www.uttaramotorsltd.com/|I|car,truck,moto|Isuzu trucks Suzuki cars and Bajaj motorcycles
+BGD|ACI Motors|https://www.acimotors-bd.com/|I|truck,agri,off,moto|Foton trucks tractors and Yamaha motorcycles
+BGD|Pragoti Industries|https://pragotiindustries.gov.bd/|V|car,truck,bus|vehicles
+BGD|Bangladesh Honda|https://www.bdhonda.com/|V|moto|motorcycles
+BGD|PHP Automobiles|https://phpautomobiles.com/|V|car|Proton cars
+BGD|Akij Motors|https://akijmotors.com/en|V|van,moto|light vehicles
+BGD|Bangladesh Machine Tools Factory|https://www.bmtf.com.bd/|V|truck,bus,off|vehicles
+BGD|Rahimafrooz Batteries|https://www.rahimafrooz-batteries.com/|P|car,truck|batteries
+BGD|Rahimafrooz Distribution|https://www.rahimafrooz.com/project/rdl/|D|car,truck,bus|tyres batteries and oils
+BGD|Hamko|https://hamko.com.bd/|P|car,truck|batteries
+BGD|National Automobiles|http://www.nationalgroupbd.com/national_automobiles.php|D|truck,trailer|parts for Tata and Ashok Leyland trucks and trailers
+BGD|Haq's Bay Automobiles|https://haqsbay.com/|D|car|cars and parts
+BGD|Tyre BD|https://tyrebd.com/|D|car,truck,bus|tyres and batteries
+BGD|Apex Husain|https://apexhusain.com/|P|moto,car,truck|tyres and tubes
+BGD|Jamuna Group|https://jamunagroup.com.bd/|P|car,truck|tyres
+BGD|Karnaphuli Motors|https://www.karnaphuli.com/|I|car|cars
+BGD|Bangla Trac|https://banglacat.com/|I|off|Caterpillar machines
+BGD|MJL Bangladesh|https://www.mjlbl.com/|P|car,truck|lubricants
+LKA|Lanka Ashok Leyland|https://lal.lk/|V|truck,bus|trucks and buses
+LKA|DIMO|https://www.dimolanka.com/|I|truck,bus,car,agri|Tata and Mercedes-Benz vehicles and parts
+LKA|United Motors Lanka|https://www.unitedmotors.lk/|I|car,truck|Mitsubishi and Fuso vehicles and parts
+LKA|Toyota Lanka|https://www.toyota.lk/|I|car,truck,bus|Toyota and Hino vehicles
+LKA|Associated Motorways|https://www.amwltd.com/|I|car,truck,agri|vehicles tyres and parts
+LKA|David Pieris Motor Company|https://www.dpmco.com/|I|moto,quad|Bajaj motorcycles and three-wheelers
+LKA|Micro Cars|https://microcars.lk/|V|car,bus|cars and buses
+LKA|Ideal Motors|https://idealmotors.lk/|V|car,truck|Mahindra vehicles
+LKA|Browns Group|https://www.brownsgroup.com/|D|car,truck,agri|batteries tractors and parts
+LKA|GS Auto|https://gsauto.lk/home|D|car|vehicle parts
+LKA|CEAT Kelani|https://www.ceatsrilanka.com/|P|car,truck,moto,agri|tyres
+LKA|Tantri Trailers|https://www.tantri.lk/|B|trailer|trailers
+LKA|Iceman Technologies|https://iceman.lk/|B|truck|refrigerated bodies
+LKA|Samson Rubber Industries|https://www.samsonrubber.com/|P|moto,bike,truck|tyres and tubes
+LKA|Vega Innovations|https://vega.lk/|V|car|electric cars
+LKA|Euro Motors|https://euromotors.lk/|I|car|cars
+LKA|Hayleys Aventura|https://hayleysaventura.com/|I|agri,off|tractors and machines
+LKA|Hayleys Agriculture|https://www.hayleysagriculture.com/|I|agri|tractors
+LKA|TVS Lanka|https://tvslanka.lk/|I|moto,quad|motorcycles
+LKA|Global Rubber Industries|https://www.gritires.com/|P|agri,off|tyres
+SGP|Scantruck Engineering|https://www.scantruck.com.sg/|D|truck,bus,trailer|parts for European trucks
+SGP|Scania Singapore|https://www.scania.com/sg/en/home.html|I|truck,bus|trucks and buses
+SGP|Volvo Trucks Singapore|https://www.volvotrucks.sg/en-sg/|I|truck|trucks
+SGP|ST Engineering|https://www.stengg.com/|V|bus,off,truck|buses and special vehicles
+SGP|SC Auto Industries|https://scauto.com.sg/|B|bus,truck|bus and truck bodies
+SGP|Isuzu Singapore|https://www.isuzu.com.sg/|I|truck|trucks
+SGP|Tan Chong Motor|https://www.tanchong.com/|I|car,truck|Nissan and UD vehicles
+SGP|Komoco Motors|https://www.komoco.com.sg/|I|car|Hyundai cars
+SGP|Stamford Tyres|https://stamfordtyres.com/|D|car,truck,bus,off|tyres
+SGP|YHI International|https://www.yhigroup.com/|D|car,truck|tyres wheels and batteries
+SGP|Omni United|https://www.omni-united.com/|P|car,truck|tyres
+SGP|ZF Asia Pacific|https://www.zf.com/singapore|I|car,truck|parts
+KAZ|Alatrade|https://alatrade.kz/|D|car,truck|vehicle parts
+KAZ|CBC Group|https://www.cbc-group.kz/|D|truck,trailer,bus|parts for European trucks and trailers
+KAZ|TruckMotors|https://shop.truckmotors.kz/|D|truck,trailer,bus|parts for trucks and trailers
+KAZ|BZ-Trade|https://bz-trade.kz/|D|truck|parts for European trucks
+KAZ|Autopiter|https://autopiter.kz/|D|car,truck,agri|vehicle parts
+KAZ|ABE-STOR|https://abe-stor.asia/|D|car|vehicle parts
+KAZ|EuroAuto|https://euroauto.satu.kz/|D|truck|truck parts
+KAZ|Scania Central Asia|https://www.scania.com/kz/ru/home.html|I|truck,bus|trucks and buses
+KAZ|SemAZ|https://www.semaz.kz/|V|truck,agri|trucks and tractors
+KAZ|Daewoo Bus Kazakhstan|https://daewoobus.kz/ru|V|bus|buses
+KAZ|QazTehna|https://qaztehna.kz/|V|bus,truck|Yutong buses and special vehicles
+KAZ|Allur|https://allur.kz/|V|car,truck|cars and trucks
+KAZ|Agromash Holding|https://amh.kz/|V|agri|tractors and combines
+KAZ|LITRO|https://litro.kz/|O|car|roadside assistance
+KAZ|Virazh|https://www.virazh.kz/|D|car|cars
+KAZ|MMC Kaz|https://www.mitsubishi-motors.kz/|I|car|Mitsubishi cars
+KAZ|Orbis Auto|https://orbis-auto.kz/|D|car,truck,bus|cars and Iveco trucks
+KAZ|MZKT-M|https://mzktm.kz/|B|truck|special vehicles
+KAZ|Astana Motors Manufacturing|https://astana-motors.kz/ru/|V|car|cars
+KAZ|Toyota Tsusho Kazakhstan|https://www.toyotakz.com/|I|car|cars
+KAZ|Euro Truck|https://eurotruck.kz/|D|truck|truck parts
+KAZ|Phaeton|https://phaeton.kz/|D|car,truck|vehicle parts
+KAZ|Avtotrade|https://autotrade.kz/|D|car|vehicle parts
+UZB|Asia Auto-Plus|https://aap.uz/|D|truck|parts for European trucks
+UZB|DK BelServis|https://dkbs.uz/|D|truck,trailer|parts for trucks and trailers
+UZB|SamAuto|https://samauto.uz/|V|bus,truck|Isuzu buses and trucks
+UZB|UzAuto Motors|https://uzautomotors.com/|V|car|cars
+UZB|Asia Platform|https://www.asiaplatform.biz/|D|truck,agri,off|trucks machines and parts
+UZB|Jizzakh Battery Plant|https://jaz.uz/uz|P|car,truck|batteries
+UZB|Uz-Koram|https://uzkoram.uz/|P|car|plastic parts
+UZB|UzAuto Trailer|https://uzautotrailer.uz/|B|trailer,truck|trailers and special vehicles
+UZB|MAZ Asia|https://maz.uz/|I|truck|trucks
+AZE|Shassi|https://www.shassi.az/|D|car|vehicle parts
+AZE|ActiveGroup|https://activegroup.az/|D|car,truck|Bosch parts
+AZE|Autoport|https://autoport.az/|D|car|parts
+AZE|Ganja Automobile Plant|https://ganjaauto.az/az|V|truck,agri|KAMAZ trucks and Belarus tractors
+AZE|AutoAzerbaijan|https://autoazerbaijan.az/|D|car|cars
+AZE|Toyota Baku|https://www.toyota.az/|I|car|cars
+AZE|Mercedes-Benz Azerbaijan|https://www.mercedes-benz.com.az/|I|car,truck|cars and trucks
+AZE|Avtostar|http://avtostar.az/|I|car,truck|Mercedes-Benz vehicles
+AZE|KAMAZ Azerbaijan|https://kamaz.az/|I|truck|trucks
+AZE|Hisseler.az|https://hisseler.az/|D|car|vehicle parts
+AZE|BYD Azerbaijan|https://byd.az/|I|car,bus|cars and buses
+AZE|Hyundai Azerbaijan|https://hyundai.az/|I|car|cars
+GEO|Tegeta Motors|https://tegetamotors.ge/|D|car,truck,bus,off|parts tyres and service
+GEO|Tegeta Holding|https://tegeta.ge/|I|car,truck,bus,off|vehicles and parts
+GEO|Tegeta Truck and Bus|https://man.com.ge/|I|truck,bus|MAN trucks and buses
+GEO|Vako Motors|https://vakomotors.ge/|I|truck|DAF trucks and parts
+GEO|Geva Motors|https://www.gevamotors.ge/ge|D|truck|truck parts
+GEO|Autotechno|https://autotechno.ge/ka|D|truck,car|vehicle parts
+GEO|Welmotors|https://welmotors.ge/|D|truck|truck parts
+GEO|GT Group|https://gtgroup.ge/ka|I|off,truck,agri|machines and trucks
+GEO|K-Motors|https://k-motors.ge/|D|truck,van|parts
+GEO|Iberia Business Group|https://www.ibg.ge/|I|car|Ford cars
+GEO|Toyota Georgia|https://www.toyota.ge/|I|car|cars
+PAK|Shaheen Tank Trailer|https://sttmc.pk/|B|trailer,truck|trailers and tankers
+PAK|H.H. TechnoFab|https://hhtechnofab.com/|B|trailer,truck|trailers and truck chassis
+PAK|Ghandhara Tyre|https://www.gtr.com.pk/|P|car,truck,agri|tyres
+PAK|Kia Lucky Motors|https://kia-luckymotorcorp.com/|V|car|cars
+PAK|Orient Tractors|https://orienttractors.com/|V|agri|tractors
+PAK|JW-SEZ Forland|https://jwforland.com/|V|truck|light trucks
+BGD|Energypac JAC|https://jacbd.com/|I|truck,bus|JAC trucks
+BGD|Gazi Auto Tyres|https://gazi.com/|P|car,truck,moto|tyres
+BGD|Abedin Equipment|https://abedinequipment.com/|I|off|machines
+BGD|Palki Motors|https://palkimotors.com/|V|car|electric cars
+LKA|Nelum Motor Spares|https://nelummotors.com/|D|car|parts for Japanese vehicles
+LKA|Susi Auto Traders|https://susiauto.com/|D|car|parts for Japanese vehicles
+LKA|Bosch Lanka|https://www.bosch.lk/|I|car,truck|parts
+LKA|Senok Trade Combine|https://www.senoksl.com/|I|truck,bus,off|trucks and machines
+SGP|Wearnes|https://wearnes-starchase.com/|I|car|cars
+SGP|UD Trucks Singapore|https://www.udtrucks.com/singapore|I|truck|trucks
+SGP|Bridgestone Asia Pacific|https://www.bridgestone.com.sg/en|I|car,truck|tyres
+KAZ|KAMAZ Kazakhstan|https://kamaz.kz/|I|truck|trucks
+KAZ|Artan|https://artan.kz/|B|trailer|semi-trailers
+KAZ|Bosch Kazakhstan|https://www.bosch-kazakhstan.com/|I|car,truck|parts
+UZB|MAN Magistral|https://magistral.uz/|D|truck,trailer|MAN and Howo trucks and Schmitz trailers
+UZB|Krantas Group|https://krantasgroup.com/|B|truck,trailer,agri|truck cranes and special vehicles
+UZB|Uzchasys|https://uzchasys.uz/ru/|P|car|chassis parts
+UZB|Iveco Uzbekistan|https://www.iveco.com/uzbekistan|I|truck|trucks
+UZB|Kia Uzbekistan|https://kia.uz/|I|car|cars
+AZE|Bosch Azerbaijan|https://www.bosch.az/az/az/|I|car,truck|parts
+AZE|Autolux Azerbaijan|https://autolux.az/|I|car|cars
+AZE|Kia Azerbaijan|https://www.kia.com/az/main.html|I|car|cars
+GEO|Georgian Truck Company|https://gtc.ge/|I|truck,bus|Scania trucks
+GEO|Tegeta Construction Equipment|https://tce.ge/|I|off,agri|JCB machines
+GEO|Volvo Trucks Georgia|https://www.volvotrucks.ge/ge/|I|truck|trucks
+GEO|Mercedes-Benz Georgia|https://www.mercedes-benz.ge/|I|car,truck|cars and trucks
+KAZ|Kazrost Engineering|https://akab.kz/members/authorized/#kazrost-engineering|V|agri|combines and tractors
+KAZ|MAN Truck and Bus Kazakhstan|https://akab.kz/members/authorized/#man-truck-and-bus-kazakhstan|I|truck,bus|trucks and buses
+KAZ|Volvo Group Kazakhstan|https://akab.kz/members/authorized/#volvo-group-kazakhstan|I|truck,bus,off|Volvo trucks
+KAZ|MAZ Center Kazakhstan|https://akab.kz/members/authorized/#maz-center-kazakhstan|D|truck,bus|MAZ trucks
+KAZ|Zapkaz-Auto|https://akab.kz/members/authorized/#zapkaz-auto|D|truck|KAMAZ trucks and parts
+KAZ|KAMAZ Engineering|https://akab.kz/members/authorized/#kamaz-engineering|V|truck|trucks
+KAZ|Kostanay Tractor Plant|https://akab.kz/members/authorized/#kostanay-tractor-plant|V|agri|tractors
+KAZ|TotalEnergies Marketing Kazakhstan|https://akab.kz/members/authorized/#totalenergies|I|car,truck|lubricants
+KAZ|Temirmash|https://kazautoprom.kz/ru/members#temirmash|B|truck,trailer|special vehicles
+KAZ|Auto Bus Service|https://kazautoprom.kz/ru/members#auto-bus-service|I|truck,bus|Iveco trucks and buses
+KAZ|UARM|https://kazautoprom.kz/ru/members#uarm|B|truck,trailer|special vehicles,tankers
+KAZ|Higer Quazar|https://kazautoprom.kz/ru/members#higer-quazar|V|bus|electric buses
+KAZ|Saktagan|http://www.saktagan.com/|D|truck|Howo trucks
+KAZ|Bigness|https://bigness.kz/|P|car,truck|rubber parts
+UZB|Auto Spring Components|https://uzavtosanoat.uz/companies#auto-spring-components|P|car|springs
+UZB|UzTruck and Bus Motors|https://uzavtosanoat.uz/companies#uztruck-and-bus-motors|V|truck,bus|MAN trucks and buses
+UZB|Avtosankomplekt|https://uzavtosanoat.uz/companies#avtosankomplekt|D|car,truck|supply of vehicle parts
+UZB|Agregat-Agrotech|https://uzavtosanoat.uz/companies#agregat-agrotech|P|agri|parts of tractors
+UZB|BYD Uzbekistan Factory|https://bydauto.uz/|V|car|electric cars
+BGD|Innovative Motors|https://www.scania.com/bd/en/home.html|I|truck,bus|Scania trucks and buses
+AZE|Improtex Trucks and Buses|https://improtex.az/|I|truck,bus|MAN trucks and buses
+GEO|Elgro Motors|https://elgromotors.ge/|D|truck,agri,off|tyres and machines
+GEO|Bosch Georgia|https://www.bosch.ge/|I|car,truck|parts
+GEO|Emex Georgia|http://www.emex.ge/|D|car,truck|vehicle parts
+PAK|Al-Haj FAW Motors|https://alhajfaw.com/|V|truck,car|trucks and cars

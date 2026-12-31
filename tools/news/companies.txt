@@ -415,3 +415,11 @@ TRT|New Zealand|Trucks and buses|https://www.trt.co.nz/|-|TRT Hamilton trailers
 Ennakl|Tunisia|Cars|https://www.ennakl.com/|-|Ennakl Automobiles
 Geyushi|Egypt|Trucks and buses|https://geyushi.com/|https://geyushi.com/en/commercial/news/latest|Geyushi buses
 GB Corp|Egypt|Cars|https://gb-corporation.com/|-|GB Corp Ghabbour
+IFAD Autos|Bangladesh|Trucks and buses|https://www.ifadgroup.com/|-|IFAD Autos
+Lanka Ashok Leyland|Sri Lanka|Trucks and buses|https://lal.lk/|-|Lanka Ashok Leyland
+Goldbell|Singapore|Trucks and buses|https://www.goldbell.com.sg/|-|Goldbell Singapore trucks
+Tegeta Holding|Georgia|Distributors|https://tegeta.ge/|-|Tegeta Holding
+Allur|Kazakhstan|Cars|https://allur.kz/|-|Allur Kazakhstan
+Panther Tyres|Pakistan|Tyres|https://panthertyres.com/|-|Panther Tyres Pakistan
+UzAuto Motors|Uzbekistan|Cars|https://uzautomotors.com/|-|UzAuto Motors
+Improtex|Azerbaijan|Trucks and buses|https://improtex.az/|-|Improtex MAN Azerbaijan
