@@ -7598,3 +7598,247 @@ THA|Isuzu Motors (Thailand)|https://www.isuzu.co.th/index.php|V|truck,van|trucks
 THA|Panus Assembly|http://www.panus.co.th|B|trailer,truck|trailers and special vehicles
 VNM|Thaco Industries|https://thacoindustries.com/en/|P|truck,trailer,car|trailers and vehicle parts
 VNM|VinFast|https://vinfastauto.com/|V|car,bus,moto|electric cars, buses and motorcycles
+EGY|Mansour Automotive|https://www.mansourauto.com/|I|car|importer of Chevrolet, Opel and Peugeot
+EGY|General Motors Egypt|https://www.gmegypt.com/|V|car,truck|Chevrolet cars and trucks
+EGY|El Nasr Automotive||V|car,bus|cars and buses
+EGY|Mantrac Egypt|https://www.mantracgroup.com/|I|off|Caterpillar machines
+EGY|Toyota Egypt||I|car|cars
+EGY|Nissan Egypt|https://www.nissanegypt.com/|V|car|cars
+EGY|Kasrawy Group||I|car,truck|importer of JAC and others
+EGY|Abou Ghaly Motors|https://aboughalymotors.com/|I|car|importer of Geely, Subaru and others
+EGY|Ezz Elarab Automotive|https://www.ezzelarab.com/|I|car|importer of Volvo, Citroën and Proton
+EGY|MIS Truck Bodies||B|truck,trailer|truck bodies
+EGY|Geyushi Motors|https://www.geyushimotors.com/|V|bus,truck|buses and trucks
+EGY|Prometeon Tyre Egypt|https://www.prometeon.com/|P|truck,bus|truck tyres
+EGY|Scania Egypt|https://www.scania.com/eg/en/home.html|I|truck,bus|trucks and buses
+EGY|Chloride Egypt|https://www.chloride-egypt.com/|P|car,truck|batteries
+EGY|Dr. Greiche Glass||P|car,bus|glass
+EGY|OTC Center||W|truck,off|diagnostics for trucks and machines
+EGY|Bosch Egypt||I|car,truck|parts and diagnostics
+EGY|Wamco||V|bus|bus bodies
+DZA|Sovac||I|car|importer of Volkswagen
+DZA|Fiat Algérie|https://www.fiat.dz/|V|car,van|cars and vans
+DZA|Renault Algérie|https://www.renault.dz/|V|car|cars
+DZA|Tirsam||B|trailer,truck|trailers and JAC trucks
+DZA|GM Trade||I|truck,car|importer of JAC and others
+DZA|Elsecom Motors|https://www.elsecom.dz/|I|car,truck|importer of Ford and Kia
+DZA|Ival||I|truck,van|importer of Iveco and Fiat Professional
+DZA|SMT Algérie|https://www.smt.network/|I|truck,off|Volvo and Renault trucks and machines
+DZA|Iris Tyres||P|car,truck|tyres
+DZA|Toyota Algérie||I|car|cars
+DZA|Rouiba Eclairage||P|car,truck|lights
+TUN|Ennakl Automobiles|https://www.ennakl.com/|I|car,van|importer of Volkswagen, Audi, Skoda and others
+TUN|Artes||I|car|importer of Renault, Dacia and Nissan
+TUN|Stafim||I|car|importer of Peugeot
+TUN|Italcar|https://www.italcar.com.tn/|I|car,truck,van|importer of Fiat and Iveco
+TUN|Le Moteur||I|car,truck|importer of Mercedes-Benz
+TUN|City Cars||I|car|importer of Kia
+TUN|Nimr|https://www.nimr.com.tn/|I|truck|importer of Dongfeng trucks
+TUN|Alpha Bus||V|bus|buses
+TUN|Setcar||B|bus,truck|bus and truck bodies
+TUN|Comatral||B|trailer,truck|trailers
+TUN|Icar||V|truck,bus|trucks and buses
+TUN|Assad||P|car,truck|batteries
+TUN|Amine-STIP||P|car,truck|tyres
+TUN|Bosch Tunisie||I|car,truck|parts and diagnostics
+NZL|Sime Motors New Zealand|https://www.simemotors.co.nz/|I|truck,bus|importer of Volvo, Mack, UD and Hino
+NZL|Truckstops|https://www.truckstops.co.nz/|D|truck,trailer,bus|truck parts and service
+NZL|Transpecs|https://www.transpecs.co.nz/|D|truck,trailer|truck and trailer components
+NZL|TWL|https://www.twlnz.co.nz/|D|truck,trailer|parts and equipment
+NZL|TRT|https://www.trt.co.nz/|B|trailer,truck|heavy trailers and truck parts
+NZL|BPM||D|truck,trailer|truck and trailer parts
+NZL|Scania New Zealand|https://www.scania.com/nz/en/home.html|I|truck,bus|trucks and buses
+NZL|Southpac Trucks||I|truck|importer of Kenworth and DAF
+NZL|Penske New Zealand||I|truck,off|importer of MAN and Western Star
+NZL|Keith Andrews|https://www.keithandrews.co.nz/|I|truck,bus|importer of Mercedes-Benz, Freightliner and Fuso
+NZL|Fuso New Zealand|https://www.fuso.co.nz/|I|truck,bus|trucks and buses
+NZL|Isuzu New Zealand|https://www.isuzu.co.nz/|I|truck|trucks
+NZL|Iveco New Zealand|https://www.iveco.co.nz/|I|truck,van|trucks and vans
+NZL|Repco New Zealand|https://www.repco.co.nz/|D|car,truck|spare parts
+NZL|BNT||D|car,truck|spare parts distribution
+NZL|Supercheap Auto New Zealand|https://www.supercheapauto.co.nz/|D|car|parts and accessories
+NZL|HCB Technologies|https://www.hcb.co.nz/|D|car,truck|batteries
+NZL|Autolign|https://www.autolign.co.nz/|D|car|suspension parts
+NZL|Giltrap Group|https://www.giltrap.com/|I|car|importer and dealer
+NZL|Mazda New Zealand|https://www.mazda.co.nz/|I|car|cars
+NZL|Honda New Zealand|https://www.honda.co.nz/|I|car|cars
+NZL|Hyundai New Zealand|https://www.hyundai.co.nz/|I|car,truck|cars and trucks
+NZL|Mitsubishi Motors New Zealand|https://www.mmnz.co.nz/|I|car|cars
+NZL|Terra Cat|https://www.terracat.co.nz/|I|off|Caterpillar machines
+NZL|Giltrap Agrizone|https://www.giltrapag.co.nz/|D|agri|tractors and farm machines
+NZL|Kiwi Bus Builders|https://www.kiwibus.co.nz/|B|bus|bus bodies
+NZL|Global Bus Ventures||B|bus|buses
+NZL|VTNZ|https://www.vtnz.co.nz/|O|car,truck|vehicle inspection
+NZL|Eroad|https://www.eroad.com/|O|truck|fleet management
+NZL|Domett Truck and Trailer||B|trailer,truck|trailers and bodies
+NZL|Fruehauf NZ|https://www.fruehauf.co.nz/|B|trailer,truck|trailers and bodies
+NZL|Roadmaster Trailers|https://www.roadmaster.co.nz/|B|trailer|trailers
+NZL|TMC Trailers||B|trailer|trailers
+NZL|Mills-Tui|https://www.millstui.co.nz/|B|trailer,truck|trailers and special bodies
+NZL|Patchell Group|https://patchell.co.nz/|B|trailer,truck|trailers
+NZL|Transfleet Equipment|https://www.transfleet.co.nz/|B|trailer,truck|trailers
+NZL|Lusk Engineering||B|trailer|trailers
+NZL|Evans Engineering||B|trailer|trailers
+NZL|Action Manufacturing|https://www.actionmanufacturing.co.nz/|B|truck,van,trailer|refrigerated bodies and motorhomes
+NZL|Intertruck NZ|https://www.intertruck.co.nz/|D|truck|truck dealer
+NZL|White Truck Dismantlers||D|truck|used truck parts
+NZL|TR Group|https://www.trgroup.co.nz/|O|truck,trailer|truck and trailer hire
+RUS|Rostselmash|https://rostselmash.com/|V|agri|combines and tractors
+RUS|KAvZ|https://bus.ru/|V|bus|buses
+RUS|Tonar|https://tonar.info/|B|trailer,truck|trailers and dump trucks
+RUS|Nefaz|https://nefaz.ru/|V|bus,trailer|buses and trailers
+RUS|Grunwald|https://grunwald.ru/|B|trailer|trailers
+RUS|Specpricep|https://specpricep.ru/|B|trailer|trailers
+RUS|Kama Tyres (Nizhnekamskshina)|https://www.kamatyres.shop/|P|car,truck|tyres
+RUS|Cordiant|https://cordiant.ru/|P|car,truck|tyres
+RUS|Belmag|https://www.belmag.ru/|P|car|suspension and steering parts
+RUS|Trialli|https://trialli.ru/|P|car,truck|spare parts
+RUS|Itelma|https://www.itelma.ru/|P|car,truck|electronics
+RUS|Pramo|https://pramo.ru/|P|car,truck|starters and alternators
+RUS|SOATE|https://soate.ru/|P|car,truck|electrical parts
+RUS|Forum-Auto||D|car,truck|spare parts distribution
+RUS|Rossko|https://rossko.ru/|D|car|spare parts distribution
+RUS|Emex|https://emex.ru/|D|car|spare parts
+RUS|Exist|https://exist.ru/|D|car|spare parts
+RUS|Autopiter|https://autopiter.ru/|D|car,truck|spare parts
+RUS|AutoAll|https://www.autoall.ru/|D|truck,car|spare parts for trucks
+RUS|Legion-Avtodata|https://autodata.ru/|O|car|repair manuals
+RUS|NPP NTS (Scandoc)|https://nppnts.ru/|W|car,truck|diagnostics
+RUS|Techno Vector|https://technovector.ru/|W|car,truck|wheel alignment
+RUS|Sivik|https://sivik.ru/|W|car,truck|workshop equipment
+TUN|Cofat||P|car|cable harnesses
+TUN|Coficab||P|car|cables
+TUN|Kromberg & Schubert Tunisia||P|car|cable harnesses
+TUN|Tesca Tunisia||P|car|seat parts
+TUN|Vernicolor||P|car|painted plastic parts
+TUN|Visteon Tunisia||P|car|electronics
+TUN|Valeo Tunisia||P|car|electronics and lights
+TUN|AB Inject||P|car|plastic parts
+TUN|Lectric||P|car|electrical parts
+TUN|Casco Tunisia||P|car|electrical parts
+TUN|Aptiv Tunisia||P|car|cable harnesses
+TUN|Autoliv Tunisia||P|car|seat belts and airbags
+TUN|Bassetti Group Tunisia||P|car|metal parts
+TUN|Bontaz Tunisia||P|car|engine parts
+TUN|Caveo Automotive Tunisia||P|car,truck|leaf springs
+TUN|Comet||P|car|electrical parts
+TUN|Delfingen Tunisia||P|car|cable protection
+TUN|Fondinor||P|car|castings
+TUN|Forvia Tunisia||P|car|seats and interior parts
+TUN|Fuba Tunisia||P|car|electronics
+TUN|Helios Tunisia||P|car|electronics
+TUN|Leoni Tunisia||P|car|cable harnesses
+TUN|Lear Tunisia||P|car|seats and cable harnesses
+TUN|Marquardt Tunisia||P|car|switches
+TUN|Plastic Electromechanic Company (PEC)||P|car|plastic parts
+TUN|Plasti-Ka (Plastigray)||P|car|plastic parts
+TUN|Rosenberger Tunisia||P|car|connectors
+TUN|Schulte Automotive Tunisia||P|car|metal parts
+TUN|Sia Amortisseurs||P|car,truck|shock absorbers
+TUN|Sumitomo Electric Bordnetze Tunisia||P|car|cable harnesses
+TUN|Yazaki Tunisia||P|car|cable harnesses
+TUN|Yura Tunisia||P|car|cable harnesses
+TUN|Gruner Tunisie||P|car|relays
+TUN|Jetty Automotive||P|car|electrical parts
+TUN|Soma||P|car|metal parts
+TUN|Deco-Plast||P|car|plastic parts
+TUN|Cablisys Tunisie||P|car|cable harnesses
+TUN|Sabelt Tunisie||P|car|seat belts
+TUN|Promens Monastir||P|car|plastic parts
+TUN|Amphenol Tunisia||P|car|connectors
+TUN|Apem Tunisie (Sacema)||P|car|switches
+TUN|Feinmetall Tunisia||P|car|test contacts
+TUN|Joubert||P|car|metal parts
+TUN|Wewire||P|car|cable harnesses
+NZL|Active VMA||B|truck,trailer|truck bodies and trailers
+NZL|BLM Engineering||B|truck,trailer|truck bodies and trailers
+NZL|Cambridge Welding Services||B|truck,trailer|truck bodies and trailers
+NZL|Custom Build Engineering||B|truck,trailer|truck bodies and trailers
+NZL|Delta Stock Crates||B|truck,trailer|truck bodies and trailers
+NZL|Fairfax Industries||B|truck,trailer|truck bodies and trailers
+NZL|Freighter NZ||B|truck,trailer|truck bodies and trailers
+NZL|Helmack Engineering||B|truck,trailer|truck bodies and trailers
+NZL|ITSS Engineering||B|truck,trailer|truck bodies and trailers
+NZL|Jackson Enterprises||B|truck,trailer|truck bodies and trailers
+NZL|Koromiko Engineering||B|truck,trailer|truck bodies and trailers
+NZL|Kraft Engineering||B|truck,trailer|truck bodies and trailers
+NZL|Lowes Industries||B|truck,trailer|truck bodies and trailers
+NZL|MF King||B|truck,trailer|truck bodies and trailers
+NZL|McMaster Engineering||B|truck,trailer|truck bodies and trailers
+NZL|MTE||B|truck,trailer|truck bodies and trailers
+NZL|Nordik Engineering||B|truck,trailer|truck bodies and trailers
+NZL|Onehunga Transport Engineers||B|truck,trailer|truck bodies and trailers
+NZL|Red Stag Engineering||B|truck,trailer|truck bodies and trailers
+NZL|SDH Mechanical Engineering||B|truck,trailer|truck bodies and trailers
+NZL|Tanker Engineering||B|truck,trailer|truck bodies and trailers
+NZL|Total Transport Engineers||B|truck,trailer|truck bodies and trailers
+NZL|Transport & General||B|truck,trailer|truck bodies and trailers
+NZL|Tranzdec||B|truck,trailer|truck bodies and trailers
+NZL|Universal Engineering||B|truck,trailer|truck bodies and trailers
+NZL|Waimea Engineering||B|truck,trailer|truck bodies and trailers
+NZL|Warren Auger Bins||B|truck,trailer|truck bodies and trailers
+NZL|Wilkinson Transport Engineers||B|truck,trailer|truck bodies and trailers
+NZL|Heavy Diesel Parts & Services||D|truck,trailer|truck parts and repairs
+NZL|East Coast Heavy and Diesel Machinery||D|truck,trailer|truck parts and repairs
+NZL|Heavy Vehicle Services||D|truck,trailer|truck parts and repairs
+NZL|Levin Truck Services||D|truck,trailer|truck parts and repairs
+NZL|McCurdy Trucks||D|truck,trailer|truck parts and repairs
+NZL|Northern Automotive Truck & Tractor||D|truck,trailer|truck parts and repairs
+NZL|Total Transport Repairs||D|truck,trailer|truck parts and repairs
+NZL|Transmech NZ||D|truck,trailer|truck parts and repairs
+NZL|Transport Repairs||D|truck,trailer|truck parts and repairs
+NZL|Hammar NZ||I|trailer|side loaders
+NZL|Orion Truck Equipment||D|truck|truck equipment
+NZL|CAL Isuzu||D|truck|Isuzu truck dealer
+RUS|Klintsy Crane Truck Plant||V|truck,off|truck cranes
+RUS|Nias|https://nias-nn.ru/|P|bus|seats for buses
+RUS|Kvadro|http://www.kvadro-44.ru/|P|car|rubber parts
+RUS|MW Kingisepp|https://www.gruppocln.com/|P|car|steel wheels
+RUS|Plastex-NN||P|van,bus|plastic parts
+RUS|Avtoros||V|off|all-terrain vehicles
+RUS|Electrocontact||P|car,truck|powder metal parts
+RUS|Kineshma Automotive||P|car|springs and stabiliser bars
+RUS|Lyskovo Electrotechnical Plant||P|car,truck|horns, control cables and switches
+RUS|HP Pelzer Rus||P|car|insulation and interior parts
+RUS|Soldis Avto||B|truck|sleeper cabs
+RUS|Maral||P|car|rubber hoses
+RUS|TyumenAvtoDetal||P|car|engine heaters
+RUS|Megatron||D|trailer|trailers and trailer parts
+DZA|SNVI|http://snvigroupe.dz/|V|truck,bus|trucks and buses
+DZA|Algerian Tractors Company|http://www.etrag.dz/?p=105|V|agri|tractors
+DZA|ENMTP|http://www.enmtp.com/|V|off|building machines
+TUN|Misfat|https://misfat.com.tn/|P|car,truck|filters
+TUN|Tunisian Company of Automotive Industry|http://www.stia.com.tn/|V|truck,bus|assembly of vehicles
+EGY|Arab American Vehicles|http://www.aav.com.eg/|V|car|cars and military vehicles
+EGY|GB Corp|https://gb-corporation.com/|V|car,truck,bus,moto|cars, trucks, buses and motorcycles
+EGY|Manufacturing Commercial Vehicles|http://www.mcv-eg.com/|V|bus,truck|buses and trucks
+NZL|Cash for Car NZ|https://cashforcar.nz/|O|car|car buying
+RUS|Autodoc|https://www.autodoc.ru/|D|car|spare parts
+RUS|Kamaz|https://kamaz.ru/|V|truck,bus|trucks and buses
+RUS|GAZ Group|http://eng.gazgroup.ru|V|van,truck,bus|vans, trucks and buses
+RUS|Yaroslavl Motor Plant|http://avtodizel.gaz.ru|P|truck,bus|engines
+RUS|ZMA|http://www.zma.ru/|P|car,van|engines
+RUS|Kirov Plant|https://www.kzgroup.ru|V|agri|tractors
+RUS|Onega Tractor Plant|https://otz-plant.com|V|agri|tractors
+RUS|LiAZ|http://bus.ru/|V|bus|buses
+RUS|Pavlovo Bus Factory|http://autobus.ru/|V|bus|buses
+RUS|Volzhanin|http://volgabus.ru/|V|bus|buses
+RUS|SIMAZ|http://simaz-bus.ru/|V|bus|buses
+RUS|Neftekamsk Automotive Plant|http://www.nefaz.ru/|V|bus,trailer|buses and trailers
+RUS|Ural Automotive Plant|http://www.uralaz.ru/|V|truck|trucks
+RUS|UAZ|https://www.uaz.ru/|V|car,van|cars and vans
+RUS|Trans-Alpha|https://trans-alfa.ru/|V|bus|trolleybuses and buses
+RUS|Saaz complect|http://www.z-saaz.ru|P|car|vehicle parts
+RUS|NAMI|http://www.nami.ru|O|car,truck,bus|research and tests
+RUS|MTZ-Tatarstan|https://mtz-tatarstan.ru/|V|agri|tractors
+RUS|Ivanovo crane trucks factory|http://www.avtokran.ru|V|truck,off|truck cranes
+RUS|IMZ-Ural|https://www.imz-ural.com/|V|moto|motorcycles
+RUS|Koleso|https://koleso.ru/|D|car|tyres
+RUS|Komatsu Manufacturing Rus|http://komatsu.yar.ru|V|off|machines
+NZL|Toyota New Zealand|https://www.toyota.co.nz/|I|car,van|cars and vans
+NZL|Ford New Zealand|https://www.ford.co.nz/|I|car,van|cars and pick-ups
+NZL|General Motors New Zealand|https://www.gmanz.com/home.html|I|car|cars
+RUS|Sollers Alabuga|https://sollers-cargo.ru/|V|van|vans
+RUS|Omsktransmash|http://www.kbtm-omsk.ru/en|V|off|heavy machines
+RUS|Russian Machines|http://www.rm.ru/|V|van,truck,bus|vehicle group
+RUS|Votour|https://votour.com/|B|van|minibuses

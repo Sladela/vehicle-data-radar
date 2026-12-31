@@ -407,3 +407,11 @@ CAMPI|Philippines|Cars|https://campiauto.org/|https://campiauto.org/category/new
 Ceer|Saudi Arabia|Cars|https://ceermotors.com/|-|Ceer Motors
 Mobileye|Israel|Parts and systems|https://www.mobileye.com/|https://www.mobileye.com/news/|Mobileye
 Innoviz|Israel|Parts and systems|https://innoviz.tech/|-|Innoviz
+Rostselmash|Russia|Farm and building machines|https://rostselmash.com/|https://rostselmash.com/blog/|Rostselmash
+Kamaz|Russia|Trucks and buses|https://kamaz.ru/|-|Kamaz truck
+Tonar|Russia|Trucks and buses|https://tonar.info/|https://tonar.info/news|Тонар прицеп
+MTA New Zealand|New Zealand|Cars|https://mta.org.nz/|https://mta.org.nz/public-mega-menu/news-and-media|Motor Trade Association New Zealand
+TRT|New Zealand|Trucks and buses|https://www.trt.co.nz/|-|TRT Hamilton trailers
+Ennakl|Tunisia|Cars|https://www.ennakl.com/|-|Ennakl Automobiles
+Geyushi|Egypt|Trucks and buses|https://geyushi.com/|https://geyushi.com/en/commercial/news/latest|Geyushi buses
+GB Corp|Egypt|Cars|https://gb-corporation.com/|-|GB Corp Ghabbour

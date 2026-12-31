@@ -41,6 +41,7 @@ def brand(b,t,k):
     return net(b,k) or next((v for a,v in BRN.items() if a in b),b)
 def one(e,k):
     t=e['tags']; nm=(t.get('name') or t.get('operator') or t.get('brand') or '').strip(); sh=t.get('shop','')
+    if re.fullmatch(r'[+()\d\s./-]{7,}',nm): nm=''   # only a phone number
     if M[k]['reg']!='Europe' and NLAT.search(nm) and t.get('name:en') and not NLAT.search(t['name:en']): nm=t['name:en'].strip()
     if not nm or len(nm)<2 or 'disused:shop' in t or t.get('access')=='private': return None
     if sh=='craft' or t.get('amenity')=='fuel' and 'repair' not in str(t.get('service','')): return None
