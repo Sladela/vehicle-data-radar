@@ -4067,10 +4067,10 @@ USA|Mac Tools|https://www.mactools.com/|W|car,truck|tools
 USA|OTC Tools (Bosch)|https://www.otctools.com/|W|car,truck|tools and diagnostics
 USA|Noregon Systems|https://www.noregon.com/|W|truck,bus,trailer|truck diagnostics (JPRO)
 USA|Nexiq Technologies|https://www.nexiq.com/|W|truck|truck diagnostics
-USA|Diesel Laptops|https://www.diesellaptops.com/|W|truck,bus,off|truck diagnostics,sells Jaltest
+USA|Diesel Laptops|https://www.diesellaptops.com/|W|truck,bus,off|truck diagnostics
 USA|Cojali USA|https://cojaliusa.com/|I|truck,bus,trailer,agri,off|Jaltest diagnostics and truck parts
 USA|Triad Diagnostic Solutions|https://www.triad-ds.com/|W|truck,car,bus|diagnostics,dealer of Jaltest and Autel
-USA|TVH Americas|https://www.tvh.com/en-us|D|off,agri|parts for forklifts and machines,sells Jaltest OHW
+USA|TVH Americas|https://www.tvh.com/en-us|D|off,agri|parts for forklifts and machines OHW
 USA|DG Technologies|https://www.dgtech.com/|W|truck|vehicle interfaces
 USA|TEXA USA|https://www.texausa.com/|I|truck,car|diagnostics
 USA|Autel US|https://www.autel.us/|I|car,truck|diagnostics
@@ -4293,7 +4293,7 @@ ZAF|Goldwagen|https://www.goldwagen.com/|D|car|spare parts
 ZAF|Motus Aftermarket Parts|https://www.motus.co.za/|D|car,truck|spare parts and dealers
 ZAF|BPW Axles|https://www.bpw.co.za/|I|trailer|axles
 ZAF|Silverton Engineering||P|car,truck|radiators
-ZAF|Auto Supply|https://autosupply.co.za/|W|truck,bus|diagnostics,sells Jaltest
+ZAF|Auto Supply|https://autosupply.co.za/|W|truck,bus|diagnostics
 ZAF|Snap-on Africa|https://www.snapon.co.za/|W|car,truck|tools and diagnostics
 ZAF|Bandag Southern Africa|https://www.bandag.co.za/|P|truck|retreading
 ZAF|Sumitomo Rubber South Africa (Dunlop)|https://www.srigroup.co.za/|P|car,truck|tyres
@@ -6068,9 +6068,9 @@ CAN|Petro-Canada Lubricants|https://petrocanadalubricants.com/|O|car,truck|oils
 CAN|Geotab|https://www.geotab.com/|O|car,truck|fleet telematics
 CAN|Roshel|https://roshel.com/|V|truck,off|armoured vehicles
 CAN|Fastco|https://fastco.ca/|D|car|wheels
-CAN|WholeFleet|https://www.wholefleet.ca/|W|truck,off,agri|diagnostics,sells Jaltest
-CAN|Mechnician|https://mechnician.ca/|W|truck,off,agri|diagnostics,sells Jaltest
-CAN|TVH Canada|https://www.tvh.com/en-ca|D|off,agri|machine parts and diagnostics,sells Jaltest
+CAN|WholeFleet|https://www.wholefleet.ca/|W|truck,off,agri|diagnostics
+CAN|Mechnician|https://mechnician.ca/|W|truck,off,agri|diagnostics
+CAN|TVH Canada|https://www.tvh.com/en-ca|D|off,agri|machine parts and diagnostics
 CAN|Snap-on Canada||W|car,truck|tools and diagnostics
 ARG|Scania Argentina|https://www.scania.com/ar/es/home.html|V|truck,bus|trucks and buses
 ARG|Volvo Trucks Argentina|https://www.volvotrucks.com.ar/es-ar/|V|truck,bus|trucks and buses
@@ -6202,8 +6202,8 @@ NOR|Meca Norway|https://www.meca.no/|D|car|spare parts distribution
 NOR|Sørensen og Balchen (BilXtra)|https://bilxtra.no/|D|car,truck|spare parts distribution
 NOR|Trucknor||D|truck,bus|Volvo and Renault dealer
 NOR|Wist Last & Buss||D|truck,bus|Volvo dealer
-NOR|Norsk Verktøyteknikk||W|car,truck|workshop equipment and diagnostics,sells Jaltest
-NOR|Diagnose Teknikk|https://diagnoseteknikk.com/|W|truck,bus,trailer|diagnostics,sells Jaltest
+NOR|Norsk Verktøyteknikk||W|car,truck|workshop equipment and diagnostics
+NOR|Diagnose Teknikk|https://diagnoseteknikk.com/|W|truck,bus,trailer|diagnostics
 NOR|Istrail||B|trailer|trailers
 NOR|SKAB-Gruppen|https://skab-gruppen.se/|B|truck,trailer|insulated bodies
 NOR|Bergs Maskin|https://www.bergsmaskin.no/|D|truck,off|equipment for trucks
@@ -6255,7 +6255,7 @@ DNK|Hydrema|https://www.hydrema.com/|V|off|dump trucks and machines
 DNK|Banke|https://banke.pro/|P|truck|electric drives for waste trucks
 DNK|Scantruck|https://scantruck.dk:443/|I|off|machines
 DNK|Zeppelin Cat Danmark|https://www.zeppelin-cat.com/|I|off|Caterpillar machines
-DNK|Ege Teknik|https://egeteknik.dk/|W|agri,off,truck|diagnostics,sells Jaltest
+DNK|Ege Teknik|https://egeteknik.dk/|W|agri,off,truck|diagnostics
 DNK|Stenhøj|https://stenhoj.dk/|W|car,truck|vehicle lifts and brake testers
 DNK|Hella Gutmann Danmark|https://www.hella-gutmann.dk/|W|car|
 DNK|Bosch Danmark|https://www.bosch.dk/|I|car,truck|parts and diagnostics
