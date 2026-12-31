@@ -5899,3 +5899,685 @@ ZAF|Xuba Compounders|https://www.xuba.co.za|P||plastic parts
 ZAF|Yanfeng International Automotive Technology South Africa|https://www.yanfeng.com|P||interior trim,electronics and sensors,engine parts,lights
 ZAF|ZF Commercial Vehicle Distribution South Africa (wabco)||P|truck,trailer,off|brake parts
 ZAF|ZF Lemforder SA|https://www.zf.com|P||axles
+AUS|Daimler Truck Australia Pacific|https://www.daimlertruck.com.au/|I|truck,bus|Mercedes-Benz,Freightliner and Fuso trucks
+AUS|PACCAR Australia (Kenworth, DAF)|https://www.paccar.com.au/|V|truck|trucks
+AUS|Kenworth Australia|https://www.kenworth.com.au/|V|truck|trucks
+AUS|Volvo Group Australia|https://www.volvotrucks.com.au/en-au/|V|truck,bus|Volvo,Mack and UD trucks
+AUS|Mack Trucks Australia|https://www.macktrucks.com.au/|V|truck|trucks
+AUS|Scania Australia|https://www.scania.com/au/en/home.html|I|truck,bus|trucks and buses
+AUS|Iveco Trucks Australia|https://www.iveco.com/au/|I|truck,van|trucks and vans
+AUS|Isuzu Australia|https://www.isuzu.com.au/|I|truck|trucks
+AUS|Hino Australia|https://www.hino.com.au/|I|truck|trucks
+AUS|FAW Trucks Australia||I|truck|trucks
+AUS|Foton Mobility Distribution|https://www.fotonmobility.com.au/|I|truck,bus|electric trucks and buses
+AUS|Penske Australia||I|truck|Western Star,MAN and Dennis Eagle trucks
+AUS|Western Star Trucks Australia||I|truck|trucks
+AUS|Allison Transmission Australia|https://www.allisontransmission.com/|I|truck,bus|automatic gearboxes
+AUS|Cummins South Pacific|https://www.cummins.com/en/au|I|truck,off|engines
+AUS|Janus Electric|https://januselectric.com/|P|truck|electric truck conversions
+AUS|MaxiTRANS (Freighter)|https://www.freighter.com.au/|B|trailer|trailers
+AUS|Vawdrey|https://www.vawdrey.com.au/|B|trailer,truck|trailers and bodies
+AUS|Krueger Transport Equipment|https://krueger.com.au/|B|trailer|trailers
+AUS|Barker Trailers|https://barkertrailers.com.au/|B|trailer|trailers
+AUS|Drake Trailers||B|trailer|low loaders
+AUS|O'Phee Trailers||B|trailer|trailers
+AUS|Tieman Tankers|https://www.tieman.com.au/|B|trailer|tankers
+AUS|Holmwood Highgate|https://www.holmwoodhighgate.com.au/|B|trailer|tankers
+AUS|Hamelex White|https://www.freighter.com.au/brands/hamelex-white/|B|trailer|tipper trailers
+AUS|Lusty EMS|https://www.freighter.com.au/brands/lusty-ems/|B|trailer|tipper trailers
+AUS|Graham Lusty Trailers|https://glttrailers.au/|B|trailer|tipper trailers
+AUS|Haulmark Trailers|https://haulmark.com.au/|B|trailer|trailers
+AUS|Moore Trailers|https://www.mooretrailers.com.au/|B|trailer|trailers
+AUS|FTE|https://fte.com.au/|B|trailer|refrigerated trailers
+AUS|Bruce Rock Engineering|https://www.brucerockengineering.com.au/|B|trailer|trailers
+AUS|Howard Porter|https://www.howardporter.com.au/|B|trailer|trailers
+AUS|JOST Australia|https://www.jostaustralia.com.au/|I|truck,trailer|fifth wheels
+AUS|BPW Transpec|https://bpwtranspec.com.au/|I|trailer|axles and parts
+AUS|SAF-Holland Australia|https://safholland.com/au/en/|I|trailer,truck|axles and fifth wheels
+AUS|Hendrickson Asia Pacific|https://www.hendrickson.com.au/|I|truck,trailer|suspensions
+AUS|Knorr-Bremse Australia|https://www.knorr-bremse.com.au/|I|truck,trailer|brakes
+AUS|Air Brake Corporation of Australia||D|truck,trailer|air brakes
+AUS|Multispares|https://www.multispares.com.au/|D|truck,bus,trailer|truck and bus parts
+AUS|TRP Australia|https://www.trpparts.com.au/|D|truck,trailer|truck parts
+AUS|Truckline|https://www.truckline.com.au/|D|truck,trailer|truck parts
+AUS|HDP (Heavy Duty Parts)||D|truck,trailer|truck parts
+AUS|Bapcor|https://www.bapcor.com.au/|D|car,truck|spare parts distribution
+AUS|Burson Auto Parts|https://www.burson.com.au/|D|car|spare parts
+AUS|Repco|https://www.repco.com.au/|D|car|spare parts
+AUS|Supercheap Auto|https://www.supercheapauto.com.au/|D|car|spare parts
+AUS|Truckstuff||D|truck|truck parts
+AUS|Imparts Automotive|https://www.imparts.com.au/|D|truck|truck parts
+AUS|Western Truck Group||D|truck|trucks and parts
+AUS|Maxiparts||D|truck,trailer|truck and trailer parts
+AUS|JAS Oceania|https://jas.com.au/|D|car,truck|batteries
+AUS|Century Batteries|https://www.centurybatteries.com.au/|P|car,truck|batteries
+AUS|Narva|https://www.narva.com.au/|P|car,truck,trailer|lights and electrical parts
+AUS|Hella Australia||I|car,truck|lights
+AUS|LED Autolamps|https://www.ledautolamps.com/|P|truck,trailer|lights
+AUS|Ryco Filters|https://www.rycofilters.com.au/|P|car,truck|filters
+AUS|Bendix Asia Pacific|https://www.bendix.com.au/|P|car,truck|brake pads
+AUS|DBA Disc Brakes Australia|https://dba.com.au/|P|car|brake discs
+AUS|Clutch Industries|https://www.clutchindustries.com.au/|P|car,truck|clutches
+AUS|ACL Automotive|https://www.aclperformance.com.au/|P|car|engine bearings
+AUS|Gates Australia|https://www.gatesaustralia.com.au/|I|car,truck|belts and hoses
+AUS|MTQ Engine Systems||D|truck,car|turbos and diesel injection
+AUS|Snap-on Australia||W|car,truck|tools and diagnostics
+AUS|Launch Tech Australia||W|car,truck|diagnostics
+AUS|Autel Australia||W|car|diagnostics
+AUS|Bosch Australia|https://www.bosch.com.au/|I|car,truck|parts and diagnostics
+AUS|Molnar Hoists|https://molnarhoists.com.au/|W|car,truck|vehicle lifts
+AUS|Brown and Hurley|https://www.brownandhurley.com.au/|D|truck|Kenworth and DAF dealer and parts
+AUS|CMV Truck & Bus||D|truck,bus|dealer and parts
+AUS|Adtrans Truck Centre|https://www.adtranstrucks.com.au/|D|truck|dealer
+AUS|Velocity Truck Centres|https://www.velocitytruckcentres.com.au/|D|truck,bus|dealer and parts
+AUS|Southern Star Truck Centre||D|truck|dealer
+AUS|Vehicle Dealers International|https://www.vdiaustralia.com.au/|I|bus|Yutong buses
+AUS|Nexport|https://nexport.com.au/|B|bus|bus bodies
+AUS|Coach Design|https://coachdesign.com.au/|B|bus|coach bodies
+AUS|Express Coach Builders|https://expresscoachbuilders.com.au/|B|bus|bus bodies
+AUS|Superior Pak|https://www.superiorpak.com.au/|B|truck|waste trucks
+AUS|Bucher Municipal Australia|https://www.buchermunicipal.com/au/en|B|truck|waste trucks and sweepers
+AUS|Palfinger Australia|https://www.palfinger.com.au/|I|truck|truck cranes
+AUS|Komatsu Australia|https://www.komatsu.com/en-au|I|off|construction machines
+AUS|Hastings Deering|https://www.hastingsdeering.com.au/|D|off|Caterpillar dealer
+AUS|Kubota Australia|https://kubota.com.au/|I|agri,off|tractors and small machines
+AUS|John Deere Australia|https://www.deere.com.au/en/|I|agri,off|tractors and machines
+AUS|TVH Australia|https://www.tvh.com/en-au|D|off,agri|forklift and machine parts
+CAN|Volvo Trucks Canada|https://www.volvotrucks.ca/en-ca/|I|truck|trucks
+CAN|Mack Trucks Canada|https://www.macktrucks.ca/|I|truck|trucks
+CAN|International Trucks Canada||I|truck,bus|trucks
+CAN|Hino Canada|https://www.hinocanada.com/|V|truck|trucks
+CAN|PACCAR Sainte-Thérèse (Kenworth, Peterbilt)|https://www.paccar.com/|V|truck|trucks
+CAN|Lion Electric|https://lionlion.ca/|V|truck,bus|electric school buses and trucks
+CAN|New Flyer|https://www.newflyer.com/|V|bus|buses
+CAN|NFI Group|https://www.nfigroup.com/|V|bus|buses and parts
+CAN|Motor Coach Industries|https://www.mcicoach.com/|V|bus|coaches
+CAN|Prevost|https://www.prevostcar.com/|V|bus|coaches
+CAN|Nova Bus|https://novabus.com/|V|bus|buses
+CAN|Girardin Blue Bird|https://www.girardinbluebird.com/fr/|D|bus|school buses
+CAN|Manac|https://www.manac.com/ca/fr/|B|trailer|trailers
+CAN|Doepker Industries|https://doepker.com/|B|trailer|trailers
+CAN|Lode King Industries|https://www.lodeking.com/|B|trailer|trailers
+CAN|TEN (Trailer Wizards)|https://tenleasing.com/en/|D|trailer|trailer sales,hire and parts
+CAN|Di-Mond Trailers||B|trailer|trailers
+CAN|Titan Trailers|https://titantrailers.com/|B|trailer|trailers
+CAN|Raglan Industries||B|trailer|trailer repairs and parts
+CAN|Tremcar|https://www.tremcar.com/|B|trailer|tankers
+CAN|Advance Engineered Products|https://www.advanceengineeredproducts.com/|B|trailer|tankers
+CAN|Trout River Industries|https://www.troutriverindustries.com/|B|trailer|trailers with moving floor
+CAN|Max-Atlas|https://www.maxatlas.com/|B|trailer|container chassis
+CAN|Deloupe|https://www.deloupe.com/fr/|B|trailer|trailers
+CAN|Aspen Trailers|https://www.aspentrailer.com/|B|trailer|heavy haul trailers
+CAN|Walinga|https://walinga.com/en|B|truck,trailer|feed and food bodies
+CAN|Morgan Canada|https://www.morgancorp.com/|B|truck|van bodies
+CAN|Transit Truck Bodies||B|truck|van bodies
+CAN|Gincor Werx|http://gincor.com/|B|truck|dump bodies
+CAN|Labrie Environmental Group|https://labriegroup.com/|B|truck|waste trucks
+CAN|Fort Garry Fire Trucks|https://fgft.com/|B|truck|fire trucks
+CAN|Demers Ambulances|https://www.demers-ambulances.com/|B|van,truck|ambulances
+CAN|Traction|https://www.traction.com/en|D|truck,trailer|truck parts
+CAN|UAP|https://www.uapinc.com/|D|car,truck|spare parts
+CAN|NAPA Canada|https://www.napacanada.com/|D|car,truck|spare parts
+CAN|Fort Garry Industries|https://www.fortgarryindustries.com/|D|truck,trailer|truck and trailer parts
+CAN|Cadel|https://cadel.ca/|D|truck|truck parts
+CAN|Parts for Trucks|https://www.partsfortrucks.com/|D|truck,trailer|truck parts
+CAN|Morgan's Diesel||D|truck|diesel parts
+CAN|Tenco|https://tenco.ca/|B|truck|snow ploughs
+CAN|Maxim Truck & Trailer|https://www.maximinc.com/|D|truck,trailer|dealer and parts
+CAN|Inland Truck & Equipment|https://www.inland-group.com/|D|truck,off|Kenworth dealer and parts
+CAN|Peterbilt Manitoba|https://www.peterbiltmanitoba.com/|D|truck|Peterbilt dealer
+CAN|Cervus Equipment Peterbilt|https://www.cervusequipment.com/|D|truck,agri|dealer
+CAN|TransWestern Truck Centres|https://www.transwesterntruck.com/|D|truck|dealer
+CAN|Bumper to Bumper Canada|https://www.bumpertobumper.ca/en|D|car|spare parts
+CAN|LKQ Canada||D|car|spare parts
+CAN|Lordco Auto Parts|https://lordco.com/|D|car,truck|spare parts
+CAN|Worldpac Canada|https://www.worldpac.ca/|D|car|spare parts
+CAN|Vast-Auto|https://vastauto.com/|D|car|spare parts
+CAN|Canadian Tire|https://www.canadiantire.ca/|D|car|parts and workshops
+CAN|Mister Transmission|https://www.mistertransmission.com/|D|car|gearbox workshops
+CAN|Midas Canada|https://www.midas.com/?country=ca|D|car|workshops
+CAN|Kal Tire|https://www.kaltire.com/|D|car,truck,off|tyres
+CAN|Fountain Tire|https://www.fountaintire.com/|D|car,truck|tyres
+CAN|OK Tire|https://www.oktire.com/|D|car,truck|tyres
+CAN|Magna|https://www.magna.com/|P|car,truck|bodies,seats,mirrors and drive parts
+CAN|Linamar|https://www.linamar.com/|P|car,truck|engine and gearbox parts
+CAN|Martinrea|https://www.martinrea.com/|P|car,truck|pressed metal and aluminium parts
+CAN|Multimatic|https://www.multimatic.com/|P|car|shock absorbers and hinges
+CAN|Woodbridge|https://www.woodbridgegroup.com/|P|car,truck|foam for seats
+CAN|TI Automotive (ABC Technologies)|https://tiautomotive.com/|P|car|plastic parts
+CAN|Litens|https://www.litens.com/|P|car|belt tensioners
+CAN|AGS Automotive Systems|https://agsautomotive.com/|P|car|bumpers
+CAN|F&P Manufacturing|https://fandpmfg.com/|P|car|suspension parts
+CAN|KTH Shelburne|https://www.kth.net/|P|car|body frames
+CAN|Matcor-Matsu|https://www.matcor-matsu.com/|P|car|pressed metal parts
+CAN|Musashi Auto Parts Canada|https://musashiamericas.com/|P|car|gears
+CAN|Narmco|https://www.narmco.com/|P|car|pressed metal parts
+CAN|Marwood International|https://marwoodinternational.com/|P|car|pressed metal parts
+CAN|Mitchell Plastics|https://www.mitchellplastics.com/|P|car|interior parts
+CAN|TRQSS|https://tramgroup.com/trqss.html|P|car|seat belts
+CAN|NextStar Energy|https://nextstar-energy.com/|P|car|batteries
+CAN|Papp Plastics|https://pappplastics.com/|P|car|plastic parts
+CAN|Autotube|https://www.autotube.com/|P|car|metal tubes
+CAN|Exco Technologies|https://www.excocorp.com/|P|car|interior trim
+CAN|Raufoss Technology|https://www.raufosstechnology.com/|P|car|aluminium suspension arms
+CAN|Nahanni Steel|https://www.nahannisteel.com/|P|car|pressed metal parts
+CAN|Precision Stamping Group|https://www.p-s-g.ca/|P|car|pressed metal parts
+CAN|Asahi Kasei Battery Separator Canada|https://www.ak-bsc.ca/|P|car|battery separators
+CAN|Amino North America|https://www.aminonac.ca/|P|car|body panels
+CAN|Petro-Canada Lubricants|https://petrocanadalubricants.com/|O|car,truck|oils
+CAN|Geotab|https://www.geotab.com/|O|car,truck|fleet telematics
+CAN|Roshel|https://roshel.com/|V|truck,off|armoured vehicles
+CAN|Fastco|https://fastco.ca/|D|car|wheels
+CAN|WholeFleet|https://www.wholefleet.ca/|W|truck,off,agri|diagnostics,sells Jaltest
+CAN|Mechnician|https://mechnician.ca/|W|truck,off,agri|diagnostics,sells Jaltest
+CAN|TVH Canada|https://www.tvh.com/en-ca|D|off,agri|machine parts and diagnostics,sells Jaltest
+CAN|Snap-on Canada||W|car,truck|tools and diagnostics
+ARG|Scania Argentina|https://www.scania.com/ar/es/home.html|V|truck,bus|trucks and buses
+ARG|Volvo Trucks Argentina|https://www.volvotrucks.com.ar/es-ar/|V|truck,bus|trucks and buses
+ARG|Iveco Argentina|https://www.iveco.com/argentina|V|truck,van|trucks and vans
+ARG|Mercedes-Benz Camiones y Buses Argentina|https://www.mercedes-benz-trucks.com/ar/es/home.html|V|truck,bus|trucks and buses
+ARG|Agrale Argentina|https://www.agrale.com.ar/|V|truck,bus|light trucks and bus chassis
+ARG|Nissan Argentina|https://www.nissan.com.ar/|I|car,van|cars and pick-ups
+ARG|Honda Motor de Argentina|https://www.honda.com.ar/|V|moto,car|motorcycles
+ARG|Metalpar Argentina||B|bus|bus bodies
+ARG|Todo Bus||B|bus|bus bodies
+ARG|Saldivia Buses|https://www.saldiviabuses.com.ar/|B|bus|coach bodies
+ARG|Nuovobus||B|bus|bus bodies
+ARG|Randon Argentina|https://www.randon.com.br/es|B|trailer|trailers
+ARG|AST PRA|https://www.ast-pra.com.ar/|B|trailer|trailers
+ARG|Bull Trailer|https://www.bulltrailer.com/|B|trailer|trailers
+ARG|Sola y Brusa|https://solaybrusa.com/web/|B|trailer|trailers
+ARG|Econovo|https://econovo.com.ar/|B|truck|waste trucks
+ARG|Scorza|https://scorza.com.ar/|B|truck|waste trucks
+ARG|Fric-Rot (Monroe)||P|car,truck|shock absorbers
+ARG|Corven Autopartes|https://corven.com.ar/|P|car,truck|shock absorbers and suspension
+ARG|SKF Argentina|https://www.skf.com/ar|I|car,truck|bearings
+ARG|Bosch Argentina|https://www.bosch.com.ar/|I|car,truck|parts and diagnostics
+ARG|Mahle Argentina||I|car,truck|engine parts and filters
+ARG|Taranto|https://www.taranto.com.ar/|P|car,truck|gaskets and engine parts
+ARG|Illinois Juntas||P|car,truck|gaskets
+ARG|Fram Argentina|https://www.fram.com.ar/|P|car,truck|filters
+ARG|Mann-Filter Argentina||I|car,truck|filters
+ARG|Wega|https://www.wegamotors.com/|P|car,truck|filters
+ARG|Mirgor||P|car|air conditioning
+ARG|Spicer Argentina (Dana)|https://spicer.com.ar/|P|truck,agri|axles
+ARG|Edival||P|car,truck|engine valves
+ARG|Basso|https://www.basso.com.ar/|P|car,truck|engine valves
+ARG|Prestolite Argentina||P|truck|starters and alternators
+ARG|Cromosol|https://www.cromosol.com/|D|car|spare parts distribution
+ARG|Pietcard|https://www.pietcard.com.ar/|P|moto|motorcycle electronics
+ARG|Ralux|https://www.ralux.com.ar/|P|car,truck|electronics
+ARG|FAL Iluminación||P|truck,trailer|lights
+ARG|Baiml|https://baiml.com.ar/|P|truck,trailer|lights
+ARG|Frenos Varga||P|car|brakes
+ARG|Colven|https://www.colven.com.ar/|P|truck,agri|engine monitoring and tyre pressure systems
+ARG|Bridgestone Argentina|https://tires.bridgestone.com.ar/es-ar/inicio|P|car,truck|tyres
+ARG|Pirelli Argentina||P|car|tyres
+ARG|Neumáticos Verona|https://neumaticosverona.com.ar/|D|car,truck|tyres
+ARG|Baterías Moura Argentina|https://www.moura.com.ar/|P|car,truck|batteries
+ARG|Willard||P|car,truck|batteries
+ARG|Expoyer|https://www.expoyer.com.ar/|D|car|spare parts distribution
+ARG|Pauny|https://www.pauny.com.ar/ar/|V|agri|tractors
+ARG|Agrometal|https://www.agrometal.com/|V|agri|seed drills
+ARG|John Deere Argentina|https://www.deere.com.ar/es/|V|agri,off|tractors and machines
+ARG|Crucianelli|https://crucianelli.com/|V|agri|seed drills
+ARG|Pla|https://pla.com.ar/|V|agri|sprayers
+FIN|Sisu Auto|https://www.sisuauto.com/en|V|truck|trucks
+FIN|Valmet Automotive|https://www.valmet-automotive.com/|V|car|cars and roof systems
+FIN|Valtra|https://www.valtra.com/int/en.html|V|agri|tractors
+FIN|Ponsse|https://www.ponsse.com/|V|agri,off|forest machines
+FIN|Kalmar|https://www.kalmarglobal.com/|V|off|terminal tractors and container machines
+FIN|Hiab||B|truck|truck cranes and tail lifts
+FIN|Scania Suomi|https://www.scania.com/fi/fi/home.html|I|truck,bus|trucks and buses
+FIN|Volvo Trucks Finland|https://www.volvotrucks.fi/fi-fi/|I|truck,bus|trucks and buses
+FIN|Veho|https://veho.fi/|I|car,truck,bus|importer of Mercedes-Benz
+FIN|K Auto|https://www.k-auto.fi/|I|car,van|importer of Volkswagen,Audi,Seat and Cupra
+FIN|Nordic Truckcenter|https://nordictruckcenter.com/|I|truck|importer of DAF
+FIN|Wetteri|https://www.wetteri.fi/|D|car,truck|dealer and parts for trucks
+FIN|Helkama-Auto|https://www.helkama-auto.fi/|I|car|importer of Škoda
+FIN|Toyota Auto Finland|https://www.toyota.fi/|I|car,van|cars
+FIN|BMW Suomi||I|car|cars
+FIN|Bassadone Automotive Nordic|https://www.bassadone.fi/|I|car,van|importer and dealer
+FIN|Hedin Automotive Finland|https://www.hedinautomotive.fi/|D|car|dealer
+FIN|Inchcape Motors Finland|https://www.inchcape.fi/|I|car|importer of Mazda and others
+FIN|LänsiAuto||D|car|dealer
+FIN|Kamux|https://www.kamux.com/|D|car|used cars
+FIN|VDL Bus Finland|https://www.vdlbusgroup.com/en|I|bus|buses
+FIN|Närko|https://www.narko.com/fi/|B|trailer,truck|trailers and bodies
+FIN|Ekeri|https://ekeri.com/|B|trailer,truck|trailers and bodies
+FIN|VAK|https://vak.fi/fi/|B|trailer,truck|trailers and bodies
+FIN|Jyki||B|trailer|timber trailers
+FIN|Junkkari|https://junkkari.fi/|B|trailer|farm and car trailers
+FIN|Muuli|https://muuli.fi/|B|trailer|car trailers
+FIN|Örum|https://www.orum.fi/|D|car,truck|spare parts distribution
+FIN|AD VaraosaMaailma|https://www.varaosamaailma.fi/|D|car,truck|spare parts distribution
+FIN|Kaha|https://kaha.fi/|D|car,truck|spare parts and equipment
+FIN|Atoy Automotive Finland|https://atoy.fi/|D|car,truck|spare parts distribution
+FIN|HL Group||D|car,truck,trailer|parts for trucks and cars
+FIN|MEKO Finland (Koivunen)||D|car,truck|spare parts distribution
+FIN|Motoral|https://motoral.fi/|D|car,truck,agri|parts,batteries and tyres
+FIN|Startax Finland|https://www.startax.net/content/frontpage|D|car,truck,agri|starters,alternators and lights
+FIN|Raskone|https://www.raskone.fi/|D|truck,bus,trailer|truck workshops and parts
+FIN|WITEK (Wihuri)|https://www.wihuri.fi/|W|car,truck|workshop equipment
+FIN|Diagno Finland|https://www.diagno.fi/|W|car,truck|diagnostics
+FIN|Tecalemit|https://www.tecalemit.fi/|W|car,truck|workshop equipment
+FIN|Arprè|https://www.arpre.fi/|W|car,truck|workshop equipment
+FIN|Finnkone|https://www.finnkone.fi/|W|car,truck|workshop equipment
+FIN|Telko|https://www.telko.com/|O|car,truck|oils and chemicals
+FIN|Neste|https://www.neste.fi/|O|car,truck|fuel and oils
+FIN|Nokian Tyres|https://www.nokiantyres.com/|P|car,truck,agri|tyres
+FIN|Vianor|https://vianor.fi/|D|car,truck|tyres and workshops
+FIN|Teknoware|https://www.teknoware.com/|P|bus|lights for buses
+FIN|Avant Tecno|https://avanttecno.com/|V|off,agri|small loaders
+FIN|Logset|https://logset.fi/en/|V|agri|forest machines
+FIN|Agco Power|https://www.agcopower.com/|P|agri,off|engines
+FIN|A-Katsastus|https://www.a-katsastus.fi/|O|car,truck|vehicle inspection
+FIN|K1 Katsastus|https://www.k1katsastus.fi/|O|car,truck|vehicle inspection
+FIN|Aplicom|https://www.aplicom.com/|O|truck|fleet telematics
+FIN|Volvo Construction Equipment Finland|https://www.volvoce.com/fi-fi/|I|off|construction machines
+FIN|Rotator|https://www.rotator.fi/|I|off|construction machines
+NOR|Norsk Scania|https://www.scania.com/no/no/home.html|I|truck,bus|trucks and buses
+NOR|Volvo Norge (lastebiler)|https://www.volvotrucks.no/no-no/|I|truck,bus|trucks and buses
+NOR|MAN Truck & Bus Norge|https://www.man.eu/no/no/homepage.html|I|truck,bus|trucks and buses
+NOR|Iveco Norge|https://iveco.no/|I|truck,van|trucks and vans
+NOR|Bertel O. Steen|https://www.bos.no/|I|car,van,truck,bus|importer of Mercedes-Benz,Kia and others,and truck dealer
+NOR|Møller Mobility Group|https://www.moller.no/|I|car,van|importer of Volkswagen,Audi,Škoda and Cupra
+NOR|Motor-Trade|https://www.bos.no/forhandlere/|D|car,van|Mercedes-Benz dealer
+NOR|Nor-Slep|https://www.norslep.no/|B|trailer|trailers
+NOR|BMW Norge||I|car|cars
+NOR|Ford Motor Norge||I|car,van|cars and vans
+NOR|Hyundai Motor Norge|https://www.hyundai.com/no/no|I|car,van|cars
+NOR|Toyota Norge|https://www.toyota.no/|I|car,van|cars
+NOR|Subaru Norge|https://www.subaru.no/|I|car|cars
+NOR|Volvo Car Norway|https://www.volvocars.com/no|I|car|cars
+NOR|RSA (Suzuki, Isuzu, BYD)|https://www.rsa.no/|I|car,van|importer of Suzuki,Isuzu and others
+NOR|Astara Norway||I|car|importer
+NOR|BPW Hofstad|https://bpw.no/|I|trailer,truck|axles and truck parts
+NOR|Bilservice|https://bilservice.no/|D|car|dealer and workshops
+NOR|Motorgruppen|https://www.motorgruppen.no/|D|car|dealer
+NOR|Mekonomen Norge|https://www.mekonomen.no/|D|car|parts and workshops
+NOR|Romnes|https://www.romnes.no/|D|car,truck|spare parts distribution
+NOR|Hellanor|https://hellanor.no/|D|car,truck|spare parts distribution
+NOR|Meca Norway|https://www.meca.no/|D|car|spare parts distribution
+NOR|Sørensen og Balchen (BilXtra)|https://bilxtra.no/|D|car,truck|spare parts distribution
+NOR|Trucknor||D|truck,bus|Volvo and Renault dealer
+NOR|Wist Last & Buss||D|truck,bus|Volvo dealer
+NOR|Norsk Verktøyteknikk||W|car,truck|workshop equipment and diagnostics,sells Jaltest
+NOR|Diagnose Teknikk|https://diagnoseteknikk.com/|W|truck,bus,trailer|diagnostics,sells Jaltest
+NOR|Istrail||B|trailer|trailers
+NOR|SKAB-Gruppen|https://skab-gruppen.se/|B|truck,trailer|insulated bodies
+NOR|Bergs Maskin|https://www.bergsmaskin.no/|D|truck,off|equipment for trucks
+NOR|Hiab Norge||I|truck|truck cranes
+NOR|Tysse|https://tysse.no/|B|trailer|car trailers
+NOR|Gaupen-Henger||B|trailer|car trailers
+NOR|Kongsberg Automotive|https://www.kongsbergautomotive.com/|P|truck,car,bus|gear,clutch and air parts
+NOR|Hydro|https://www.hydro.com/en/en/|P|car,truck|aluminium parts
+NOR|Paxster|https://paxster.no/|V|quad|electric delivery vehicles
+NOR|BestDrive Norge|https://www.bestdrive.no/|D|car,truck|tyres
+NOR|Vianor Norge|https://vianor.no/|D|car,truck|tyres
+NOR|Viking Redningstjeneste|https://www.vikingredning.no/|O|car,truck|roadside help
+NOR|NAF|https://www.naf.no/|O|car|motoring club and vehicle tests
+NOR|Zeppelin Cat Norge|https://www.zeppelin-cat.com/|I|off|Caterpillar machines
+NOR|Volmax||D|truck,off|Volvo dealer
+NOR|Felleskjøpet|https://www.felleskjopet.no/|I|agri|John Deere tractors
+NOR|Eik Maskin|https://www.eikmaskin.no/|I|agri|tractors
+DNK|Scania Danmark|https://www.scania.com/dk/da/home.html|I|truck,bus|trucks and buses
+DNK|Volvo Trucks Danmark|https://www.volvotrucks.dk/da-dk/|I|truck,bus|trucks and buses
+DNK|MAN Truck & Bus Danmark|https://www.man.eu/dk/da/homepage.html|I|truck,bus|trucks and buses
+DNK|DAF Trucks Danmark||I|truck|trucks
+DNK|Iveco Danmark|https://iveco.dk/|I|truck,van|trucks and vans
+DNK|Mercedes-Benz Trucks Danmark|https://www.mercedes-benz-trucks.com/dk/da/home.html|I|truck|trucks
+DNK|Semler Gruppen|https://www.semler.dk/|I|car,van,agri|importer of Volkswagen,Audi,Škoda and John Deere
+DNK|Nic. Christiansen Gruppen|https://www.nc.dk/|I|car,van|importer of Ford,Hyundai,Land Rover and others
+DNK|Ford Danmark|https://www.ford.dk/|I|car,van|
+DNK|Toyota Danmark|https://www.toyota.dk/|I|car,van|cars
+DNK|Mazda Motor Danmark|https://www.mazda.dk/|I|car|cars
+DNK|Isuzu Danmark|https://isuzu.dk/|I|van|pick-ups
+DNK|FTZ||D|car,truck,trailer|parts for cars and trucks
+DNK|AutoMester|https://www.automester.dk/|D|car|workshop network
+DNK|au2parts|https://au2parts.dk/|D|car|spare parts distribution
+DNK|Thansen|https://www.thansen.dk/|D|car|parts shops
+DNK|Lastas Trucks|https://www.lastas.dk/|D|truck,trailer|dealer and trailer parts
+DNK|Krone Danmark|https://krone-group.com/|I|trailer|trailers
+DNK|Kel-Berg||B|trailer|trailers
+DNK|Lodico||B|trailer|trailers
+DNK|AMT Trailer||B|trailer|trailers
+DNK|Dhollandia Danmark||I|truck|tail lifts
+DNK|Brenderup||B|trailer|car trailers
+DNK|Variant Trailers|https://www.variant.dk/|B|trailer|car trailers
+DNK|HMF||B|truck|truck cranes
+DNK|Hiab Danmark||I|truck|truck cranes
+DNK|Borg Automotive|https://borgautomotive-group.com/|P|car,truck|remanufactured starters,brakes and steering
+DNK|SBS Friction||P|moto|brake pads
+DNK|Nissens|https://nissens.com/|P|car,truck|radiators and air conditioning
+DNK|Roulunds Braking||P|car,truck|brake linings
+DNK|Hydrema|https://www.hydrema.com/|V|off|dump trucks and machines
+DNK|Banke|https://banke.pro/|P|truck|electric drives for waste trucks
+DNK|Scantruck|https://scantruck.dk:443/|I|off|machines
+DNK|Zeppelin Cat Danmark|https://www.zeppelin-cat.com/|I|off|Caterpillar machines
+DNK|Ege Teknik|https://egeteknik.dk/|W|agri,off,truck|diagnostics,sells Jaltest
+DNK|Stenhøj|https://stenhoj.dk/|W|car,truck|vehicle lifts and brake testers
+DNK|Hella Gutmann Danmark|https://www.hella-gutmann.dk/|W|car|
+DNK|Bosch Danmark|https://www.bosch.dk/|I|car,truck|parts and diagnostics
+DNK|Dirigento|https://dirigento.com/|O|car|workshop software
+DNK|Euromaster Danmark||D|car,truck|tyres
+DNK|Super Dæk Service||D|car,truck|tyres
+DNK|FDM|https://fdm.dk/|O|car|motoring club and vehicle tests
+DNK|Applus Bilsyn|https://www.applusbilsyn.dk/|O|car,truck|vehicle inspection
+GRC|Saracakis (Αδελφοί Σαρακάκη)|https://www.saracakis.gr/|I|truck,bus,car|importer of Volvo and Renault trucks,buses and Honda
+GRC|Kosmocar|https://www.kosmocar.gr/|I|car,van|importer of Volkswagen,Audi and Škoda
+GRC|Kosmocar Trucks & Buses (MAN)|https://www.man.eu/gr/el/homepage.html|I|truck,bus|MAN trucks and buses
+GRC|Scania Hellas|https://www.scania.com/gr/el/home.html|I|truck,bus|trucks and buses
+GRC|Mercedes-Benz Hellas|https://www.mercedes-benz.gr/|I|car,van|cars and vans
+GRC|Daimler Truck Hellas|https://www.mercedes-benz-trucks.com/gr/el/home.html|I|truck|trucks
+GRC|Iveco Hellas||I|truck,van|trucks and vans
+GRC|DAF Hellas|https://www.daf.gr/|I|truck|DAF trucks
+GRC|N. I. Theocharakis (Θεοχαράκης)|https://www.theocharakis.gr/|I|car,van,off|importer of Nissan,Renault and Dacia
+GRC|Sfakianakis Group (Σφακιανάκης)|https://www.sfakianakis.gr/|I|car,bus,truck|importer of Suzuki,buses and trucks
+GRC|AIGLON (SG Automotive)|https://www.sgautomotive.gr/|I|car|importer of Citroën,Peugeot,Opel,MG and Mazda
+GRC|BMW Hellas||I|car|cars
+GRC|Toyota Hellas|https://www.toyota.gr/|I|car,van|cars
+GRC|Ergotrak|https://ergotrak.gr/|I|off,bus|machines and Temsa buses
+GRC|Eltrak|https://eltrak.gr/|I|off,truck|Caterpillar machines,tyres and parts
+GRC|Petropoulos|https://petropoulos.com/|I|truck,car,off,agri|Isuzu trucks,tyres,engines and parts
+GRC|ELVO|https://elvo.gr/|V|truck,bus|trucks and military vehicles
+GRC|Kioleides||B|trailer|trailers and special vehicles
+GRC|Kaoussis|https://kaoussis.gr/|B|truck|waste trucks
+GRC|Bosch Hellas|https://www.bosch.gr/|I|car,truck|parts and diagnostics
+GRC|Sunlight Group|https://www.sunlight-group.com/en/|P|off,truck|batteries
+IRL|Scania Ireland|https://www.scania.com/ie/en/home.html|I|truck,bus|trucks and buses
+IRL|DAF Trucks Ireland|https://www.daf.ie/|I|truck|trucks
+IRL|Volvo Trucks Ireland|https://www.volvotrucks.co.uk/en-gb/|I|truck,bus|trucks and buses
+IRL|Harris Group|https://harrisgroup.ie/|I|truck,van,bus|Isuzu trucks,Maxus vans and buses
+IRL|Renault Trucks Ireland||I|truck|trucks
+IRL|Mercedes-Benz Ireland||I|car,van|cars and vans
+IRL|Volkswagen Group Ireland|https://www.volkswagen.ie/en.html|I|car,van|cars and vans
+IRL|Toyota Ireland|https://www.toyota.ie/|I|car,van|cars
+IRL|Ford Ireland||I|car,van|cars and vans
+IRL|Dennison Trailers|https://dennisontrailers.com/|B|trailer|trailers
+IRL|Thermo King Ireland|https://www.thermoking.com/na/en.html|P|truck,trailer|refrigeration units
+IRL|Combilift|https://combilift.com/|V|off|forklifts and straddle carriers
+IRL|McHale|https://www.mchale.net/|V|agri|balers
+IRL|Serfac|https://serfac.ie/|D|car|spare parts distribution
+IRL|J&S Automotive||D|car|spare parts distribution
+IRL|Strongline Autoparts||D|car|spare parts distribution
+IRL|Micksgarage|https://www.micksgarage.com/home|D|car|spare parts
+IRL|Advance Pitstop||D|car,truck|tyres and workshops
+IRL|Hella Ireland||I|car,truck,agri|lights and diagnostics
+IRL|NCT (National Car Testing Service)|https://www.ncts.ie/|O|car|vehicle inspection
+IRL|Broughan Engineering||B|agri,trailer|farm trailers
+ARG|Acoplados Rubiolo|http://www.acopladosrubiolo.com.ar/|B|trailer|trailers
+ARG|Acoplados Salto|http://www.salto.com.ar/|B|trailer|trailers
+ARG|Agro Dos Mil (Mancini)|http://www.manciniweb.com.ar/|B|trailer|trailers
+ARG|Astivia|http://www.astiviaremolques.com.ar/|B|trailer|trailers
+ARG|Patronelli|http://www.patronelli.com.ar/|B|trailer|trailers
+ARG|Apez Carrocerías|http://www.apezsrl.com/|B|trailer,truck|trailers
+ARG|Bertotto Boglione|http://www.bertotto-boglione.com/|B|trailer|trailers
+ARG|Carretones Brito|http://www.carretonesbrito.com/|B|trailer|trailers
+ARG|Cometto (Comar)|http://www.comar.net.ar/|B|trailer|trailers
+ARG|Danés|http://www.danes.com.ar/|B|trailer|trailers and tanks
+ARG|Dimatra|http://www.dimatra.com.ar/|B|trailer|trailers
+ARG|Di Polvere|http://www.dipolvere.com.ar/|B|trailer|trailers
+ARG|Fernández Hermanos (FH)|http://www.fh.com.ar/|B|trailer|trailers
+ARG|Establecimiento MIC|http://www.establecimientomic.com.ar/|B|trailer|trailers
+ARG|El Fierro|http://www.acopladoselfierro.com.ar/|B|trailer|trailers
+ARG|Grassani|http://www.grassani.com/|B|trailer|trailers
+ARG|Helvética|http://www.helvetica.com.ar/|B|trailer|trailers
+ARG|Idero|http://www.iderosrl.com.ar/|B|trailer|trailers
+ARG|Indasyc (Sayi)|http://www.sayi.com.ar/|B|trailer|trailers
+ARG|Industrias Cormetal|http://www.cormetal.com.ar/|B|trailer|trailers
+ARG|Industrias Marcelini|http://www.marcelini.com.ar/|B|trailer|trailers
+ARG|Tanques Milei (TM)|http://www.tanques-milei.com/|B|trailer|trailers and tanks
+ARG|Industrias Sthal|http://www.industriassthal.com.ar/|B|trailer|trailers
+ARG|Torreggiani|http://www.torreggiani.com.ar/|B|trailer|trailers
+ARG|Industrias Baco|http://www.industriasbaco.com/|B|trailer|trailers
+ARG|El Grillo|http://www.acopladoselgrillo.com/|B|trailer|trailers
+ARG|Aiello|http://www.aiello.com.ar/|B|trailer|trailers
+ARG|Lambert Hermanos|http://www.lamberthermanos.com.ar/|B|trailer|trailers
+ARG|Leo-Cor|http://www.leo-cor.com.ar/|B|trailer|trailers
+ARG|Maldonado|http://www.maldonadosaci.com/|B|trailer|trailers
+ARG|Metalúrgica Alem|http://www.metalurgicaalem.com.ar/|B|trailer|trailers
+ARG|Metalúrgica Belgrano|http://www.metalurgicabelgrano.com.ar/|B|trailer|trailers
+ARG|Bonano|http://www.bonano.com.ar/|B|trailer|trailers
+ARG|Metalúrgica Franck|http://www.metalurgicafranck.com.ar/|B|trailer|trailers
+ARG|Hermann|http://www.hermann.com.ar/|B|trailer|trailers
+ARG|Montesur|http://www.montesursa.com.ar/|B|trailer|trailers
+ARG|Nuevo Montenegro|http://www.nuevomontenegro.com.ar/|B|trailer|trailers
+ARG|Pincén|http://www.pincen.com.ar/|B|trailer|trailers
+ARG|Ombú|http://www.maquinasombu.com.ar/|B|trailer|trailers
+ARG|Rural Tec|http://www.ruraltec.com.ar/|B|trailer|trailers
+ARG|Vulcano|http://www.vulcano-remolques.com.ar/|B|trailer|trailers
+ARG|Sica|http://www.sica.net.ar/|B|trailer|trailers
+ARG|Tahnos|http://www.tahnos.com.ar/|B|trailer|trailers
+ARG|Tanques Fangio|http://www.tanquesfangio.com.ar/|B|trailer|trailers and tanks
+ARG|Furlong|http://www.transfurlong.com.ar/|B|trailer|trailers
+ARG|Acoplados Gross|http://www.acopladosgross.com/|B|trailer|trailers
+CHE|Abatrag|https://abatrag.ch|B|truck,van|bodies,insulated bodies,tippers,skip loaders
+CHE|Adera|https://aderaag.ch|D|truck,van|warning lights
+CHE|AKSA Würenlos|https://aksa.ch|B|truck,van|bodies,insulated bodies,cooling units,telematics
+CHE|Alcar ERNY|https://alcar-erny.ch|D|truck,van|couplings
+CHE|AP Automobile Schweiz|https://peugeot.ch|I|car,van|
+CHE|Aquarama Swiss|https://aquarama.it/de|W|truck,van|
+CHE|Arbor|https://arbor-ag.ch|I|off|forklifts
+CHE|Astara Longbridge|https://maxusmotors.ch/de|I|car,van|
+CHE|Auto Truck|https://autoagtruck.ch|D|truck,van|
+CHE|Auto Meter|https://autometer.ch|D|truck,van|
+CHE|Avesco|https://avesco.ch|I|off|Caterpillar machines
+CHE|AVIA|https://avia.ch|O|truck,van|oils
+CHE|Bamag Maschinen|https://bamag-maschinen.ch|I|off|forklifts
+CHE|Bau Power Group|https://baupowergroup.ch|B|truck,van|bodies
+CHE|Belloli|https://belloli.ch|B|truck,van|bodies,insulated bodies
+CHE|BestDrive Switzerland|https://bestdrive.ch|D|truck,van|tyres
+CHE|BFS Business Fleet Swiss|https://bfs-swiss.ch|O|truck,van|vehicle hire
+CHE|Bieri Tenta|https://bieri.ch|D|truck,van|tarpaulins
+CHE|blue4you.ch|https://blue4you.ch|D|truck,van|van fittings,load securing
+CHE|Blutech|https://blutech.ch|W|truck,van|
+CHE|BOCH|https://boch.swiss|B|truck,van|bodies,waste trucks,skip loaders,vehicle hire
+CHE|Bohnenkamp Suisse|https://bohnenkamp-suisse.ch|D|truck,van|
+CHE|Bott Schweiz|https://bott-schweiz.ch|B|truck,van|bodies,van fittings,load securing,workshop equipment
+CHE|Bridgestone Europe|https://bridgestone.ch|D|truck,van|tyres
+CHE|Calag Carrosserie Langenthal|https://calag.ch|B|truck,van|bodies
+CHE|Caron Fahrzeugtechnik|https://caron-fahrzeugtechnik.ch|D|truck,van|
+CHE|Carrosserie Baldinger|https://baldinger-ag.ch|B|trailer,truck|vehicle bodies,trailers,insulated bodies,bodies
+CHE|Carrosserie Bourquard|https://carrosserie-bourquard.ch|B|truck,van|bodies
+CHE|Carrosserie Filipelli|https://filipelli.ch|B|truck,van|vehicle bodies
+CHE|Carrosserie Warpel|https://warpel.ch|B|truck,van|bodies
+CHE|Contena Ochsner|https://contena-ochsner.ch|B|truck,van|bodies
+CHE|Continental Suisse|https://continental-reifen.ch/bus-und-lkw|D|truck,van|tyres
+CHE|Créa-Truck|https://crea-truck.ch|D|truck,van|body repairs
+CHE|Cryotrucks|https://cryotrucks.com/de|B|truck,van|bodies,insulated bodies
+CHE|DAF Trucks (Schweiz)|https://daftrucks.ch|I|truck|trucks
+CHE|Daimler Truck Schweiz|https://daimlertruck.com|I|truck,bus|trucks
+CHE|Daltec|https://daltec.ch|B|trailer,truck|trailers
+CHE|Dautel|https://dautel.ch|B|truck,van|tail lifts
+CHE|Derendinger|https://derendinger.ch|D|truck,van|workshop equipment
+CHE|Dhollandia-vertretung|https://dhollandia.ch|B|truck,van|tail lifts
+CHE|drm Kommunaltechnik|https://drmkomtech.ch|B|truck,van|bodies,waste trucks
+CHE|Dunlop Tyre Europe|https://dunloptyres.com|D|truck,van|tyres
+CHE|Eckold|https://eckold.com|B|trailer,truck|trailers,insulated bodies,bodies,waste trucks
+CHE|eltec mehring|https://eltec-swiss.ch|D|truck,van|
+CHE|Emme Kipper|https://swiss-kipper.ch|B|truck,van|bodies,tippers
+CHE|ESA|https://esa.ch|D|truck,van|couplings,brakes,electrical parts,mechanical parts
+CHE|FABA Fahrzeugbau|https://faba.ch|B|truck,van|vehicle bodies
+CHE|Fahrzeugbau Kempf|https://kempf.ag|B|truck,van|vehicle bodies
+CHE|Fahrzeugbau Sturzenegger|https://sturzenegger-fahrzeugbau.ch|B|truck,van|vehicle bodies
+CHE|Fahrzeugbedarf|https://fbh.ch|D|truck,van|
+CHE|Fami|https://fami-ag.ch|D|truck,van|van fittings
+CHE|Fankhauser|https://fankhauser-fahrzeugbau.ch|B|truck,van|vehicle bodies
+CHE|Faymonville Distribution|https://faymonville.com|B|trailer,truck|trailers
+CHE|Flux Mobility|https://fluxmobility.ch|V|truck,van|
+CHE|Ford Motor Company (Switzerland)|https://ford.ch|I|car,van|
+CHE|FORD Trucks Switzerland & BYD Trucks Switzerland Powered BY |https://f-trucks.ch|B|truck|trucks
+CHE|Fröhlich Transklima|https://froehlich-tk.ch|D|truck,van|
+CHE|FTS Altstätten - Meusburger|https://fts-meusburger.ch|B|truck,van|vehicle bodies
+CHE|Fuchs Swiss Lubricants|https://fuchs.com/ch|W|truck,van|cleaning
+CHE|FZR Fahrzeugzubehör Reusszopf|https://fzr.ch|D|truck,van|
+CHE|G. Kolly|https://kolly.com|B|truck,van|bodies,skip loaders,hook lifts,vehicle hire
+CHE|Gassner|https://gassnerag.ch|W|truck,van|workshop equipment
+CHE|Gesag Garage Service|https://gesag.ch|W|truck,van|
+CHE|GK Grünenfelder|https://gk-gruenenfelder.com|B|truck,van|bodies
+CHE|Glas Trösch|https://troeschautoglas.ch|D|truck,van|glass
+CHE|Goldhofer|https://goldhofer.com|B|trailer,truck|trailers
+CHE|Goodyear Suisse|https://goodyear.eu/truck|D|truck,van|tyres
+CHE|Graf Nutzfahrzeug|https://graf-daf.ch|D|truck,van|
+CHE|GS-Service|https://gs-service.ch|B|truck,van|
+CHE|Hankook Tire Austria|https://hankookreifen.ch|D|truck,van|tyres
+CHE|Hectronic Schweiz|https://hectronic.ch|W|truck,van|
+CHE|Herth+buss Fahrzeugteile|https://herthundbuss.com|D|truck,van|axles,brakes,electrical parts,hydraulic parts
+CHE|herzog dichtungen|https://shop.herzog-dichtungen.ch/de|D|truck,van|
+CHE|HESS|https://hess-ag.ch|V|truck,van|vehicle bodies
+CHE|Hess Automobile Alpnach|https://automobile-hess.ch/|D|truck,van|van fittings
+CHE|Hirschi|https://hirschi.com|D|truck,van|couplings
+CHE|HKS Fördertechnik|https://hks-stapler.ch|I|off|forklifts
+CHE|Hoelzle|https://fahrzeugelektrik.ch|D|truck,van|
+CHE|Iveco (Schweiz)|https://iveco.ch|I|truck,van|trucks
+CHE|Jasa|https://jasa-ag.ch|O|truck,van|oils
+CHE|Jungheinrich|https://jungheinrich.ch|I|off|forklifts
+CHE|KBS Parts|https://kbs-parts.ch|D|truck,van|
+CHE|Kenda Schweiz|https://kendatire.com|D|truck,van|tyres
+CHE|Kia Schweiz|https://kia.ch|I|car,van|
+CHE|Kintec|https://kintec.ch|D|truck,van|van fittings
+CHE|Kränzle|https://kraenzle.ch|W|truck,van|
+CHE|Krautli (Schweiz)|https://krautli.ch|D|truck,van|
+CHE|KSU A-technik|https://ksu.ch|W|truck,van|tyres,cleaning,workshop equipment
+CHE|Kyburz Switzerland|https://kyburz-switzerland.ch|V|truck,van|
+CHE|Laemmle Chemicals|https://laemmle-chemicals.ch|O|truck,van|oils
+CHE|Lanz+marti|https://lanz-marti.ch|B|truck,van|bodies
+CHE|Larag|https://larag.com|D|truck,van|
+CHE|Liebherr-Baumaschinen|https://liebherr.com|B|truck,van|bodies
+CHE|Linde Material Handling Schweiz|https://linde-mh.ch|I|off|forklifts
+CHE|LOSTnFOUND|https://fleet.tech|O|truck,van|
+CHE|Luginbühl Fahrzeugtechnik|https://luginbuehl-ag.ch|D|truck,van|
+CHE|Maagtechnic|https://maagtechnic.ch|O|truck,van|
+CHE|Magyar|https://magyar.fr|B|truck,van|bodies
+CHE|MAN Truck & Bus Schweiz|https://mantruckandbus.ch|I|truck,bus|trucks
+CHE|MAX Trailer|https://maxtrailer.eu|B|trailer,truck|trailers
+CHE|Meiller Schweiz|https://meiller.com|B|trailer,truck|trailers
+CHE|Mercedes-Benz Schweiz|https://mercedes-benz.ch/vans/de|I|car,van|
+CHE|MI DI International|https://isuzu.ch|I|car,van|
+CHE|Mibag|https://mibag.ch|D|truck,van|
+CHE|Michelin Suisse|https://michelin.ch/de/|D|truck,van|
+CHE|Mitsubishi Heavy Industries Thermal Transport Europe|https://mhi-tte.com/de/|D|truck,van|cooling units
+CHE|Mobas|https://mobas.ch|B|truck,van|bodies
+CHE|Mobatime|https://mobatime.ch|D|truck,van|tachographs
+CHE|Moser|https://moser.swiss|B|truck,van|bodies,tippers
+CHE|Motorex|https://motorex.com|P|truck,van|
+CHE|Nencki|https://nencki.ch|B|truck,van|hook lifts
+CHE|Nokian Tyres|https://nokiantyres.ch|D|truck,van|tyres
+CHE|Notterkran|https://notterkran.ch|B|truck,van|bodies,skip loaders,hook lifts,cranes
+CHE|Nüssli Fahrzeugbau||B|truck,van|bodies,tippers
+CHE|Oel-Brack|https://midland.ch|O|truck,van|
+CHE|Otto Christ|https://christ-ag.com|W|truck,van|cleaning,workshop equipment
+CHE|Paul Forrer|https://paul-forrer.ch|D|truck,van|
+CHE|Paxxon Tires|https://paxxontires.ch|D|truck,van|tyres
+CHE|PEMA Truck & Trailer|https://tip-group.com/de-ch|B|trailer,truck|trailers,insulated bodies,bodies,tippers
+CHE|Pneu Fahrni|https://pneufahrni.ch|D|truck,van|tyres
+CHE|Profi Pneu|https://profipneu.ch|D|truck,van|tyres
+CHE|PWP Payerne|https://pwp-sa.ch|D|truck,van|
+CHE|REMA TIP TOP Schweiz|https://rema-tiptop.ch|W|truck,van|workshop equipment
+CHE|Renault Suisse|https://renault.ch|I|car,van|
+CHE|Renault Trucks (Schweiz)|https://renault-trucks.ch|I|truck|trucks
+CHE|Roelli TEC AG, Carrosserie + Fahrzeugbau|https://roelli.ch|B|truck,van|skip loaders
+CHE|Roland Bertschi|https://roland-bertschi.ch|W|truck,van|
+CHE|Safia Garage- und Industriebedarf|https://safia.ch|W|truck,van|workshop equipment
+CHE|SkyAccess Handel|https://skyaccess.ch|B|truck,van|aerial lifts
+CHE|snowstick|https://snowstick.ch|B|truck,van|bodies,tail lifts,van fittings
+CHE|Sonic Schweiz|https://sonic-schweiz.ch|W|truck,van|
+CHE|Sortimo Walter Rüegg|https://sortimo.ch|B|truck,van|bodies,van fittings,load securing
+CHE|SpanSet|https://spanset.ch|D|truck,van|load securing
+CHE|Still Schweiz - A Branch of KION Intralogistic Solutions Swi|https://still.ch|I|off|forklifts
+CHE|SÜDO JASA|https://suedojasa.ch|D|truck,van|
+CHE|Sutter Lungern|https://sutter-fahrzeugbau.ch|B|trailer,truck|vehicle bodies,trailers,bodies,tippers
+CHE|Swissscan Parts & Services|https://swissscanps.ch|O|truck,van|telematics
+CHE|T & W Technik|https://fgs-fahrzeuge.ch|B|truck,van|bodies
+CHE|Tele Radio Schweiz|https://tele-radio.com/ch-de/|D|truck,van|
+CHE|Thommen-Furler|https://thommen-furler.ch|O|truck,van|
+CHE|Toyota|https://toyota.ch|I|car,van|
+CHE|Traconiq|https://traconiq.ch|O|truck,van|telematics
+CHE|Truck-Servicecenter|https://truck-servicecenter.ch|D|truck,van|electrical parts
+CHE|Trucks Vans Solutions|https://tvs-fr.ch|B|truck,van|
+CHE|TSG Switzerland|https://tsg-solutions.ch|W|truck,van|
+CHE|Union Qualitätsketten|https://kettenunion.ch|D|truck,van|snow chains
+CHE|Unsinn Anhänger und Fahrzeugtechnik|https://unsinn.ch|B|truck,van|bodies
+CHE|UT Umwelt- & Transporttechnik|https://ut-ag.ch|B|truck,van|bodies
+CHE|von Atzigen|https://vonatzigenag.ch|B|truck,van|bodies
+CHE|VW Nutzfahrzeuge|https://volkswagen-nutzfahrzeuge.ch|I|car,van|
+CHE|Waldspurger|https://waldspurger.ch|B|truck,van|bodies
+CHE|Walser Schweiz|https://walser-gruppe.com|B|truck,van|cranes
+CHE|Welte Cardan-Service|https://welte-group.ch|D|truck,van|mechanical parts
+CHE|Wheelsystem360|https://wheelsystem.com/de|D|truck,van|tyres
+CHE|Winkler Fahrzeugteile|https://winkler.com|D|truck,van|
+CHE|Wistra Cargo Control|https://wistra.eu|D|truck,van|load securing
+CHE|Work System Swiss|https://worksystem.ch|D|truck,van|van fittings
+CHE|Yokohama (Suisse)|https://shop.yokohama.ch/|D|truck,van|tyres
+CHE|Zbinden Posieux|https://zbinden-posieux.ch|B|trailer,truck|vehicle bodies,trailers,bodies,tippers
+CHE|ZF CV Systems Global||P|truck,van|couplings
+CHE|AMAG|https://www.amag.ch/|I|car,van|importer of Volkswagen,Audi and others
+CHE|Emil Frey|https://www.emilfrey.ch/|I|car,van,truck|importer and dealer
+CHE|Hedin Distribution Schweiz||I|car|importer of XPeng
+CHE|Stellantis Schweiz||I|car,van|cars
+CHE|Rhiag Group Schweiz||D|car,truck|spare parts distribution
+CHE|Hostettler Autotechnik||D|car|spare parts distribution
+CHE|Banner Batterien Schweiz||I|car,truck|batteries
+CHE|Clarios Schweiz||I|car,truck|batteries
+CHE|Robert Bosch Schweiz|https://www.bosch.ch/|I|car,truck|parts and diagnostics
+CHE|Pirelli Schweiz||I|car|tyres
+CHE|Apollo Vredestein Schweiz||I|car,truck|tyres
+CHE|Kärcher Schweiz||W|car,truck|cleaning
+CHE|Autoneum|http://www.autoneum.com/|P|car,truck|noise and heat insulation
+CHE|Ronal|http://www.ronalgroup.com/it/HauptseiteFelgen|P|car,truck|wheels
+FIN|Adampolis Finland||I|truck,bus,van|importer of MAN and Foton
+FIN|Astara Auto Finland||I|car,van|importer of Kia and Mitsubishi
+FIN|Auto-Bon||I|car,van|importer of Citroën,Fiat,Opel,Peugeot and others
+FIN|BYD Finland||I|car|cars
+FIN|Ford Finland|https://www.ford.fi/|I|car,van|cars and vans
+FIN|Hedin Nordic Truck||I|truck,van|importer of Iveco
+FIN|Hyundai Motor Finland|https://www.hyundai.fi/|I|car|cars
+FIN|Nordic Automotive Services||I|car,van|importer of Renault,Dacia and Nissan
+FIN|Nordic Automotive Trading||I|car,van|importer of Isuzu,Suzuki and KGM
+FIN|RSA Suomi||I|car,van|importer of Maxus,Omoda and others
+FIN|Xetex Finland||I|car|importer of Honda
+FIN|YES-EU||I|bus|importer of Yutong buses
+FIN|Carrus Delta|http://www.carrusdelta.fi/|B|bus|bus bodies
+FIN|Kiitokori|https://www.kiitokori.fi|B|truck,trailer|insulated bodies
+FIN|Tammer Diesel||D|truck|diesel parts and workshops
+FIN|Suvanto Trucks||D|truck|trucks
+FIN|Iso Autohuolto Suomi||D|car|workshops
+FIN|Würth Suomi|https://www.wurth.fi/|D|car,truck|workshop supplies
+NOR|KGK Norge|https://www.kgk.no/|D|car,truck|spare parts and equipment
+NOR|Defa|https://www.defa.com/|P|car,truck|engine heaters and chargers
+NOR|Car-O-Liner Norge||W|car,truck|body repair equipment
+NOR|Heda||W|car,truck|workshop equipment
+NOR|Preqas||W|car,truck|workshop equipment
+NOR|AutoMateriell|https://www.automateriell.no/|W|car,truck|workshop equipment
+NOR|Rodin & Co||D|car|paint and body supplies
+NOR|Relekta||D|car,truck|workshop supplies
+NOR|Robert Bosch Norge|https://www.bosch.no/|I|car,truck|parts and diagnostics
+NOR|Startax Maskin-Teknisk||D|car,truck,agri|starters and alternators
+NOR|Würth Norge|https://www.wuerth.no/|D|car,truck|workshop supplies
+NOR|Egil Verne||D|car|spare parts
+NOR|Bema||D|car,truck|spare parts
+NOR|Nederman Norge||W|car,truck|exhaust extraction
+DNK|Würth Danmark|https://www.wuerth.dk/|D|car,truck|workshop supplies
+DNK|Elektro Partner|https://www.elektropartner.dk/|W|car,truck|workshop equipment
+AUS|Ford Australia|https://www.ford.com.au/|I|car,van|cars and pick-ups
+AUS|Honda Australia|https://www.honda.com.au|I|car,moto|cars
+AUS|Nissan Motor Australia|http://www.nissan.com.au|I|car,van|cars
+AUS|Toyota Australia|http://www.toyota.com.au/|I|car,van|cars
+AUS|Volkswagen Australia|http://www.volkswagen.com.au/|I|car,van|cars and vans
+AUS|ARB 4×4 Accessories|https://arb.co.nz/|P|car,van|4x4 accessories
+AUS|Bob Jane T-Marts|https://www.bobjane.com.au/|D|car|tyres
+AUS|Bolwell|http://www.bolwell.com/|P|truck,trailer|composite parts
+AUS|Purnell Tyres|https://purnelltyres.com.au/|D|car|tyres
+AUS|ROH Wheels|https://roh.com.au|P|car,truck|wheels
+AUS|General Motors Specialty Vehicles|https://www.gmspecialtyvehicles.com/|I|car,van|cars and pick-ups
+CAN|Bison Tonneau Covers|https://bisontonneaucovers.com/|P|van|covers for pick-ups
+CAN|Mevotech|https://www.mevotech.com/|P|car,truck|steering and suspension parts
+CAN|Toyota Canada Inc|http://www.toyota.ca/|I|car,van|cars
+ARG|Distribuidora Bulones Coiro|https://www.bulonescoiro.com|D|car,truck|bolts
+ARG|Fate|https://fate.com.ar/|P|car,truck|tyres
+CHE|Cadillac Europe|https://www.cadillaceurope.com/|I|car|cars
+FIN|Helkama|http://www.helkama.com/|O|bike|bicycles
+NOR|Bussbygg|http://www.bussbygg.no/|B|bus|bus bodies
+GRC|BMW Hellas|https://www.bmw.gr/|I|car|cars
+IRL|Fiat Ireland|https://www.fiat.ie/|I|car,van|cars and vans

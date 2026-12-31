@@ -360,3 +360,23 @@ Kenworth Mexicana|Mexico|Trucks and buses|https://kenworth.com.mx/|-|Kenworth Me
 Bell Equipment|South Africa|Farm and building machines|https://www.bellequipment.com/|https://www.bellequipment.com/news/|Bell Equipment
 Henred Fruehauf|South Africa|Trucks and buses|https://www.henredfruehauf.co.za/|https://www.henredfruehauf.co.za/news-and-events/|Henred Fruehauf
 Auto Hall|Morocco|Trucks and buses|https://www.autohall.ma/|-|Auto Hall Maroc
+Hendrickson (Australia)|Australia|Parts and systems|https://www.hendrickson.com.au/|https://www.hendrickson.com.au/company/media-events/press-releases|Hendrickson suspension
+Vawdrey|Australia|Trucks and buses|https://www.vawdrey.com.au/|https://www.vawdrey.com.au/news/|Vawdrey trailers
+Isuzu Australia|Australia|Trucks and buses|https://www.isuzu.com.au/|https://www.isuzu.com.au/news/|Isuzu Australia trucks
+Bapcor|Australia|Distributors|https://www.bapcor.com.au/|-|Bapcor
+Linamar|Canada|Parts and systems|https://www.linamar.com/|https://www.linamar.com/news-listings/|Linamar
+Martinrea|Canada|Parts and systems|https://www.martinrea.com/|https://www.martinrea.com/newsroom/|Martinrea
+New Flyer|Canada|Trucks and buses|https://www.newflyer.com/|https://www.newflyer.com/news/|New Flyer;NFI Group
+Lion Electric|Canada|Trucks and buses|https://lionlion.ca/|-|Lion Electric
+Manac|Canada|Trucks and buses|https://www.manac.com/|-|Manac trailers;Manac remorques
+Autoneum|Switzerland|Parts and systems|https://www.autoneum.com/|https://autoneum.com/news|Autoneum
+Carrosserie Hess|Switzerland|Trucks and buses|https://www.hess-ag.ch/|-|Carrosserie Hess;Hess AG
+Sisu Auto|Finland|Trucks and buses|https://www.sisuauto.com/en|https://www.sisuauto.com/en/news|Sisu Auto
+Hiab|Finland|Trucks and buses|https://www.hiab.com/en|https://www.hiab.com/en/media/hiab-news-and-stories|Hiab
+Ponsse|Finland|Farm and building machines|https://www.ponsse.com/|https://www.ponsse.com/company/news|Ponsse
+Valmet Automotive|Finland|Parts and systems|https://www.valmet-automotive.com/|https://www.valmet-automotive.com/media-news/|Valmet Automotive
+Kongsberg Automotive|Norway|Parts and systems|https://www.kongsbergautomotive.com/|https://www.kongsbergautomotive.com/media-news/|Kongsberg Automotive
+FTZ|Denmark|Distributors|https://www.ftz.dk/|https://www.ftz.dk/presse/|FTZ autodele
+Hydrema|Denmark|Farm and building machines|https://www.hydrema.com/|https://www.hydrema.com/news/|Hydrema
+Banke|Denmark|Parts and systems|https://banke.pro/|https://banke.pro/news/|Banke e-PTO
+Combilift|Ireland|Farm and building machines|https://combilift.com/|https://combilift.com/news/|Combilift

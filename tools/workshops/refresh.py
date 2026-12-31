@@ -15,6 +15,12 @@ def ask(cc,iso):
     """All the workshops of a country, in five small questions"""
     S=['https://overpass-api.de','https://overpass.private.coffee','https://maps.mail.ru/osm/tools/overpass','https://overpass.kumi.systems']; R={}
     Q=['nwr["shop"~"^(car_repair|truck_repair|motorcycle_repair|tyres)$"]','nwr["shop"~"^(car|truck|motorcycle|trailer|caravan|agrarian|tractor)$"][~"^service(:vehicle)?(:.*)?$"~"repair|yes"]','nwr["shop"="motorcycle"]["motorcycle:repair"="yes"]','nwr["shop"="bicycle"]["service:bicycle:repair"="yes"]','nwr["craft"="agricultural_engines"]','nwr["amenity"="vehicle_inspection"]']
+    for g in ('['+'timeout:90]',):   # first all together: a small country answers in one go
+        for u in S[:3]:
+            r=subprocess.run(['curl','-s','-m','100','-A',UA,u+'/api/interpreter','--data-urlencode',f'data=[out:json]{g};area["ISO3166-1"="{iso}"]->.a;('+''.join(q+'(area.a);' for q in Q)+');out tags center;'],capture_output=True).stdout
+            try:
+                j=json.loads(r); assert 'error' not in str(j.get('remark')); return {e['type'][0]+str(e['id']):e for e in j['elements']}
+            except Exception: time.sleep(8)
     for q in Q:
         for t in range(6):
             r=subprocess.run(['curl','-s','-m','200','-A',UA,S[t%4]+'/api/interpreter','--data-urlencode',f'data=[out:json][timeout:190];area["ISO3166-1"="{iso}"]->.a;{q}(area.a);out tags center;'],capture_output=True).stdout
