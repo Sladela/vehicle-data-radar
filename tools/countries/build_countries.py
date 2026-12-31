@@ -1,5 +1,5 @@
 """data/countries/countries.json: one sheet for each country: people, economy, trade in vehicles and parts, import duties, trade agreements, vehicle approval and barriers.
-Sources: World Bank (CC BY 4.0), CEPII BACI (Etalab 2.0), WTO World Tariff Profiles and RTA database, UN Treaty Collection, European Commission Access2Markets (CC BY 4.0), Wikidata (CC0).
+Sources: World Bank (CC BY 4.0), UN Comtrade, CEPII BACI (Etalab 2.0), UNCTAD TRAINS in WITS, WTO World Tariff Profiles and RTA database, UN Treaty Collection, European Commission Access2Markets (CC BY 4.0), Wikidata (CC0).
 Use: build_countries.py <folder with the downloads> (see fetch notes in README of this folder)."""
 import sys,os,re,json,glob,html,collections,openpyxl
 RAW=sys.argv[1]; HERE=os.path.dirname(os.path.abspath(__file__)); D=HERE+'/../../data/'; J=lambda f:json.load(open(f,encoding='utf8'))
@@ -32,16 +32,36 @@ for f,i,z,y,v in B['E']: T[f,cc.get(i,i)][z,y]+=v
 for f,i,j,z,v in B['B']:
     a,b=cc.get(i,i),cc.get(j,j); P[f,a,'all'][b]+=v
     if z in('parts','engine','tyres'): P[f,a,'parts'][b]+=v
+# newest year: what each country has told UN Comtrade for 2025 (folder ct, made by comtrade.py). The others keep the BACI data of 2024
+W5={v:k for k,v in J(RAW+'/ct_rep.json').items()}; pre=[(z,re.compile(v)) for z,v in {'cars':r'8703','trucks':r'8704|87012','buses':r'8702','trailers':r'8716','farm':r'87011|87019|87013','moto':r'8711','parts':r'870[678]','tyres':r'401[12]','engine':r'8407|8408|8409|8511|8512|8507|7007|8421|8413'}.items()]
+grp=lambda h:next((z for z,q in pre if q.match(h)),None); Y5=[2023,2024,2025]; N5=collections.defaultdict(float); Q5=collections.defaultdict(collections.Counter); PA=collections.Counter()
+for f in glob.glob(RAW+'/ct/w_*.json'):
+    fl='x' if '/w_X' in f else 'm'
+    for y,r,q,h,v in J(f):
+        z=grp(h)
+        if z and W5.get(r) in NAME: N5[fl,W5[r],z,int(y)]+=(v or 0)/1000
+for f in glob.glob(RAW+'/ct/p_*.json'):
+    fl='x' if '/p_X' in f else 'm'
+    for y,r,q,h,v in J(f):
+        k,o=W5.get(r),cc.get(str(q),''); z=grp(h) or 'farm'
+        if k in NAME and o!=k: Q5[fl,k,'all'][o]+=(v or 0)/1000; Q5[fl,k,'parts'][o]+=(v or 0)/1000 if z in('parts','engine','tyres') else 0
+TY={}; PY={}; VAL={}; PQ={}
+for k in NAME:
+    new=all(sum(N5[f,k,z,2025] for z in G)>0 for f in 'xm'); TY[k]=Y5 if new else YR; PY[k]=2025 if new and all(Q5[f,k,'all'] for f in 'xm') else 2024
+    for f in 'xm':
+        for z in G: VAL[f,k,z]=[(N5[f,k,z,y] if new else T[f,k][z,y]) for y in TY[k]]
+        for q in('all','parts'): PQ[f,k,q]=(Q5 if PY[k]==2025 else P)[f,k,q]
 rank={}
 for f in 'xm':
-    for grp,S in(('all',G),('parts',['parts','engine','tyres'])):
-        o=sorted(NAME,key=lambda k:-sum(T[f,k][z,2024] for z in S)); rank[f,grp]={k:i+1 for i,k in enumerate(o)}
+    for gr,S in(('all',G),('parts',['parts','engine','tyres'])):
+        o=sorted(NAME,key=lambda k:-sum(VAL[f,k,z][2] for z in S)); rank[f,gr]={k:i+1 for i,k in enumerate(o)}
 for k in NAME:
     t={}
     for f in 'xm':
-        if any(T[f,k].values()):
-            t[f]={'g':[[round(T[f,k][z,y]/1000,1 if T[f,k][z,y]<1e5 else 0) for y in YR] for z in G],'r':[rank[f,'all'][k],rank[f,'parts'][k]],'p':[[[b,round(v/1000,1)] for b,v in P[f,k,q].most_common(6) if b in NAME] for q in('all','parts')]}
-    if t: C[k]['t']=t
+        if any(sum(VAL[f,k,z]) for z in G):
+            t[f]={'g':[[round(v/1000,1 if v<1e5 else 0) for v in VAL[f,k,z]] for z in G],'r':[rank[f,'all'][k],rank[f,'parts'][k]],'p':[[[b,round(v/1000,1)] for b,v in PQ[f,k,q].most_common(12) if b in NAME and v>0][:6] for q in('all','parts')]}
+    if t: C[k]['t']=t; t['y']=TY[k]; t['py']=PY[k]
+print('trade 2025:',sum(TY[k]==Y5 for k in NAME),'| 2024:',[k for k in sorted(NAME,key=lambda k:-sum(VAL['m',k,z][2] for z in G)) if TY[k]==YR][:12])
 # duties: WTO profiles
 TG={'Transport equipment':'veh','Rubber, leather and footwear':'rub','Rubber, leather and footwear and travel goods':'rub','Electrical machinery and electronic equipment':'ele','Mechanical, office and computing machinery':'mec'}
 for f in glob.glob(RAW+'/tp/*.xlsx'):
@@ -56,6 +76,26 @@ for f in glob.glob(RAW+'/tp/*.xlsx'):
     for k in (EU if code in('EUN','EEC','E27','EU_') or 'EU' in code and code not in NAME else [code]):
         if k in C: C[k]['d']=d
         else: miss['duty '+code]+=1
+# duty of each product, newest year of UNCTAD TRAINS in WITS (folder t2, made by duties.py)
+PT_={'Petrol cars':'870321 870322 870323 870324','Diesel cars':'870331 870332 870333','Hybrid cars':'870340 870350 870360 870370','Electric cars':'870380','Vans and light trucks, up to 5 tonnes':'870421 870431 870441 870451','Trucks from 5 to 20 tonnes':'870422 870442','Trucks over 20 tonnes':'870423 870443','Petrol trucks over 5 tonnes':'870432 870452','Electric trucks':'870460','Truck tractors':'870120 870121 870122 870123 870124 870129','Off-road dumpers':'870410','Buses':'8702','Cranes, fire engines and other special vehicles':'8705','Chassis with engine':'8706','Cabs and bodies':'8707','Goods trailers':'871631 871639','Caravans':'871610','Farm trailers':'871620','Parts of trailers':'871690','Farm tractors':'870190 870191 870192 870193 870194 870195','Petrol motorcycles':'871110 871120 871130 871140 871150','Electric motorcycles':'871160',
+'Bumpers':'870810','Seat belts':'870821','Body parts':'870822 870829','Brakes and brake parts':'870830','Gearboxes':'870840','Axles':'870850','Wheels':'870870','Shock absorbers and suspension':'870880','Radiators':'870891','Exhausts and silencers':'870892','Clutches':'870893','Steering parts':'870894','Airbags':'870895','Other vehicle parts':'870899','Parts of motorcycles':'871410',
+'Car tyres':'401110','Truck and bus tyres':'401120','Farm tyres':'401170 401161 401192','Tyres for building machines':'401180','Retreaded tyres':'401211 401212','Used tyres':'401220',
+'Petrol engines':'840731 840732 840733 840734','Diesel engines':'840820','Parts of petrol engines':'840991','Parts of diesel engines':'840999','Fuel, oil and cooling pumps':'841330','Oil and fuel filters':'842123','Engine air filters':'842131','Catalytic converters and particle filters':'842132','Timing and drive belts':'401031 401032 401033 401034 401035 401036','Ball bearings':'848210',
+'Starter batteries':'850710','Spark plugs':'851110','Starter motors':'851140','Alternators and generators':'851150','Lights':'851220','Horns and alarms':'851230','Wipers and demisters':'851240','Wiring sets':'854430','Air conditioning for vehicles':'841520','Speedometers and tachographs':'902920','Vehicle glass':'700711 700721','Mirrors':'700910','Vehicle seats':'940120','Vehicle locks':'830120','Brake linings and pads':'681381','Vehicle lifts for workshops':'842541','Jacks':'842542'}
+PL=[(n,v.split()) for n,v in PT_.items()]
+for f in glob.glob(RAW+'/t2/*.xml'):
+    k,y=os.path.basename(f)[:-4].split('_'); O={}
+    for m in re.finditer(r'<Series ([^>]*)><Obs ([^>]*)/>',open(f,encoding='utf8').read()):
+        h=re.search(r'PRODUCTCODE="(\d+)"',m[1]); q=dict(re.findall(r'(\w+)="([^"]*)"',m[2]))
+        if h and q.get('TARIFFTYPE')=='MFN' and q.get('OBS_VALUE','')!='': O[h[1]]=(float(q['OBS_VALUE']),float(q.get('MIN_RATE') or q['OBS_VALUE']),float(q.get('MAX_RATE') or q['OBS_VALUE']))
+    L=[]
+    for n,S in PL:
+        v=[x for h,x in O.items() if any(h.startswith(p) for p in S)]; r1=lambda z:int(z) if z==int(z) else round(z,1)
+        L.append([r1(sum(x[0] for x in v)/len(v)),r1(min(x[1] for x in v)),r1(max(x[2] for x in v))] if v else 0)
+    if sum(bool(x) for x in L)>30:
+        for q in (EU if k=='EUN' else [k]):
+            if q in C: C[q]['p']=L; C[q]['py']=int(y)
+print('duties by product',sum('p' in c for c in C.values()),collections.Counter(c['py'] for c in C.values() if 'p' in c))
 # trade agreements in force
 ws=openpyxl.load_workbook(RAW+'/rta.xlsx').active; R=list(ws.iter_rows(values_only=True)); h=list(R[0]); A=[]; seen=set()
 for r in R[1:]:
@@ -102,11 +142,18 @@ for b in J(RAW+'/bar.json'):
 for k in C: 
     if 'b' in C[k]: C[k]['b'].sort(key=lambda z:(-z[0],-z[5]))
 # what this site knows
-co=collections.defaultdict(lambda:[0]*len(IND['k'])); hd=collections.Counter()
+co=collections.defaultdict(lambda:[0]*len(IND['k'])); hd=collections.defaultdict(lambda:[0]*(len(IND['cats'])+1))
 for x in IND['co']:
-    if x[1] in C: co[x[1]][x[2]]+=1; hd[x[1]]+=2 in x[3]
+    if x[1] in C:
+        co[x[1]][x[2]]+=1
+        for j in set(x[3]) or {len(IND['cats'])}: hd[x[1]][j]+=1
 fa=collections.Counter(x[0] for x in IND['f']); aso=collections.Counter(x[0] for x in IND['a'])
-for k in C: C[k]['s']=[co[k],hd[k],(WS['c'].get(k) or [0])[0],fa[k],aso[k]]
-os.makedirs(D+'countries',exist_ok=True); out=dict(u=IND['u'],cn=[[k,NAME[k],REG[k][0],REG[k][1]] for k in NAME],k=IND['k'],g=G,y=YR,a=A,eu=EU,c=C)
+for k in C: C[k]['s']=[co[k],hd[k],(WS['c'].get(k) or [0,[]])[:2],fa[k],aso[k]]
+# the trade that latest_trade.py has already updated is kept when it is not older
+os.makedirs(D+'countries',exist_ok=True); OLD=J(D+'countries/countries.json')['c'] if os.path.exists(D+'countries/countries.json') else {}
+for k in C:
+    o=OLD.get(k,{}).get('t')
+    if o and 'py' in o and (o['y'][2],o['py'])>=(C[k].get('t',{}).get('y',[0,0,0])[2],C[k].get('t',{}).get('py',0)): C[k]['t']=o
+os.makedirs(D+'countries',exist_ok=True); out=dict(u=IND['u'],cn=[[k,NAME[k],REG[k][0],REG[k][1]] for k in NAME],k=IND['k'],ct=[c[1] for c in IND['cats']],wv=WS['v'],pl=[n for n,_ in PL],g=G,y=Y5,a=A,eu=EU,c=C)
 json.dump(out,open(D+'countries/countries.json','w'),ensure_ascii=False,separators=(',',':'))
 print('size KB',os.path.getsize(D+'countries/countries.json')//1024,'trade',sum('t' in c for c in C.values()),'duties',sum('d' in c for c in C.values()),'agreements',len(A),'un58',sum('un' in c for c in C.values()),'vehicle barriers',nb); print('not matched',miss.most_common(60))
