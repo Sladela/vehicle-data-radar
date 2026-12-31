@@ -7012,3 +7012,589 @@ UKR|Cherkasy Autobus (company)|http://bus.ck.ua|V|bus,truck|buses and trucks
 UKR|Dnipro Bus Plant|http://4759.ua.all.biz/|V|bus|buses
 UKR|Electrontrans|http://ru.eltrans.electron.ua/|V|bus|trams and electric buses
 URY|Sevel Uruguay|https://www.sevel.com.uy/|I|car,van|cars and vans
+THA|Tri Petch Isuzu Sales|https://www.isuzu-tis.com/|I|truck,van|Isuzu trucks and pick-ups
+THA|Hino Thailand|https://www.hinothailand.com/|V|truck,bus|trucks and buses
+THA|Fuso Thailand||I|truck|trucks
+THA|Scania Siam|https://www.scania.com/th/th/home.html|I|truck,bus|trucks and buses
+THA|Volvo Trucks Thailand||V|truck,bus|trucks and buses
+THA|UD Trucks Thailand|https://www.udtrucks.com/thailand|I|truck|trucks
+THA|Foton CP Motor||I|truck|trucks
+THA|Thonburi Automotive Assembly||V|car,truck|assembly of Mercedes-Benz
+THA|Thai Rung Union Car|https://www.thairung.co.th/|V|car,bus|special vehicles and parts
+THA|Cho Thavee|https://www.cho.co.th/|B|truck,trailer,bus|trailers and special vehicles
+THA|Rungcharoen (RCK)||B|trailer,truck|trailers and bodies
+THA|Sammitr Motors|https://www.sammitr.com/|B|trailer,truck|trailers, bodies and leaf springs
+THA|Preecha Trailer||B|trailer|trailers
+THA|Honda Automobile Thailand|https://www.honda.co.th/|V|car|cars
+THA|Mitsubishi Motors Thailand|https://www.mitsubishi-motors.co.th/|V|car,van|cars and pick-ups
+THA|Nissan Thailand|https://www.nissan.co.th/|V|car,van|cars and pick-ups
+THA|Thai Honda|https://www.thaihonda.co.th/|V|moto|motorcycles
+THA|Thai Yamaha Motor|https://www.yamaha-motor.co.th/|V|moto|motorcycles
+THA|Great Wall Motor Thailand|https://www.gwm.co.th/|V|car|cars
+THA|Rever Automotive (BYD)|https://www.reverautomotive.com/|I|car|importer of BYD
+THA|Siam Kubota|https://www.siamkubota.co.th/|V|agri|tractors and farm machines
+THA|Thai Summit Group|https://www.thaisummit.co.th/|P|car,truck,moto|pressed metal, plastic and cable parts
+THA|Summit Auto Seats||P|car|seats
+THA|Somboon Advance Technology|https://www.satpcl.co.th/|P|car,truck|axles, brake discs and springs
+THA|AAPICO Hitech|https://www.aapico.com/|P|car,truck|frames, forged and plastic parts
+THA|Denso Thailand|https://www.denso.com/th/th/|P|car,truck|electrical and cooling parts
+THA|NHK Spring Thailand|https://www.nhkspg.co.th/|P|car,truck|springs and seats
+THA|Yuasa Battery Thailand|https://www.yuasathai.com/|P|car,moto|batteries
+THA|Thai Stanley Electric|https://www.thaistanley.com/|P|car,moto|lights
+THA|3K Battery (Thai Energy Storage)|https://www.3kbattery.com/|P|car,truck|batteries
+THA|Compact International||P|car,truck|brake linings
+THA|Bosch Thailand||I|car,truck|parts and diagnostics
+THA|Deestone|https://www.deestone.com/|P|truck,agri,moto|tyres
+THA|Otani Tire|https://www.otanitire.com/|P|truck,off,agri|tyres
+THA|Vee Rubber|https://www.veerubber.co.th/|P|moto,truck|tyres
+THA|B-Quik|https://www.b-quik.com/|D|car|fast-fit workshops
+THA|Cockpit (Bridgestone)|https://www.cockpit.co.th/|D|car|tyres and service
+IDN|Hino Indonesia|https://www.hino.co.id/|V|truck,bus|trucks and buses
+IDN|Mitsubishi Fuso Indonesia (KTB)|https://www.ktbfuso.co.id/|I|truck,bus|trucks and buses
+IDN|United Tractors|https://www.unitedtractors.com/|I|off,truck,bus|Komatsu machines, Scania and UD trucks
+IDN|Daimler Commercial Vehicles Indonesia||I|truck,bus|trucks and buses
+IDN|FAW Indonesia|https://www.fawindonesia.com/|I|truck|trucks
+IDN|Tata Motors Indonesia||I|truck,van|trucks
+IDN|Honda Prospect Motor|https://www.honda-indonesia.com/|V|car|cars
+IDN|Mitsubishi Motors Indonesia|https://www.mitsubishi-motors.co.id/|I|car,van|cars and vans
+IDN|Hyundai Motor Indonesia|https://www.hyundai.com/id/id|V|car|cars
+IDN|Wuling Motors Indonesia|https://wuling.id/|V|car|cars
+IDN|DFSK Indonesia||V|car,van|cars and vans
+IDN|Yamaha Indonesia|https://www.yamaha-motor.co.id/|V|moto|motorcycles
+IDN|Karoseri Adi Putro|https://adiputrogroup.com/|B|bus|bus bodies
+IDN|New Armada|https://newarmada.co.id/|B|bus,truck|bus and truck bodies
+IDN|Tentrem||B|bus|bus bodies
+IDN|Morodadi Prima||B|bus|bus bodies
+IDN|Patria (United Tractors Pandu Engineering)|https://www.patria.co.id/|B|trailer,truck,off|trailers and bodies
+IDN|Metalindo Teknik Utama||B|truck,trailer|bodies and trailers
+IDN|Mobil Anak Bangsa|https://www.mabindonesia.com/|V|bus|electric buses
+IDN|Bakrie Autoparts||P|truck,bus|castings and electric buses
+IDN|Trakindo|https://www.trakindo.co.id/|I|off|Caterpillar machines
+IDN|Hexindo Adiperkasa|https://www.hexindo-tbk.co.id/|I|off|Hitachi machines
+IDN|Astra Otoparts|https://www.astra-otoparts.com/|P|car,truck,moto|parts and distribution
+IDN|Shop&Drive|https://www.shopanddrive.com/|D|car|fast-fit shops
+IDN|Bosch Indonesia|https://www.bosch.co.id/|I|car,truck|parts and diagnostics
+MYS|Perodua|https://www.perodua.com.my/|V|car|cars
+MYS|UMW Toyota Motor|https://www.toyota.com.my/|V|car,van|cars and pick-ups
+MYS|Honda Malaysia|https://www.honda.com.my/|V|car|cars
+MYS|Hino Malaysia|https://www.hino.com.my/|V|truck,bus|trucks and buses
+MYS|Isuzu Malaysia|https://www.isuzu.net.my/|I|truck,van|trucks and pick-ups
+MYS|Scania Malaysia|https://www.scania.com/my/en/home.html|I|truck,bus|trucks and buses
+MYS|Volvo Trucks Malaysia|https://www.volvotrucks.my/|I|truck,bus|trucks and buses
+MYS|MAN Truck & Bus Malaysia|https://www.man.eu/my/en/homepage.html|I|truck,bus|trucks and buses
+MYS|UD Trucks Malaysia|https://www.udtrucks.com/malaysia|I|truck|trucks
+MYS|Hap Seng Trucks||I|truck,bus|Mercedes-Benz and Fuso trucks
+MYS|Bermaz Auto|https://www.bermaz.com.my/|I|car|importer of Mazda
+MYS|Sime Darby Motors|https://www.simedarbymotors.com/|I|car,truck|importer and dealer
+MYS|DRB-HICOM||V|car,truck|vehicle group
+MYS|APM Automotive|https://www.apm.com.my/|P|car,truck,bus|springs, shock absorbers, seats and radiators
+MYS|New Hoong Fatt|https://www.newhoongfatt.com.my/|D|car|body parts
+MYS|Boon Koon|https://www.boonkoon.com/|B|truck,trailer|trucks and trailers
+MYS|Gemilang International|https://www.gml.com.my/|B|bus|bus bodies
+MYS|Sksbus|https://www.sksbus.com.my/|B|bus|bus bodies
+MYS|KYB Malaysia|https://www.kyb.com.my/|P|car,moto|shock absorbers
+MYS|Solid Automotive|https://www.solidautomotive.com/|D|car,truck|spare parts distribution
+MYS|Federal Auto|https://www.federalauto.com.my/|D|car,truck|dealer
+MYS|Mintye Industries|https://www.mintye.com/|P|car,truck|brake linings
+MYS|Bosch Malaysia||I|car,truck|parts and diagnostics
+VNM|Toyota Vietnam|https://www.toyota.com.vn/|V|car|cars
+VNM|Honda Vietnam|https://www.honda.com.vn/|V|car,moto|cars and motorcycles
+VNM|Yamaha Vietnam|https://www.yamaha-motor.com.vn/|V|moto|motorcycles
+VNM|Piaggio Vietnam||V|moto|motorcycles
+VNM|Hino Vietnam|https://hino.vn/|V|truck,bus|trucks and buses
+VNM|Isuzu Vietnam|https://isuzu-vietnam.com/|V|truck,van|trucks and pick-ups
+VNM|Hyundai Thanh Cong||V|car,truck|cars and trucks
+VNM|TC Motor||V|car,truck|vehicle group
+VNM|Mitsubishi Motors Vietnam||V|car|cars
+VNM|Vinamotor||V|bus,truck|buses and trucks
+VNM|TMT Motors|https://tmt-vietnam.com/|V|truck,car|trucks and Wuling cars
+VNM|Do Thanh Auto|https://dothanhauto.com/|V|truck,bus|trucks and minibuses
+VNM|Samco|https://samco.com.vn/|V|bus|buses and special vehicles
+VNM|Scania Vietnam||I|truck,bus|trucks and buses
+VNM|Volvo Trucks Vietnam|https://www.volvotrucks.vn/|I|truck|trucks
+VNM|Soosan Vina Motor (Doosung)|https://soosanvina.com/|B|trailer,truck|trailers, refrigerated and special bodies
+VNM|Tan Thanh Trailer||B|trailer|trailers
+VNM|Dat Bike|https://dat.bike/|V|moto|electric motorcycles
+VNM|Danang Rubber (DRC)|https://drc.com.vn/|P|truck,off,moto|tyres
+VNM|Sao Vang Rubber||P|moto,truck|tyres
+VNM|Pinaco|https://pinaco.com/|P|car,moto|batteries
+VNM|GS Battery Vietnam||P|car,moto|batteries
+VNM|Tuong Lai|https://www.tuonglai.vn/|P|car,moto|rubber and plastic parts
+VNM|Bosch Vietnam|https://www.bosch.com.vn/|I|car,truck|parts and diagnostics
+VNM|Tan Minh Giang|https://tanminhgiang.vn/|W|car|workshop equipment
+PHL|Toyota Motor Philippines|https://toyota.com.ph/|V|car,van|cars and vans
+PHL|Mitsubishi Motors Philippines|https://www.mitsubishi-motors.com.ph/|V|car,van|cars and vans
+PHL|Isuzu Philippines|https://www.isuzuphil.com/|V|truck,van,bus|trucks and pick-ups
+PHL|Hino Motors Philippines|https://www.hino.com.ph/|V|truck,bus|trucks and buses
+PHL|Sojitz Fuso Philippines|https://www.fuso.com.ph/|I|truck,bus|trucks and buses
+PHL|MAN Automotive Concessionaires|https://www.mantruckandbus.ph/|I|truck,bus|MAN trucks and buses
+PHL|Columbian Motors|https://www.columbianmotors.com.ph/|I|truck,bus|importer of Iveco and Daewoo
+PHL|JMC Philippines|https://www.jmc.com.ph/|I|truck,van|trucks
+PHL|United Asia Automotive Group (Foton)|https://www.foton.com.ph/|V|truck,van,bus|trucks and vans
+PHL|Honda Cars Philippines|https://www.hondaphil.com/|I|car|cars
+PHL|Nissan Philippines|https://www.nissan.ph/|I|car,van|cars and vans
+PHL|Hyundai Motor Philippines|https://www.hyundai.com/ph/en|I|car,van|cars
+PHL|Suzuki Philippines|https://suzuki.com.ph/|I|car,moto|cars and motorcycles
+PHL|Kia Philippines|https://www.kia.com/ph/|I|car|cars
+PHL|Bermaz Auto Philippines (Mazda)|https://mazda.ph/|I|car|cars
+PHL|MG Philippines|https://mgmotor.com.ph/|I|car|cars
+PHL|Scania Philippines|https://www.scania.com/ph/en/home.html|I|truck|trucks
+PHL|Volvo Trucks Philippines|https://www.volvotrucks.ph/|I|truck|trucks
+PHL|Autodelta Coach Builders||B|bus|bus bodies
+PHL|Santarosa Motor Works||B|bus|bus bodies
+PHL|Centro Manufacturing||B|truck,bus|truck and jeepney bodies
+PHL|Francisco Motors|https://www.franciscomotors.com/|V|bus|jeepneys
+PHL|Philippine Batteries (Motolite)|https://www.motolite.com/|P|car,truck|batteries
+PHL|Yazaki-Torres|https://www.yazaki-torres.com.ph/|P|car|cable harnesses
+PHL|Autohub Group|https://www.autohubgroup.com/|D|car,moto|dealer
+PHL|Rapide|https://rapide.ph/|D|car|workshops
+PHL|Civic Merchandising|https://www.civicmdsg.com.ph/|I|off,truck|machines and trucks
+PHL|Monark Equipment|https://www.monark-cat.com/|I|off|Caterpillar machines
+PHL|Bosch Philippines|https://www.bosch.com.ph/|I|car,truck|parts and diagnostics
+ARE|FAMCO (Al-Futtaim)||I|truck,bus,off|importer of Volvo trucks and buses
+ARE|Al-Futtaim Automotive|https://www.alfuttaim.com/|I|car|importer of Toyota, Honda and others
+ARE|Al Shirawi Enterprises|https://www.alshirawienterprises.com/|I|truck,bus,off,agri|importer of Scania and Case
+ARE|Al Naboodah Commercial Group|https://www.nabooda-auto.com/|I|car|importer of Volkswagen, Audi and Porsche
+ARE|Swaidan Trading (Al Naboodah)||I|truck,off|importer of trucks and machines
+ARE|Gargash Enterprises||I|car,truck|importer of Mercedes-Benz
+ARE|Emirates Motor Company||I|car,truck,bus|importer of Mercedes-Benz
+ARE|Al Rostamani (AGMC and Arabian Automobiles)||I|car|importer of Nissan and Renault
+ARE|Al Masaood|https://www.masaood.com/|I|car,truck,bus|importer of Nissan, MAN and UD trucks
+ARE|Galadari Trucks and Heavy Equipment|https://www.galadaritrucks.com/|I|truck,off|trucks and machines
+ARE|United Motors & Heavy Equipment|https://www.umhe.com/|I|truck,off|importer of machines and trucks
+ARE|Al Habtoor Motors|https://www.habtoormotors.com/|I|car,truck,bus|importer of Mitsubishi and Fuso
+ARE|Juma Al Majid|https://www.al-majid.com/|I|car,truck|importer of Hyundai
+ARE|Gorica Industries|https://www.gorica.com/|B|trailer,truck|trailers and tankers
+ARE|NAZ Industries|https://www.nazindustries.ae/|B|trailer|trailers
+ARE|Al Jazeera City Trailers|https://www.ajcti.com/|B|trailer|trailers
+ARE|IAT Middle East|https://www.iatme.com/|W|truck,bus,off|diagnostics for trucks and machines
+ARE|Dynatrade Automotive||D|car,truck|spare parts distribution
+ARE|Al Tayer Motors|https://www.altayermotors.com/|I|car|importer of Ford, Jaguar and Land Rover
+ARE|Bosch Middle East|https://www.bosch.ae/|I|car,truck|parts and diagnostics
+ARE|Zafco|https://www.zafco.com/|D|car,truck,off|tyres and batteries
+ARE|Al Dobowi|https://www.aldobowi.com/|D|truck,off,car|tyres and batteries
+SAU|Abdul Latif Jameel Motors|https://www.alj.com/|I|car,truck|importer of Toyota and Hino
+SAU|Toyota Saudi Arabia|https://www.toyota.com.sa/|I|car|cars
+SAU|Zahid Tractor|https://www.zahid.com/|I|truck,off,bus|importer of Volvo and Renault trucks and Caterpillar
+SAU|Juffali Commercial Vehicles|https://www.juffali.com/|V|truck,bus|assembly of Mercedes-Benz trucks
+SAU|National Automobile Industry (NAI)||V|truck|assembly of trucks
+SAU|GCC Olayan (Scania)||I|truck,bus|importer of Scania
+SAU|Haji Husein Alireza|https://www.hha.com.sa/|I|car,truck,bus|importer of Mazda and MAN
+SAU|Arabian Machinery & Heavy Equipment|https://www.amhec.com.sa/|I|off|machines
+SAU|Isuzu Motors Saudi Arabia|https://www.isuzu.com.sa/|V|truck|trucks
+SAU|Al Jomaih Automotive|https://www.aljomaihauto.com/|I|car|importer of Chevrolet and others
+SAU|Aljomaih Equipment|https://www.aljomaihequipment.com/|I|off,truck|machines
+SAU|Almajdouie Motors|https://www.almajdouie.com/|I|car,truck|importer and logistics
+SAU|Almajdouie Industries||B|trailer,truck|trailers and bodies
+SAU|Alkhorayef Commercial|https://www.alkhorayef.com/|I|agri,off|farm machines
+SAU|Al Jabr Trading|https://www.kia.com/sa/|I|car|cars
+SAU|Petromin|https://www.petromin.com/|D|car,truck|oils and service
+SAU|Al Rajhi Tankers and Trailers Factory||B|trailer,truck|tankers and trailers
+SAU|Al Jabal Al Abyad Factory||B|trailer|trailers
+SAU|Alba Steel Industries||B|trailer|trailers
+SAU|Cleaning Equipment Factory||B|truck|waste and cleaning vehicles
+SAU|Al Shuhaili Metal Industries||B|trailer|trailers
+SAU|Arabian Metal Industries||B|trailer|trailers
+SAU|International Refrigerator Factory||B|truck,trailer|refrigerated bodies
+SAU|International Trailer Company||B|trailer|trailers
+SAU|Al Juaithen Group||B|trailer|trailers
+SAU|Arab Factory for Metal Products||B|trailer|trailers
+SAU|Middle East Battery Company (MEBCO)|https://www.mebco.com/|P|car,truck|batteries
+SAU|Lucid Saudi Arabia|https://www.lucidmotors.com/|V|car|electric cars
+SAU|Ceer|https://ceermotors.com/|V|car|electric cars
+SAU|Trucks Experts Trading||W|truck|diagnostics for trucks
+ISR|Colmobil|https://www.colmobil.co.il/|I|car,truck,bus|importer of Mercedes-Benz, Hyundai and Mitsubishi
+ISR|Champion Motors|https://www.championmotors.co.il/|I|car|importer of Volkswagen, Audi, Seat and Skoda
+ISR|David Lubinski Group|https://www.lubinski.co.il/|I|car,van|importer of Peugeot, Citroën and MG
+ISR|Delek Motors|https://delek-motors.co.il/|I|car|importer of Mazda, Ford and BMW
+ISR|Meir (Mayer's Cars and Trucks)|https://www.mct.co.il/|I|car,truck,bus|importer of Volvo, Honda and others
+ISR|Union Motors|https://www.toyota.co.il/|I|car|importer of Toyota
+ISR|Universal Motors Israel|https://umigroup.co.il/|I|car,truck|importer of Chevrolet, Isuzu and others
+ISR|Samelet|https://samelet.com/|I|car,truck,van|importer of Fiat, Jeep and Iveco
+ISR|Automotive Equipment (AEV)|https://www.aev.co.il/|I|car,truck,bus|importer of vehicles, trucks and buses
+ISR|Shlomo Motors|https://bydauto.co.il/|I|car,bus|importer of BYD
+ISR|Talcar|https://kia-israel.co.il/|I|car|importer of Kia
+ISR|Auto Chen||I|van|importer of Maxus
+ISR|Geo Mobility|https://www.zeekr-israel.co.il/|I|car|importer of Geely and Zeekr
+ISR|Eastern Automobile Marketing|https://www.landrover.co.il/|I|car|importer of Land Rover and Jaguar
+ISR|Orchid Sports Cars|https://www.porsche.co.il/|I|car|importer of Porsche and Bentley
+ISR|Freesbe||I|car|importer
+ISR|Taavura|https://www.taavura.com/|I|truck,trailer|importer of DAF and Kenworth trucks
+ISR|Dalhom Motors|https://www.dalhom.co.il/|I|truck,bus|importer of Foton and Temsa
+ISR|Scania Israel||I|truck,bus|trucks and buses
+ISR|Tractors and Equipment (ITE)|https://www.ite-cat.co.il/|I|off|Caterpillar machines
+ISR|Merkavim|https://www.merkavim.co.il/|B|bus|bus bodies
+ISR|Haargaz||B|bus|bus bodies
+ISR|Vulcan Batteries||P|car,truck|batteries
+ISR|Raval ACS|https://www.raval.co.il/|P|car|fuel system valves
+ISR|Ituran|https://www.ituran.com/|O|car,truck|vehicle tracking
+ISR|Powerfleet (Pointer)|https://www.powerfleet.com/|O|truck|fleet management
+ISR|Ledico|https://www.ledico.co.il/|I|car,truck|parts
+IDN|Sinar Baja Electric|https://sinarbajaelectric.com|P|car|vehicle parts
+IDN|APM Armada Autoparts|https://www.aaa.co.id|P|car|carpets and insulation, plastic parts
+IDN|APM Armada Suspension||P|car|springs
+IDN|AT Indonesia|https://at-indonesia.co.id|P|car|brake parts, engine parts, bearings
+IDN|Advics Manufacturing Indonesia|https://www.advics.co.th|P|car|brake parts
+IDN|Adyawinsa Plastics Industries|https://www.plastics.adyawinsa.com|P|car|plastic parts
+IDN|Adyawinsa Stamping Industries|https://stampingadyawinsa.com|P|car|metal parts, paints and chemicals
+IDN|Aisin Indonesia|https://www.aisinindonesia.co.id|P|car|shock absorbers, clutches
+IDN|Aisin Indonesia Automotive|https://www.aiia.co.id|P|car|pumps
+IDN|Akashi Wahana Indonesia|https://awi.co.id|P|car|axles and drive parts
+IDN|Akebono Brake Astra Indonesia|https://www.akebono-astra.co.id|P|car|brake parts
+IDN|Aneka Komkar Utama|https://www.anekakomkar.co.id|P|car,moto|rubber parts
+IDN|Anugerah Aneka Industri||P|car|radiators
+IDN|Asahimas Flat Glass|https://amfg.co.id|P|car|glass
+IDN|Asama Indonesia Manufacturing|https://www.asama.co.id|P|car|metal parts, gears and shafts
+IDN|Asano Gear Indonesia|https://www.asanogear.co.id|P|car|axles and drive parts
+IDN|Asian Isuzu Casting Center|https://www.aicc.co.id|P|car|castings
+IDN|Astemo Bekasi Manufacturing|https://www.astemo.com|P|car|shock absorbers
+IDN|Astemo Indonesia Automotive System|https://www.astemo.com|P|car|engine parts, pumps, plastic parts
+IDN|Astra Juoku Indonesia|https://astra-juoku-indonesia.com|P|car|lights
+IDN|Astra Komponen Indonesia||P|car|plastic parts, paints and chemicals
+IDN|Astra NTN Driveshaft Indonesia||P|car|axles and drive parts, gears and shafts
+IDN|Astra Nippon Gasket Indonesia|https://www.angi.co.id|P|car|gaskets and seals, metal parts
+IDN|Astra Otoparts Divisi Nusametal||P|car|frames, engine parts
+IDN|Astra Visteon Indonesia|https://www.astra-visteon.com|P|car|instruments
+IDN|Ataka Technology Indonesia||P|car|metal parts
+IDN|Autocomp Systems Indonesia|https://www.yazaki-group.com|P|car|cable harnesses
+IDN|Autokorindo Pratama|https://www.autokorindo.co.id|P|car,truck|wheels
+IDN|Autoliv Indonesia|https://www.autoliv.com|P|car|seat belts and airbags
+IDN|Automotive Fasteners Aoyama Indonesia|https://www.asj-fasteners.co.jp|P|car|bolts and fasteners
+IDN|Autoplastik Indonesia||P|car|plastic parts
+IDN|BS Indonesia||P|car|lights, mirrors
+IDN|Bando Indonesia|https://www.bandoindonesia.com|P|car|vehicle parts
+IDN|Batavia Cyclindo Industri||P|car,moto|wheels
+IDN|Bonecom Tricom|https://www.bonecomtricom.com|P|car|plastic parts
+IDN|Braja Mukti Cakra||P|car|brake parts, metal parts
+IDN|Central Motor Wheel Indonesia|https://www.cmwi.co.id|P|car|wheels
+IDN|Century Batteries Indonesia|https://www.incoe.astra.co.id|P|car|batteries
+IDN|Chemco Harapan Nusantara|https://www.chemco.co.id|P|car|wheels, brake parts, engine parts
+IDN|Chuhatsu Indonesia|https://www.chkk.co.jp|P|car,truck|leaf springs, springs, frames
+IDN|Cipta Kreasi Prima Muda||P|car|lights, mirrors
+IDN|Cipta Mandiri Wirasakti|https://www.cmw.co.id|P|car|cable harnesses
+IDN|Cipta Nissin Industries|https://www.cni.theciptagroup.co.id|P|car|exhausts
+IDN|Citra Nugerah Karya||P|car|frames, engine parts, metal parts
+IDN|Citra Plastik Makmur|https://www.citraplastik.com|P|car|plastic parts
+IDN|Denso Indonesia|https://www.denso.co.id|P|car|air conditioning
+IDN|Denso Manufacturing Indonesia||P|car|radiators, seats, fuel tanks
+IDN|Dharma Controlcable Indonesia|https://www.dharmagroup.co.id|P|car|brake parts, axles and drive parts, cable harnesses
+IDN|Dharma Electrindo Mfg|https://www.dharmagroup.co.id|P|car|cable harnesses
+IDN|Dharma Polimetal|https://www.dharmap.com|P|car,moto|vehicle parts
+IDN|Dharma Precision Parts|https://www.dharmagroup.co.id|P|car,moto|engine parts, rubber parts
+IDN|Dharmesta Swasti Mandiri||P|car|carpets and insulation
+IDN|Dian Raya Cipta|https://www.dianrayacipta.com|P|car|metal parts
+IDN|Dinamikajaya Bumipersada|https://www.adr-group.com|P|car|vehicle parts
+IDN|Dinar Makmur|https://www.dinarmakmur.com|P|car|plastic parts
+IDN|Duta Nichirindo Pratama|https://www.dnp.co.id|P|car|filters
+IDN|EDS Manufacturing Indonesia|https://www.pemi.co.id|P|car|cable harnesses
+IDN|Edico Utama|https://www.teikin.com|P|car|engine parts
+IDN|Ekamitra Jayatama||P|car|lights, metal parts, plastic parts
+IDN|Enkei Indonesia||P|car,moto|wheels, engine parts
+IDN|Eran Teknikatama|https://www.eranteknikatama.com|P|car|springs, mirrors, rubber parts
+IDN|Excel Metal Industry||P|car|wheels
+IDN|Exedy Manufacturing Indonesia|https://www.exedy.com|P|car|clutches
+IDN|Exedy Prima Indonesia|http://www.indoprima-group.com|P|car|clutches
+IDN|FSCM Manufacturing Indonesia|https://www.fscm.co.id|P|car,moto|filters
+IDN|FTS Automotive Indonesia|https://www.fts.co.id|P|car|engine parts, fuel tanks
+IDN|Federal Izumi Manufacturing|https://www.fim.co.id|P|car|engine parts
+IDN|Federal Nittan Industries|https://www.federalnittan.com|P|car|engine parts
+IDN|Frina Lestari Nusantara||P|car|plastic parts
+IDN|Fuboru Indonesia|https://www.fuboru.co.id|P|car|brake parts, filters, gaskets and seals
+IDN|Fuji Kinzoku Indonesia|https://www.fuji-kinzoku.co.jp|P|car,truck|spark plugs, hoses and tubes
+IDN|Fuji Oozx Indonesia||P|car|engine parts
+IDN|Fuji Seat Indonesia|https://www.fujiseat.co.id|P|car|seats, metal parts, plastic parts
+IDN|GS Battery|https://www.gs.astra.co.id|P|car|batteries
+IDN|Garuda Metal Utama|https://www.garudametalutama.co.id|P|car|springs, brake parts, hoses and tubes
+IDN|Garuda Metalindo|https://www.garudametalindo.com|P|car|bolts and fasteners
+IDN|Gemala Kempa Daya|https://www.igpgroup.astra.co.id|P|car,truck|frames, metal parts
+IDN|Grafindo Mitrasemesta|https://www.grafindomitrasemesta.com|P|car,moto|vehicle parts
+IDN|H-One Kogi Prima Auto Technologies Indonesia|https://www.hkpati.co.id|P|car|castings, metal parts
+IDN|Hamaden Indonesia Mfg||P|car|electrical parts
+IDN|Hi-lex Indonesia||P|car|control cables
+IDN|Hydraxle Perkasa|https://www.smsm.co.id|B|truck|truck bodies
+IDN|INDONESIA KOITO||P|car,moto|lights
+IDN|IRC Inoac Indonesia|https://www.ircinoac.co.id|P|car|rubber parts, plastic parts
+IDN|Ihara Manufacturing Indonesia|https://www.iharamfg.co.jp|P|car|engine parts, pumps
+IDN|Indomatsumoto Press & Dies Industries||P|car|metal parts
+IDN|Indonesia Nippon Seiki|https://www.ins.co.id|P|car|instruments
+IDN|Indonesia Stanley Electric|https://www.stanley-electric.com|P|car|lights
+IDN|Indonesia Steel Tube Works|https://www.istw.co.id|P|car|hoses and tubes
+IDN|Indoprima Gemilang|https://www.indoprimagemilang.com|P|car|brake parts, cable harnesses, gaskets and seals
+IDN|Indosafety Sentosa Industry|https://www.indosafety.co.id|P|car|seats
+IDN|Indoseiki Metalutama|https://www.indoseiki.com|P|car,truck|bolts and fasteners
+IDN|Indospring|https://www.indospring.co.id|P|car,truck|leaf springs, springs, bolts and fasteners
+IDN|Indowire Prima Industrindo||P|car|hoses and tubes
+IDN|Ingress Industrial Indonesia|https://www.ingresscorp.co.my|P|car,truck|metal parts
+IDN|Ingress Malindo Ventures|https://www.ingressmalindo.co.id|P|car|vehicle parts
+IDN|Inkoasku|https://www.pakoakuina.com|P|car|wheels
+IDN|Inoac Polytechno Indonesia||P|car|seats, gaskets and seals
+IDN|Interglobal Electric Parts||P|car|electrical parts
+IDN|Inti Ganda Perdana|https://www.igpgroup.astra.co.id|P|car,truck|axles and drive parts, gears and shafts
+IDN|Inti Pantja Press Industri|https://www.appi-asmo3.com|P|car,truck|frames, metal parts
+IDN|Inti Polymetal||P|car|fuel tanks
+IDN|Ionuda||P|car|shock absorbers, exhausts
+IDN|Iron Wire Works Indonesia|https://www.ironwireworkindonesia.web|P|car|vehicle parts
+IDN|Itokin Indonesia||P|car|vehicle parts
+IDN|Jidosha Buhin Indonesia||P|car|axles and drive parts, gears and shafts
+IDN|Jimco Sukses Indonesia|https://www.jimco.co.id|P|car|filters
+IDN|Joyson Safety Systems Indonesia|https://www1.joysonsafety.com|P|car|seat belts and airbags
+IDN|Karya Bahana Berlian||P|car|seats
+IDN|Kawasaki Motor Indonesia|https://www.kawasaki-motor.co.id|V|moto|motorcycles
+IDN|Kayaba Indonesia|https://www.kyb-astra.com|P|car,moto|shock absorbers
+IDN|Kompindo Wiratama|https://www.kompindowiratama.com|P|car,moto|shock absorbers, seat belts and airbags, wipers
+IDN|Kotobukiya Indo Classsic Indonesia||P|car|vehicle parts
+IDN|Koyama Indonesia|https://www.koyama-seiki.co.jp|P|car|electrical parts, spark plugs, gears and shafts
+IDN|Koza Presisi Indonesia||P|car|frames, engine parts
+IDN|MK Prima Indonesia||P|car|brake parts
+IDN|Mada Wikri Tunggal|https://www.mwtpart.co.id|P|car|metal parts, plastic parts
+IDN|Mahle Indonesia|https://mahle.com|P|car|vehicle parts
+IDN|Maruhachi Indonesia||P|car|plastic parts, paints and chemicals
+IDN|Matsuo Precision Indonesia||P|car,moto|metal parts, plastic parts
+IDN|Mega Pratama Ferindo|https://www.garudametalindo.co.id|P|car|vehicle parts
+IDN|Megatama Spring|https://www.megatamaspring.co.id|P|car|springs
+IDN|Meiwa Kogyo Indonesia||P|car,moto|vehicle parts
+IDN|Menara Terus Makmur|https://www.mtm.astra.co.id|P|car|electrical parts, forged parts
+IDN|Metalart Astra Indonesia||P|car|axles and drive parts, engine parts, forged parts
+IDN|Metindo Era Sakti||P|car,moto|metal parts
+IDN|Minda Automotive Indonesia|https://www.minda.co.id|P|car,moto|electrical parts
+IDN|Mitrametal Perkasa|https://www.mitrametal.co.id|P|car|brake parts, castings, metal parts
+IDN|Mitsuba Automotive Parts Indonesia|https://www.mitsuba.co.jp|P|car|electrical parts, wipers
+IDN|Mitsuba Indonesia||P|car|pumps, electrical parts, wipers
+IDN|Mitsubishi Electric Automotive Indonesia|https://www.mitsubishielectric-mobility.com|P|car|electrical parts
+IDN|Mitsubishi Krama Yudha Motor & Mfg|https://www.ptmkm.co.id|P|car|axles and drive parts, engine parts
+IDN|Morita Tjokro Gearindo||P|car|gears and shafts
+IDN|Muarateweh Spring||P|car,truck|leaf springs, springs
+IDN|Multi Pratama Interbuana Indonesia||P|car|plastic parts
+IDN|Multi Prima Sejahtera||P|car|spark plugs
+IDN|Multi Usage Indonesia|https://www.ptmui.co.id|P|car|vehicle parts
+IDN|Musashi Auto Parts Indonesia|https://www.musashi.co.id|P|car,moto|engine parts, gears and shafts
+IDN|NHK Precision Parts Indonesia|https://nppi.co.id|P|car|brake parts
+IDN|Namicoh Indonesia Component||P|car|vehicle parts
+IDN|Nandya Karya Perkasa||P|car|radiators, metal parts, plastic parts
+IDN|Narumi Manufacturing Indonesia||P|car|vehicle parts
+IDN|Nichirin Indonesia||P|car,moto|brake parts, hoses and tubes
+IDN|Nihon Seiki Indonesia|https://www.nihonseiki-id.co.id|P|car|seats, engine parts, gaskets and seals
+IDN|Nikko Cahaya Electric|https://www.nikkocahaya.com|P|car|electrical parts
+IDN|Nishikawa Karya Indonesia|https://www.nishikawa-rbr.co.jp|P|car|vehicle parts
+IDN|Niterra Mobility Indonesia|https://www.ngkbusi.com|P|car|spark plugs, forged parts, metal parts
+IDN|Nusa Keihin Indonesia||P|car|castings, metal parts
+IDN|Nusa Toyotetsu|https://www.ntc.co.id|P|car|metal parts
+IDN|Nusantara Parkerizing|https://www.parkerizing.co.id|P|car|paints and chemicals
+IDN|Pakarti Riken Indonesia|https://www.parin.co.id|P|car|castings
+IDN|Pakoakuina|https://www.pakoakuina.com|P|car,moto|wheels
+IDN|Panata Jaya Mandiri|https://www.adr-group.com|P|car,truck|filters
+IDN|Parker Metal Treatment Indonesia|https://www.pmti.com|P|car,moto|vehicle parts
+IDN|Partuni Perdana|https://www.turbogasket.com|P|car,moto|gaskets and seals
+IDN|Pema Meta Presindo||P|car|fuel tanks, metal parts
+IDN|Piolax Indonesia|https://www.piolax.co.jp|P|car|springs, lights, engine parts
+IDN|Pong Codan Indonesia|https://www.pongcodan-id.com|P|car|rubber parts
+IDN|Pricol Surya|https://www.pricol.com|P|car|pumps, instruments
+IDN|Prima Bhakti Idaman||P|car|wheels
+IDN|Progress Toyo Indonesia||P|car,moto|mirrors
+IDN|Rachmat Perdana Adhimetal|https://www.rachmatperdana.co.id|P|car|vehicle parts
+IDN|Resin Plating Technology|https://www.rptech.co.id|P|car|plastic parts, paints and chemicals
+IDN|Rizki Asa Buana|https://www.rizkiasabuana.co.id|P|car|vehicle parts
+IDN|SKF Indonesia|https://www.skf.com|P|car|bearings
+IDN|Saga Hikari Teknindo Sejati|https://www.sagateknindo.co.id|P|car|bolts and fasteners
+IDN|Sanden Indonesia|https://www.sanden.co.id|P|car|air conditioning
+IDN|Sankei Dharma Indonesia|https://www.dharmagroup.co.id|P|car|exhausts
+IDN|Sannohashi Manufacturing Indonesia|https://www.sannohashi.co.jp|P|car|axles and drive parts, bolts and fasteners
+IDN|Sanoh Indonesia||P|car|brake parts, hoses and tubes
+IDN|Selamat Sempurna|https://www.smsm.co.id|P|car|filters, radiators
+IDN|Sinar Alumsarana|https://www.sinalum.com|P|car|axles and drive parts, frames, engine parts
+IDN|Srirejeki Perdana Steel|https://www.pipasps.co.id|P|car|hoses and tubes
+IDN|Sugity Creative||P|car|plastic parts
+IDN|Sumi Indo Wiring Systems||P|car|cable harnesses
+IDN|Sumiden Serasi Wire Products|https://www.sumiden-indonesia.com|P|car|spring wire, springs
+IDN|Sumiden Sintered Components Indonesia|https://www.sumitomoelectric.com|P|car|vehicle parts
+IDN|Summit Adyawinsa Indonesia|https://www.summitadyawinsa.co.id|P|car|metal parts
+IDN|Sungwoo Indonesia||P|car|seat belts and airbags
+IDN|Systema Precision||P|car|vehicle parts
+IDN|TD Automotive Compressor Indonesia|https://www.tacindonesia.id|P|car|clutches, air conditioning, metal parts
+IDN|TT Metals Indonesia||P|car|vehicle parts
+IDN|Takagi Sari Multi Utama|https://www.tsmu.co.id|P|car|plastic parts, paints and chemicals
+IDN|Three Star Indonesia||P|car|radiators
+IDN|Tjforge Indonesia|https://www.tjforge.co.id|P|car|forged parts, castings
+IDN|Tokai Rubber Auto Hose Indonesia|https://www.sumitomoriko.co.jp|P|car|hoses and tubes, rubber parts, plastic parts
+IDN|Tokai Toyota Auto Body Extrusion||P|car|rubber parts, plastic parts
+IDN|Tokyo Radiator Selamat Sempurna||P|car|radiators
+IDN|Topy Palingda Manufacturing Indonesia|https://www.topy.co.jp|P|car,truck|wheels
+IDN|Toyo Denso Indonesia|https://www.toyo-denso.co.jp|P|car|electrical parts
+IDN|Toyo Seal Indonesia||P|car|gaskets and seals, rubber parts
+IDN|Toyoda Gosei Indonesia||P|car|seat belts and airbags
+IDN|Toyota Boshuku Indonesia|https://www.tbina.co.id|P|car|seats, engine parts, carpets and insulation
+IDN|Toyota Motor Manufacturing Indonesia|https://www.toyota.co.id|V|car|cars and engines
+IDN|Tri Mega Baterindo|https://www.mcbatt.com|P|car|batteries
+IDN|Trimitra Baterai Prakasa|https://www.trimitra-baterai.co.id|P|car|batteries
+IDN|Trimitra Chitrahasta|https://www.pttrimitra.com|P|car|metal parts
+IDN|Tuffindo Nittoku Autoneum||P|car|carpets and insulation
+IDN|Univance Indonesia|https://www.unv.co.jp|P|car|gears and shafts
+IDN|Usra Tampi Indonesia||P|car|plastic parts
+IDN|Velasto Indonesia|https://www.velasto-indonesia.com|P|car|vehicle parts
+IDN|Waja Kamajaya Sentosa|https://www.wajakamajayasentosa.id|P|car|metal parts
+IDN|Wanaraja Putra Perkasa||P|car,moto|paints and chemicals
+IDN|Werate Jaya Ind|https://www.werate.co.id|P|car|plastic parts
+IDN|Wijaya Karya Industri & Konstruksi|https://www.wikaikon.co.id|P|car|castings, metal parts, plastic parts
+IDN|Y-TEC Autoparts Indonesia|http://www.y-tec.co.id|P|car|shock absorbers, engine parts, hoses and tubes
+IDN|Yamatogomu Indonesia|https://www.yamatogomu.co.id|P|car|gaskets and seals, hoses and tubes, rubber parts
+IDN|Yoska Prima Inti||P|car|vehicle parts
+IDN|Yuasa Battery Indonesia|https://www.yuasabattery.co.id|P|car,moto|batteries
+IDN|Yutaka Manufacturing Indonesia|https://www.yutaka.co.id|P|car,moto|brake parts, exhausts
+IDN|Global Buana Abadi|https://www.unionproguard.com|P|car|filters
+MYS|APM Auto Electrics|https://www.apm.com.my|P|car|radiators, electrical parts, wipers
+MYS|APM Engineering & Research|https://www.apm.com.my/engineering-research.html|P|car,truck|springs, shock absorbers, seats
+MYS|Aptiv Malaysia|https://www.delphi.com|P|car|cable harnesses
+MYS|Asahi Suspension Parts Corporation|https://www.asahisuspension.com|P|car|axles and drive parts, forged parts, gears and shafts
+MYS|Asian Resinated Felt Technology|https://www.arfsb.com.my|P|car|carpets and insulation
+MYS|Auto Global Parts Industries|https://www.newhoongfatt.com.my|P|car|metal parts, plastic parts
+MYS|Auto Parts Manufacturers Co|https://www.apm.com.my|P|car|seats
+MYS|Autoliv Hirotako Safety|https://www.autoliv.com|P|car|seat belts and airbags, seats
+MYS|Automotive Industries|https://www.aisb.com.my|P|car,truck|axles and drive parts, batteries, lights
+MYS|Azman Hamzah Plastik|https://www.ahpsb.com|P|car|vehicle parts
+MYS|Bloxwich|https://www.bloxwich.com.my|P|car|vehicle parts
+MYS|C.S Yap Engineering|https://www.csyap.com.my|P|car|air conditioning
+MYS|Chemtube|https://www.chemtube.com|P|car|brake parts, clutches, hoses and tubes
+MYS|Comfyseat Industries|https://www.comfyseat.net|P|car,truck|seats
+MYS|Continental Tyre PJ Malaysia|https://www.continental-tires.com|P|car,truck|lights, tyres
+MYS|Cooltec Industries|https://www.cooltecindustries.com|P|car|air conditioning, gaskets and seals, rubber parts
+MYS|Delloyd Industries|https://www.delloyd.com|P|car|radiators, lights, mirrors
+MYS|Delloyd R&D|https://www.delloyd.com|P|car|lights, mirrors, plastic parts
+MYS|Denso (Malaysia)|https://www.denso.com.my|P|car|radiators, air conditioning, electrical parts
+MYS|Fudex Rubber Products|https://www.fudex.com.my|P|car|radiators, hoses and tubes, rubber parts
+MYS|Furniweb Safety Webbing|https://www.furniweb.com.my|P|car|cable harnesses, seat belts and airbags, seats
+MYS|Ganda Maju Industries|https://www.gandamaju.com|P|car|lights
+MYS|Goodyear Malaysia|https://www.goodyear.com|P|car,truck|tyres
+MYS|Grand Carpet Industries|https://www.smis.com.my|P|car|carpets and insulation, plastic parts
+MYS|HICOM-Teck See Manufacturing Malaysia|https://www.hicomtecksee.com.my|P|car|plastic parts
+MYS|Hirotako Acoustics|https://www.mbmr.com.my|P|car|metal parts
+MYS|J. K. Wire Harness|https://www.jkwh.com.my|P|car|cable harnesses
+MYS|Kumpulan Jebco|https://www.kumpulanjebco.com|P|car|shock absorbers, axles and drive parts, engine parts
+MYS|LSF Technology|https://www.lsftechnology.com|P|car|castings
+MYS|Malaysian Sheet Glass|https://www.nsg.com|P|car|glass
+MYS|Manchu Spring|https://www.manchusb.com.my|P|car|springs, brake parts, clutches
+MYS|Marelli Automotive Lighting|https://www.al-lighting.com|P|car|lights
+MYS|MJ Manufacturing Industries|https://www.newhoongfatt.com.my|P|car|metal parts, plastic parts
+MYS|Niterra Malaysia|https://www.ngk.com.my|P|car|spark plugs
+MYS|NP Leakless|https://www.npgasket.com|P|car,moto|gaskets and seals
+MYS|Oriental Metal Industries|https://www.mbmr.com.my|P|car|wheels, tyres
+MYS|Paragon Car Carpets & Components|https://www.paragon.com.my|P|car|carpets and insulation, plastic parts
+MYS|Pecca Leather|https://www.peccaleather.com|P|car|seats
+MYS|Pong Codan Rubber|https://www.pongcodan.com|P|car|hoses and tubes, rubber parts
+MYS|Power Steel & Electro Plating Works|https://www.psep.com.my|P|car|bolts and fasteners
+MYS|Proreka|https://www.proreka.com|P|car|lights, plastic parts
+MYS|Rovski Industries|https://www.rovski.com.my|P|car|axles and drive parts, glass, gaskets and seals
+MYS|Sanyco Grand Industries|https://www.sgisb.com|P|car|brake parts, clutches, castings
+MYS|Sapura Industrial|https://www.sapuraindustrial.com.my|P|car|springs, frames, engine parts
+MYS|Sime Kansai Paints|https://www.kansai.co.jp|P|car|paints and chemicals
+MYS|Sri Kota Rubber Manufacturing|https://www.srikota.com|P|car|glass, plastic parts
+MYS|Sugihara Grand Industries|https://www.gcisb.com|P|car,truck|carpets and insulation, plastic parts
+MYS|Sumitomo Electric Sintered Components|https://www.sesc.com.my|P|car|metal parts
+MYS|TCM Stamping Products|https://www.tcmstamping.com.my|P|car|vehicle parts
+MYS|Titan Metal Works|https://www.titanmetal.com.my|P|car|frames, seats, glass
+MYS|Tomcare Resources|https://www.tomcare.com.my|P|car|plastic parts
+MYS|Unex Industries|https://www.unex.com.my|P|car|wipers
+MYS|United Vehicles Industries|https://www.uisb.com|P|car|fuel tanks, metal parts
+MYS|Dongfeng Commercial Vehicle (Malaysia)||I|truck|trucks
+MYS|Handal BCM||I|truck|trucks
+MYS|HS Hohan Commercial Vehicles||I|truck|trucks
+MYS|JAC Auto (Malaysia)||I|truck|trucks
+MYS|N.B. Heavy Industries||I|truck|trucks
+MYS|R & A Commercial Vehicles||I|truck|trucks
+MYS|Sino Mobile and Heavy Equipment||I|truck|trucks
+MYS|Trucknet Machinery Trading||I|truck|trucks
+MYS|Angka-Tan Motor||I|truck|trucks
+MYS|TQ Manufacturing||I|truck|trucks
+MYS|Berjaya Assembly||I|car|cars
+MYS|Cycle & Carriage Bintang||I|car|cars
+MYS|Daihatsu Malaysia||I|car|cars
+MYS|Mitsubishi Motors Malaysia||I|car|cars
+MYS|Stellantis Gurun (Malaysia)||I|car|cars
+MYS|Volkswagen Passenger Cars Malaysia||I|car|cars
+MYS|BMW Malaysia||I|car|cars
+MYS|Volvo Car Malaysia||I|car|cars
+MYS|Motor Image Malaysia||I|car|cars
+MYS|Hyundai Motor Malaysia||I|car|cars
+MYS|SAIC Motor Malaysia||I|car|cars
+MYS|BYD Malaysia||I|car|cars
+MYS|Chery Corporate Malaysia||I|car|cars
+THA|Aisin Takaoka Asia||P|car|vehicle parts
+THA|Central Motorwheel (Thailand)||P|car|vehicle parts
+THA|CH.Auto Parts||P|car|vehicle parts
+THA|Thai Radiator Manufacturing||P|car,truck|radiators
+THA|Wichien Dynamic Industry||P|car|vehicle parts
+THA|Mahle Siam Filter Systems||P|car,truck|filters
+THA|Siam Toyota Manufacturing||P|car|vehicle parts
+THA|Nissan Powertrain (Thailand)||P|car|vehicle parts
+THA|T.Krungthai Industries||P|car|vehicle parts
+THA|SNN Tools & Dies||P|car|vehicle parts
+THA|Sathien Plastic & Fiber||P|car|plastic parts
+THA|Siam Senator||P|car|vehicle parts
+THA|B.T. Engineering||P|car|vehicle parts
+THA|Thai international Die Making||P|car|vehicle parts
+THA|Yachiyoda Alloy Wheel||P|car|wheels
+THA|Aoyama Thai||P|car|vehicle parts
+THA|Yamaha Motor Parts Manufacturing (Thailand)||P|car|vehicle parts
+THA|Siam Furukawa||P|car|vehicle parts
+THA|Daisin||P|car|vehicle parts
+THA|FMP Group (Thailand)||P|car|vehicle parts
+THA|Musashi Auto Parts||P|car|vehicle parts
+THA|Michelin Siam||P|car,truck|tyres
+THA|C.V.S. Industry||P|car|vehicle parts
+THA|Union Nifco||P|car|vehicle parts
+THA|Mahajak Autoparts||P|car|vehicle parts
+THA|U.M.C. Die Casting||P|car|castings
+THA|S.Y.S. Metal Products||P|car|metal parts
+THA|Wisdom Auto Parts||P|car|vehicle parts
+THA|Bangkok Metal Works||P|car|metal parts
+THA|Bangkok diecasting and Injection||P|car|castings, plastic parts
+THA|Nichirin (Thailand)||P|car|vehicle parts
+THA|Thai Summit Harness||P|car|vehicle parts
+THA|The Century Plastic||P|car|plastic parts
+THA|Keihin Metal (Thailand)||P|car|metal parts
+THA|N.Y.C. Industry||P|car|vehicle parts
+THA|STD Production||P|car|vehicle parts
+THA|S.P. Metal Part||P|car|metal parts
+THA|Charoenlap Autopart||P|car|vehicle parts
+THA|Thai Chanathron Industry||P|car|vehicle parts
+THA|FCC (Thailand)||P|car|vehicle parts
+THA|CH. Radiators||P|car,truck|radiators
+THA|Thai Nippon Seiki||P|car|vehicle parts
+THA|Tanaka Precision (Thailand)||P|car|vehicle parts
+THA|Atsumitec (Thailand)||P|car|vehicle parts
+THA|Thai Summit Gold Press||P|car|metal parts
+THA|Thongchai Industries||P|car|vehicle parts
+THA|Transtec Industry||P|car|vehicle parts
+THA|Srithai Auto Seats Industry||P|car|seats
+THA|AGC Automotive (Thailand)||P|car|vehicle parts
+THA|Sriborisuth Industrial||P|car|vehicle parts
+THA|Siam Ebisu||P|car|vehicle parts
+THA|Nitto Matex (Thailand)||P|car|vehicle parts
+THA|Thai Summit Autoparts Industry||P|car|vehicle parts
+THA|Summit Auto Body Industry||P|car|vehicle parts
+THA|Magna Automotive (Thailand)||P|car|vehicle parts
+THA|OP Mobility C-Power (Thailand)||P|car|vehicle parts
+THA|Ogawa Asia||P|car|vehicle parts
+THA|Pongpara Codan Polymer||P|car|vehicle parts
+THA|Astemo Asia||P|car|vehicle parts
+THA|Robert Bosch Automotive Technologies (Thailand)||P|car,truck|vehicle parts
+THA|C.Q.S.Precision Die Casting||P|car|castings
+THA|Allison Transmission (Thailand)||P|car,truck|automatic gearboxes
+ARE|AutoZone UAE - AutoZone Assembling|https://autozoneuae.com|V|car|armoured and special vehicles
+ARE|Devel Motors|http://develmotors.com/|V|car|sports cars
+IDN|Gajah Tunggal|http://www.gt-tires.com|P|car,truck,moto|tyres
+IDN|Mercedes-Benz Distribution Indonesia|https://www.mercedes-benz.co.id/|I|car|cars
+IDN|PT Asean Motor International|https://htmmotorcycle.co.id/|V|moto|motorcycles
+IDN|Tunas Ridean|http://www.tunasgroup.com|D|car,moto|dealer
+ISR|Adasky|https://www.adasky.com/|P|car|thermal cameras
+ISR|Arbe Robotics|https://arberobotics.com/|P|car,truck|radar
+ISR|Foresight automotive|http://www.foresightauto.com/|P|car|cameras for driver assistance
+ISR|Innoviz Technologies|https://innoviz.tech/|P|car|lidar sensors
+ISR|Mobileye|https://www.mobileye.com|P|car,truck,bus|driver assistance and self-driving
+MYS|Spanco|https://www.spanco.com.my/|O|car|vehicle fleets of the government
+MYS|Swedish Motor Assemblies|http://www.volvocars.com/my/Pages/default.aspx|V|car,truck|assembly of Volvo vehicles
+PHL|ACMobility|https://www.acmobility.ph/|I|car|importer and dealer
+SAU|Al Tadrea Manufacturing Company|https://altadrea.com/|V|off,truck|armoured vehicles
+THA|Isuzu Motors (Thailand)|https://www.isuzu.co.th/index.php|V|truck,van|trucks and pick-ups
+THA|Panus Assembly|http://www.panus.co.th|B|trailer,truck|trailers and special vehicles
+VNM|Thaco Industries|https://thacoindustries.com/en/|P|truck,trailer,car|trailers and vehicle parts
+VNM|VinFast|https://vinfastauto.com/|V|car,bus,moto|electric cars, buses and motorcycles

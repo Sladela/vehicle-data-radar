@@ -396,3 +396,14 @@ Hidria|Slovenia|Parts and systems|https://www.hidria.com/|https://www.hidria.com
 Elaphe|Slovenia|Parts and systems|https://in-wheel.com/en/|-|Elaphe in-wheel
 TPV|Slovenia|Parts and systems|https://www.tpv.si/|-|TPV Automotive
 Dinex|Latvia|Parts and systems|https://www.dinex.net/|https://www.dinex.net/news-archive/|Dinex exhaust
+AAPICO Hitech|Thailand|Parts and systems|https://www.aapico.com/|https://www.aapico.com/news|AAPICO
+Cho Thavee|Thailand|Trucks and buses|https://cho.co.th/|-|Cho Thavee
+United Tractors|Indonesia|Farm and building machines|https://www.unitedtractors.com/|-|United Tractors
+Astra Otoparts|Indonesia|Distributors|https://www.astra-otoparts.com/|-|Astra Otoparts
+Hino Indonesia|Indonesia|Trucks and buses|https://www.hino.co.id/|https://www.hino.co.id/news|Hino Indonesia
+GAIKINDO|Indonesia|Cars|https://www.gaikindo.or.id/|-|Gaikindo
+VinFast|Vietnam|Cars|https://vinfastauto.com/|-|VinFast
+CAMPI|Philippines|Cars|https://campiauto.org/|https://campiauto.org/category/news/|Chamber of Automotive Manufacturers of the Philippines
+Ceer|Saudi Arabia|Cars|https://ceermotors.com/|-|Ceer Motors
+Mobileye|Israel|Parts and systems|https://www.mobileye.com/|https://www.mobileye.com/news/|Mobileye
+Innoviz|Israel|Parts and systems|https://innoviz.tech/|-|Innoviz
