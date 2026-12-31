@@ -31,7 +31,7 @@ B=r'''
 <main><div class="band"><div class="in">
   <h2 id="title">Loading the trade fairs…</h2>
   <div class="kd" id="kd" role="group" aria-label="Type of vehicle"></div>
-  <div class="tools"><label>Country<select id="cc"><option value="">All countries</option></select></label><label>Fair, city or word<input id="q" type="text" placeholder="e.g. parts, Paris" autocomplete="off"></label></div>
+  <div class="tools"><label>Country<select id="cc" data-country><option value="">All countries</option></select></label><label>Fair, city or word<input id="q" type="text" placeholder="e.g. parts, Paris" autocomplete="off"></label></div>
   <ul class="fc" id="out" aria-live="polite"></ul><div class="wait" id="no" hidden></div>
   <p class="note">Check the dates with the organiser before you travel.</p>
 </div></div></main>

@@ -9,10 +9,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=60bbcd61">
+<link rel="stylesheet" href="style.css?v=f090d2a3">
 </head>
 <body>
-<nav aria-label="Tools"><div><a href="index.html">Vehicle Data Radar</a><a class="home" href="index.html">Home</a><a href="news.html">Industry news</a><a href="fairs.html">Trade fairs</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="cross.html">Part numbers</a><a href="registrations.html" aria-current="page">Registrations</a><a href="industry.html">Industry directory</a><a href="workshops.html">Workshops</a></div></nav>
+<nav aria-label="Tools"><div><a href="index.html">Vehicle Data Radar</a><a href="news.html">Industry news</a><a href="fairs.html">Trade fairs</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="cross.html">Part numbers</a><a href="registrations.html" aria-current="page">Registrations</a><a href="industry.html">Industry directory</a><a href="workshops.html">Workshops</a></div></nav>
 <style>
 .kinds{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 .kinds button{border:1.5px solid #ffffffa0;background:none;color:#fff;border-radius:8px;min-height:44px;padding:0 14px;font-weight:500}
@@ -46,6 +46,7 @@ details{margin-top:18px}summary{cursor:pointer;color:var(--link);min-height:44px
 </style>
 <main class="band"><div class="in">
   <div class="tools">
+    <label>Country<select id="gc" data-country><option value="">Choose a country</option></select></label>
     <label>Show<select id="metric"><option value="share">Battery electric share</option><option value="total">Number of vehicles</option><option value="rate">Per 1,000 people</option><option value="change">Change in one year</option></select></label>
     <label>Year<select id="year"></select></label>
   </div>
@@ -100,6 +101,7 @@ function setKind(k, push) {
   for (const b of $("kinds").children) b.setAttribute("aria-pressed", b.dataset.k === k);
   $("metric").options[0].disabled = plain; if (plain && $("metric").value === "share") $("metric").value = "total";
   $("year").replaceChildren(...ys.slice().reverse().map(y => new Option(y, y))); if (ys.includes(old)) $("year").value = old;
+  if ($("gc").options.length < 2) $("gc").insertAdjacentHTML("beforeend", Object.entries(names).sort((a,b)=>a[1].localeCompare(b[1])).map(([k,n])=>`<option value="${esc(k)}">${esc(n)}</option>`).join(""));
   if (push) history.replaceState(null, "", "#"+k); draw();
 }
 function draw() {
@@ -144,6 +146,7 @@ function mix(y) {
     return `<section>${esc(names[g])}<div>${parts.filter(p => p[1]/sum > .001).map(([f, v]) => { seen.add(f[0]); const s = v/sum*100; return `<span title="${f[2]}: ${s.toFixed(1)}%" style="--w:${s}%;--c:${f[3]};--t:${f[4]};--n:light-dark(#d3d8df,#33435e)">${s >= 9 ? Math.round(s)+"%" : ""}</span>`; }).join("")}</div></section>`; }).join("");
   $("key").innerHTML = FUEL.filter(f => seen.has(f[0])).map(f => `<span><i style="--c:${f[3]};--n:light-dark(#d3d8df,#33435e)"></i>${f[2]}</span>`).join("");
 }
+$("gc").onchange = () => { const g = $("gc").value; if (g && !chosen.includes(g)) { if (chosen.length > 3) chosen.shift(); chosen.push(g); draw(); } };
 $("rank").onclick = ev => { const g = ev.target.closest("button")?.dataset.g; if (!g) return; if (chosen.includes(g)) { if (chosen.length > 1) chosen = chosen.filter(x => x !== g); } else { if (chosen.length > 3) chosen.shift(); chosen.push(g); } draw(); $("rank").querySelector(`[data-g="${g}"]`)?.focus(); };
 $("all").onclick = () => { open = !open; draw(); }; $("metric").onchange = $("year").onchange = draw;
 const get = f => fetch("data/registrations/"+f+".json").then(r => { if (!r.ok) throw Error(r.status); return r.json(); });
@@ -156,5 +159,6 @@ Promise.all([get("registrations"), get("countries"), get("about")]).then(([r, c,
 }).catch(() => { $("find").textContent = "The data could not be loaded. Check your connection and reload the page."; });
 }
 </script>
+<script src="country.js?v=dae3975a"></script>
 <!--count--><script>window.goatcounter={path:()=>location.pathname}</script><script data-goatcounter="https://opendatatools.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><!--/count--></body>
 </html>

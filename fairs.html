@@ -9,10 +9,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=60bbcd61">
+<link rel="stylesheet" href="style.css?v=f090d2a3">
 </head>
 <body>
-<nav aria-label="Tools"><div><a href="index.html">Vehicle Data Radar</a><a class="home" href="index.html">Home</a><a href="news.html">Industry news</a><a href="fairs.html" aria-current="page">Trade fairs</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="cross.html">Part numbers</a><a href="registrations.html">Registrations</a><a href="industry.html">Industry directory</a><a href="workshops.html">Workshops</a></div></nav>
+<nav aria-label="Tools"><div><a href="index.html">Vehicle Data Radar</a><a href="news.html">Industry news</a><a href="fairs.html" aria-current="page">Trade fairs</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="cross.html">Part numbers</a><a href="registrations.html">Registrations</a><a href="industry.html">Industry directory</a><a href="workshops.html">Workshops</a></div></nav>
 <style>
 .ms{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px;margin-top:26px}
 .ms button{border:0;border-radius:12px;background:#ffffff1c;color:#fff;min-height:74px;padding:8px 4px;font:700 25px/1 "Barlow Condensed","Arial Narrow",Arial,sans-serif;display:grid;place-content:center;gap:5px}
@@ -40,7 +40,7 @@
 <main><div class="band"><div class="in">
   <h2 id="title">Loading the trade fairs…</h2>
   <div class="kd" id="kd" role="group" aria-label="Type of vehicle"></div>
-  <div class="tools"><label>Country<select id="cc"><option value="">All countries</option></select></label><label>Fair, city or word<input id="q" type="text" placeholder="e.g. parts, Paris" autocomplete="off"></label></div>
+  <div class="tools"><label>Country<select id="cc" data-country><option value="">All countries</option></select></label><label>Fair, city or word<input id="q" type="text" placeholder="e.g. parts, Paris" autocomplete="off"></label></div>
   <ul class="fc" id="out" aria-live="polite"></ul><div class="wait" id="no" hidden></div>
   <p class="note">Check the dates with the organiser before you travel.</p>
 </div></div></main>
@@ -67,5 +67,6 @@ fetch('data/industry/fairs.json').then(r=>{if(!r.ok)throw 0;return r.json()}).th
   $('cc').insertAdjacentHTML('beforeend',[...new Set(F.map(x=>x[0]))].sort().map(c=>`<option value="${E(c)}">${E(sh(c))}</option>`).join(''));draw()}).catch(()=>{$('title').textContent='The trade fairs did not load. Open the page again.'});
 }
 </script>
+<script src="country.js?v=dae3975a"></script>
 <!--count--><script>window.goatcounter={path:()=>location.pathname}</script><script data-goatcounter="https://opendatatools.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><!--/count--></body>
 </html>

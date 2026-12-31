@@ -9,10 +9,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=60bbcd61">
+<link rel="stylesheet" href="style.css?v=f090d2a3">
 </head>
 <body>
-<nav aria-label="Tools"><div><a href="index.html">Vehicle Data Radar</a><a class="home" href="index.html">Home</a><a href="news.html">Industry news</a><a href="fairs.html">Trade fairs</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="cross.html">Part numbers</a><a href="registrations.html">Registrations</a><a href="industry.html">Industry directory</a><a href="workshops.html" aria-current="page">Workshops</a></div></nav>
+<nav aria-label="Tools"><div><a href="index.html">Vehicle Data Radar</a><a href="news.html">Industry news</a><a href="fairs.html">Trade fairs</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="cross.html">Part numbers</a><a href="registrations.html">Registrations</a><a href="industry.html">Industry directory</a><a href="workshops.html" aria-current="page">Workshops</a></div></nav>
 <style>
 .pick{margin-top:24px;max-width:560px}.pick label{display:block;font-weight:600;margin-bottom:6px}
 .pick select{width:100%;min-height:62px;border:4px solid #111;border-radius:12px;box-shadow:0 0 0 3px #fff;background:#fff;color:#111;padding:0 14px;font:700 clamp(22px,5vw,32px)/1.2 "Barlow Condensed","Arial Narrow",Arial,sans-serif}
@@ -46,10 +46,11 @@ details.cat h3{font-size:clamp(23px,4vw,28px)}details.cat summary p{grid-column:
 <header class="band hero"><div class="in">
   <h1>Workshops</h1>
   <p>Find a workshop by country, by type of vehicle and by type of work.</p>
-  <div class="pick"><label for="country">Country</label><select id="country"><option value="">Choose a country</option></select></div>
+  <div class="pick"><label for="country">Country</label><select id="country" data-country><option value="">Choose a country</option></select></div>
 </div></header>
 <main><div class="band"><div class="in">
   <div class="head"><div><h2 id="title">Loading…</h2><p id="sub" aria-live="polite"></p></div><button class="ghost" id="csv" hidden>Download this list (CSV)</button></div>
+  <div class="vt" id="vt" role="group" aria-label="Type of vehicle" hidden></div>
   <div class="tools four" id="tools" hidden>
     <label>Name<input id="word" type="text" autocomplete="off"></label>
     <label>Town<input id="town" type="text" autocomplete="off"></label>
@@ -77,14 +78,15 @@ const day=d=>new Date(d+'T12:00Z').toLocaleDateString('en-GB',{day:'numeric',mon
 function pick(){const w=low($('word').value.trim()),t=low($('town').value.trim()),v=$('veh').value,y=$('typ').value,n=$('net').value;return J.w.filter((o,i)=>(!w||J.k[i].includes(w))&&(!t||J.q[o[1]].includes(t))&&(v===''||o[3].includes(+v))&&(y===''||o[4].includes(+y))&&(n===''||(n[0]==='g'?grp(o).includes(n.slice(1)):labs(o).includes(n))))}
 const mapu=o=>{const i=o[7].slice(1);if(o[7][0]==='h')return'https://www.openstreetmap.org/search?query='+encodeURIComponent(o[0]+', '+J.p[o[1]]+', '+NAME[cc]);if(o[7][0]==='a')return'https://www.openstreetmap.org/search?query='+encodeURIComponent(i.replace(/ núm\\.|Pol Ind.*/g,'')+', '+J.p[o[1]]+', '+NAME[cc]);if(o[7][0]!=='p')return`https://www.openstreetmap.org/${KIND[o[7][0]]}/${i}`;const[a,b]=i.split(',');return`https://www.openstreetmap.org/?mlat=${a}&mlon=${b}#map=17/${a}/${b}`};
 const labs=o=>[...(o[5]>=0?[J.n[o[5]]]:[]),...(o[8]||[])],grp=o=>[...new Set(labs(o).map(n=>I.g[n]).filter(Boolean))],tag=o=>{const a=labs(o),g=grp(o),r=o[9];return(a.length?`<div class="m"><span class="state ok">${E(a.join(', '))}</span>${g.length?' Group: '+E(g.join(', ')):''}</div>`:'')+(r?`<div class="m">${E(r)}</div>`:'')};
+const chips=(a,k='')=>a.length?`<div class="chips">${a.map(x=>`<span${k?` class="${k}"`:''}>${E(x)}</span>`).join('')}</div>`:'';
 const place=o=>J.p[o[1]]?(o[2]?'near ':'')+J.p[o[1]]:'';
-function draw(keep){if(!keep)shown=40;const on=cc&&J;$('tools').hidden=!on;$('csv').hidden=true;$('next').hidden=true;
+function draw(keep){if(!keep)shown=40;const on=cc&&J;$('vt').hidden=!on;if(on)$('vt').innerHTML=I.v.map((x,i)=>I.c[cc][1][i]?`<button type="button" data-v="${i}" aria-pressed="${$('veh').value===String(i)}"><b>${nf(I.c[cc][1][i])}</b><span>${E(x)}</span></button>`:'').join('');$('tools').hidden=!on;$('csv').hidden=true;$('next').hidden=true;
   if(!cc){$('title').textContent='Choose a country';$('sub').textContent='';$('out').innerHTML='';return}
   $('title').textContent='Workshops in '+NAME[cc];
   if(!I.c[cc]){$('sub').textContent='';$('out').innerHTML='<div class="wait"><p style="font-size:26px;font-weight:600">Soon</p></div>';return}
   if(!J){$('sub').textContent='Loading…';$('out').innerHTML='';return}
   const L=pick();$('sub').textContent=`${nf(L.length)} ${L.length===1?'workshop':'workshops'}`;$('csv').hidden=!L.length;
-  $('out').innerHTML=L.length?'<ul class="list two">'+L.slice(0,shown).map(o=>`<li class="w"><div><b>${E(o[0])}</b> <span class="m">${E((o[7][0]==='a'&&o[7].length>1?o[7].slice(1)+', ':'')+place(o))}</span><div class="m">${E(o[4].map(i=>I.t[i]).join(' · '))}</div><div class="m">${E(o[3].map(i=>I.v[i]).join(', '))}</div>${tag(o)}<div class="ln">${/^https?:/.test(o[6])?`<a href="${E(o[6])}" ${ext}>Website</a>`:''}<a href="${mapu(o)}" ${ext}>Map</a></div></div></li>`).join('')+'</ul>':'<div class="wait"><p>No workshop with these filters.</p></div>';$('next').hidden=L.length<=shown}
+  $('out').innerHTML=L.length?'<ul class="list two">'+L.slice(0,shown).map(o=>`<li class="w"><div><b>${E(o[0])}</b><div class="m">${E((o[7][0]==='a'&&o[7].length>1?o[7].slice(1)+', ':'')+place(o))}</div>${chips(o[3].map(i=>I.v[i]),'v')}${chips(o[4].map(i=>I.t[i]))}${tag(o)}<div class="ln">${/^https?:/.test(o[6])?`<a href="${E(o[6])}" ${ext}>Website</a>`:''}<a href="${mapu(o)}" ${ext}>Map</a></div></div></li>`).join('')+'</ul>':'<div class="wait"><p>No workshop with these filters.</p></div>';$('next').hidden=L.length<=shown}
 function opts(){const c=I.c[cc],n={},gg={};for(const o of J.w){for(const x of labs(o))n[x]=(n[x]||0)+1;for(const x of grp(o))gg[x]=(gg[x]||0)+1}const lst=(m,pre)=>Object.entries(m).filter(x=>x[1]>2).sort((a,b)=>b[1]-a[1]).slice(0,80).map(x=>`<option value="${pre+E(x[0])}">${E(x[0])} (${nf(x[1])})</option>`).join('');
   $('veh').innerHTML='<option value="">All vehicles</option>'+I.v.map((x,i)=>c[1][i]?`<option value="${i}">${E(x)} (${nf(c[1][i])})</option>`:'').join('');$('typ').innerHTML='<option value="">All types</option>'+I.t.map((x,i)=>c[2][i]?`<option value="${i}">${E(x)} (${nf(c[2][i])})</option>`:'').join('');
   $('net').innerHTML='<option value="">All</option><optgroup label="Network or brand">'+lst(n,'')+'</optgroup><optgroup label="Group">'+lst(gg,'g')+'</optgroup>'}
@@ -93,7 +95,7 @@ function load(c){cc=c;J=null;$('word').value=$('town').value='';try{history.repl
 const js=f=>fetch(`data/workshops/${f}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}),get=async c=>{const j=await js(c);for(const[f,label]of(I.r||{})[c]||[]){let q;try{q=await js('r/'+f)}catch(e){continue}const P=q.p.map(t=>{let i=j.p.indexOf(t);if(i<0)i=j.p.push(t)-1;return i}),N=q.n.map(t=>{let i=j.n.indexOf(t);if(i<0)i=j.n.push(t)-1;return i});for(const o of q.w){const z=[...o];z[1]=P[o[1]];z[5]=o[5]<0?-1:N[o[5]];z[8]=o[8]||[];z[9]=label;j.w.push(z)}}const sk=o=>low(o[0]).replace(/^[^a-z0-9]+/,'')||'~';j.w=j.w.map(o=>[sk(o),o]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0).map(x=>x[1]);return j};
 for(const i of['veh','typ','net'])$(i).onchange=()=>J&&draw();let tm;for(const i of['word','town'])$(i).oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>J&&draw(),150)};
 $('next').onclick=()=>{shown+=40;draw(true)};$('country').onchange=()=>load($('country').value);
-document.addEventListener('click',e=>{const b=e.target.closest('[data-cc]');if(b){load(b.dataset.cc);$('title').scrollIntoView({block:'start'})}});
+document.addEventListener('click',e=>{const z=e.target.closest('#vt [data-v]');if(z){const v=z.dataset.v;$('veh').value=$('veh').value===v?'':v;draw();document.querySelector(`#vt [data-v="${v}"]`).focus({preventScroll:true});return}const b=e.target.closest('[data-cc]');if(b){load(b.dataset.cc);$('title').scrollIntoView({block:'start'})}});
 $('csv').onclick=()=>{const q=s=>{s=String(s);if(/^[=+\-@]/.test(s))s="'"+s;return'"'+s.replace(/"/g,'""')+'"'},R=[['Workshop','Town','Town is approximate','Vehicles','Type of workshop','Network or brand','Group','Source','Website','Map']].concat(pick().map(o=>[o[0],J.p[o[1]],o[2]?'Yes':'No',o[3].map(i=>I.v[i]).join(', '),o[4].map(i=>I.t[i]).join(', '),labs(o).join(', '),grp(o).join(', '),o[9]||'OpenStreetMap or its network',o[6],mapu(o)]));
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+R.map(r=>r.map(q).join(',')).join('\r\n')],{type:'text/csv'}));a.download=`workshops-${cc.toLowerCase()}.csv`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
 fetch('data/workshops/index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{I=d;CN=d.cn;for(const c of CN)NAME[c[0]]=c[1];const R=['Europe','Americas','Asia','Africa','Oceania','Other'],m=c=>I.c[c]?nf(I.c[c][0]):'';
@@ -103,5 +105,6 @@ fetch('data/workshops/index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).t
 }).catch(()=>{$('title').textContent='The list did not load';$('sub').textContent='Check your connection and open the page again.'});
 }
 </script>
+<script src="country.js?v=dae3975a"></script>
 <!--count--><script>window.goatcounter={path:()=>location.pathname}</script><script data-goatcounter="https://opendatatools.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><!--/count--></body>
 </html>
