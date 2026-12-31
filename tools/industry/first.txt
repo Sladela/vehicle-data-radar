@@ -1473,7 +1473,7 @@ POL|Moto-Profil|https://moto-profil.pl/|D|car|spare parts,ProfiAuto network
 POL|Hart|https://www.hartphp.com.pl/|D|car|spare parts
 POL|Alliance Automotive Poland (Gordon)|https://allianceautomotive.pl/|D|car|spare parts
 POL|Auto Euro|https://www.autoeuro.com.pl/|D|car|spare parts
-POL|Autos|https://autos.com.pl/pl|D|truck,trailer,bus|truck parts,diagnostics,Jaltest
+POL|Autos|https://autos.com.pl/pl|D|truck,trailer,bus|truck parts,diagnostics
 POL|BSL Truck|https://www.bsltruck.pl/|D|truck,off|truck and machine parts
 POL|Hipol|https://hipol.com.pl/|D|car|spare parts
 POL|Inter Land|https://interland.com.pl/|D|car|spare parts
@@ -1579,7 +1579,7 @@ POL|Inter-Auto-Technika|https://www.inter-auto-technika.com.pl/|W|car,truck|insp
 POL|Elwico|https://www.elwico.com.pl/|W|car,truck|lifts
 POL|Launch Polska|https://launch.pl/|W|car,truck|diagnostics,lifts
 POL|Magneti Marelli Aftermarket Polska|http://www.magnetimarelli-checkstar.pl/|W|car|diagnostics,parts,Checkstar network
-POL|Truck Experts|https://truck-experts.pl/|D|truck,agri|diagnostics,workshop equipment,Jaltest
+POL|Truck Experts|https://truck-experts.pl/|D|truck,agri|diagnostics,workshop equipment
 POL|Komtek|https://www.komtek.pl/|D|truck,trailer,bus,agri|brake linings,truck parts
 POL|Tekson|https://tekson.pl/|W|truck|tachograph testers
 POL|INELO|https://inelo.com/pl/|O|truck|tachograph software,telematics
@@ -1883,7 +1883,7 @@ GBR|TEXA UK|https://www.texa.co.uk/|W|car,truck,agri|diagnostics
 GBR|V-tech UK|https://www.v-tech.com/|W|car|emission testers
 GBR|Premier Diagnostics|https://www.premierdiagnostics.ltd.uk/|W|car,truck|emission testers
 GBR|Crypton|https://www.cryptontechnology.com/|W|car|emission testers
-GBR|Eclipse Technology|https://www.eclipse-tech.co.uk/|W|truck,bus,agri|diagnostics,Jaltest
+GBR|Eclipse Technology|https://www.eclipse-tech.co.uk/|W|truck,bus,agri|diagnostics
 GBR|Bowmonk|https://www.bowmonk.com/|W|car,truck|brake testers
 GBR|Turnkey Instruments|https://www.turnkey-instruments.com/|W|car,truck|brake testers
 GBR|VL Test Systems|https://www.vltestuk.com/|W|car,truck|test lanes
@@ -2175,7 +2175,7 @@ NLD|Nijwa|https://www.nijwa.nl/|D|truck,trailer|Volvo and Renault Trucks dealer
 NLD|Wensink|https://www.wensink.nl/|D|truck,van,car|Mercedes-Benz and Ford dealer
 NLD|Truckland|https://www.truckland.com/|D|truck|DAF dealer
 NLD|Harbers Trucks|https://www.harberstrucks.nl/|D|truck|Volvo dealer
-NLD|TVH Nederland|https://www.tvh.com/|D|off,agri|parts for forklifts and machines,Jaltest
+NLD|TVH Nederland|https://www.tvh.com/|D|off,agri|parts for forklifts and machines
 ROU|Ford Otosan Romania|https://www.fordotosan.com.tr/|V|car,van|vehicles made in Craiova
 ROU|IRUM|https://www.irum.ro/|V|agri,off|tractors,forestry tractors
 ROU|ATP Trucks|https://atp-trucks.com/|V|truck,bus|trucks,buses
@@ -2828,7 +2828,7 @@ TUR|Arfesan|https://www.arfesan.com.tr/|P|truck,trailer|brake chambers
 TUR|Hema Endüstri|https://www.hemaendustri.com.tr/|P|agri,truck|gears and hydraulic pumps,gearbox and driveline,brake parts,engine parts,steering and suspension
 TUR|Rapro|https://www.rapro.com.tr/|P|car,truck|hoses
 TUR|Asaş Filtre|https://www.asasfilter.com/|P|truck,off|filters
-TUR|Nitro Mekatronik|https://nitrobilisim.com.tr/|W|truck,bus,agri,off|diagnostic tools,Jaltest distributor
+TUR|Nitro Mekatronik|https://nitrobilisim.com.tr/|W|truck,bus,agri,off|diagnostic tools
 TUR|Metadiag|https://metadiag.com/|W|truck,bus|vehicle safety systems,telematics and diagnostics
 TUR|İzeltaş|https://www.izeltas.com.tr/|W|car,truck|hand tools
 TUR|TÜVTÜRK|https://www.tuvturk.com.tr/|O|car,truck,bus|vehicle inspection
@@ -4069,7 +4069,7 @@ USA|Noregon Systems|https://www.noregon.com/|W|truck,bus,trailer|truck diagnosti
 USA|Nexiq Technologies|https://www.nexiq.com/|W|truck|truck diagnostics
 USA|Diesel Laptops|https://www.diesellaptops.com/|W|truck,bus,off|truck diagnostics
 USA|Cojali USA|https://cojaliusa.com/|I|truck,bus,trailer,agri,off|Jaltest diagnostics and truck parts
-USA|Triad Diagnostic Solutions|https://www.triad-ds.com/|W|truck,car,bus|diagnostics,dealer of Jaltest and Autel
+USA|Triad Diagnostic Solutions|https://www.triad-ds.com/|W|truck,car,bus|diagnostics
 USA|TVH Americas|https://www.tvh.com/en-us|D|off,agri|parts for forklifts and machines OHW
 USA|DG Technologies|https://www.dgtech.com/|W|truck|vehicle interfaces
 USA|TEXA USA|https://www.texausa.com/|I|truck,car|diagnostics
