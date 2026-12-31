@@ -102,6 +102,7 @@ for k,v in PR.items():
 import add_news
 if os.path.exists(add_news.KEEP): add_news.apply(J,json.load(open(add_news.KEEP,encoding='utf8')))
 json.dump(J,open(OUT+'/industry.json','w'),ensure_ascii=False,separators=(',',':'))
+nm={x[0]:x[1] for x in cn}; json.dump([[nm.get(x[0],''),*x[1:]] for x in J['f']],open(OUT+'/fairs.json','w'),ensure_ascii=False,separators=(',',':'))   # small file for the first page
 print('countries',len(cn),'companies',len(co),{c:n[c] for c in DONE},'others',len(co)-sum(n[c] for c in DONE),'in',len([c for c in n if c not in DONE]),'news',len(news),'with summary',sum(bool(x[4]) for x in news),'associations',len(asc),'fairs',len(F),os.path.getsize(OUT+'/industry.json')//1024,'KB')
 for cc in DONE:
     q=[r for r in rows if r['cc']==cc]; print(cc,collections.Counter(c for r in q for c in r['c']),'not stated',sum(not r['c'] for r in q),'catalogue',sum(bool(r['cat']) for r in q))

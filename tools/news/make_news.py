@@ -77,6 +77,15 @@ def social(i):
         L=[x for x in re.findall(p,b) if not re.search(r'/(watch|embed|playlist|results|iframe_api|sharer|yt|s|player_api)$',x)]
         if L: o[k]=collections.Counter(L).most_common(1)[0][0].replace('http:','https:')
     return i,o
+def latest(d):
+    """Small file for the first page: the newest day, one headline for each company, own pages and trade press first."""
+    R=d['r']; day=R[0][0] if R else ''; L=[]; seen=set()
+    for r in sorted(R[:400],key=lambda r:(r[0],r[1]==0,'.' not in r[4]),reverse=True):
+        co=d['c'][r[5][0]][0] if r[5] else r[4]
+        if co in seen: continue
+        seen.add(co); L.append([co if r[1]==0 or not r[5] else co+' · '+r[4],re.sub(r'( : [^:]{3,25}){2,}$','',r[2]),r[3],r[1],r[0]])
+        if len(L)==6: break
+    json.dump(dict(u=d['u'],d=day,n=sum(r[0]==day for r in R),r=L),open(OUT+'/latest.json','w'),ensure_ascii=False,separators=(',',':'))
 def main():
     hours=int(sys.argv[1]) if len(sys.argv)>1 else 26; f=OUT+'/news.json'; old=json.load(open(f)) if os.path.exists(f) else None; name=[c['n'] for c in C]; N=[]
     if old:
@@ -115,5 +124,6 @@ def main():
     for r in R: r[6:]=[topics(r[2])]
     n0=collections.Counter(i for r in R if r[1]==0 for i in r[5]); src=lambda c:'' if c['f']=='-' else 'https://news.cision.com/'+c['f'].split('/')[3] if 'cision' in c['f'] else c['f'].split(';')[-1]
     json.dump(dict(u=D.datetime.now(D.timezone.utc).strftime('%Y-%m-%d %H:%M'),t=TOPICS,c=[[c['n'],c['c'],c['g'],c['w'],int(st[i]=='ok' or n0[i]>0)] for i,c in enumerate(C)],s=[[k,v] for k,v in lk.items()],r=R),open(f,'w'),ensure_ascii=False,separators=(',',':'))
+    latest(json.load(open(f,encoding='utf8')))
     print('own',sum(r[1]==0 for r in R),'press',sum(r[1]==1 for r in R),'size',os.path.getsize(f)//1024,'KB'); print('not read:',{C[i]['n']:s for i,s in st.items() if s not in('ok','no')})
 if __name__=='__main__': main()
