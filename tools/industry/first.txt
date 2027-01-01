@@ -32121,126 +32121,157 @@ USA|UAP|http://uapinc.com/|D|truck,trailer|truck parts
 USA|UFI Filters|http://ufifilters.com/|D|truck,trailer|truck parts
 USA|Westrans|http://westrans.com/|D|truck,trailer|truck parts
 USA|Wholesail|http://paywholesail.com/|D|truck,trailer|truck parts
-ESP|Hidráulica Losan|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#hidraulica-losan|P|agri|parts for farm machines
-ESP|Laef|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#laef|P|agri|parts for farm machines
-ESP|Desguaces Casquero|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#desguaces-casquero|P|agri|parts for farm machines
-ESP|Accesorios Quart|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#accesorios-quart|P|agri|parts for farm machines
-ESP|Mayoral|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#mayoral|P|agri|parts for farm machines
-ESP|García Morales|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#garcia-morales|P|agri|parts for farm machines
-ESP|Hibursa|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#hibursa|P|agri|parts for farm machines
-ESP|Recambios Comarca|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#recambios-comarca|P|agri|parts for farm machines
+ESP|Hidráulica Losan|https://hidraulicalosan.com/|P|agri|parts for farm machines
+ESP|Laef|https://laefpirenaica.com/|P|agri|parts for farm machines
+ESP|Desguaces Casquero|https://desguacescasquero.com/|P|agri|parts for farm machines
+ESP|Accesorios Quart|https://accesoriosquart.com/|P|agri|parts for farm machines
+ESP|Mayoral|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/mayoral|P|agri|parts for farm machines
+ESP|García Morales|https://garciamorales.es/|P|agri|parts for farm machines
+ESP|Hibursa|https://hibursa.com/|P|agri|parts for farm machines
+ESP|Recambios Comarca|https://recambioscomarca.com/|P|agri|parts for farm machines
 ESP|Dyser|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#dyser|P|agri|parts for farm machines
 ESP|La Muleña|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#la-mulena|P|agri|parts for farm machines
 ESP|Mofer|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#mofer|P|agri|parts for farm machines
-ESP|Comercial Aiva|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#comercial-aiva|P|agri|parts for farm machines
-ESP|Osca Sistemas|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#osca-sistemas|P|agri|parts for farm machines
-ESP|Inmasa|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#inmasa|P|agri|parts for farm machines
-ESP|BC Hidráulica|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#bc-hidraulica|P|agri|parts for farm machines
-ESP|Castle Agroindustrial|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#castle-agroindustrial|P|agri|parts for farm machines
-ESP|La Piña|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#la-pina|P|agri|parts for farm machines
-ESP|Fontán Racorería|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#fontan-racoreria|P|agri|parts for farm machines
-ESP|Bibus (Spain)|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#bibus-spain|P|agri|parts for farm machines
-ESP|Toldos Serrano|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#toldos-serrano|P|agri|parts for farm machines
-ESP|Model Fibra|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#model-fibra|P|agri|parts for farm machines
+ESP|Comercial Aiva|https://comercialaiva.es/|P|agri|parts for farm machines
+ESP|Osca Sistemas|https://oscasistemas.com/|P|agri|parts for farm machines
+ESP|Inmasa|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/inmasa|P|agri|parts for farm machines
+ESP|BC Hidráulica|https://bchidraulica.com/|P|agri|parts for farm machines
+ESP|Castle Agroindustrial|https://castleagroindustrial.com/|P|agri|parts for farm machines
+ESP|La Piña|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/la-pina|P|agri|parts for farm machines
+ESP|Fontán Racorería|https://fontan.es/|P|agri|parts for farm machines
+ESP|Bibus (Spain)|https://technology.bibus.com/|P|agri|parts for farm machines
+ESP|Toldos Serrano|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/toldos-serrano|P|agri|parts for farm machines
+ESP|Model Fibra|https://modelfibra.com/|P|agri|parts for farm machines
 ESP|Tracmotors|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#tracmotors|P|agri|parts for farm machines
 ESP|Leysam|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#leysam|P|agri|parts for farm machines
 ESP|Repuestos Agrícolas Eduardo|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#repuestos-agricolas-eduardo|P|agri|parts for farm machines
-ESP|Lubritec|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#lubritec|P|agri|parts for farm machines
-ESP|Agrodesguaces|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#agrodesguaces|P|agri|parts for farm machines
-ESP|Resortes Galicia|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#resortes-galicia|P|agri|parts for farm machines
-ESP|Hidro Mariñha|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#hidro-marinha|P|agri|parts for farm machines
+ESP|Lubritec|https://lubritec.com/|P|agri|parts for farm machines
+ESP|Agrodesguaces|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/agrodesguaces-0|P|agri|parts for farm machines
+ESP|Resortes Galicia|https://resortesgalicia.com/|P|agri|parts for farm machines
+PRT|Hidro Mariñha|https://hidromarinha.pt/|P|agri|parts for farm machines
 ESP|Rogimar|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#rogimar|P|agri|parts for farm machines
-ESP|Herreros|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#herreros|V|agri|farm machines
-ESP|Agroplanning|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#agroplanning|O|agri|farm machines
-ESP|Sáez Motion|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#saez-motion|O|agri|farm machines
-ESP|Beguer|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#beguer|V|agri|farm machines
-ESP|Tecselec|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#tecselec|O|agri|farm machines
-ESP|El León|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#el-leon|V|agri|farm machines
-ESP|Agricolum|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#agricolum|O|agri|farm machines
-ESP|Francisco Hernández|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#francisco-hernandez|O|agri|farm machines
-ESP|Tanis Seed|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#tanis-seed|O|agri|farm machines
-ESP|Imasa|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#imasa|O|agri|farm machines
-ESP|Suministros Europa-Parts|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#suministros-europa-parts|O|agri|farm machines
+ESP|Herreros|https://remolquesherreros.com/|V|agri|farm machines
+ESP|Agroplanning|https://agroplanning.com/|O|agri|farm machines
+ESP|Sáez Motion|https://saezmotion.com/|O|agri|farm machines
+ESP|Beguer|https://beguer.es/|V|agri|farm machines
+ESP|Tecselec|https://tecselec.com/|O|agri|farm machines
+ESP|El León|https://el-leon.es/|V|agri|farm machines
+ESP|Agricolum|https://agricolum.com/|O|agri|farm machines
+TUR|Tanis Seed|https://tanisseed.com/|O|agri|farm machines
+ESP|Imasa|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/imasa|O|agri|farm machines
+ESP|Suministros Europa-Parts|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/suministros-europa-parts-sl|O|agri|farm machines
 ESP|Apisa Simeza|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#apisa-simeza|O|agri|farm machines
 ESP|ACRE (DJI Agriculture)|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#acre-dji-agriculture|O|agri|farm machines
-ESP|Giconmes|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#giconmes|O|agri|farm machines
+ESP|Giconmes|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/giconmes|O|agri|farm machines
 ESP|Fondrigo|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#fondrigo|O|agri|farm machines
-ESP|Riversa|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#riversa|O|agri|farm machines
-ESP|Arvipo|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#arvipo|O|agri|farm machines
-ESP|Dabayma|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#dabayma|O|agri|farm machines
-ESP|Garto|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#garto|O|agri|farm machines
-ESP|Ilaga|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#ilaga|O|agri|farm machines
-ESP|Arbotool|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#arbotool|O|agri|farm machines
+ESP|Riversa|https://riversa.es/|O|agri|farm machines
+ESP|Arvipo|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/arvipo|O|agri|farm machines
+ESP|Dabayma|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/dabayma|O|agri|farm machines
+ESP|Garto|https://garto.es/|O|agri|farm machines
+ESP|Ilaga|https://ilaga.es/|O|agri|farm machines
+ESP|Arbotool|https://arbotool.com/|O|agri|farm machines
 ESP|Jets Marivent|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#jets-marivent|O|agri|farm machines
 ESP|Sumabat|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#sumabat|O|agri|farm machines
-ESP|Agromaquinaria|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#agromaquinaria|O|agri|farm machines
-ESP|Casli|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#casli|O|agri|farm machines
+ESP|Agromaquinaria|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/agromaquinaria|O|agri|farm machines
+ESP|Casli|https://casli.es/|O|agri|farm machines
 ESP|C. Nadal|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#c-nadal|O|agri|farm machines
-ESP|Agro Riegos Montero|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#agro-riegos-montero|O|agri|farm machines
-ESP|Agroeduardo|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#agroeduardo|O|agri|farm machines
-ESP|Marcén Bolea|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#marcen-bolea|O|agri|farm machines
-ESP|Escudero|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#escudero|O|agri|farm machines
-ESP|Macvial|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#macvial|O|agri|farm machines
-ESP|Agrotécnica|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#agrotecnica|O|agri|farm machines
-ESP|Bagües|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#bagues|O|agri|farm machines
-ESP|Vila|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#vila|V|agri|farm machines
-ESP|Tort|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#tort|V|agri|farm machines
-ESP|Moresil|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#moresil|V|agri|farm machines
-ESP|Zubiaga|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#zubiaga|O|agri|farm machines
-ESP|Promagri|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#promagri|O|agri|farm machines
-ESP|Baabor|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#baabor|O|agri|farm machines
-ESP|Enrique Segura|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#enrique-segura|O|agri|farm machines
-ESP|Melquiades Royo|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#melquiades-royo|O|agri|farm machines
-ESP|Agarín|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#agarin|O|agri|farm machines
-ESP|Sat Garden|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#sat-garden|O|agri|farm machines
-ESP|SV Green|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#sv-green|O|agri|farm machines
-ESP|GH Induction|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#gh-induction|O|agri|farm machines
-ESP|Aquagraria|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#aquagraria|O|agri|farm machines
-ESP|Talleres Fumadó|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#talleres-fumado|O|agri|farm machines
-ESP|TMC Cancela|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#tmc-cancela|V|agri|farm machines
-ESP|López Garrido|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#lopez-garrido|V|agri|farm machines
-ESP|Saimaq|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#saimaq|O|agri|farm machines
-ESP|Gascón International|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#gascon-international|V|agri|farm machines
-ESP|Segués|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#segues|V|agri|farm machines
-ESP|Picursa|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#picursa|V|agri|farm machines
-ESP|Agrator|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#agrator|V|agri|farm machines
-ESP|Belafer|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#belafer|V|agri|farm machines
-ESP|Agrotécnica Los Antonios|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#agrotecnica-los-antonios|O|agri|farm machines
-ESP|Maquinaria Agrícola Gil|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#maquinaria-agricola-gil|V|agri|farm machines
+ESP|Agro Riegos Montero|https://agroriegomontero.com/|O|agri|farm machines
+ESP|Agroeduardo|https://tractoresbranson.com/|O|agri|farm machines
+ESP|Marcén Bolea|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/marcen-bolea|O|agri|farm machines
+ESP|Escudero|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/escudero|O|agri|farm machines
+ESP|Macvial|https://macvial.com/|O|agri|farm machines
+ESP|Agrotécnica|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/agrotecnica|O|agri|farm machines
+ESP|Bagües|https://talleresbagues.com/|O|agri|farm machines
+ESP|Vila|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/vila|V|agri|farm machines
+ESP|Tort|https://tallerestort.com/|V|agri|farm machines
+ESP|Moresil|https://moresil.com/|V|agri|farm machines
+ESP|Zubiaga|https://tallereszubiaga.es/|O|agri|farm machines
+ESP|Promagri|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/promagri|O|agri|farm machines
+ESP|Baabor|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/baabor|O|agri|farm machines
+ESP|Enrique Segura|https://enriquesegura.com/|O|agri|farm machines
+ESP|Melquiades Royo|https://quimel.net/|O|agri|farm machines
+ESP|Agarín|https://agarin.es/|O|agri|farm machines
+ESP|Sat Garden|https://satgarden.com/|O|agri|farm machines
+ESP|SV Green|https://svgreen.es/|O|agri|farm machines
+ESP|GH Induction|https://ghinduction.com/|O|agri|farm machines
+ESP|Aquagraria|https://aquagraria.com/|O|agri|farm machines
+ESP|Talleres Fumadó|https://talleresfumado.com/|O|agri|farm machines
+ESP|TMC Cancela|https://tmccancela.com/|V|agri|farm machines
+ESP|López Garrido|https://lopezgarrido.com/|V|agri|farm machines
+ESP|Saimaq|https://saimaq.es/|O|agri|farm machines
+ESP|Gascón International|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/gascon-international|V|agri|farm machines
+ESP|Segués|https://segues.es/|V|agri|farm machines
+ESP|Picursa|https://picursa.com/|V|agri|farm machines
+ESP|Agrator|https://agrator.com/|V|agri|farm machines
+ESP|Belafer|https://belafer.com/|V|agri|farm machines
+ESP|Agrotécnica Los Antonios|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/agrotecnica-los-antonios|O|agri|farm machines
+ESP|Maquinaria Agrícola Gil|https://sembradorasgil.com/|V|agri|farm machines
 ESP|Ginard Garcías|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#ginard-garcias|O|agri|farm machines
-ESP|Aerofor|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#aerofor|O|agri|farm machines
-ESP|Fortop|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#fortop|O|agri|farm machines
-ESP|Maceflor|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#maceflor|O|agri|farm machines
+ESP|Aerofor|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/aerofor|O|agri|farm machines
+ESP|Fortop|https://fortop.es/|O|agri|farm machines
+ESP|Maceflor|https://maceflor.com/|O|agri|farm machines
 ESP|Distelna|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#distelna|O|agri|farm machines
-ESP|Pulver Agro|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#pulver-agro|V|agri|farm machines
+ESP|Pulver Agro|https://pulveragro.com/|V|agri|farm machines
 ESP|Pulver Rocha|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#pulver-rocha|V|agri|farm machines
-ESP|Pulverizadores Mauricio|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#pulverizadores-mauricio|V|agri|farm machines
-ESP|Stagric|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#stagric|V|agri|farm machines
-ESP|Fitoliva|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#fitoliva|O|agri|farm machines
-ESP|Waatic|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#waatic|V|agri|farm machines
-ESP|Chamsa|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#chamsa|V|agri|farm machines
-ESP|Damova|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#damova|O|agri|farm machines
-ESP|Grupo Mula|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#grupo-mula|O|agri|farm machines
-TUR|Özdöken|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#ozdoken|V|agri|farm machines
-TUR|Boa Mak|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#boa-mak|V|agri|farm machines
+ESP|Pulverizadores Mauricio|https://pulverizadoresmauricio.com/|V|agri|farm machines
+PRT|Stagric|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/stagric|V|agri|farm machines
+ESP|Fitoliva|https://fitoliva.es/|O|agri|farm machines
+ESP|Waatic|https://waatic.com/|V|agri|farm machines
+ESP|Chamsa|https://grupochamartin.com/|V|agri|farm machines
+ESP|Damova|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/damova-sl|O|agri|farm machines
+ESP|Grupo Mula|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/mula|O|agri|farm machines
+TUR|Özdöken|https://ozdoken.com.tr/|V|agri|farm machines
+TUR|Boa Mak|https://boamak.com/|V|agri|farm machines
 TUR|Demirayak|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#demirayak|V|agri|farm machines
-TUR|Dönmaksan|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#donmaksan|V|agri|farm machines
-TUR|Marisan|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#marisan|V|agri|farm machines
-TUR|Herpa|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#herpa|V|agri|farm machines
-ITA|GTS Utensili|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#gts-utensili|O|agri|farm machines
-ITA|AG Machnuts|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#ag-machnuts|V|agri|farm machines
-ITA|Celli|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#celli|V|agri|farm machines
-POL|Krukowiak|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#krukowiak|V|agri|farm machines
-POL|Jagoda|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#jagoda|V|agri|farm machines
-DNK|Cimbria|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#cimbria|V|agri|farm machines
+TUR|Dönmaksan|https://donmaksan.com.tr/|V|agri|farm machines
+TUR|Marisan|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/marisan|V|agri|farm machines
+TUR|Herpa|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/herpa|V|agri|farm machines
+ITA|GTS Utensili|https://no/|O|agri|farm machines
+ESP|AG Machnuts|https://agmachnuts.com/|V|agri|farm machines
+ITA|Celli|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/celli|V|agri|farm machines
+POL|Krukowiak|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/krukowiak|V|agri|farm machines
+POL|Jagoda|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/jagoda|V|agri|farm machines
+DNK|Cimbria|https://cimbria.com/|V|agri|farm machines
 UKR|Lvivagromash|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#lvivagromash|V|agri|farm machines
-CHN|E-Survey|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#e-survey|O|agri|farm machines
-CHN|Hi Target|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#hi-target|O|agri|farm machines
-CHN|SunNav|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#sunnav|O|agri|farm machines
+CHN|E-Survey|https://esurvey-gnss.com/|O|agri|farm machines
+CHN|Hi Target|https://hi-target.com.cn/|O|agri|farm machines
+CHN|SunNav|https://sunnav.cn/|O|agri|farm machines
 CHN|Boxin Huaseng|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#boxin-huaseng|O|agri|farm machines
-CHN|Sinopulse|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#sinopulse|O|agri|farm machines
+CHN|Sinopulse|https://sinopulse.cn/|O|agri|farm machines
 CHN|Hongnei Tech|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#hongnei-tech|O|agri|farm machines
 CHN|Luxiong|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#luxiong|O|agri|farm machines
-NLD|77 Lubricants|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#77-lubricants|O|agri|farm machines
-DEU|IFM|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#ifm|O|agri|farm machines
-SWE|Quicke|https://www.feriazaragoza.es/fima-agricola/planos-fima-2026#quicke|V|agri|farm machines
+NLD|77 Lubricants|https://77lubricants.nl/|O|agri|farm machines
+DEU|IFM|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/ifm|O|agri|farm machines
+SWE|Quicke|https://www.feriazaragoza.es/en/fima-agricola/exhibitors/quicke|V|agri|farm machines
+ESP|Vicens|https://vicensmaquinaria.com/|V|agri|farm machines
+ESP|Sumsertech|https://sumsertech.es/|D|agri|seats, filters, workshop equipment
+ESP|Dandoli Primi|https://dandoliprimi.com/|P|agri|parts
+ESP|Artitrail|https://artitrail.com/|P|agri,trailer|parts
+ESP|Tri Sehico|https://trisehico.com/|P|agri|hydraulics, electronics
+ESP|Agritek|https://agritek.es/|V|agri|farm machines
+ESP|Cultilogic|https://cultilogic.com/|O|agri|farm software
+ESP|Remolques HF|https://remolqueshf.com/|B|agri|farm trailers
+ESP|PMI-Tech|https://pmitech.es/|I|agri|precision farming
+ESP|Jubus|https://jubus.com/|V|agri|farm machines
+ESP|Alpex|https://alpex.es/|V|agri|harvesting and garden machines
+ESP|Agribull|https://agribullmaquinaria.com/|V|agri|farm machines
+ESP|Pattones|https://pattones.es/|V|agri|farm machines
+ESP|Axionss|https://axionss.com/|O|agri|generators
+ESP|Vector AGR|https://vectoragr.es/|V|agri|farm machines
+ESP|Campag|https://campag.es/|V|agri|farm machines
+ESP|Acudam|https://acudam.com/|V|agri|farm machines
+ESP|TDMed|https://tdmed.es/|D|agri|engines
+CHN|Nicosail|https://nicosail.com/|V|off|mini excavators
+CHN|AMA Garden|https://amagarden.com/|V|agri|garden machines
+CHN|Austter|https://austter.com/|V|agri|farm machines
+ITA|Flash Cutter|https://flashcutter.it/|V|agri|farm machines
+TUR|Tagrin|https://tagrin.com/|V|agri|farm machines
+TUR|Global Taral|https://globaltaral.com/|V|agri|sprayers
+ESP|Euro AG Technology|https://euagtech.com/|O|agri|farm equipment
+ESP|Grupo SPAG|https://grupospag.com/|O|agri|farm equipment
+ESP|Genset Components (GS Components)|https://gensetcomponents.com/|P|agri|parts
+ESP|Isagri|https://isagri.es/|O|agri|farm software
+ESP|Machemac|https://machemac.com/|V|agri|farm machines
+ESP|NEX Tyres|https://nex.es/|D|car,truck,agri|tyres
+ESP|Selco Maquinaria|https://selcomaquinaria.com/|O|agri|bag and seed machines
+ESP|Sencillo Grecosol|https://sencillogs.com/|V|agri|sprayers
