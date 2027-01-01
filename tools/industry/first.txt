@@ -32375,3 +32375,634 @@ ESP|Speed-Car Autoventa|https://taller-speedcar.net/|D|car,trailer|motorhomes an
 ESP|Vaniak|https://vaniak.com/|B|car,trailer|camper vans, conversions
 ESP|Norantz Furgonetak|https://norantz.com/|B|car,trailer|camper vans, conversions
 ESP|Misutonida 4×4|https://aseicar.org/asociados/galicia/misutonida-4x4/|D|car,trailer|accessories for camper vans and caravans
+TUR|A2mac1 Turkey Otomotiv Mühendislik Danışmanlık Hizmetleri|http://a2mac1.com/|P|car,truck|vehicle parts
+TUR|Bodycote Istaş Isıl İşlem|http://bodycote.com/|P|car,truck|vehicle parts
+TUR|Bosch|http://bosch.com.tr/|P|car,truck|vehicle parts
+TUR|Castrol Madeni Yağlar|http://castrol.com/|P|car,truck|vehicle parts
+TUR|Cornaglia Turkey Mak.met.kal.plst.oto Mot.hava Sist.ta.ürt.paz.ith.ihr.san.ve|https://www.taysad.org.tr/tr/uyelerimiz#cornaglia-turkey-mak-met-kal-plst-oto-mot-hava-sist-ta-urt-paz-ith-ihr-san-ve|P|car,truck|vehicle parts
+TUR|Emek Kalıp Aparat VE|https://www.taysad.org.tr/tr/uyelerimiz#emek-kalip-aparat-ve|P|car,truck|vehicle parts
+TUR|Erbab Otomat VE Yed.|http://erbab.com/|P|car,truck|vehicle parts
+TUR|Isılsan Makina|https://www.taysad.org.tr/tr/uyelerimiz#isilsan-makina|P|car,truck|vehicle parts
+TUR|İnter Kauçuk VE EVA|https://www.taysad.org.tr/tr/uyelerimiz#inter-kaucuk-ve-eva|P|car,truck|vehicle parts
+TUR|Johnson Electrıc Otomotiv Ürünleri|https://www.taysad.org.tr/tr/uyelerimiz#johnson-electric-otomotiv-urunleri|P|car,truck|vehicle parts
+TUR|Karel Kalıp|https://www.taysad.org.tr/tr/uyelerimiz#karel-kalip|P|car,truck|vehicle parts
+TUR|Otest Otomotiv Test VE Taşıt Araştırma, Geliştirme, Danışmanlık|http://otest.com.tr/|P|car,truck|vehicle parts
+TUR|Phınıa Delphı Turkey Otomotiv Sistemleri|http://phinia.com/|P|car,truck|vehicle parts
+TUR|PO Lighting Turkey Endüstriyel Ürünler|https://www.taysad.org.tr/tr/uyelerimiz#po-lighting-turkey-endustriyel-urunler|P|car,truck|vehicle parts
+TUR|Schaeffler Turkey Endüstri VE Otomotiv|http://schaeffler.com.tr/|P|car,truck|vehicle parts
+TUR|SMR Plast MET Molds AND Tools Turkey Kalıp|http://motherson.com/|P|car,truck|vehicle parts
+TUR|Surventıs Surface Treatment|https://www.taysad.org.tr/tr/uyelerimiz#surventis-surface-treatment|P|car,truck|vehicle parts
+TUR|Türk Henkel Kimya|http://henkel.com.tr/|P|car,truck|vehicle parts
+TUR|Ulus Metal|http://ulusmetal.com.tr/|P|car,truck|vehicle parts
+TUR|Yazaki Otomotiv YAN|https://www.taysad.org.tr/tr/uyelerimiz#yazaki-otomotiv-yan|P|car,truck|vehicle parts
+ECU|Automotores Andina|http://www.automotoresandina.com/|I|car|vehicles
+ECU|Automotores de Francia Autofrancia|http://www.peugeot.com.ec/|I|car|vehicles
+ECU|Automotores Y Anexos S.a. Ayasa|https://www.aeade.net/afiliados/#automotores-y-anexos-s-a-ayasa|I|car|vehicles
+ECU|Comercial Carlos Roldan|http://www.jacecuador.com/|I|car|vehicles
+ECU|Corporacion Automotriz S.a. Corasa|https://www.aeade.net/afiliados/#corporacion-automotriz-s-a-corasa|I|truck,bus,car|trucks and buses
+ECU|Eurovehiculos|https://www.aeade.net/afiliados/#eurovehiculos|I|car|vehicles
+ECU|German Motors|http://www.audi.com.ec/|I|car|vehicles
+ECU|Recordmotor|http://www.recordmotor.ec/|I|car|vehicles
+ECU|Enranger|https://www.aeade.net/afiliados/#enranger|I|car|vehicles
+ECU|Autodelta|https://www.aeade.net/afiliados/#autodelta|I|car|vehicles
+ECU|Automotores Carlos Larrea T|http://www.automotorescarloslarrea.com/|I|car|vehicles
+ECU|Automotores Continental|https://www.aeade.net/afiliados/#automotores-continental|I|car|vehicles
+ECU|Comercial Hidrobo S.a. Hidrocom|http://www.comhidrobo.com/|I|car|vehicles
+ECU|Ecua - Auto|https://www.aeade.net/afiliados/#ecua-auto|I|car|vehicles
+ECU|Ecua - Wagen|http://www.ecua-wagen.com/|I|car|vehicles
+ECU|Imbauto|http://www.imbauto.com.ec/|I|car|vehicles
+ECU|Latinoamericana de Vehículos C.a. “lavca”|http://www.lavca.com.ec/|I|car|vehicles
+ECU|Metrocar|https://www.aeade.net/afiliados/#metrocar|I|car|vehicles
+ECU|Vallejo Araujo|http://www.vallejoaraujo.com/|I|car|vehicles
+ECU|3M Ecuador|http://www.3mcollision.com/|D|car,truck|vehicle parts
+ECU|Audioauto S.a. Tracklink|http://www.tracklink.ec/|I|car|vehicles
+ECU|Aviauto Representaciones Internacionales|http://www.aviauto.net/|D|car,truck|vehicle parts
+ECU|Comercio Auto Parte CODEPARTES|http://www.codepartes.com.ec/|D|car,truck|vehicle parts
+ECU|Importadora Ecuatoriana Diesel C.A (impedi)|http://www.impedi.com/|D|car,truck|vehicle parts
+ECU|Mansuera|http://www.mansuera.com/|D|car,truck|vehicle parts
+ECU|Pinturas Cóndor|http://www.pinturascondor.com/|D|car,truck|vehicle parts
+ECU|Proveedora Automotriz|http://www.proveedora-automotriz.com/|D|car,truck|vehicle parts
+ECU|Rectificadora DEL Valle CIA Ltda. Rectivalle|https://www.aeade.net/afiliados/#rectificadora-del-valle-cia-ltda-rectivalle|D|car,truck|vehicle parts
+ECU|Roadtrack Ecuador|https://www.aeade.net/afiliados/#roadtrack-ecuador|D|car,truck|vehicle parts
+ECU|Segundo Eloy Corrales E Hijos Cia. Ltda. Secohi|https://www.aeade.net/afiliados/#segundo-eloy-corrales-e-hijos-cia-ltda-secohi|D|car,truck|tyres
+ECU|Importadora Dávila|http://www.importadoradavila.com/|I|car|vehicles
+ECU|Infamotor|http://www.infamotor.com/|D|car,truck|vehicle parts
+ECU|Bridgestone de Colombia|http://www.bridgestone.com/|D|car,truck|tyres
+ECU|Comercial Cisneros Cia. Ltda. Importadora Kumho|https://www.aeade.net/afiliados/#comercial-cisneros-cia-ltda-importadora-kumho|D|car,truck|vehicle parts
+ECU|Conauto|https://www.aeade.net/afiliados/#conauto|D|car,truck|vehicle parts
+ECU|Distribuidora Llanmaxxi DEL Ecuador|http://www.maxxisecuador.com/|D|car,truck|tyres
+ECU|Michelin DEL Ecuador|http://www.michelin.com/|D|car,truck|tyres
+ECU|Provizcaino|http://www.si-logistica.com/|D|car,truck|tyres
+ECU|Almacenes Juan Eljuri|https://eljuri.store/|D|car,truck|vehicle parts
+ECU|FactoryBike (Motocon)|http://www.factorybike.com.ec/|I|moto|motorcycles
+ECU|Zongshen Ecuador|https://www.aeade.net/afiliados/#zongshen-ecuador|I|car|vehicles
+ECU|Shineray Ecuador|http://www.shineray.com.ec/|I|car|vehicles
+ECU|Sudamericana de Buses Y Camiones Sudacam|http://www.sudamericana.com.ec/|I|truck,bus,car|trucks and buses
+ECU|Autofenix|http://www.autofenix.com.ec/|I|car|vehicles
+ECU|Autolandia|http://www.autolandia.com.ec/|I|car|vehicles
+ECU|Autos ALC|http://www.autosalc.com/|D|car,truck|vehicle parts
+ECU|Iomotors|https://www.aeade.net/afiliados/#iomotors|D|car,truck|vehicle parts
+ECU|Galarza-mackay Company S.a./ JMC|https://www.aeade.net/afiliados/#galarza-mackay-company-s-a-jmc|D|car,truck|vehicle parts
+ECU|Importadora Lartizco|http://www.lartizco.com/|D|car,truck|tyres
+ECU|Llantas 247.com / 247ec|http://llantas247.com/|D|car,truck|tyres
+ECU|Rosatimotors|http://www.maseratiecuador.com/|I|car|vehicles
+ECU|Motoindustria|http://tuko.com.ec/|I|moto|motorcycles
+ECU|MUKHI|https://www.aeade.net/afiliados/#mukhi|D|car,truck|tyres
+ECU|Quito Motors|http://www.quitomotors.com.ec/|I|moto|motorcycles
+ECU|Importadora TAY FU S.a. Tayfusa|http://www.austonetire.com.ec/|D|car,truck|tyres
+ECU|Toyocuenca|https://www.aeade.net/afiliados/#toyocuenca|D|car,truck|vehicle parts
+ECU|Tractomaq|http://www.grupotractomaq.com/|D|car,truck|tyres
+TUR|Birlas Garage Otomotiv|http://birlasgarage.com/|D|car,truck|vehicle parts
+TUR|Emre Kargılı Otomotiv Yed.|https://www.oss.org.tr/tr/uyeler/uyeler#emre-kargili-otomotiv-yed|D|car,truck|vehicle parts
+TUR|Euro Kalıp Otomotiv|http://www.eurokalip.com.tr/|D|car,truck|vehicle parts
+TUR|Ferdinand Bilstein TR Otomotiv Yed.|http://www.bilsteingroup.com/|D|car,truck|vehicle parts
+TUR|Fortis|http://www.fortisotomotiv.com/|D|car,truck|vehicle parts
+TUR|Karoto Yedek Parça|https://www.oss.org.tr/tr/uyeler/uyeler#karoto-yedek-parca|D|car,truck|vehicle parts
+TUR|Norteq İş Mak. Yed.|https://www.oss.org.tr/tr/uyeler/uyeler#norteq-is-mak-yed|D|car,truck|vehicle parts
+TUR|Pleksan Plastik Eşya Kalıp|http://www.pleksan.com/|D|car,truck|vehicle parts
+TUR|Seyidoğlu Otomotiv Tamir Bakım ve Park İşletmeciliği Müşavirlik Hizmetleri|http://www.seyidoglutedarik.com/|D|car,truck|vehicle parts
+SVK|AGROTEC Slovensko|http://www.drautomobiles.sk/|D|agri|farm machines
+SVK|Aviana Plus|http://www.avianaplus.sk/|B|truck,trailer,van|bodies and trailers
+SVK|Compaan|http://www.compaan.sk/|B|truck,trailer,van|bodies and trailers
+SVK|Esnasa Slovensko|http://www.esnasa.com/|P|car|vehicle parts
+SVK|Euro-Fitting Slovensko|http://www.eurofitgroup.com/|P|car|vehicle parts
+SVK|Europetrans - SK|http://www.europetrans.sk/|B|truck,trailer,van|bodies and trailers
+SVK|Eurostyle Systems Liptovský Mikuláš|http://www.eurostyle-systems.fr/|P|car|vehicle parts
+SVK|F Automobil Import|https://zapsr.sk/o-zvaze/clenovia/#f-automobil-import|I|car,truck|vehicles
+SVK|Golde Lozorno|http://www.intevaproducts.com/|P|car|vehicle parts
+SVK|Gorex Slovakia|http://voge-slovensko.sk/|I|moto|motorcycles
+SVK|Grupo Antolin Bratislava|http://www.grupoantolin.com/|P|car|vehicle parts
+SVK|HBPO Slovakia|https://zapsr.sk/o-zvaze/clenovia/#hbpo-slovakia|I|car,truck|vehicles
+SVK|Honda Motor Europe Limited Slovensko, organizačná zložka|https://zapsr.sk/o-zvaze/clenovia/#honda-motor-europe-limited-slovensko-organizacna-zlozka|I|car,truck|vehicles
+SVK|Imidjex|http://www.imidjex.sk/|P|car|vehicle parts
+SVK|Impexta SK|http://www.impexta.com/|I|car,truck|vehicles
+SVK|Intercable Automotive Solutions Slovakia|http://www.intercable-as.com/|I|car,truck|vehicles
+SVK|KAMAX Fasteners|http://www.kamax.com/|P|car|vehicle parts
+SVK|Kia Sales Slovakia|http://www.kmss.sk/|I|car,truck|vehicles
+SVK|KTM Central East Europe|http://www.ktm.com/|I|moto|motorcycles
+SVK|Motherson SAS Automotive Systems and Technologies Slovakia|http://www.motherson.com/|I|car,truck|vehicles
+SVK|Nemak Slovakia|http://www.rautenbach.de/|I|car,truck|vehicles
+SVK|Nylus SK|http://www.nylus.sk/|P|car|vehicle parts
+SVK|PALFINGER Slovakia|http://www.mbb.de/|B|truck,trailer,van|bodies and trailers
+SVK|Panav Slovakia|http://www.panav.sk/|B|truck,trailer,van|bodies and trailers
+SVK|P Automobil Import|https://zapsr.sk/o-zvaze/clenovia/#p-automobil-import|I|car,truck|vehicles
+SVK|Plastic Omnium Auto Exteriors|https://zapsr.sk/o-zvaze/clenovia/#plastic-omnium-auto-exteriors|P|car|vehicle parts
+SVK|Reutter SK|http://www.reutter-gmbh.de/|P|car|vehicle parts
+SVK|Röchling Automotive Slovakia|http://www.roechling.com/|I|car,truck|vehicles
+SVK|Schaeffler Skalica|http://www.ina.sk/|P|car|vehicle parts
+SVK|SKC foundry|http://www.condalsgroup.com/|P|car|vehicle parts
+SVK|Služba Nitra|http://www.sluzbanitra.sk/|P|car|vehicle parts
+SVK|ŠVEC a SPOL|http://www.svecaspol.sk/|P|car|vehicle parts
+SVK|TATRA Slovensko|http://www.tatra.cz/|I|car,truck|vehicles
+SVK|Triumph Motorcycles Slovakia|http://www.triumphmoto.cz/|I|moto|motorcycles
+SVK|Turčan - Auto|http://www.turcan-auto.sk/|I|car,truck|vehicles
+SVK|U.M.S|http://www.motostore.sk/|I|moto|motorcycles
+SVK|Vatmann|http://www.vatmann.sk/|P|car|vehicle parts
+SVK|VS - Mont|http://www.vsmont.sk/|P|car|vehicle parts
+SVK|Webasto Convertibles Slovakia|http://www.spheros.sk/|I|car,truck|vehicles
+SVK|Wia Slovakia|http://www.hyundai-wia.com/|I|car,truck|vehicles
+SVK|Yamaha Motor Europe N.V., organizačná zložka SK|https://zapsr.sk/o-zvaze/clenovia/#yamaha-motor-europe-n-v-organizacna-zlozka-sk|I|moto|motorcycles
+SVK|ZWL Slovakia - Výroba ozubených kolies Sučany|https://zapsr.sk/o-zvaze/clenovia/#zwl-slovakia-vyroba-ozubenych-kolies-sucany|I|car,truck|vehicles
+MYS|LSPCM|http://www.ppssc.com.my/|P|car|vehicle parts
+SVK|3gon Slovakia|https://agromechatronik.sk/|D|agri|farm machines
+TUR|Aral|http://www.kiotiturkiye.com/|V|agri|farm machines
+TUR|Ab-Ad Ziraat Aletleri-İdris Avcı|https://www.tarmakbir.org/uyelerimiz/#ab-ad-ziraat-aletleri-idris-avci|V|agri|farm machines
+TUR|Ağaçlı Otomotiv|https://www.tarmakbir.org/uyelerimiz/#agacli-otomotiv|V|agri|farm machines
+TUR|Agro Tiger Tarım Makinaları|http://www.agrotiger.com.tr/|V|agri|farm machines
+TUR|Agroland Makina|http://www.agroland.com.tr/|V|agri|farm machines
+TUR|Agromeks Tarım|http://www.agromeks.com/|V|agri|farm machines
+TUR|Aktaşlar Tarım Makinaları Ve Tarım Aletleri|http://www.aktaslarmakina.com/|V|agri|farm machines
+TUR|Alkan Römork|https://www.tarmakbir.org/uyelerimiz/#alkan-romork|V|agri|farm machines
+TUR|Alparslan Tarım Makinaları|http://www.alparslantarim.com.tr/|V|agri|farm machines
+TUR|Alpler Ziraat Aletleri|http://www.alpler.com.tr/|V|agri|farm machines
+TUR|Alpturka Tarım Makinaları|https://www.alpturka.com/|V|agri|farm machines
+TUR|Altayoğlu Tarım|https://www.tarmakbir.org/uyelerimiz/#altayoglu-tarim|V|agri|farm machines
+TUR|Altınörs Tarım Makinaları|http://www.altinors.com.tr/|V|agri|farm machines
+TUR|Altınöz Tarım|http://www.altinozltd.com/|V|agri|farm machines
+TUR|Anıl Yatağanlı Tarım Makinaları|http://www.aniltarim.com/|V|agri|farm machines
+TUR|Antonio Carraro Anadolu Traktör Pazarlama|http://www.antoniocarraro.com.tr/|V|agri|farm machines
+TUR|Argetar|https://www.tarmakbir.org/uyelerimiz/#argetar|V|agri|farm machines
+TUR|Argo Tractors Turkey Traktör|http://www.landini.it/|V|agri|farm machines
+TUR|Argünsan Otomotiv Mobilya Koltuk Metal|https://www.tarmakbir.org/uyelerimiz/#argunsan-otomotiv-mobilya-koltuk-metal|V|agri|farm machines
+TUR|Artur Ziraat Aletleri|http://www.arturziraat.com.tr/|V|agri|farm machines
+TUR|Asko İş ve Tarım Makinaları|http://www.claas.com.tr/|V|agri|farm machines
+TUR|Asya Group Tarım Makineleri|http://www.astar.com.tr/|V|agri|farm machines
+TUR|Ateşpar Motorlu Araçlar|https://www.tarmakbir.org/uyelerimiz/#atespar-motorlu-araclar|V|agri|farm machines
+TUR|Azim Ziraat Aletleri|https://www.tarmakbir.org/uyelerimiz/#azim-ziraat-aletleri|V|agri|farm machines
+TUR|Asko Sınai ve Teknoloji|http://www.basaktraktor.com/|V|agri|farm machines
+TUR|Badıllı Zirai Aletler|http://www.badilli.com.tr/|V|agri|farm machines
+TUR|Bağsan Ziraat Aletleri|https://www.tarmakbir.org/uyelerimiz/#bagsan-ziraat-aletleri|V|agri|farm machines
+TUR|Basmacıoğlu Makina|http://www.basmacioglu.com.tr/|V|agri|farm machines
+TUR|Beybolat Tarım Makinaları|http://www.bolat.com.tr/|V|agri|farm machines
+TUR|Birleşim Tarım Mak.San.Ve|http://www.birlesimtarim.com/|V|agri|farm machines
+TUR|Bks Tarım Makinaları Otomotiv|http://www.bkstarim.com/|V|agri|farm machines
+TUR|Bozkurt Tarım Makinaları|http://www.bozkurtmibzer.com/|V|agri|farm machines
+TUR|Bozok Traktör|https://www.tarmakbir.org/uyelerimiz/#bozok-traktor|V|agri|farm machines
+TUR|Bufer Makine Otomotiv Hırdavat|https://www.tarmakbir.org/uyelerimiz/#bufer-makine-otomotiv-hirdavat|V|agri|farm machines
+TUR|Bulancak Tarımsal Mekanizasyon Sulama|http://www.bulancak.com.tr/|V|agri|farm machines
+TUR|Cansa Tarım Makinaları|http://www.cansatarim.com.tr/|V|agri|farm machines
+TUR|Cantaş Zirai İlaçlama Makinaları|https://www.tarmakbir.org/uyelerimiz/#cantas-zirai-ilaclama-makinalari|V|agri|farm machines
+TUR|Çekiçkesen Tarım Alet Ve Makinaları|http://www.cekickesen.com.tr/|V|agri|farm machines
+TUR|Çelik-El Tarım Mak.San.Ve|http://www.celikeltarim.com/|V|agri|farm machines
+TUR|Çeliker Teknoloji Mak.San.|http://www.celikerteknoloji.com/|V|agri|farm machines
+TUR|Çelmak Tarım Mak. Plastik Demir Doğ.|https://www.tarmakbir.org/uyelerimiz/#celmak-tarim-mak-plastik-demir-dog|V|agri|farm machines
+TUR|Çelpa Makina|https://www.tarmakbir.org/uyelerimiz/#celpa-makina|V|agri|farm machines
+TUR|Çelsan Ziraat Aletleri|https://www.tarmakbir.org/uyelerimiz/#celsan-ziraat-aletleri|V|agri|farm machines
+TUR|Çertürkler Müh.|http://certurkler.com.tr/|V|agri|farm machines
+TUR|Çetinel Tarım Makinaları Ve Çelik Döküm|http://www.cetinel.com/|V|agri|farm machines
+TUR|Çetinkayalar Tarım Makinaları|http://www.cetinkayalartarim.com/|V|agri|farm machines
+TUR|Dağcılar Kabin ve Makina|http://www.dagcilar.com.tr/|V|agri|farm machines
+TUR|Demsan Demirdöğen Tarım Mak. Turz.|http://www.demsandd.com/|V|agri|farm machines
+TUR|Dilsizler Tarım Makinaları|http://www.dilsizlermakina.com/|V|agri|farm machines
+TUR|Dizmak Tarım Makina|https://www.tarmakbir.org/uyelerimiz/#dizmak-tarim-makina|V|agri|farm machines
+TUR|Doğan Çelik Makina|http://www.dogsantarim.com/|V|agri|farm machines
+TUR|Doğanlar Ziraat ve Tarım Makineleri|http://www.doganlaragro.com/|V|agri|farm machines
+TUR|Doken Teknoloji ve Makine|http://www.doken.tech/|V|agri|farm machines
+TUR|Dönder Tarım Makinaları|http://www.dondertarim.com.tr/|V|agri|farm machines
+TUR|Döşemenler Ziraat Makinaları|http://www.dosemen.com/|V|agri|farm machines
+TUR|DT Demirbaş Bahçe Kurulum Hizmetleri Tarım Makina ve Ekipmanları|http://www.dtarim.com/|V|agri|farm machines
+TUR|Dündarlar Makina|https://www.tarmakbir.org/uyelerimiz/#dundarlar-makina|V|agri|farm machines
+TUR|Düzgünler Ambalaj Optik Otomotiv Tarım|http://www.duzgunlerotomotiv.com/|V|agri|farm machines
+TUR|Efe Ziraat Aletleri|http://www.efeziraat.com.tr/|V|agri|farm machines
+TUR|Ege Şaft|http://www.egeshaft.com/|V|agri|farm machines
+TUR|Eker-Mak Zirai Aletler|http://www.eker-mak.com.tr/|V|agri|farm machines
+TUR|Ekrem Köksal Tarım Makinaları|http://www.koksaltarim.com/|V|agri|farm machines
+TUR|Elibollar Tarım Makinaları|https://www.tarmakbir.org/uyelerimiz/#elibollar-tarim-makinalari|V|agri|farm machines
+TUR|Eliçelik Tarım Makinaları Dayanaklı Tüketim Malları|http://www.elicelik.com.tr/|V|agri|farm machines
+TUR|Emniyet|http://www.emniyetsanayi.com.tr/|V|agri|farm machines
+TUR|Erdal|http://www.erdallar.com.tr/|V|agri|farm machines
+TUR|Erhas Boru ve Makine Ekipmanları End.|http://www.erhas.com/|V|agri|farm machines
+TUR|Ernak Makina|http://www.ernak.com.tr/|V|agri|farm machines
+TUR|Ertanlar Kalıp Yedek Parça|http://www.ertanlarmakina.com/|V|agri|farm machines
+TUR|Farmer Ziraat Aletleri|http://www.farmerziraat.com/|V|agri|farm machines
+TUR|Farmlabs Tarım Teknolojileri ve Arge|http://www.farmlabs.io/|V|agri|farm machines
+TUR|Fortis Ziraat Tarım|https://www.tarmakbir.org/uyelerimiz/#fortis-ziraat-tarim|V|agri|farm machines
+TUR|Führer|http://www.fuhrer.com.tr/|V|agri|farm machines
+TUR|Gençgüç-San Tarım Aletleri Makinaları Sac-Metal Plastik|http://www.gencgucsan.com.tr/|V|agri|farm machines
+TUR|Harmak Ziraat|http://www.harmak.com.tr/|V|agri|farm machines
+TUR|Hisarlar Makina|http://www.hisarlar.com.tr/|V|agri|farm machines
+TUR|Hms Tarım Makinaları|http://www.hmsagro.com/|V|agri|farm machines
+TUR|Holsan Tarım Alet Ve Makinaları|http://www.holsan.com/|V|agri|farm machines
+TUR|İkiz Tarım Makinaları|https://www.tarmakbir.org/uyelerimiz/#ikiz-tarim-makinalari|V|agri|farm machines
+TUR|İlgi Tarım Makinaları|http://www.ilgitarim.com/|V|agri|farm machines
+TUR|İnovmak Makina|http://www.inovmak.com/|V|agri|farm machines
+TUR|İpso Tarım|http://www.ipso.com.tr/|V|agri|farm machines
+TUR|İrtem Tarım Makinaları|http://www.irtem.com.tr/|V|agri|farm machines
+TUR|İşbay Makina|http://www.isbay.com.tr/|V|agri|farm machines
+TUR|İzelmak Makina|https://www.tarmakbir.org/uyelerimiz/#izelmak-makina|V|agri|farm machines
+TUR|Kara Ova Tarım Makina|http://www.karaova.com/|V|agri|farm machines
+TUR|Karaoğlu Ziraat Aletleri|https://www.tarmakbir.org/uyelerimiz/#karaoglu-ziraat-aletleri|V|agri|farm machines
+TUR|Karataş Tarımcılık|http://karatastarimcilik.com.tr/|V|agri|farm machines
+TUR|Karataş Traktör|https://www.karatastraktor.com/|V|agri|farm machines
+TUR|Kardeş Karadayılar Ziraat Aletleri|http://www.karadayilar.com/|V|agri|farm machines
+TUR|Kayhan Ertuğrul Makina|http://www.kayhanertugrul.com.tr/|V|agri|farm machines
+TUR|Kemal Aksezgin Pulluk|http://www.kemalaksezgin.com.tr/|V|agri|farm machines
+TUR|Komel Makina Tarım|http://www.komeltarim.com/|V|agri|farm machines
+TUR|Köylü Tarım Makinaları|http://www.koylu.com/|V|agri|farm machines
+TUR|Köymak Tarım Makinaları|http://www.koymaktarim.com/|V|agri|farm machines
+TUR|Kubota Turkey Makina|http://www.kubota-ktt.com/|V|agri|farm machines
+TUR|Kuhn Center Turkey Tarım Makinaları|https://www.tarmakbir.org/uyelerimiz/#kuhn-center-turkey-tarim-makinalari|V|agri|farm machines
+TUR|Kurt Mühendislik Makina ve Dahili|http://www.kurttarim.com/|V|agri|farm machines
+TUR|Kurtsan Tarım Endüstri Makinaları|http://www.kurtsantarim.com/|V|agri|farm machines
+TUR|Kutlucan Biçerdöver Traktör|http://www.kutlucan.com.tr/|V|agri|farm machines
+TUR|Layne Bowler Pompa|http://www.laynebowler.com.tr/|V|agri|farm machines
+TUR|Maschıo Gaspardo Turkey Tarım Makinaları|http://www.maschio.com/|V|agri|farm machines
+TUR|Move On Teknoloji|http://www.moveon.ai/|V|agri|farm machines
+TUR|Sevsan Ziraat Pazarlama|http://www.sevsantarim.com.tr/|V|agri|farm machines
+TUR|Matris Tarım Makineleri Zirai Ürünler Ve Metal Kalıp|https://www.tarmakbir.org/uyelerimiz/#matris-tarim-makineleri-zirai-urunler-ve-metal-kalip|V|agri|farm machines
+TUR|Muzaffer Kağıtçıoğlu Tarım|https://www.tarmakbir.org/uyelerimiz/#muzaffer-kagitcioglu-tarim|V|agri|farm machines
+TUR|Önallar Otomotiv|http://www.onallar.net/|V|agri|farm machines
+TUR|Önallar Tarım Makineleri|http://www.onallar.com.tr/|V|agri|farm machines
+TUR|Öntar Tarım Aletleri|http://www.ontar.com.tr/|V|agri|farm machines
+TUR|Oruç Karoser|http://www.oruckaroser.com/|V|agri|farm machines
+TUR|Ösa Makine|https://www.tarmakbir.org/uyelerimiz/#osa-makine|V|agri|farm machines
+TUR|Özbil Tarım Ve Ziraat Aletleri|http://www.ozbiltarim.com/|V|agri|farm machines
+TUR|Özbudak Makina Otomotiv|http://www.ozbudak.com.tr/|V|agri|farm machines
+TUR|Özduman Tarım Makinaları|http://www.ozduman.com/|V|agri|farm machines
+TUR|Özkan Endüstri Makina|https://www.tarmakbir.org/uyelerimiz/#ozkan-endustri-makina|V|agri|farm machines
+TUR|Öztarım Römork ve Tarım Makinaları|http://www.oztarimromork.com/|V|agri|farm machines
+TUR|Özyeşilyurt Tarım Makinaları Değirmencilik İç|http://www.ozyesilyurt.com/|V|agri|farm machines
+TUR|Paksan Makina|http://www.paksanmakina.com.tr/|V|agri|farm machines
+TUR|Palazoğlu Tarım Aletleri|https://www.tarmakbir.org/uyelerimiz/#palazoglu-tarim-aletleri|V|agri|farm machines
+TUR|Parlayan Tarım Makinaları|http://www.parlayan.com.tr/|V|agri|farm machines
+TUR|Sağlamel Tarım Makinaları|http://www.saglamel.com/|V|agri|farm machines
+TUR|Şakalak Tarım Makinaları|http://www.sakalak.com/|V|agri|farm machines
+TUR|Same Deutz Fahr Traktör|https://www.tarmakbir.org/uyelerimiz/#same-deutz-fahr-traktor|V|agri|farm machines
+TUR|Saylam Tarım Makinaları|http://www.saylamtarim.com/|V|agri|farm machines
+TUR|Seca Tarım Makinaları|http://www.secatarim.com.tr/|V|agri|farm machines
+TUR|Semak Makina|http://www.semak.com.tr/|V|agri|farm machines
+TUR|Sif İş Makinaları Pazarlama|https://www.tarmakbir.org/uyelerimiz/#sif-is-makinalari-pazarlama|V|agri|farm machines
+TUR|MCA Makina|http://www.untartarim.com.tr/|V|agri|farm machines
+TUR|Süperaktif Tarım|http://superaktif.com.tr/|V|agri|farm machines
+TUR|Sürmak|http://www.surmak.com.tr/|V|agri|farm machines
+TUR|T-Agro Zirai Ürünler Makine|https://www.tarmakbir.org/uyelerimiz/#t-agro-zirai-urunler-makine|V|agri|farm machines
+TUR|Tafe Internatıonal Traktör ve Tarım Ekipmanı|http://www.tafe.com/|V|agri|farm machines
+TUR|Tarım İş Tarım Makinaları|http://www.tarimis.com/|V|agri|farm machines
+TUR|Tarım-Öz Tarım Makinaları|http://www.tarimoz.com.tr/|V|agri|farm machines
+TUR|Tekno Kurgu Tarım Teknolojileri ve Dijital Çözümler|http://www.teknokurgu.com.tr/|V|agri|farm machines
+TUR|Tekyatağanlı Tarım|http://www.tekyataganli.com/|V|agri|farm machines
+TUR|Timsan Tarım|http://www.timsantarim.com.tr/|V|agri|farm machines
+TUR|Tınaz Tarım|http://www.tinaztarim.com/|V|agri|farm machines
+TUR|Toyman Plastik|http://www.toyman.com.tr/|V|agri|farm machines
+TUR|Tugraagro Tarım Makinaları|http://www.fegra.com.tr/|V|agri|farm machines
+TUR|Turan Tarım Makinaları|https://www.tarmakbir.org/uyelerimiz/#turan-tarim-makinalari|V|agri|farm machines
+TUR|Türeli Zirai Aletler|http://www.tureliziraat.com/|V|agri|farm machines
+TUR|Türkay Tarım Makinaları|http://www.turkaytarim.com.tr/|V|agri|farm machines
+TUR|Tutkun Kardeşler Tar.|http://www.tutkunkardesler.com/|V|agri|farm machines
+TUR|Uğurlu Tarım|https://ugurlutarim.com.tr/|V|agri|farm machines
+TUR|Uğurtar Tarım Alet ve Makinaları|https://www.tarmakbir.org/uyelerimiz/#ugurtar-tarim-alet-ve-makinalari|V|agri|farm machines
+TUR|Ünlü Ziraat Aletleri Zirai Ürünleri|https://www.tarmakbir.org/uyelerimiz/#unlu-ziraat-aletleri-zirai-urunleri|V|agri|farm machines
+TUR|Ünsal Makina|https://www.unsalmakina.com.tr/|V|agri|farm machines
+TUR|Ürmaksan Makina|https://www.tarmakbir.org/uyelerimiz/#urmaksan-makina|V|agri|farm machines
+TUR|Uzman Motorlu Araçlar|http://www.uzmanllc.com/|V|agri|farm machines
+TUR|Yağmur Tarım Makinaları|http://www.yagmur.com/|V|agri|farm machines
+TUR|Yanmar Turkey Makina|http://www.yanmar.com/|V|agri|farm machines
+TUR|Yarış Kabin|http://www.yariskabin.com.tr/|V|agri|farm machines
+TUR|Yavaş Tarım Makinaları|https://www.tarmakbir.org/uyelerimiz/#yavas-tarim-makinalari|V|agri|farm machines
+TUR|Yetkin Group Tarım|http://www.yetkinpivot.com/|V|agri|farm machines
+TUR|Yükay Tarım Makinaları|https://www.tarmakbir.org/uyelerimiz/#yukay-tarim-makinalari|V|agri|farm machines
+TUR|Yüksan Tarım Makinaları|http://www.yuksan.com/|V|agri|farm machines
+TUR|Yüksel Tarım|http://www.yukseltarim.com/|V|agri|farm machines
+TUR|Yurdusar Tarım Makinaları|http://www.yurdusartarim.com.tr/|V|agri|farm machines
+TUR|Yüzüak Makina|http://www.yuzuak.com/|V|agri|farm machines
+TUR|Zimaş Ziraat|https://www.tarmakbir.org/uyelerimiz/#zimas-ziraat|V|agri|farm machines
+SWE|AB Bröderna Johanssons Karosserifabrik|http://www.bjkaross.se/|B|truck|truck bodies
+SWE|Alf Pettersson|https://alfpettersson.com/|B|truck|truck bodies
+SWE|Ängsgårdens System|http://www.angsgardensystem.se/|B|truck|truck bodies
+SWE|Atrans|http://www.atrans.se/|B|truck|truck bodies
+SWE|Bergs Fegen|http://www.bergsfegen.se/|B|truck|truck bodies
+SWE|BPW Fordonsmateriel|https://www.foma.se/|B|truck|truck bodies
+SWE|Cargo Modul Trading|http://www.cmt.se/|B|truck|truck bodies
+SWE|Eksjö Maskin & Truck|http://www.motab.se/|B|truck|truck bodies
+SWE|El & Fordonsteknik i Uppsala|http://www.efab.se/|B|truck|truck bodies
+SWE|ExTe Fabriks|http://exte.se/|B|truck|truck bodies
+SWE|FASSI Sverige|https://lastfordonsgruppen.se/medlemsforetag/#fassi-sverige|B|truck|truck bodies
+SWE|Floby Nya Bilverkstad|http://www.flobynyabilverkstad.se/|B|truck|truck bodies
+SWE|GEHAB Kvalitetspåbyggaren|http://www.gehab.com/|B|truck|truck bodies
+SWE|Grothkaross|http://www.grothkaross.se/|B|truck|truck bodies
+SWE|Hiab Sweden|http://www.hiab.com/|B|truck|truck bodies
+SWE|Interconsult Sverige|http://www.interconsult.se/|B|truck|truck bodies
+SWE|Jämjö-Flak|http://www.jamjo-flak.se/|B|truck|truck bodies
+SWE|Lefab i Bureå|https://lastfordonsgruppen.se/medlemsforetag/#lefab-i-burea|B|truck|truck bodies
+SWE|Mekauto|http://www.mekauto.se/|B|truck|truck bodies
+SWE|Norfrig Truck Bodies|http://www.norfrig.se/|B|truck|truck bodies
+SWE|OP Höglunds|http://www.ophoglunds.se/|B|truck|truck bodies
+SWE|ORY|http://www.ory.se/|B|truck|truck bodies
+SWE|Palfinger|http://www.palfinger.com/|B|truck|truck bodies
+SWE|Parker Hannifin|http://www.parker.com/|B|truck|truck bodies
+SWE|PLS Truck Bodies|http://www.pls.se/|B|truck|truck bodies
+SWE|Sala Skåp|https://lastfordonsgruppen.se/medlemsforetag/#sala-skap|B|truck|truck bodies
+SWE|Släp- och Lastbilspåbyggnader i Övertorneå|http://www.slpab.com/|B|truck|truck bodies
+SWE|Tankmobil|http://www.tankmobil.se/|B|truck|truck bodies
+SWE|VBG Group Truck Equipment|http://www.vbggroupsales.se/|B|truck|truck bodies
+SWE|Veho Truck Retail|https://www.vehobil.se/|B|truck|truck bodies
+SWE|Wagnfabriken|http://www.wagnfabriken.se/|B|truck|truck bodies
+DNK|A/S Fasterholt Maskinfabrik|http://www.fasterholt.dk/|V|agri|farm machines
+DNK|A-Consult Agro|http://www.aconsult.dk/|V|agri|farm machines
+DNK|AgriRobot|http://www.agrirobot.ai/|V|agri|farm machines
+DNK|Agrometer|http://www.agrometer.dk/|V|agri|farm machines
+DNK|ALO Danmark|http://www.alo.dk/|V|agri|farm machines
+DNK|Andritz Feed & Biofuel|http://www.andritz.com/|V|agri|farm machines
+DNK|ASA-Lift|http://www.asa-lift.com/|V|agri|farm machines
+DNK|BM Silofabrik|http://www.bmsilo.com/|V|agri|farm machines
+DNK|Bogballe|http://www.bogballe.com/|V|agri|farm machines
+DNK|BouMatic|http://www.boumatic.dk/|V|agri|farm machines
+DNK|Bredal|http://www.bredal.com/|V|agri|farm machines
+DNK|CMN Maskintec|http://www.cmn.dk/|V|agri|farm machines
+DNK|Cormall|http://www.cormall.dk/|V|agri|farm machines
+DNK|Crocus|http://www.crocus.dk/|V|agri|farm machines
+DNK|Dal-Bo|https://danskagroindustri.dk/member-segments#dal-bo|V|agri|farm machines
+DNK|Daltec|http://www.daltec.com/|V|agri|farm machines
+DNK|Danfoil|http://www.danfoil.eu/|V|agri|farm machines
+DNK|Dani Trading|http://www.danitrading.dk/|V|agri|farm machines
+DNK|Easy AgriCare|http://www.easy-agricare.dk/|V|agri|farm machines
+DNK|Fransgård Maskinfabrik|http://www.fransgard.dk/|V|agri|farm machines
+DNK|Frejma|http://www.frejma.dk/|V|agri|farm machines
+DNK|GreenFarm|http://www.greenfarm.as/|V|agri|farm machines
+DNK|Hammerum Service Center|http://www.hammerumservicecenter.dk/|V|agri|farm machines
+DNK|Højgaards|http://www.hojgaards.dk/|V|agri|farm machines
+DNK|Ivar Haahr A/S, Agro Teknik/Byggeri|http://www.ivarhaahr.dk/|V|agri|farm machines
+DNK|J.C. Løkkes Maskinfabrik|http://www.loekkes.dk/|V|agri|farm machines
+DNK|Jema Agro|http://www.jema.as/|V|agri|farm machines
+DNK|Jydeland Maskinfabrik|http://www.jydeland.dk/|V|agri|farm machines
+DNK|Kongskilde Industries|http://www.kongskilde-industries.com/|V|agri|farm machines
+DNK|Kverneland Group Holding|http://www.kvernelandgroup.com/|V|agri|farm machines
+DNK|Landia|http://www.landia.dk/|V|agri|farm machines
+DNK|Lely Nordic|http://www.lely.com/|V|agri|farm machines
+DNK|LTA Landteknik-Andersen|http://www.lta-shop.dk/|V|agri|farm machines
+DNK|Maskinhandler Indkøbsringen Amba|http://www.mi.dk/|V|agri|farm machines
+DNK|MO Implements|https://danskagroindustri.dk/member-segments#mo-implements|V|agri|farm machines
+DNK|MSR Plant Technology|http://www.msrplanttechnology.dk/|V|agri|farm machines
+DNK|Multiva / Dometal|http://www.multiva.info/|V|agri|farm machines
+DNK|Mølbro Production|https://danskagroindustri.dk/member-segments#mlbro-production|V|agri|farm machines
+DNK|NHS Group|http://www.meliorator.dk/|V|agri|farm machines
+DNK|One2Feed|http://www.one2feed.dk/|V|agri|farm machines
+DNK|ParkLand Maskinfabrik|http://www.parkland.dk/|V|agri|farm machines
+DNK|Ploveksperten|http://www.ploveksperten.dk/|V|agri|farm machines
+DNK|Samson Agro|http://www.samson-agro.com/|V|agri|farm machines
+DNK|Scanregn|http://www.scanregn.dk/|V|agri|farm machines
+DNK|Skiold|http://www.skiold.com/|V|agri|farm machines
+DNK|Sukup Europe|http://www.sukup-eu.com/|V|agri|farm machines
+DNK|Søby Maskinaktieselskab|http://www.soby-mas.dk/|V|agri|farm machines
+DNK|Thyregod|http://www.thyregod.com/|V|agri|farm machines
+DNK|Yokohama TWS Sweden|http://www.yokohama-tws.com/|V|agri|farm machines
+DNK|Øgendahl Maskinfabrik|http://www.oegendahl.dk/|V|agri|farm machines
+KOR|Van (대호기계공업)|https://kaica.or.kr/business/members.php#van|P|car|vehicle parts
+KOR|Wooju-ind (우주산업)|https://kaica.or.kr/business/members.php#wooju-ind|P|car|vehicle parts
+KOR|Kamada (카마다코리아)|http://www.kamada.co.kr/|P|car|vehicle parts
+KOR|Hscmb (화승소재)|https://kaica.or.kr/business/members.php#hscmb|P|car|vehicle parts
+SWE|AB Formplast|https://www.formplast.se/|P|car,truck|vehicle parts
+SWE|ABS Steel Nordic|https://www.abssteelnordic.se/|P|car,truck|vehicle parts
+SWE|Adigo Drives|https://www.adigoab.com/|P|car,truck|vehicle parts
+SWE|Miljöbil Grenland|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#miljobil-grenland|P|car,truck|vehicle parts
+SWE|AGES Casting Kulltorp|https://www.adc-sweden.se/|P|car,truck|vehicle parts
+SWE|AGES Machining Falkenberg|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#ages-machining-falkenberg|P|car,truck|vehicle parts
+SWE|Akwel Sweden|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#akwel-sweden|P|car,truck|vehicle parts
+SWE|Albin Components|https://albincomponents.com/|P|car,truck|vehicle parts
+SWE|ALPA EngiTech|https://alpa-engitech.se/|P|car,truck|vehicle parts
+SWE|Alteams Group|https://www.alteams.com/|P|car,truck|vehicle parts
+SWE|AM System|https://www.amsystem.com/|P|car,truck|vehicle parts
+SWE|Andrénplast|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#andrenplast|P|car,truck|vehicle parts
+SWE|AnVa Tubes & Components|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#anva-tubes-components|P|car,truck|vehicle parts
+SWE|Artex|https://www.artex.se/|P|car,truck|vehicle parts
+SWE|BASF|https://automotive-transportation.basf.com/|P|car,truck|vehicle parts
+SWE|BEWi Automotive|https://bewi.com/|P|car,truck|vehicle parts
+SWE|Bodycote Ytbehandling|https://www.bodycote.com/|P|car,truck|vehicle parts
+SWE|Plastal|https://www.plastal.com/|P|car,truck|vehicle parts
+SWE|Bulten Hallstahammar|https://www.bulten.com/|P|car,truck|vehicle parts
+SWE|Chargestorm|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#chargestorm|P|car,truck|vehicle parts
+SWE|Chassis Autonomy SBA|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#chassis-autonomy-sba|P|car,truck|vehicle parts
+SWE|CTEK Sweden|https://ctek.se/|P|car,truck|vehicle parts
+SWE|DEFA|https://www.defa.com/|P|car,truck|vehicle parts
+SWE|Desay SV Automotive Scandinavia|https://www.desaysv.eu/|P|car,truck|vehicle parts
+SWE|EG Electronics|https://egelectronics.com/|P|car,truck|vehicle parts
+SWE|Promens|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#promens|P|car,truck|vehicle parts
+SWE|Essentra Components|https://www.essentracomponents.com/|P|car,truck|vehicle parts
+SWE|Eurimex|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#eurimex|P|car,truck|vehicle parts
+SWE|Flexound Audio|https://www.flexound.com/|P|car,truck|vehicle parts
+SWE|Formec Teknik|https://formec.se/|P|car,truck|vehicle parts
+SWE|Främmestadverken|https://www.frvab.se/|P|car,truck|vehicle parts
+SWE|Harman Becker Automotive Systems GmbH Sweden Filial|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#harman-becker-automotive-systems-gmbh-sweden-filial|P|car,truck|vehicle parts
+SWE|HAVD Group|https://www.havdgroup.com/|P|car,truck|vehicle parts
+SWE|Holsby Metall|https://www.holsbymetall.se/|P|car,truck|vehicle parts
+SWE|Horse Powertrain|https://horse-powertrain.com/|P|car,truck|vehicle parts
+SWE|Hydal Aluminium Profiler|https://www.hydal.se/|P|car,truck|vehicle parts
+SWE|Industrilås|https://www.industrilas.com/|P|car,truck|vehicle parts
+SWE|IPUR|https://www.ipur.se/|P|car,truck|vehicle parts
+SWE|Klimator|https://www.klimator.se/|P|car,truck|vehicle parts
+SWE|Kongaverken|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#kongaverken|P|car,truck|vehicle parts
+SWE|Lideco|https://www.lideco.se/|P|car,truck|vehicle parts
+SWE|Loyds Industri|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#loyds-industri|P|car,truck|vehicle parts
+SWE|Luvly|https://www.luvly.se/|P|car,truck|vehicle parts
+SWE|Ragasco|https://www.ragasco.com/|P|car,truck|vehicle parts
+SWE|National Bredaryd|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#national-bredaryd|P|car,truck|vehicle parts
+SWE|Nitator i Oskarström|https://www.nitator.se/|P|car,truck|vehicle parts
+SWE|Nolato Gota|https://www.nolato.se/|P|car,truck|vehicle parts
+SWE|NordiQ Group|http://www.nordiqgroup.com/|P|car,truck|vehicle parts
+SWE|NorStark|https://www.norstark.com/|P|car,truck|vehicle parts
+SWE|Oetiker Sweden AB fd Levi P|https://www.oetiker.com/|P|car,truck|vehicle parts
+SWE|TI Group Automotive Systems|https://www.tiautomotive.com/|P|car,truck|vehicle parts
+SWE|Perfekta Industrier|https://perfekta.se/|P|car,truck|vehicle parts
+SWE|Polykonsult Halmstad|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#polykonsult-halmstad|P|car,truck|vehicle parts
+SWE|Preciform|https://www.preciform.se/|P|car,truck|vehicle parts
+SWE|Reka Kumi|https://www.rekarubber.com/|P|car,truck|vehicle parts
+SWE|S.Y.F Ytservice AB (Svensk Ytbehandlings Förening, SYF)|https://syf.se/|P|car,truck|vehicle parts
+SWE|Schaeffler Sverige|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#schaeffler-sverige|P|car,truck|vehicle parts
+SWE|SLT Industrial Components|https://www.sltic.se/|P|car,truck|vehicle parts
+SWE|Hagens Systems|https://www.hagens.com/|P|car,truck|vehicle parts
+SWE|Ssab Emea|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#ssab-emea|P|car,truck|vehicle parts
+SWE|Stålöv Aluminium|https://stalov.se/|P|car,truck|vehicle parts
+SWE|Stilfold|https://www.stilride.com/|P|car,truck|vehicle parts
+SWE|SMP AB (Stora Mossen Production AB)|https://www.smpab.nu/|P|car,truck|vehicle parts
+SWE|Sunway Communication|https://www.sz-sunway.com/|P|car,truck|vehicle parts
+SWE|SweSenSi|http://Swesensi.com/|P|car,truck|vehicle parts
+SWE|T Engineering|https://www.t-engineering.se/|P|car,truck|vehicle parts
+SWE|AGES Värnamo|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#ages-varnamo|P|car,truck|vehicle parts
+SWE|Talent Plastics|https://www.talentplastics.se/|P|car,truck|vehicle parts
+SWE|Thule Sweden|https://www.thule.com/|P|car,truck|vehicle parts
+SWE|TNG Group|https://www.tng.se/|P|car,truck|vehicle parts
+SWE|TrueQ Group|https://www.trueq.se/|P|car,truck|vehicle parts
+SWE|Uniquesec|https://www.uniquesec.com/|P|car,truck|vehicle parts
+SWE|Valoriim|https://www.valoriim.se/|P|car,truck|vehicle parts
+SWE|Vandewiele Sweden|https://vandewiele.se/|P|car,truck|vehicle parts
+SWE|Viaduct|https://www.viaduct.se/|P|car,truck|vehicle parts
+SWE|Vidde Snow Mobility|https://viddemobility.com/|P|car,truck|vehicle parts
+SWE|Walki|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#walki|P|car,truck|vehicle parts
+SWE|YH Akademin|https://www.yh.se/|P|car,truck|vehicle parts
+SWE|Zemission|https://www.zemission.se/|P|car,truck|vehicle parts
+SWE|Zenseact|https://zenseact.com/|P|car,truck|vehicle parts
+TUN|A.a.f Production|https://taa.tn/fr/membres#a-a-f-production|P|car|vehicle parts
+TUN|ACTIA|http://www.actia.com|P|car|vehicle parts
+TUN|AI Mobility Solutions|https://www.ai-mobility.tech/|P|car|vehicle parts
+TUN|Beaichek|https://www.cryla-group.com/|P|car|vehicle parts
+TUN|Bontaz|https://www.bontaz.com/|P|car|vehicle parts
+TUN|Bstainless|https://www.proform.fr/|P|car|vehicle parts
+TUN|C2E|https://www.c2e-cablage.com/|P|car|vehicle parts
+TUN|CASCO|https://www.cascoauto.com/|P|car|vehicle parts
+TUN|Delfingen|https://delfingen.com/|P|car|vehicle parts
+TUN|Draexlmaier|https://www.draexlmaier.com/tn/|P|car|vehicle parts
+TUN|Forvia|https://www.forvia.com/|P|car|vehicle parts
+TUN|FUBA|https://onetech-group.com/|P|car|vehicle parts
+TUN|Iprotex|https://iprotex.com/|P|car|vehicle parts
+TUN|KOMAX|https://www.komaxgroup.com|P|car|vehicle parts
+TUN|Kromberg & Schubert Tunisie|https://www.kromberg-schubert.com|P|car|vehicle parts
+TUN|Lear Corporation|https://www.lear.com/|P|car|vehicle parts
+TUN|LEONI|https://www.leoni-tunisia.com/|P|car|vehicle parts
+TUN|Marquardt|https://www.marquardt.com/careers/locations/tunisia|P|car|vehicle parts
+TUN|Motherson Autoelectric Tunisie|https://www.autoelectric.com/en/about-us/locations/tunisia|P|car|vehicle parts
+TUN|SAGE Automotive Interiors|https://www.sageautomotiveinteriors.fr/|P|car|vehicle parts
+TUN|SKG|https://skg.tn/|P|car|vehicle parts
+TUN|TE Connectivity Tunisie|https://www.te.com/|P|car|vehicle parts
+TUN|TESCA group tunisie|https://www.tescagroup.com/|P|car|vehicle parts
+TUN|TPS|https://groupe-plastivaloire.com/|P|car|vehicle parts
+TUN|VALEO|https://www.valeo.com|P|car|vehicle parts
+TUN|Yazaki|https://www.yazaki-europe.com/index|P|car|vehicle parts
+TUN|Yura Corportaion|https://www.yuracorp.co.kr/|P|car|vehicle parts
+ECU|Globalmotors Globmot|https://www.aeade.net/afiliados/#globalmotors-globmot|D|car,truck|vehicle parts
+ECU|GM Isuzu Camiones Andinos DEL Ecuador Gmica Ecuador|https://www.aeade.net/afiliados/#gm-isuzu-camiones-andinos-del-ecuador-gmica-ecuador|I|truck,bus,car|trucks and buses
+ECU|Mecanosolvers|https://www.aeade.net/afiliados/#mecanosolvers|I|car|vehicles
+ECU|VEHICENTRO Vehículos y Camiones Centro Sierra|https://www.aeade.net/afiliados/#vehicentro-vehiculos-y-camiones-centro-sierra|I|truck,bus,car|trucks and buses
+ECU|Autopartes Andinas S.a.e.m.a. Autodinsa|https://www.aeade.net/afiliados/#autopartes-andinas-s-a-e-m-a-autodinsa|D|car,truck|vehicle parts
+ECU|HI Performance|https://www.aeade.net/afiliados/#hi-performance|D|car,truck|tyres
+ECU|Importadora Double Coin|https://www.aeade.net/afiliados/#importadora-double-coin|D|car,truck|tyres
+ECU|Pirelli Pneus Ltda|https://www.aeade.net/afiliados/#pirelli-pneus-ltda|D|car,truck|tyres
+ECU|Sait Samaniego Iturralde|https://www.aeade.net/afiliados/#sait-samaniego-iturralde|D|car,truck|tyres
+ECU|Semayari|https://www.aeade.net/afiliados/#semayari|D|car,truck|tyres
+TUR|Hascar Yedek Parça Otomotiv|https://www.oss.org.tr/tr/uyeler/uyeler#hascar-yedek-parca-otomotiv|D|car,truck|vehicle parts
+SVK|ECO Servis|https://zapsr.sk/o-zvaze/clenovia/#eco-servis|P|car|vehicle parts
+SWE|Balticum Frinab|https://lastfordonsgruppen.se/medlemsforetag/#balticum-frinab|B|truck|truck bodies
+SWE|ETP Kraftelektronik|https://lastfordonsgruppen.se/medlemsforetag/#etp-kraftelektronik|B|truck|truck bodies
+SWE|Hultsteins Kyl|https://lastfordonsgruppen.se/medlemsforetag/#hultsteins-kyl|B|truck|truck bodies
+SWE|HYDX|https://lastfordonsgruppen.se/medlemsforetag/#hydx|B|truck|truck bodies
+SWE|Innonet AB / P-LIGHT|https://lastfordonsgruppen.se/medlemsforetag/#innonet-ab-p-light|B|truck|truck bodies
+SWE|Lagab|https://lastfordonsgruppen.se/medlemsforetag/#lagab|B|truck|truck bodies
+SWE|Trailerkomponenter i Mjölby|https://lastfordonsgruppen.se/medlemsforetag/#trailerkomponenter-i-mjolby|B|truck|truck bodies
+KOR|광성기공|https://kaica.or.kr/business/members.php#|P|car|vehicle parts
+SWE|AB Autometall|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#ab-autometall|P|car,truck|vehicle parts
+SWE|Adient Sweden|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#adient-sweden|P|car,truck|vehicle parts
+SWE|AGES Casting Unnaryd|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#ages-casting-unnaryd|P|car,truck|vehicle parts
+SWE|AGES Industri|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#ages-industri|P|car,truck|vehicle parts
+SWE|Alps Alpine Europe GmbH - Sweden Filial|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#alps-alpine-europe-gmbh-sweden-filial|P|car,truck|vehicle parts
+SWE|Anva Polytech|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#anva-polytech|P|car,truck|vehicle parts
+SWE|Aptiv Contract Services Sweden|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#aptiv-contract-services-sweden|P|car,truck|vehicle parts
+SWE|ARHO|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#arho|P|car,truck|vehicle parts
+SWE|Aros Polymerteknik|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#aros-polymerteknik|P|car,truck|vehicle parts
+SWE|Nya Arvika Gjuteri|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#nya-arvika-gjuteri|P|car,truck|vehicle parts
+SWE|Autoliv Development|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#autoliv-development|P|car,truck|vehicle parts
+SWE|Bendiro Profile Tech|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#bendiro-profile-tech|P|car,truck|vehicle parts
+SWE|Blowtech GP|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#blowtech-gp|P|car,truck|vehicle parts
+SWE|Bror Tonsjö|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#bror-tonsjo|P|car,truck|vehicle parts
+SWE|Klippan Safety|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#klippan-safety|P|car,truck|vehicle parts
+SWE|CI-Pihl|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#ci-pihl|P|car,truck|vehicle parts
+SWE|Cipax Industri|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#cipax-industri|P|car,truck|vehicle parts
+SWE|CJ Automotive|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#cj-automotive|P|car,truck|vehicle parts
+SWE|Denso Sales Sweden|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#denso-sales-sweden|P|car,truck|vehicle parts
+SWE|Dual Borgstena Sweden|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#dual-borgstena-sweden|P|car,truck|vehicle parts
+SWE|EJOT Sverige|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#ejot-sverige|P|car,truck|vehicle parts
+SWE|Ekenäs Mekaniska|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#ekenas-mekaniska|P|car,truck|vehicle parts
+SWE|Elmo Sweden|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#elmo-sweden|P|car,truck|vehicle parts
+SWE|EMAB Sweden|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#emab-sweden|P|car,truck|vehicle parts
+SWE|Euroform|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#euroform|P|car,truck|vehicle parts
+SWE|Farsund Alu Casting AS se Benteler|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#farsund-alu-casting-as-se-benteler|P|car,truck|vehicle parts
+SWE|Fortaco|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#fortaco|P|car,truck|vehicle parts
+SWE|Fundo Components|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#fundo-components|P|car,truck|vehicle parts
+SWE|Gnotec|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#gnotec|P|car,truck|vehicle parts
+SWE|Heléns Rör|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#helens-ror|P|car,truck|vehicle parts
+SWE|Hellermann Tyton|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#hellermann-tyton|P|car,truck|vehicle parts
+SWE|HordaGruppen|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#hordagruppen|P|car,truck|vehicle parts
+SWE|ISEA Sweden|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#isea-sweden|P|car,truck|vehicle parts
+SWE|Johnson Matthey|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#johnson-matthey|P|car,truck|vehicle parts
+SWE|KB Components|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#kb-components|P|car,truck|vehicle parts
+SWE|Kongsberg Automotive|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#kongsberg-automotive|P|car,truck|vehicle parts
+SWE|Kongsberg Automotive ASA|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#kongsberg-automotive-asa|P|car,truck|vehicle parts
+SWE|Kongsberg Devotek|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#kongsberg-devotek|P|car,truck|vehicle parts
+SWE|Lantz Teknik|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#lantz-teknik|P|car,truck|vehicle parts
+SWE|LEAX Quality|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#leax-quality|P|car,truck|vehicle parts
+SWE|Ljungby Maskin|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#ljungby-maskin|P|car,truck|vehicle parts
+SWE|Lohmann Nordic|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#lohmann-nordic|P|car,truck|vehicle parts
+SWE|Mattssons i Anderstorp|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#mattssons-i-anderstorp|P|car,truck|vehicle parts
+SWE|Mitsubishi Electric Automotive Europe|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#mitsubishi-electric-automotive-europe|P|car,truck|vehicle parts
+SWE|Mobile Climate Control Sverige|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#mobile-climate-control-sverige|P|car,truck|vehicle parts
+SWE|National Halmstad|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#national-halmstad|P|car,truck|vehicle parts
+SWE|Rausfoss Technology|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#rausfoss-technology|P|car,truck|vehicle parts
+SWE|Opcon|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#opcon|P|car,truck|vehicle parts
+SWE|Ovako Sweden|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#ovako-sweden|P|car,truck|vehicle parts
+SWE|Plasman Industri|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#plasman-industri|P|car,truck|vehicle parts
+SWE|Press Kogyo Sweden|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#press-kogyo-sweden|P|car,truck|vehicle parts
+SWE|Prestando i Trelleborg|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#prestando-i-trelleborg|P|car,truck|vehicle parts
+SWE|ProfilGruppen Extrusions|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#profilgruppen-extrusions|P|car,truck|vehicle parts
+SWE|Proton Engineering|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#proton-engineering|P|car,truck|vehicle parts
+SWE|Proton Finishing|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#proton-finishing|P|car,truck|vehicle parts
+SWE|EssKå Metall|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#esska-metall|P|car,truck|vehicle parts
+SWE|QRtech|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#qrtech|P|car,truck|vehicle parts
+SWE|Rototest International|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#rototest-international|P|car,truck|vehicle parts
+SWE|Ruukki Sverige|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#ruukki-sverige|P|car,truck|vehicle parts
+SWE|Shiloh Industries|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#shiloh-industries|P|car,truck|vehicle parts
+SWE|Sibbhultsverken|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#sibbhultsverken|P|car,truck|vehicle parts
+SWE|SKF Vertevo|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#skf-vertevo|P|car,truck|vehicle parts
+SWE|SSAB Europe|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#ssab-europe|P|car,truck|vehicle parts
+SWE|Stafa Industrier AS (Stansefabrikken)|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#stafa-industrier-as-stansefabrikken|P|car,truck|vehicle parts
+SWE|Stanley Engineered Fastening|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#stanley-engineered-fastening|P|car,truck|vehicle parts
+SWE|Starsprings Sweden|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#starsprings-sweden|P|car,truck|vehicle parts
+SWE|Stoneridge Electronics|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#stoneridge-electronics|P|car,truck|vehicle parts
+SWE|Suzuki Garphyttan|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#suzuki-garphyttan|P|car,truck|vehicle parts
+SWE|XANO Industri AB (publ)|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#xano-industri-ab-publ|P|car,truck|vehicle parts
+SWE|Swedec Pneumatic|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#swedec-pneumatic|P|car,truck|vehicle parts
+SWE|SwePart Transmission|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#swepart-transmission|P|car,truck|vehicle parts
+SWE|Texla Industri|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#texla-industri|P|car,truck|vehicle parts
+SWE|Thor Ahlgren|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#thor-ahlgren|P|car,truck|vehicle parts
+SWE|TitanX Holding|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#titanx-holding|P|car,truck|vehicle parts
+SWE|TR Fastenings|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#tr-fastenings|P|car,truck|vehicle parts
+SWE|VBG Group|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#vbg-group|P|car,truck|vehicle parts
+SWE|Xandor Automotive|https://fkg.se/se/medlem-vara-medlemmar/vara-medlemmar#xandor-automotive|P|car,truck|vehicle parts
+TUN|OPTITEC (ex surfaprotec)|https://taa.tn/fr/membres#optitec-ex-surfaprotec|P|car|vehicle parts
+TUN|Pec: Plastic Electromechanic Company|https://taa.tn/fr/membres#pec-plastic-electromechanic-company|P|car|vehicle parts
+TUN|Rosenberger|https://taa.tn/fr/membres#rosenberger|P|car|vehicle parts
+TUN|TTE International|https://taa.tn/fr/membres#tte-international|P|car|vehicle parts
+THA|Nissan Motor (Thailand)|https://taia.or.th/taia-information/member-lists/#nissan-motor-thailand|V|car|vehicles
+THA|Thonburi Automotive Assembly Plant|https://taia.or.th/taia-information/member-lists/#thonburi-automotive-assembly-plant|V|car|vehicles
+THA|Bangchan General Assembly|https://taia.or.th/taia-information/member-lists/#bangchan-general-assembly|V|car|vehicles
+THA|Toyota Auto Works|https://taia.or.th/taia-information/member-lists/#toyota-auto-works|V|car|vehicles
+THA|UD Trucks Corporation (Thailand)|https://taia.or.th/taia-information/member-lists/#ud-trucks-corporation-thailand|V|car|vehicles
+THA|Auto Technic (Thailand)|https://taia.or.th/taia-information/member-lists/#auto-technic-thailand|V|car|vehicles
+THA|Auto Alliance (Thailand)|https://taia.or.th/taia-information/member-lists/#auto-alliance-thailand|V|car|vehicles
+THA|BMW Manufacturing (Thailand)|https://taia.or.th/taia-information/member-lists/#bmw-manufacturing-thailand|V|car|vehicles
+THA|AAS Auto Service|https://taia.or.th/taia-information/member-lists/#aas-auto-service|V|car|vehicles
+THA|City Automobiles|https://taia.or.th/taia-information/member-lists/#city-automobiles|V|car|vehicles
+THA|Suzuki Motor (Thailand)|https://taia.or.th/taia-information/member-lists/#suzuki-motor-thailand|V|car|vehicles
+THA|Ford Motor Company (Thailand)|https://taia.or.th/taia-information/member-lists/#ford-motor-company-thailand|V|car|vehicles
+THA|Mazda Sales (Thailand)|https://taia.or.th/taia-information/member-lists/#mazda-sales-thailand|I|car|vehicles
+THA|Volvo Car (Thailand)|https://taia.or.th/taia-information/member-lists/#volvo-car-thailand|I|car|vehicles
+THA|TC Manufacturing And Assembly (Thailand)|https://taia.or.th/taia-information/member-lists/#tc-manufacturing-and-assembly-thailand|V|car|vehicles
+THA|Meister Technik|https://taia.or.th/taia-information/member-lists/#meister-technik|V|car|vehicles
+THA|Mine Mobility Research|https://taia.or.th/taia-information/member-lists/#mine-mobility-research|V|car|vehicles
+THA|Fuso Commercial Vehicles (Thailand)|https://taia.or.th/taia-information/member-lists/#fuso-commercial-vehicles-thailand|V|car|vehicles
+THA|Belfort Automobile (Thailand)|https://taia.or.th/taia-information/member-lists/#belfort-automobile-thailand|V|car|vehicles
+THA|Thaiyarnyon Intersales|https://taia.or.th/taia-information/member-lists/#thaiyarnyon-intersales|I|car|vehicles
+THA|Great Wall Motor Manufacturing (Thailand)|https://taia.or.th/taia-information/member-lists/#great-wall-motor-manufacturing-thailand|V|car|vehicles
+THA|Volvo Bus (Thailand)|https://taia.or.th/taia-information/member-lists/#volvo-bus-thailand|I|car|vehicles
+THA|Tesla (Thailand)|https://taia.or.th/taia-information/member-lists/#tesla-thailand|I|car|vehicles
+THA|BYD Auto (Thailand)|https://taia.or.th/taia-information/member-lists/#byd-auto-thailand|V|car|vehicles
+THA|Hyundai Mobility (Thailand)|https://taia.or.th/taia-information/member-lists/#hyundai-mobility-thailand|V|car|vehicles
+THA|Aion Automobile Sales (Thailand)|https://taia.or.th/taia-information/member-lists/#aion-automobile-sales-thailand|I|car|vehicles
+THA|Rever Automotive|https://taia.or.th/taia-information/member-lists/#rever-automotive|I|car|vehicles
+THA|Kia Sales (Thailand)|https://taia.or.th/taia-information/member-lists/#kia-sales-thailand|I|car|vehicles
+THA|Omoda & Jaecoo (Thailand)|https://taia.or.th/taia-information/member-lists/#omoda-jaecoo-thailand|I|car|vehicles
+THA|Zeekr Intelligent Technology (Thailand)|https://taia.or.th/taia-information/member-lists/#zeekr-intelligent-technology-thailand|V|car|vehicles
+THA|Hino Motors Asia|https://taia.or.th/taia-information/member-lists/#hino-motors-asia|V|car|vehicles
+THA|Riddara Automobile (Thailand)|https://taia.or.th/taia-information/member-lists/#riddara-automobile-thailand|V|car|vehicles
+THA|EV Primus|https://taia.or.th/taia-information/member-lists/#ev-primus|V|car|vehicles
+THA|Mercedes-Benz (Thailand)|https://taia.or.th/taia-information/member-lists/#mercedes-benz-thailand|V|car|vehicles
+THA|Dah Chong Hong Motors (Thailand)|https://taia.or.th/taia-information/member-lists/#dah-chong-hong-motors-thailand|I|car|vehicles
+THA|Changan Auto Southeast Asia|https://taia.or.th/taia-information/member-lists/#changan-auto-southeast-asia|V|car|vehicles
+THA|Summit Auto Seats Industry|https://taia.or.th/taia-information/member-lists/#summit-auto-seats-industry|P|car|vehicle parts
+THA|Cherry Serina|https://taia.or.th/taia-information/member-lists/#cherry-serina|P|car|vehicle parts
+THA|Nippon Carbide Industries (Thailand)|https://taia.or.th/taia-information/member-lists/#nippon-carbide-industries-thailand|P|car|vehicle parts
+THA|Osram (Thailand)|https://taia.or.th/taia-information/member-lists/#osram-thailand|P|car|vehicle parts
+THA|Bangkok Metropolis Motor|https://taia.or.th/taia-information/member-lists/#bangkok-metropolis-motor|I|car|vehicles
+THA|Yamaha Motor Asian Center|https://taia.or.th/taia-information/member-lists/#yamaha-motor-asian-center|P|car|vehicle parts
+THA|Harrington Industries (Thailand)|https://taia.or.th/taia-information/member-lists/#harrington-industries-thailand|P|car|vehicle parts
+THA|Quality Gauge and Tool|https://taia.or.th/taia-information/member-lists/#quality-gauge-and-tool|P|car|vehicle parts
+THA|Aisin Asia Pacific|https://taia.or.th/taia-information/member-lists/#aisin-asia-pacific|P|car|vehicle parts
+THA|Hero Motors Thai|https://taia.or.th/taia-information/member-lists/#hero-motors-thai|V|car|vehicles
+THA|Vico Technology (Thailand)|https://taia.or.th/taia-information/member-lists/#vico-technology-thailand|P|car|vehicle parts
