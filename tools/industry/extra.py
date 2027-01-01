@@ -81,3 +81,5 @@ F+=[('AZE','Automechanika Baku','2027-03-03','2027-03-05','Baku','Parts, worksho
 
 A+=[(c,n,w,u) for c,v in {'VEN':[('FAVENPA','Makers of vehicle parts','https://favenpa.org/'),('CANIDRA','Dealers of vehicle parts','https://canidra.org/')],'PRY':[('CADAM','Importers of vehicles and machines','https://www.cadam.com.py/')],'GTM':[('AIDVA','Importers and dealers of vehicles','https://www.aidva.org/')],'SLV':[('ASALVE','Dealers of vehicles','https://www.asalve.org/')],'HND':[('AHDIVA','Importers and dealers of vehicles','https://ahdiva.org/')],'CRI':[('AIVEMA','Importers of vehicles and machines','https://aivemacr.com/')],'PAN':[('ADAP','Dealers of vehicles','https://adap.com.pa/')]}.items() for n,w,u in v]
 F+=[('PAN','Latin Tyre and Auto Parts Expo','2027-07-14','2027-07-16','Panama City','Tyres and vehicle parts','https://www.latintyreautopartsexpo.com/',['car','van','truck'])]
+
+A+=[('ISL','BGS','Dealers, workshops and sellers of vehicle parts','https://www.bgs.is/'),('LUX','Mobiz','Vehicle rental and leasing companies','https://mobiz.lu/')]

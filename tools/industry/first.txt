@@ -9687,3 +9687,179 @@ GBR|Strimech Engineering|https://www.strimech.co.uk/|V|agri,off|root crop machin
 GBR|Sumo UK|https://www.sumo1.com/|I|agri|seed drills
 GBR|Superglide Suspension|https://www.superglidesuspension.com|D|agri|tractors
 GBR|Sveaverken|https://www.sveaverken.com/|O|agri|precision farming
+DOM|Santo Domingo Motors|https://www.santodomingomotors.com.do/|I|car,truck|Nissan Chevrolet and other vehicles
+DOM|Reid|https://reid.com.do/|I|car,truck|Jeep Ram and other vehicles
+DOM|IMCA|https://imcadom.com/|I|off,truck,agri|Caterpillar and John Deere machines
+DOM|HS Truck Parts|https://hstruckrd.com/|D|truck,off|parts for trucks and machines
+DOM|XL Truck Piezas|https://xltruckpiezas.com/|D|truck,trailer|parts for trucks and trailers
+DOM|Truck Depot Dominicana|https://truckdepot.com.do/|D|truck,trailer|parts for trucks
+DOM|Bonanza Dominicana|https://bonanza.com.do/|I|car,truck|Mitsubishi and Fuso vehicles
+DOM|Avelino Abreu|https://avelinoabreu.com/|I|car|Volkswagen and Honda cars
+DOM|Equimax|https://equimax.com.do/|I|truck,off|Isuzu and JCB
+DOM|Peravia Motors|https://peraviamotors.com/es|I|car,truck|Suzuki and other vehicles
+DOM|Autogermánica|https://www.bmw.com.do/es/|I|car|BMW cars
+DOM|KIA Dominicana|https://kia.com.do/|I|car|Kia cars
+DOM|Isuzu Dominicana|https://isuzu.com.do/|I|truck|trucks
+ISL|Veltir|https://www.veltir.is/|I|truck,bus,off|Volvo and Renault trucks and parts
+ISL|Klettur|https://www.klettur.is/|I|truck,bus,off|Scania trucks and Caterpillar machines
+ISL|Kraftur hf|https://www.kraftur.is/|I|truck,bus|MAN trucks
+ISL|Askja|https://www.askja.is/|I|car,truck,van|Mercedes-Benz and Kia vehicles
+ISL|Brimborg|https://www.brimborg.is/|I|car,van|Volvo Ford and other vehicles
+ISL|Hekla|https://www.hekla.is/|I|car,van|Volkswagen Skoda and Audi cars
+ISL|BL|https://www.bl.is/|I|car,van|Nissan Renault Hyundai and other cars
+ISL|Toyota á Íslandi|https://www.toyota.is/|I|car,van|Toyota cars
+ISL|Ísband|https://www.isband.is/|I|car,van|Jeep Ram and Fiat vehicles
+ISL|Suzuki á Íslandi|https://suzuki.is/|I|car,moto|Suzuki cars
+ISL|Honda á Íslandi|https://www.honda.is/|I|car,moto|Honda vehicles
+ISL|Benni|https://www.benni.is/|I|car|cars and tyres
+ISL|Tesla Iceland|https://www.tesla.com/is_is|I|car|cars
+ISL|AB Varahlutir|https://ab.is/|D|car,truck|vehicle parts
+ISL|Stilling|https://www.stilling.is/|D|car,truck|vehicle parts
+ISL|Bílanaust|https://www.bilanaust.is/|D|car,truck|vehicle parts
+ISL|Poulsen|https://poulsen.is/|D|car,truck|parts,paints
+ISL|ET verslun|https://www.etverslun.is/|D|truck,trailer|truck and trailer parts
+ISL|Rubix Ísland|https://rubix.is/|D|car|tools
+ISL|Vélfang|https://velfang.is/|I|agri,off|farm and building machines
+ISL|Arctic Trucks|https://arctictrucks.com/|B|car|conversion of 4x4 vehicles
+ISL|Kistufell|https://kistufell.is/|D|off|lifts and machines
+ISL|Íslyft|https://www.islyft.is/|I|off,truck|cranes and machines
+ISL|Kemi|https://kemi.is/|D|car,truck|oils and chemicals
+ISL|N1|https://n1.is/is|D|car,truck|oils and tyres
+ISL|Sólning|https://www.solning.is/|D|car,truck|tyres
+ISL|Landvélar|https://landvelar.is/|D|truck,off|hydraulics and parts
+LUX|Truck Trading Luxembourg|https://ttlux.lu/fr|D|truck|DAF trucks
+LUX|Scania Luxembourg|https://www.scania.com/lu/fr/home.html|I|truck,bus|trucks and buses
+LUX|MAN Luxembourg|https://www.man.eu/lu/fr/homepage.html|I|truck,bus|trucks and buses
+LUX|Merbag|https://www.merbag.lu/de/personenwagen/|D|car,truck,van|Mercedes-Benz vehicles
+LUX|Autopolis|https://www.autopolis.lu/|D|car,van|cars and vans
+LUX|Losch Luxembourg|https://losch.lu/|I|car,van|Volkswagen Audi and other cars
+LUX|Goodyear Luxembourg|https://www.goodyear.com/|P|car,truck|tyres
+LUX|IEE|https://iee-sensing.com/|P|car|sensors
+LUX|Cebi|https://www.cebi.com/en|P|car,truck|switches,sensors,actuators
+LUX|BorgWarner Luxembourg|https://www.borgwarner.com/home|P|car|development centre
+LUX|Carlex Glass Luxembourg|https://www.carlex.com/|P|car|vehicle glass
+LUX|Accumalux|https://www.accumalux.com/|P|car,truck|battery cases
+LUX|Arnold Kontz|https://www.arnoldkontz.lu/fr|D|car|cars
+LUX|Euro-Composites|https://www.euro-composites.com/|P|truck|composite panels
+MLT|ATI Supplies|https://www.atisupplies.com/en/home.htm|D|car,truck,bus,trailer|vehicle parts
+MLT|C & A Heavy Vehicle Spares|https://www.candaparts.eu/|D|truck,trailer,bus,off|truck parts
+MLT|PD Truck and Heavy Machinery Parts|https://pdheavymachineryparts.com/|D|truck,off|parts for trucks and machines
+MLT|Gasan Zammit|https://gasanzammit.com/|I|car,van,truck|Ford Isuzu and other vehicles
+MLT|United Automobile|https://unitedgroup.com.mt/|I|car|Chrysler and other cars
+MLT|Alf Gatt Autoparts|https://www.alfgatt.com/|D|car|body parts
+MLT|Methode Electronics Malta|https://www.methode.com/|P|car,truck|switches and controls
+MLT|Trelleborg Malta|https://www.trelleborg.com/en|P|car|seals
+MLT|Motorsinc|https://www.motorsinc.com.mt/|I|car,van,truck|MG and Maxus vehicles
+MDA|Autoforta (MAN)|https://man.md/|I|truck,bus|MAN trucks and buses
+MDA|Agropiese|https://agropiese.md/|D|agri,truck|parts for tractors and trucks
+MDA|DAAC Hermes|https://daac-hermes.md/ro|I|car,truck,agri,bus|vehicles and machines
+MDA|DAAC Auto|https://daac-auto.md/ro|I|car,truck|vehicles
+MDA|Premium Trucks|https://www.volvotrucks.md/ro-md/|I|truck|Volvo trucks
+MDA|Truck.md|https://truck.md/|D|off,truck|special machines
+MDA|Autospace|https://autospace.md/|I|car|cars
+MDA|Mercedes-Benz Moldova|https://www.mercedes-benz.md/|I|car,truck|Mercedes-Benz vehicles
+MDA|Rumeon|https://www.rumeon.md/|I|car|Volkswagen and Audi cars
+MDA|AutoDoctor|https://autodoctor.md/|D|car|vehicle parts
+MDA|Intercars Moldova|https://intercars.md/|D|car,truck|vehicle parts
+MDA|Autototal Moldova|https://autototal.md/|D|car,truck|vehicle parts
+MDA|Toyota Moldova|https://www.toyota.md/|I|car|Toyota cars
+MDA|Draexlmaier Moldova|https://www.draexlmaier.com/de|P|car|wiring harnesses
+MDA|Renault Moldova|https://renault.md/|I|car|cars
+MDA|Skoda Moldova|https://www.skoda.md/|I|car|cars
+MDA|Ford Moldova|https://ford.md/|I|car,truck|Ford vehicles
+MDA|Anvelope|https://anvelope.md/|D|car,truck|tyres
+MKD|Dubrovkinja|https://dubrovkinja.mk/|D|car,truck|vehicle parts
+MKD|FatFur Company|http://www.fatfur.mk/|D|truck,van|truck parts
+MKD|Matrix|https://matrix.com.mk/|D|truck,car,off|truck parts
+MKD|Euroimpex|https://euroimpex.mk/|I|car,truck|vehicles
+MKD|Mak Autostar|https://makautostar.mk/|I|car,truck,bus|Mercedes-Benz vehicles
+MKD|Scania Makedonija|https://www.scania.com/mk/mk/home.html|I|truck,bus|trucks and buses
+MKD|Volvo Trucks Makedonija|https://www.volvotrucks.mk/mk-mk/|I|truck|trucks
+MKD|Van Hool Macedonia|https://www.vanhool.com/en|V|bus|buses
+MKD|Johnson Matthey Macedonia|https://matthey.com/|P|car,truck|catalytic converters
+MKD|Kromberg and Schubert Macedonia|https://www.kromberg-schubert.com/home|P|car|wiring harnesses
+MKD|Gentherm Macedonia|https://gentherm.com/en/|P|car|seat heaters
+MKD|Dura Automotive Macedonia|https://duraauto.com/|P|car|control cables
+MKD|Adient Macedonia|https://www.adient.com/|P|car|seat covers
+MKD|Mikrosam|https://www.mikrosam.com/|O|truck|composite machines
+MKD|Brako|https://brako.com.mk/|B|truck,off|municipal vehicles
+MNE|Sincommerce|https://sincom.co.me/|D|truck,van,trailer|truck parts
+MNE|Spona|https://www.spona.me/|D|truck,van|truck parts
+MNE|Next Auto|https://nextauto.me/|D|car,van|vehicle parts
+MNE|Hyundai Podgorica|https://www.hyundai.co.me/|I|car|cars
+MNE|Autoplus|https://autoplus.me/|D|car|vehicle parts
+MNE|Uniprom|https://www.uniprom.me/|D|off,truck|machines
+MNE|Kia Crna Gora|https://kia.me/|I|car|cars
+MNE|Renault Crna Gora|https://renault.me/|I|car|cars
+MNE|Teknoxgroup Montenegro|https://www.teknoxgroup.com/|I|off,agri|Caterpillar machines
+ARM|Euro Truck|https://www.eurotruck.am/|I|truck,bus|MAN trucks and buses
+ARM|KAMAZ Armenia|http://www.kamaz.am/|I|truck|KAMAZ trucks
+ARM|Volvo Trucks Armenia|https://www.volvotrucks.am/am/|I|truck|Volvo trucks
+ARM|Karcomauto|https://karcomauto.am/|I|car,truck,van|UAZ GAZ Lada and Foton vehicles
+ARM|Parts Import|https://www.spyur.am/en/companies/parts-import/45704/|D|truck,off|truck parts
+ARM|Mercedes-Benz Armenia|https://www.mercedes-benz.am/|I|car,truck|Mercedes-Benz vehicles
+ARM|Toyota Yerevan|https://www.toyota.am/|I|car|Toyota cars
+ARM|Kia Armenia|https://www.kia.am/|I|car|cars
+ARM|Chery Armenia|https://chery.am/|I|car|cars
+ARM|Zeppelin Armenia|https://zeppelin.am/am|I|off|Caterpillar machines
+ARM|Renault Armenia|https://renault.am/|I|car|cars
+ARM|Tires Armenia|https://tires.am/|D|car,truck|tyres
+ARM|Sino Armenia|https://sinoarm.am/|I|truck|Sinotruk trucks
+DOM|Magna Motors|https://hyundai.com.do/|I|car,truck|Hyundai vehicles
+DOM|Scadom|https://scadom.com/|I|truck,bus,trailer|Scania trucks
+DOM|Ajiza|https://ajiza.com.do/|D|off|forklifts
+DOM|Delta Comercial|https://toyotard.com/|I|car,truck|Toyota and Hino vehicles
+DOM|Autozama|https://autozama.com/|I|car,truck,bus|Mercedes-Benz and Freightliner vehicles
+DOM|JAC Dominicana|https://jac.com.do/|I|truck,car|JAC vehicles
+DOM|Hino Dominicana|https://hino.com.do/|I|truck|Hino trucks
+DOM|Suzuki Dominicana|https://suzuki.com.do/|I|car|Suzuki cars
+DOM|Nissan Dominicana|https://www.nissan.com.do/|I|car|Nissan cars
+DOM|Chevrolet Dominicana|https://www.chevrolet.com.do/|I|car|Chevrolet cars
+CUB|MCV Comercial|https://www.mcvcommercial.com/home|I|truck,bus,car|Mercedes-Benz Fuso and Foton vehicles
+LUX|Stoll Trucks|https://stoll-trucks.lu/|I|truck,van|Renault trucks
+LUX|Grand Garage de Luxembourg|https://www.toyota.lu/|D|car|Toyota cars
+LUX|Bilia|https://bilia.bmw.lu/fr|D|car|BMW and Mini cars
+MLT|F X Enterprises|https://www.fxenterprises.com/|D|truck,van,trailer|truck parts
+MLT|Toyota Malta|https://toyota.com.mt/|I|car,van|Toyota vehicles
+MLT|Scania Malta|https://www.scania.com/mt/en/home.html|I|truck,bus|trucks
+MDA|Kia Moldova|https://kia.md/|I|car|cars
+MDA|Dacia Moldova|https://dacia.md/|I|car|cars
+MDA|Peugeot Moldova|https://www.peugeot.md/|I|car|cars
+MDA|John Deere Moldova|http://www.agrofermotech.md/|D|agri|John Deere machines
+MKD|Kia Makedonija|https://kia.mk/|I|car|cars
+MKD|Ford Makedonija|https://ford.mk/|I|car,truck|Ford vehicles
+MKD|Renault Makedonija|https://www.renault.mk/|I|car|cars
+MKD|Nikosan JZ|https://nikosan.mk/|D|car|vehicle parts
+MNE|Ljetopis|https://www.mercedes-benz-star-import.com/me/|I|car,truck|Mercedes-Benz vehicles
+MNE|Volkswagen Crna Gora|https://www.volkswagen.me/|I|car,van|cars
+MNE|Peugeot Crna Gora|https://peugeot.me/|I|car|cars
+MNE|Skoda Crna Gora|https://www.skoda-auto.me/|I|car|cars
+ARM|Lada Armenia|https://lada.am/|I|car|cars
+ARM|Changan Armenia|https://changan.am/|I|car|cars
+ARM|Iveco Armenia|https://iveco.am/|I|truck|trucks
+CUB|CAISA|https://www.sime.cu/gesime/#caisa|V|bus|buses
+CUB|Autopartes|https://www.sime.cu/gesime/#autopartes|P|car,truck|vehicle parts
+CUB|Ramón Peña|https://www.sime.cu/gesime/#ramon-pena|B|trailer,truck|trailers and semi-trailers
+CUB|SASA|https://cubatramite.com/entidades-importadoras-y-comercializadoras-de-vehiculos-en-cuba/#sasa|D|car,truck|vehicles and parts
+CUB|Transimport|https://cubatramite.com/entidades-importadoras-y-comercializadoras-de-vehiculos-en-cuba/#transimport|I|truck,bus|transport equipment and parts
+CUB|Tradex|https://cubatramite.com/entidades-importadoras-y-comercializadoras-de-vehiculos-en-cuba/#tradex|I|truck,car|vehicles and parts
+CUB|Multiservi|https://cubatramite.com/entidades-importadoras-y-comercializadoras-de-vehiculos-en-cuba/#multiservi|I|car|vehicles
+CUB|Unevol|https://cubatramite.com/entidades-importadoras-y-comercializadoras-de-vehiculos-en-cuba/#unevol|I|car,truck|vehicles
+CUB|DIVEP|https://cubatramite.com/entidades-importadoras-y-comercializadoras-de-vehiculos-en-cuba/#divep|D|car,truck|vehicles and parts
+CUB|Maquimport|https://cubatramite.com/entidades-importadoras-y-comercializadoras-de-vehiculos-en-cuba/#maquimport|I|off,truck|machines and vehicles
+CUB|Construimport|https://cubatramite.com/entidades-importadoras-y-comercializadoras-de-vehiculos-en-cuba/#construimport|I|off,truck|building machines
+CUB|EISA|https://cubatramite.com/entidades-importadoras-y-comercializadoras-de-vehiculos-en-cuba/#eisa|I|car,truck|vehicles and service
+DOM|Martí|https://www.macktrucks.com.do/|I|truck,car|Mack trucks and vehicles
+LUX|DEMEC|https://lu.kompass.com/fr/a/camions/66380/r/luxembourg/lu_lul/|D|truck,van|Iveco trucks
+LUX|Truck & Bus Service|https://www.editus.lu/fr/resultats/garage/vente-et-entretien-de-camion-582p|D|truck,bus|Volvo trucks and buses
+MLT|Vella Commercials Imports|https://www.yellow.com.mt/commercial-vehicle-part/|I|truck,van|DAF Isuzu and Iveco trucks and parts
+MKD|Avto Balkan|https://zk.mk/avto-balkan?lang=en|D|truck,trailer,agri|parts for trucks tractors and trailers
+MNE|DKS Comerc|https://mojbiznis.me/DKS-COMERC/index.php|D|truck,bus|truck and bus parts
+ISL|Bifreiðaverkstæði Blönduós ehf |https://www.bgs.is/is/um-bgs/felagsmenn/felagatal#bifrei-averkst-i-bl-ndu-s-ehf-|D|car|vehicle parts
+ISL|Bílalökkun Kópsson|https://www.bilalokkun.is |D|car|vehicle parts
+ISL|Bílasala Selfoss|http://www.bilasalaselfoss.is|D|car|cars
+ISL|Bílaverkstæði Austurlands|http://www.bva.is|D|car|vehicle parts
+ISL|Bílaverkstæði Einars Þórs|http://www.bilaverkstaedi.is/|D|car|vehicle parts
+ISL|Bíljöfur|https://www.biljofur.is|D|car|vehicle parts
+ISL|Höldur|http://www.holdurverk.is|D|car|vehicle parts
+ISL|Technik|http://www.technik.is|D|car|vehicle parts
