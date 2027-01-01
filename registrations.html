@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=b68188ca">
+<link rel="stylesheet" href="style.css?v=239cc0ee">
 </head>
 <body>
 <nav aria-label="Tools"><div><a href="index.html">Vehicle Data Radar</a><a href="news.html">Industry news</a><a href="fairs.html">Trade fairs</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="cross.html">Part numbers</a><a href="registrations.html" aria-current="page">Registrations</a><a href="countries.html">Countries</a><a href="industry.html">Industry directory</a><a href="workshops.html">Workshops</a></div></nav>
@@ -80,9 +80,9 @@ const $ = id => document.getElementById(id), esc = s => String(s).replace(/[&<>"
 const KINDS = {car:["Cars","cars"], van:["Vans","vans"], truck:["Trucks","trucks over 3.5 tonnes"], tractor:["Road tractors","road tractors"], bus:["Buses","buses and coaches"],
   motorcycle:["Motorcycles","motorcycles"], moped:["Mopeds","mopeds"], semitrailer:["Semi-trailers","semi-trailers"], trailer:["Trailers","trailers"]};
 // Position of each energy in the list of values: total first
-const FUEL = [["electric",5,"Battery electric","#1f9d62","#fff"],["plugin",4,"Plug-in hybrid","#8fd3a8","#111"],["hybrid",3,"Hybrid","#ffd400","#111"],["petrol",1,"Petrol","#e0702a","#111"],
-  ["diesel",2,"Diesel","#5b6472","#fff"],["fossil",8,"Petrol or diesel","#a2602f","#fff"],["gas",7,"Gas","#7aa7e0","#111"],["hydrogen",6,"Hydrogen","#2b59a8","#fff"],["other",9,"Not detailed","var(--n)","var(--ink)"]];
-const COLOR = ["light-dark(#0a4fa3,#6fb0ff)","light-dark(#d1382a,#ff8a7a)","light-dark(#0b8069,#4fd0b2)","light-dark(#8a3fb0,#d19bf0)"];
+const FUEL = [["electric",5,"Battery electric","#12a87b","#fff"],["plugin",4,"Plug-in hybrid","#7fe0bf","#111"],["hybrid",3,"Hybrid","#bfe9db","#111"],["petrol",1,"Petrol","#a9b5c6","#111"],
+  ["diesel",2,"Diesel","#566176","#fff"],["fossil",8,"Petrol or diesel","#8592a6","#fff"],["gas",7,"Gas","#dce3f0","#111"],["hydrogen",6,"Hydrogen","#0a6b4e","#fff"],["other",9,"Not detailed","var(--n)","var(--ink)"]];
+const COLOR = ["light-dark(#14213d,#dce3f0)","light-dark(#12a87b,#12a87b)","light-dark(#8592a6,#a9b5c6)","light-dark(#7fe0bf,#7fe0bf)"];
 const METRIC = {share:"Battery electric share", total:"Number of vehicles", rate:"Per 1,000 people", change:"Change in one year"};
 const nf = new Intl.NumberFormat("en"), short = new Intl.NumberFormat("en",{notation:"compact",maximumFractionDigits:1});
 const show = (v, m, full) => v == null ? "–" : m === "share" ? v.toFixed(1)+"%" : m === "change" ? (v > 0 ? "+" : "")+v.toFixed(1)+"%" : m === "rate" ? (v >= 10 ? v.toFixed(1) : v.toFixed(2)) : full || v < 1e4 ? nf.format(v) : short.format(v);

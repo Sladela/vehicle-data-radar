@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=b68188ca">
+<link rel="stylesheet" href="style.css?v=239cc0ee">
 </head>
 <body>
 <nav aria-label="Tools"><div><a href="index.html">Vehicle Data Radar</a><a href="news.html">Industry news</a><a href="fairs.html" aria-current="page">Trade fairs</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="cross.html">Part numbers</a><a href="registrations.html">Registrations</a><a href="countries.html">Countries</a><a href="industry.html">Industry directory</a><a href="workshops.html">Workshops</a></div></nav>
@@ -21,7 +21,7 @@
 .kd button{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:4px 16px 4px 10px;border:2px solid transparent;border-radius:12px;background:var(--k,light-dark(#e6eaf0,#24324b));color:#14213d;font-weight:600}.kd button:not([class]){color:var(--ink)}
 .kd button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 2px var(--bg)}
 .kd button::before{content:"";width:24px;height:24px;flex:none;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}.kd button:not([class])::before{content:none}.kd button:not([class]){padding-left:16px}
-.k-car{--k:#7fe0bf}.k-hdv{--k:#9fc0f5}.k-farm{--k:#ffd166}.k-moto{--k:#ffa98a}
+.k-car{--k:#7fe0bf}.k-hdv{--k:#dce3f0}.k-farm{--k:#bfe9db}.k-moto{--k:#a9b5c6}
 .k-car{--i:url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23000" stroke-width="2" stroke-linejoin="round"%3E%3Cpath d="M4 17v-4.500L6.200 7h11.600L20 12.500V17zM4 12.500h16M5.500 17v2.500M18.500 17v2.500"/%3E%3C/svg%3E')}
 .k-hdv{--i:url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23000" stroke-width="2" stroke-linejoin="round"%3E%3Cpath d="M2 16V6h12v10M14 9h4l4 4v3H2"/%3E%3Ccircle cx="7" cy="17.500" r="2"/%3E%3Ccircle cx="17.500" cy="17.500" r="2"/%3E%3C/svg%3E')}
 .k-farm{--i:url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23000" stroke-width="2" stroke-linejoin="round"%3E%3Ccircle cx="8" cy="15.500" r="5"/%3E%3Ccircle cx="19" cy="18" r="2.500"/%3E%3Cpath d="M7 10.500V4h6l1.500 7H20v4.500M13 16h3.500"/%3E%3C/svg%3E')}
@@ -45,6 +45,7 @@
   <p class="note">Check the dates with the organiser before you travel.</p>
 </div></div></main>
 <footer class="band"><div class="in"><p>Vehicle Data Radar is an independent, free and open project. It is not endorsed by any organiser named here. The dates come from the websites of the organisers and the associations.</p></div></footer>
+<script src="flags.js?v=b51baa14"></script>
 <script>
 {
 const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),SAFE=u=>/^https?:\/\//.test(u)?u:'#';
@@ -59,7 +60,7 @@ function draw(){const w=$('q').value.toLowerCase().trim().split(/\s+/).filter(Bo
   $('ms').innerHTML=M.map(z=>[z,z==='later'?'Later':f(z+'-01',{month:'short'}),z==='later'||z.slice(0,4)===M[0].slice(0,4)?'':z.slice(0,4),A.filter(x=>at(x)===z).length]).concat([['all','All','',A.length]]).map(z=>`<button type="button" data-m="${z[0]}" aria-pressed="${z[0]===m}">${z[1]}<small>${z[2]?z[2]+' · ':''}${z[3]} ${z[3]===1?'fair':'fairs'}</small></button>`).join('');
   $('kd').innerHTML=`<button type="button" data-k="" aria-pressed="${!k}">All types</button>`+KC.map(q=>`<button type="button" class="k-${q[0]}" data-k="${q[0]}" aria-pressed="${k===q[0]}">${q[1]}</button>`).join('');
   $('title').textContent=(m==='all'?'All the trade fairs':m==='later'?'Later, or date not published':'Trade fairs in '+f(m+'-01',{month:'long',year:'numeric'}));
-  $('out').innerHTML=L.map(x=>`<li class="k-${kind(x[7])}"><a href="${E(SAFE(x[6]))}" target="_blank" rel="noopener"><span class="dt">${dt(x)}</span><span><h3>${E(x[1])}</h3><p><b>${E(x[4])}, ${E(sh(x[0]))}</b></p><p>${E(x[5])}</p></span></a></li>`).join('');
+  $('out').innerHTML=L.map(x=>`<li class="k-${kind(x[7])}"><a href="${E(SAFE(x[6]))}" target="_blank" rel="noopener"><span class="dt">${dt(x)}</span><span><h3>${E(x[1])}</h3><p><b>${E(x[4])}, ${fl(x[0])}${E(sh(x[0]))}</b></p><p>${E(x[5])}</p></span></a></li>`).join('');
   $('no').hidden=!!L.length;$('no').textContent=A.length?`No fair in this month with these filters. There ${A.length===1?'is 1':'are '+A.length} in other months.`:'No fair with these filters.'}
 document.addEventListener('click',e=>{const a=e.target.closest('[data-m]'),b=e.target.closest('[data-k]');if(a){m=a.dataset.m;draw();document.querySelector(`[data-m="${m}"]`).focus({preventScroll:true})}else if(b){k=b.dataset.k;draw();document.querySelector(`[data-k="${k}"]`).focus({preventScroll:true})}});
 $('cc').onchange=$('q').oninput=()=>draw();

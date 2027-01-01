@@ -32,7 +32,7 @@ details.cat h3{font-size:clamp(23px,4vw,28px)}details.cat summary p{grid-column:
 .star{border:0;background:none;width:44px;height:44px;margin-top:-8px;display:grid;place-items:center;border-radius:8px}.star:hover{background:light-dark(#eef2f8,#1b2942)}
 .star svg{width:24px;height:24px;fill:none;stroke:var(--soft);stroke-width:1.8;stroke-linejoin:round}.star[aria-pressed=true] svg{fill:var(--plate);stroke:light-dark(#0a6b4e,#12a87b)}
 .wait{padding:26px 0;color:var(--soft);max-width:62ch}.wait button,.wait a{margin-top:12px}
-.state{display:inline-block;border-radius:6px;padding:2px 9px;font-weight:600;font-size:14px;background:light-dark(#fff3b0,#4a3f00);color:light-dark(#4a3d00,#ffe978)}.state.ok{background:light-dark(#d9f2e3,#0f3d25);color:light-dark(#0b5a2f,#9be8bb)}
+.state{display:inline-block;border-radius:6px;padding:2px 9px;font-weight:600;font-size:14px;background:light-dark(#eef1f5,#24324b);color:light-dark(#14213d,#dce3f0)}.state.ok{background:light-dark(#d9f2e3,#0f3d25);color:light-dark(#0b5a2f,#9be8bb)}
 .ctry{list-style:none;margin:10px 0 0;padding:0;columns:3;column-gap:32px}@media(max-width:900px){.ctry{columns:2}}@media(max-width:520px){.ctry{columns:1}}
 .ctry li{break-inside:avoid;border-bottom:1px solid var(--line)}.ctry button{width:100%;display:flex;justify-content:space-between;gap:10px;border:0;background:none;padding:10px 0;text-align:start}.ctry button:hover{color:var(--link)}.ctry span{color:var(--soft);font-variant-numeric:tabular-nums;flex:none}
 .alt{background:light-dark(#f2f5fa,#0a111c)}.alt table{width:100%;border-collapse:collapse;margin-top:18px}.alt th,.alt td{text-align:start;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}.alt th{color:var(--soft);font-weight:500}
