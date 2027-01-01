@@ -88,12 +88,13 @@ for x in DIRS['oica']:
     c=x['c'].replace('Learn more','').replace('Learn m','').strip().split(' ',1); cc=iso2.get(c[0]); 
     if cc: asc.append([cc,c[1][:110].strip(),'National association of the vehicle industry',x['w'].replace('%20','').strip()])
 for z in asc: z[1]=re.sub(r'^(.+) \1$',r'\1',z[1])
+MORE=json.load(open(HERE+'/more.json',encoding='utf8')); HO=lambda u:re.sub(r'^https?://(www\d?\.)?','',u).split('/')[0].lower(); hh={HO(a[3]) for a in asc}; asc+=[a for a in MORE['a'] if HO(a[3]) not in hh or 'oica.net' in a[3]]
 have=set(); asc=[a for a in asc if not(a[3] in have or have.add(a[3]))]
 cn=[[k,'China' if 0 else m['n'],m['reg'] or 'Other',m['sub'] or ''] for k,m in sorted(M.items(),key=lambda z:z[1]['n'].replace('Å','A'))]; n=collections.Counter(r['cc'] for r in rows)
 GONE=HERE+'/../update/sites.json'; GONE={v['of']:u for u,v in json.load(open(GONE)).items() if v.get('out')} if os.path.exists(GONE) else {}   # websites that no longer exist
 for c in co:
     if GONE.get(c[1]+'|'+c[0])==c[5]: c[5]=''
-J=dict(u=TODAY,done=DONE,cn=cn,cats=CATS,k=K,s=SR,co=co,news=sorted(news,reverse=True),a=asc,f=[list(f) for f in F])
+J=dict(u=TODAY,done=DONE,cn=cn,cats=CATS,k=K,s=SR,co=co,news=sorted(news,reverse=True),a=asc,f=[list(f) for f in F]+[f for f in MORE['f'] if (f[0],f[1].lower()) not in {(x[0],x[1].lower()) for x in F}])
 PR=json.load(open(HERE+'/products.json',encoding='utf8')); ix={(c[1],c[0]):i for i,c in enumerate(co)}; J['pr']={}
 for k,v in PR.items():
     i=ix.get(tuple(k.split('|',1)))
