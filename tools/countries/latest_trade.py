@@ -71,6 +71,10 @@ def lists():
         if x[1] in C:
             C[x[1]]['s'][0][x[2]]+=1
             for j in set(x[3]) or {n}: C[x[1]]['s'][1][j]+=1
+    for k,x in I.get('x',{}).items():
+        if k in C:
+            for i in range(7): C[k]['s'][0][i]+=x[i]
+            for j in range(n+1): C[k]['s'][1][j]+=x[7+j]
 if __name__=='__main__':
     try: main(); print('all is on the newest year')
     except Stop as e: print('the limit of this hour, it goes on in the next run:',e)

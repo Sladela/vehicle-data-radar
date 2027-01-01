@@ -255,6 +255,7 @@ ITA|Agrorent|http://agrorent.it/|D|agri|farm machines
 POL|Rolnex|http://rolnex.pl/|D|agri|farm machines
 HND|Diagroffer|https://www.openstreetmap.org/node/12979011410|D|agri|farm machines
 FRA|Établissements Pierre Penot|http://ets-pierre-penot.fr/|D|agri|farm machines
+XKX|Agribau|https://www.openstreetmap.org/node/12991097110|D|agri|farm machines
 TZA|Completely Tractors|https://www.openstreetmap.org/node/13045160660|D|agri|farm machines
 AUT|Agrom KG|http://agrom.at/|D|agri|farm machines
 BRA|Implemaq|http://implemaqagro.com.br/|D|agri|farm machines
@@ -523,6 +524,22 @@ ARG|Revimack Agro|http://revimackagro.com/|D|agri|farm machines
 RUS|Минские трактора|http://minskietraktora.ru/|D|agri|farm machines
 FRA|Vital Concept (Équidéos)|http://equideos.com/|D|agri|farm machines
 GBR|Andrew Smith & Son|http://andrewsmithandson.co.uk/|D|agri|farm machines
+ITA|Maserati S.p.a|http://maserati.it/|P|car|vehicle parts
+FRA|FPT|https://www.openstreetmap.org/way/42017008|P|car|vehicle parts
+SWE|Stallbacka Företagspark|https://www.openstreetmap.org/way/127715586|P|car|vehicle parts
+ITA|Maserati S.p.a. a Socio Unico|https://www.openstreetmap.org/way/289614596|P|car|vehicle parts
+CHN|济南轻骑铃木摩托车有限公司|https://www.openstreetmap.org/way/533505417|P|car|vehicle parts
+CHN|轻骑标致摩托车公司|https://www.openstreetmap.org/way/533550388|P|car|vehicle parts
+CHN|原济南轻骑铃木摩托车公司|https://www.openstreetmap.org/way/594228123|P|car|vehicle parts
+USA|Bel Air Auto Auction|http://bscamerica.com/|P|car|vehicle parts
+CHN|安徽新能源汽车产业基地|https://www.openstreetmap.org/way/787644414|P|car|vehicle parts
+UZB|Jizzax BYD avtomobil zavodi|https://www.openstreetmap.org/way/814906670|P|car|vehicle parts
+UKR|Бердичівський Авторемзавод|https://www.openstreetmap.org/way/847455340|P|car|vehicle parts
+IND|maruti suzuki service car park|https://www.openstreetmap.org/way/895151934|P|car|vehicle parts
+CZE|Autobazar ČSOB Leasing|https://www.openstreetmap.org/way/947622846|P|car|vehicle parts
+CHN|河南德瑞博新能源汽车制造有限公司|https://www.openstreetmap.org/way/1032743502|P|car|vehicle parts
+TUR|Mercedes-Benz Mengerler Davutpaşa Yetkili Servisi|http://mengerler.com/|P|car|vehicle parts
+GNQ|CFAO Motors G.E|https://www.openstreetmap.org/relation/13362373|P|car|vehicle parts
 FRA|SAF HOLLAND France|http://safholland.com/|P|car|vehicle parts
 DEU|Valeo Power Division|http://valeo.com/|P|car|vehicle parts, vehicles
 CZE|Monroe Czechia|https://www.openstreetmap.org/way/251778226|P|car|vehicle parts
@@ -1737,6 +1754,8 @@ RUS|Автомагазин ВАЗ ГАЗ|https://www.openstreetmap.org/node/2149
 RUS|Carfagen|http://carfagen.ru/|D|car|vehicle parts
 RUS|Аккумуляторный рай|http://akbray.ru/|D|car|vehicle parts
 RUS|Запчасти для грузовиков|https://www.openstreetmap.org/node/2157201808|D|car|vehicle parts
+TWN|威能汽車百貨|https://www.openstreetmap.org/node/2158953448|D|car|vehicle parts
+TWN|Milun Tire|https://www.openstreetmap.org/node/2159009365|D|car|vehicle parts
 NAM|RE Auto Sport|https://www.openstreetmap.org/node/2161119978|D|car|vehicle parts
 RUS|Алекс авто|http://alexautocorp.com/|D|car|vehicle parts
 RUS|АвтоПро|https://www.openstreetmap.org/node/2162465677|D|car|vehicle parts
@@ -2151,6 +2170,7 @@ VEN|La Casa del Forro|https://www.openstreetmap.org/node/2539996758|D|car|vehicl
 RUS|Автозапчасти на иномарки|http://avtozap-ufa.ru/|D|car|vehicle parts
 RUS|Кашицын|https://www.openstreetmap.org/node/2544027580|D|car|vehicle parts
 IRN|Amir Color Shop|https://www.openstreetmap.org/node/2545321128|D|car|vehicle parts
+XKX|Reforma -M|https://www.openstreetmap.org/node/2545485546|D|car|vehicle parts
 URY|Rubio|https://www.openstreetmap.org/node/2546144681|D|car|vehicle parts
 RUS|Разборка иномарок|https://www.openstreetmap.org/node/2549098596|D|car|vehicle parts
 ECU|Centro del Repuesto|https://www.openstreetmap.org/node/2550803456|D|car|vehicle parts
@@ -2736,6 +2756,7 @@ NLD|WheelPoint|http://wheelpoint.nl/|D|car|vehicle parts
 RUS|Авто Класс|https://www.openstreetmap.org/node/3007205365|D|car|vehicle parts
 NLD|WideBird|http://widebird.com/|D|car|vehicle parts
 NLD|Saris 4x4|http://saris4x4.nl/|D|car|vehicle parts
+TWN|泉昌輪胎|https://www.openstreetmap.org/node/3009709709|D|car|vehicle parts
 BLR|ЧП Катер|https://www.openstreetmap.org/node/3010334668|D|car|vehicle parts
 MWI|Yamaha Authorised Station|https://www.openstreetmap.org/node/3010664878|D|car|vehicle parts
 DEU|Autobedarf Schwalfenberg|http://autobedarf-schwalfenberg.de/|D|car|vehicle parts
@@ -2749,6 +2770,7 @@ DZA|Mondial Auto|https://www.openstreetmap.org/node/3019088016|D|car|vehicle par
 DZA|Audi|https://www.openstreetmap.org/node/3019088614|D|car|vehicle parts
 UKR|Ванадис|https://www.openstreetmap.org/node/3021352896|D|car|vehicle parts
 UKR|Схід-авто|https://www.openstreetmap.org/node/3021352897|D|car|vehicle parts
+TWN|中油統一精工大里|https://www.openstreetmap.org/node/3022102310|D|car|vehicle parts
 NLD|Record Auto Onderdelen|http://recordautoonderdelen.nl/|D|car|vehicle parts
 CIV|Société Gedis-Lub|http://gedislub.com/|D|car|vehicle parts
 RUS|Автозапчасти "Компас|https://www.openstreetmap.org/node/3026626292|D|car|vehicle parts
@@ -3093,6 +3115,7 @@ USA|425 Motorsports|http://425motorsports.com/|D|car|vehicle parts
 AZE|Avtohissələr|https://www.openstreetmap.org/node/3339571905|D|car|vehicle parts
 RUS|Питер-авто|https://www.openstreetmap.org/node/3339588847|D|car|vehicle parts
 RUS|Auto port|https://www.openstreetmap.org/node/3339837497|D|car|vehicle parts
+TWN|匠皇電池批發零售店|https://www.openstreetmap.org/node/3341995419|D|car|vehicle parts
 ESP|Parque de Limpieza Altavista|http://parquedelimpieza.com/|D|car|vehicle parts
 RUS|Автомагазин 05рус|https://www.openstreetmap.org/node/3345423690|D|car|vehicle parts
 UKR|Усі запчастини|http://all-spares.ua/|D|car|vehicle parts
@@ -3212,6 +3235,7 @@ CZE|Autobaterie, Autodíly Kopečný|http://kopecny.cz/|D|car|vehicle parts
 UKR|Аккумуляторний супермаркет "АКБ - ПЛЮС|https://www.openstreetmap.org/node/3440460239|D|car|vehicle parts
 RUS|Азбука Автозапчастей|https://www.openstreetmap.org/node/3440660935|D|car|vehicle parts
 RUS|Лада плюс|https://www.openstreetmap.org/node/3440660936|D|car|vehicle parts
+TWN|群宜汽車大樓隔熱紙|https://www.openstreetmap.org/node/3440708521|D|car|vehicle parts
 RUS|Магазин автозапчастей "Омик|https://www.openstreetmap.org/node/3443798008|D|car|vehicle parts
 CAN|Horton Hot Rod Parts|http://horton.on.ca/|D|car|vehicle parts
 POL|TAURUS bagażniki dachowe|http://taurus.info.pl/|D|car|vehicle parts
@@ -3241,8 +3265,12 @@ DEU|Autoteile Nentwig GmbH|http://autoteile-nentwig.de/|D|car|vehicle parts
 BGR|Varta|https://www.openstreetmap.org/node/3459671584|D|car|vehicle parts
 VEN|Mirabal|https://www.openstreetmap.org/node/3460323597|D|car|vehicle parts
 DEU|Autoteile Paschmanns|http://autoteile-paschmanns.de/|D|car|vehicle parts
+TWN|電池達人|https://www.openstreetmap.org/node/3462988624|D|car|vehicle parts
+TWN|Ipo專業汽車美容|https://www.openstreetmap.org/node/3463230923|D|car|vehicle parts
+TWN|快得利汽車百貨保養行|https://www.openstreetmap.org/node/3463539669|D|car|vehicle parts
 RUS|Зелёный огонёк|https://www.openstreetmap.org/node/3463654056|D|car|vehicle parts
 UKR|За рулем|https://www.openstreetmap.org/node/3464534718|D|car|vehicle parts
+TWN|歐納汽車百貨|https://www.openstreetmap.org/node/3465414834|D|car|vehicle parts
 UKR|Темп|https://www.openstreetmap.org/node/3467399697|D|car|vehicle parts
 UKR|АвтоДом|https://www.openstreetmap.org/node/3467408386|D|car|vehicle parts
 RUS|Греция|https://www.openstreetmap.org/node/3468347213|D|car|vehicle parts
@@ -3262,6 +3290,7 @@ IRL|B&F Trailer Spares Limited|http://bandftrailerspares.ie/|D|car|vehicle parts
 UKR|КореяАвто|https://www.openstreetmap.org/node/3481246651|D|car|vehicle parts
 RUS|Формула|https://www.openstreetmap.org/node/3481302512|D|car|vehicle parts
 KAZ|Хоргос|https://www.openstreetmap.org/node/3481332612|D|car|vehicle parts
+TWN|鑫禾HID 專業汽機車頭燈改裝|https://www.openstreetmap.org/node/3481683684|D|car|vehicle parts
 HRV|Thule|http://biolab.hr/|D|car|vehicle parts
 KAZ|Волгарь|https://www.openstreetmap.org/node/3483475612|D|car|vehicle parts
 PHL|CTS Motor Parts and Accessories|https://www.openstreetmap.org/node/3483746328|D|car|vehicle parts
@@ -3361,6 +3390,7 @@ PHL|Nismate|https://www.openstreetmap.org/node/3594000813|D|car|vehicle parts
 PHL|SMJ Brake & Auto Supply|https://www.openstreetmap.org/node/3594003399|D|car|vehicle parts
 DEU|Mepo Autoteile|http://mepo-autoteile.de/|D|car|vehicle parts
 DOM|Repuestos Lazaro Sanchez|https://www.openstreetmap.org/node/3595570329|D|car|vehicle parts
+TWN|德原汽配|https://www.openstreetmap.org/node/3596859090|D|car|vehicle parts
 POL|Motostacja|http://motostacja.pl/|D|car|vehicle parts
 TZA|Wanyere General Supplies|https://www.openstreetmap.org/node/3600194680|D|car|vehicle parts
 TZA|Kimoshali Spare Parts|https://www.openstreetmap.org/node/3600291193|D|car|vehicle parts
@@ -3389,6 +3419,7 @@ LVA|Ard Eoltas|https://www.openstreetmap.org/node/3623144540|D|car|vehicle parts
 RUS|Румиль|https://www.openstreetmap.org/node/3624466987|D|car|vehicle parts
 DEU|Autoteile Paderborn|http://autoverwertung-koch.de/|D|car|vehicle parts
 MKD|Никопе Комерц (Застава)|https://www.openstreetmap.org/node/3625328987|D|car|vehicle parts
+TWN|聖清電池專賣店|https://www.openstreetmap.org/node/3627171117|D|car|vehicle parts
 UKR|База автозапчастин|https://www.openstreetmap.org/node/3627434086|D|car|vehicle parts
 RUS|Все на ВАЗ и ГАЗ|https://www.openstreetmap.org/node/3628884252|D|car|vehicle parts
 MKD|Јо-Ан Старс|https://www.openstreetmap.org/node/3629133339|D|car|vehicle parts
@@ -3640,6 +3671,7 @@ RUS|Якудза|https://www.openstreetmap.org/node/3673379982|D|car|vehicle par
 CZE|Škoda|http://autodily-skoda-2r.cz/|D|car|vehicle parts
 ARG|ECO Autoparts|http://ecoautoparts.com.ar/|D|car|vehicle parts
 EST|Paavli Autoosad|https://www.openstreetmap.org/node/3678124045|D|car|vehicle parts
+TWN|『熾』安全帽、騎士用品專門店|https://www.openstreetmap.org/node/3678294179|D|car|vehicle parts
 TZA|Ramada Auto Spare Company|https://www.openstreetmap.org/node/3678601520|D|car|vehicle parts
 RUS|Авторынок Ушинского (Ушинка)|https://www.openstreetmap.org/node/3678710545|D|car|vehicle parts
 RUS|AKBmag.ru|http://akbmag.ru/|D|car|vehicle parts
@@ -3681,6 +3713,7 @@ VEN|Chery|http://dibairon.com/|D|car|vehicle parts
 CHL|Baterías OK|https://www.openstreetmap.org/node/3704059601|D|car|vehicle parts
 CHL|TodoRepuestos|https://www.openstreetmap.org/node/3704116851|D|car|vehicle parts
 TZA|Elly Auto Spares|https://www.openstreetmap.org/node/3704512398|D|car|vehicle parts
+TWN|立成汽車玻璃|https://www.openstreetmap.org/node/3705834282|D|car|vehicle parts
 TZA|Duba Spare Part|https://www.openstreetmap.org/node/3706215632|D|car|vehicle parts
 TZA|Machapke|https://www.openstreetmap.org/node/3706247019|D|car|vehicle parts
 TZA|Mazrui Motors|https://www.openstreetmap.org/node/3706276414|D|car|vehicle parts
@@ -3724,6 +3757,7 @@ LVA|Gultņi|http://gultni.lv/|D|car|vehicle parts
 PER|Arthur|https://www.openstreetmap.org/node/3717474657|D|car|vehicle parts
 PER|Cars Servicios Perú|https://www.openstreetmap.org/node/3717577349|D|car|vehicle parts
 PER|Repuestos Chavely|https://www.openstreetmap.org/node/3717577354|D|car|vehicle parts
+TWN|泰隆汽車材料百貨批發|https://www.openstreetmap.org/node/3717742598|D|car|vehicle parts
 TUN|Zarrad pièces Auto|https://www.openstreetmap.org/node/3718583125|D|car|vehicle parts
 TUN|Chamli Pièces auto Renault|https://www.openstreetmap.org/node/3718598912|D|car|vehicle parts
 AUT|Otto Mathé|http://mathy.de/|D|car|vehicle parts
@@ -3863,6 +3897,8 @@ TZA|Geeral Trades|https://www.openstreetmap.org/node/3740513897|D|car|vehicle pa
 TZA|Miyenzi Car Spears|https://www.openstreetmap.org/node/3740513905|D|car|vehicle parts
 TZA|Masawwe|https://www.openstreetmap.org/node/3740542582|D|car|vehicle parts
 RUS|Интерьер ВАЗ|https://www.openstreetmap.org/node/3740562858|D|car|vehicle parts
+TWN|Bridgestone普利司通輪胎|https://www.openstreetmap.org/node/3740826512|D|car|vehicle parts
+TWN|納智捷配件專賣|https://www.openstreetmap.org/node/3740826788|D|car|vehicle parts
 BGD|Motor Workshop|https://www.openstreetmap.org/node/3740872444|D|car|vehicle parts
 BGD|S R Lubrikents|https://www.openstreetmap.org/node/3740887923|D|car|vehicle parts
 TZA|N.D I nvestment|https://www.openstreetmap.org/node/3740999965|D|car|vehicle parts
@@ -4306,6 +4342,7 @@ PAN|Ducati|https://www.openstreetmap.org/node/3894159646|D|car|vehicle parts
 CHL|Mecánica Integral Rivas|https://www.openstreetmap.org/node/3894411949|D|car|vehicle parts
 ALB|Pjesë Makinash|https://www.openstreetmap.org/node/3894971893|D|car|vehicle parts
 PAN|Auto Repuestos y Accesorios Excelente|https://www.openstreetmap.org/node/3895370219|D|car|vehicle parts
+TWN|吉本引擎|https://www.openstreetmap.org/node/3896470463|D|car|vehicle parts
 PAN|Thunder|https://www.openstreetmap.org/node/3896758116|D|car|vehicle parts
 PAN|Suspensiones Toyopana|https://www.openstreetmap.org/node/3896918759|D|car|vehicle parts
 RUS|Автомагазин Тогох|https://www.openstreetmap.org/node/3898363947|D|car|vehicle parts
@@ -4382,6 +4419,7 @@ RUS|Титан|https://www.openstreetmap.org/node/3926697066|D|car|vehicle parts
 REU|Générall Autos|https://www.openstreetmap.org/node/3926710352|D|car|vehicle parts
 TTO|Motor One|https://www.openstreetmap.org/node/3927724661|D|car|vehicle parts
 PAN|Special Supply|https://www.openstreetmap.org/node/3929643031|D|car|vehicle parts
+TWN|飛達汽車材料行|https://www.openstreetmap.org/node/3929888476|D|car|vehicle parts
 CRI|Autorepuestos BJ s.a|https://www.openstreetmap.org/node/3930892271|D|car|vehicle parts
 CRI|Multi Repuestos|https://www.openstreetmap.org/node/3931128291|D|car|vehicle parts
 UKR|Ганза|https://www.openstreetmap.org/node/3931215967|D|car|vehicle parts
@@ -4400,6 +4438,7 @@ BIH|Autodijelovi Tomić|https://www.openstreetmap.org/node/3934177924|D|car|vehi
 PAN|Quality Care Shop|https://www.openstreetmap.org/node/3934493389|D|car|vehicle parts
 RUS|Автомагазин "Гараж|https://www.openstreetmap.org/node/3934570443|D|car|vehicle parts
 CZE|APM automotive - autodíly|http://apm.cz/|D|car|vehicle parts
+TWN|衍翰汽車百貨|https://www.openstreetmap.org/node/3937334527|D|car|vehicle parts
 UKR|Автошоп|https://www.openstreetmap.org/node/3937532784|D|car|vehicle parts
 RUS|Мотомир|https://www.openstreetmap.org/node/3937533170|D|car|vehicle parts
 UKR|Автошик|http://avtoshyk.com.ua/|D|car|vehicle parts
@@ -4644,6 +4683,7 @@ CIV|Etablissement Fakhreddine|https://www.openstreetmap.org/node/4019333215|D|ca
 CIV|Wakim|https://www.openstreetmap.org/node/4019333308|D|car|vehicle parts
 CIV|General Auto Parts|https://www.openstreetmap.org/node/4019543202|D|car|vehicle parts
 CIV|SAMCO Auto Parts|https://www.openstreetmap.org/node/4019543204|D|car|vehicle parts
+TWN|富新汽車百貨精品店|https://www.openstreetmap.org/node/4019796050|D|car|vehicle parts
 DZA|Ets AHRAS Pièces Détachées et Accessoires Autos Sortie Est|https://www.openstreetmap.org/node/4019897705|D|car|vehicle parts
 RUS|Николь|https://www.openstreetmap.org/node/4020096218|D|car|vehicle parts
 PHL|Junie|https://www.openstreetmap.org/node/4020822418|D|car|vehicle parts
@@ -5153,6 +5193,7 @@ RUS|Старт Автозапчасти|https://www.openstreetmap.org/node/41956
 HTI|Ouvè Leko Auto Parts|https://www.openstreetmap.org/node/4195651140|D|car|vehicle parts
 LKA|G S Auto Spares|https://www.openstreetmap.org/node/4197176089|D|car|vehicle parts
 UGA|The Helmet Shop|http://motorcityug.com/|D|car|vehicle parts
+TWN|昌鑫汽車|https://www.openstreetmap.org/node/4198179230|D|car|vehicle parts
 UKR|Поршень|https://www.openstreetmap.org/node/4200076890|D|car|vehicle parts
 RUS|Юкавто|https://www.openstreetmap.org/node/4200170780|D|car|vehicle parts
 RUS|Лидер авто|https://www.openstreetmap.org/node/4200175772|D|car|vehicle parts
@@ -5342,6 +5383,7 @@ MMR|KUSO Moto Sports|https://www.openstreetmap.org/node/4241625490|D|car|vehicle
 SEN|Touré et Frère|https://www.openstreetmap.org/node/4241761694|D|car|vehicle parts
 NOR|Bilxtra Vestkanten|https://www.openstreetmap.org/node/4241784689|D|car|vehicle parts
 LVA|Autodaļu veikals|https://www.openstreetmap.org/node/4242009713|D|car|vehicle parts
+TWN|榮興汽車材料行|https://www.openstreetmap.org/node/4242328831|D|car|vehicle parts
 MDA|Автостар|https://www.openstreetmap.org/node/4242437189|D|car|vehicle parts
 IRQ|مجمع عين الفهد|https://www.openstreetmap.org/node/4242963089|D|car|vehicle parts
 TTO|Jagassar Auto & General Supplies|https://www.openstreetmap.org/node/4243223554|D|car|vehicle parts
@@ -5747,6 +5789,7 @@ DZA|Bosch Automotive|https://www.openstreetmap.org/node/4306593089|D|car|vehicle
 DZA|Koubida|https://www.openstreetmap.org/node/4307122430|D|car|vehicle parts
 KGZ|Кудайберди|https://www.openstreetmap.org/node/4307151541|D|car|vehicle parts
 PHL|Nexxus Enterprises|https://www.openstreetmap.org/node/4307281096|D|car|vehicle parts
+TWN|成興汽車|https://www.openstreetmap.org/node/4307554222|D|car|vehicle parts
 RUS|Гуськов ИП|https://www.openstreetmap.org/node/4307648889|D|car|vehicle parts
 RUS|focus авто|https://www.openstreetmap.org/node/4307648890|D|car|vehicle parts
 UKR|Вавилон|https://www.openstreetmap.org/node/4308080581|D|car|vehicle parts
@@ -6008,6 +6051,7 @@ BRA|Eletropeças|http://eletropecasrs.com.br/|D|car|vehicle parts
 BHR|Scrap|https://www.openstreetmap.org/node/4343694189|D|car|vehicle parts
 PER|Auto Accesorios|https://www.openstreetmap.org/node/4343723333|D|car|vehicle parts
 RUS|Экспресс-Авто|http://eashop.ru/|D|car|vehicle parts
+TWN|全宇隔熱紙|https://www.openstreetmap.org/node/4344542417|D|car|vehicle parts
 PER|Corporacion Jofran Clauste|https://www.openstreetmap.org/node/4344850917|D|car|vehicle parts
 PER|Freno Servicio Master|https://www.openstreetmap.org/node/4344925236|D|car|vehicle parts
 RUS|Автомагазин "Euro-Ford|https://www.openstreetmap.org/node/4344978393|D|car|vehicle parts
@@ -6146,6 +6190,7 @@ CRI|Autopartes Martínez|https://www.openstreetmap.org/node/4360657591|D|car|veh
 ECU|Autozona Peugeot|http://autozona.ec/|D|car|vehicle parts
 PAK|Toyota khyber motors|http://toyotakhyber.com/|D|car|vehicle parts
 MKD|Застава|https://www.openstreetmap.org/node/4360795496|D|car|vehicle parts
+TWN|成功電池行|https://www.openstreetmap.org/node/4360823599|D|car|vehicle parts
 LSO|The Tyre Man|https://www.openstreetmap.org/node/4361050889|D|car|vehicle parts
 RUS|ДЭУ|https://www.openstreetmap.org/node/4361149063|D|car|vehicle parts
 RUS|Экспресс партс|https://www.openstreetmap.org/node/4361153826|D|car|vehicle parts
@@ -6358,6 +6403,7 @@ KAZ|Сити Кар|https://www.openstreetmap.org/node/4388659869|D|car|vehicle 
 RUS|Ресурс|https://www.openstreetmap.org/node/4388677689|D|car|vehicle parts
 RUS|Запчасти Газ,Волга,Ваз|https://www.openstreetmap.org/node/4388686789|D|car|vehicle parts
 PHL|3T Auto Parts|https://www.openstreetmap.org/node/4389112889|D|car|vehicle parts
+TWN|旭益汽車百貨|https://www.openstreetmap.org/node/4389545786|D|car|vehicle parts
 CIV|Big Joe pièces auto|https://www.openstreetmap.org/node/4390045740|D|car|vehicle parts
 CIV|Mohamed pièces auto|https://www.openstreetmap.org/node/4390045748|D|car|vehicle parts
 BOL|Lubricantes J&L|https://www.openstreetmap.org/node/4390063919|D|car|vehicle parts
@@ -6574,6 +6620,7 @@ RUS|Док Авто|https://www.openstreetmap.org/node/4417497921|D|car|vehicle 
 PHL|Car Life|https://www.openstreetmap.org/node/4417540093|D|car|vehicle parts
 PHL|Tribu NorthBound|https://www.openstreetmap.org/node/4417582489|D|car|vehicle parts
 UKR|Автопартнёр|https://www.openstreetmap.org/node/4417949829|D|car|vehicle parts
+XKX|Parking|https://www.openstreetmap.org/node/4418105202|D|car|vehicle parts
 NER|Boutique Pieces Détachées et Location de Véhicule|https://www.openstreetmap.org/node/4418910075|D|car|vehicle parts
 RUS|АвтоИмпульс|https://www.openstreetmap.org/node/4419011912|D|car|vehicle parts
 IRQ|صيدليه نبا ابو غريان NJ0044|https://www.openstreetmap.org/node/4419105195|D|car|vehicle parts
@@ -6591,6 +6638,7 @@ RUS|Next avto|https://www.openstreetmap.org/node/4419841394|D|car|vehicle parts
 RUS|Альфа-шина|http://alfa-shina.com/|D|car|vehicle parts
 BGR|M-speed|https://www.openstreetmap.org/node/4420040994|D|car|vehicle parts
 RUS|4x4vrn|http://4x4vrn.ru/|D|car|vehicle parts
+TWN|湯吉電池|https://www.openstreetmap.org/node/4420361890|D|car|vehicle parts
 CZE|Auto & Moto|http://automotosladek.cz/|D|car|vehicle parts
 RUS|Енисей. Запчасти к комбайнам|https://www.openstreetmap.org/node/4421006526|D|car|vehicle parts
 ECU|multiservicio mi negrito|https://www.openstreetmap.org/node/4421265490|D|car|vehicle parts
@@ -6731,6 +6779,7 @@ PHL|Sec Helmet|https://www.openstreetmap.org/node/4443268491|D|car|vehicle parts
 BLR|Автозапчасти ИП Панасюк|https://www.openstreetmap.org/node/4443909589|D|car|vehicle parts
 DZA|Zamoum Pieces|https://www.openstreetmap.org/node/4443972191|D|car|vehicle parts
 CHL|Niokey Parts Spa|https://www.openstreetmap.org/node/4444122135|D|car|vehicle parts
+XKX|Dpt"podrimja-R|https://www.openstreetmap.org/node/4444152890|D|car|vehicle parts
 CHL|Del Rio Repuestos|https://www.openstreetmap.org/node/4444226167|D|car|vehicle parts
 CHL|Sol Control|https://www.openstreetmap.org/node/4444434367|D|car|vehicle parts
 DZA|Houari med accessoires|https://www.openstreetmap.org/node/4444500590|D|car|vehicle parts
@@ -6954,6 +7003,7 @@ IRQ|Sun Power company for trading trucks spare parts|http://sunpowerc.com/|D|car
 UKR|В Протаса|https://www.openstreetmap.org/node/4470094593|D|car|vehicle parts
 LBY|عالم الكهرباء|https://www.openstreetmap.org/node/4470560989|D|car|vehicle parts
 SRB|Canzona|https://www.openstreetmap.org/node/4471042689|D|car|vehicle parts
+XKX|Autopjesë Modena|https://www.openstreetmap.org/node/4471122089|D|car|vehicle parts
 RUS|Автокросс|https://www.openstreetmap.org/node/4471146062|D|car|vehicle parts
 UKR|Тренд|https://www.openstreetmap.org/node/4471252793|D|car|vehicle parts
 IRQ|Spare parts Arkan for cars|https://www.openstreetmap.org/node/4472148390|D|car|vehicle parts
@@ -7083,6 +7133,7 @@ AUT|Moser Christine e.U|http://moser-parts.com/|D|car|vehicle parts
 ARM|Վարտա,Ինդեքս ակումուլյատորներ|https://www.openstreetmap.org/node/4502738194|D|car|vehicle parts
 UKR|ТОВ "Автопромпідшипник|https://www.openstreetmap.org/node/4503766189|D|car|vehicle parts
 RUS|Ремонтные мастерские|https://www.openstreetmap.org/node/4503814391|D|car|vehicle parts
+TWN|金弘笙汽車百貨|http://piaa.com.tw/|D|car|vehicle parts
 VEN|Importadora Páez|https://www.openstreetmap.org/node/4504459790|D|car|vehicle parts
 VEN|LS Dealer, C.A|https://www.openstreetmap.org/node/4504462591|D|car|vehicle parts
 BGR|Ауди морга|https://www.openstreetmap.org/node/4504500089|D|car|vehicle parts
@@ -7310,6 +7361,7 @@ SLE|Bonne Chance Enterprises|https://www.openstreetmap.org/node/4540031198|D|car
 URY|Mangueras Para Radiador|https://www.openstreetmap.org/node/4540090009|D|car|vehicle parts
 SLE|Hause Basma|https://www.openstreetmap.org/node/4540108173|D|car|vehicle parts
 SLE|Shaban|https://www.openstreetmap.org/node/4540110974|D|car|vehicle parts
+XKX|Sharri bep|https://www.openstreetmap.org/node/4540240889|D|car|vehicle parts
 MEX|Panzerglas|https://www.openstreetmap.org/node/4540481890|D|car|vehicle parts
 PYF|VW Skoda Toyota Audi|https://www.openstreetmap.org/node/4540514908|D|car|vehicle parts
 DZA|Accessoiress auto|https://www.openstreetmap.org/node/4540526590|D|car|vehicle parts
@@ -7337,6 +7389,7 @@ ROU|Agroland Piese Utilaje Agricole|http://agrolan.ro/|D|car|vehicle parts
 URY|Correas Poleas|https://www.openstreetmap.org/node/4545369720|D|car|vehicle parts
 BOL|RSM|https://www.openstreetmap.org/node/4545475594|D|car|vehicle parts
 UKR|Центр кузовного ремонта|https://www.openstreetmap.org/node/4545976610|D|car|vehicle parts
+TWN|active bike world|https://www.openstreetmap.org/node/4546528289|D|car|vehicle parts
 BLR|Amix.by|http://amix.by/|D|car|vehicle parts
 LBY|شوبانة لقطع الغيار|https://www.openstreetmap.org/node/4546838789|D|car|vehicle parts
 UKR|Станція технічного обслуговування|https://www.openstreetmap.org/node/4546887195|D|car|vehicle parts
@@ -7447,6 +7500,7 @@ BRA|Central Placas Automotivas|http://centralplacasautomotivas.com.br/|D|car|veh
 ECU|Taller la Victoria|https://www.openstreetmap.org/node/4559261190|D|car|vehicle parts
 MEX|Autozone La Piedad|https://www.openstreetmap.org/node/4559421017|D|car|vehicle parts
 ISR|Electro Car|https://www.openstreetmap.org/node/4559468236|D|car|vehicle parts
+XKX|Astriti|https://www.openstreetmap.org/node/4559841895|D|car|vehicle parts
 ETH|Zeray Spareparts|https://www.openstreetmap.org/node/4559896291|D|car|vehicle parts
 TZA|GAL general supplies|https://www.openstreetmap.org/node/4560195289|D|car|vehicle parts
 USA|Nusser Motors|http://nussermotors.com/|D|car|vehicle parts
@@ -7596,6 +7650,7 @@ LBY|US Auto Parts|https://www.openstreetmap.org/node/4583557299|D|car|vehicle pa
 LBY|السدرة لقطع غيار السيارات|https://www.openstreetmap.org/node/4583560891|D|car|vehicle parts
 LBY|Parts Cars|https://www.openstreetmap.org/node/4583560892|D|car|vehicle parts
 LBY|European car parts|https://www.openstreetmap.org/node/4583560893|D|car|vehicle parts
+XKX|N.T.SH AutoLlapi|http://autollapi.com/|D|car|vehicle parts
 VEN|piñocar|https://www.openstreetmap.org/node/4584253192|D|car|vehicle parts
 DZA|Mokrani.com Volkswagen|https://www.openstreetmap.org/node/4584670090|D|car|vehicle parts
 PRY|Kenca|https://www.openstreetmap.org/node/4585648863|D|car|vehicle parts
@@ -7790,6 +7845,7 @@ LBY|بن عامر لقطع غيار السيارات|https://www.openstreetmap.o
 VEN|Auto Repuestos Richard Toyochama|https://www.openstreetmap.org/node/4627405789|D|car|vehicle parts
 VEN|jhon charles frenos expres Tovar Merida|https://www.openstreetmap.org/node/4627405889|D|car|vehicle parts
 RUS|Forder|https://www.openstreetmap.org/node/4627892890|D|car|vehicle parts
+TWN|晉達汽車多媒體|https://www.openstreetmap.org/node/4627918190|D|car|vehicle parts
 IRN|Moghadam Battery|https://www.openstreetmap.org/node/4628572089|D|car|vehicle parts
 UKR|Перницкий|https://www.openstreetmap.org/node/4628957606|D|car|vehicle parts
 UKR|Голяка|https://www.openstreetmap.org/node/4628974804|D|car|vehicle parts
@@ -7848,6 +7904,7 @@ ECU|Maxcar|https://www.openstreetmap.org/node/4646434974|D|car|vehicle parts
 TZA|Toyota Autu Spare Parts|https://www.openstreetmap.org/node/4646630892|D|car|vehicle parts
 ECU|Codepartes|https://www.openstreetmap.org/node/4646649693|D|car|vehicle parts
 AZE|Tәkәr Avto|https://www.openstreetmap.org/node/4646706090|D|car|vehicle parts
+XKX|Auto agi|https://www.openstreetmap.org/node/4646904589|D|car|vehicle parts
 UZB|Ceramic Pro|https://www.openstreetmap.org/node/4647852070|D|car|vehicle parts
 PHL|Delima|https://www.openstreetmap.org/node/4648488589|D|car|vehicle parts
 LTU|Autopas|http://autopas.lt/|D|car|vehicle parts
@@ -7891,6 +7948,7 @@ GRC|Hellas Petrol|http://hellaspetrol.gr/|D|car|vehicle parts
 PHL|Titan Led Lights|https://www.openstreetmap.org/node/4665628995|D|car|vehicle parts
 UKR|Автостекла Автомагазин|http://avtosteklo.biz/|D|car|vehicle parts
 KAZ|Автозапчасти "SR" Lada UAZ GAZ Мотоцикл|https://www.openstreetmap.org/node/4667133331|D|car|vehicle parts
+TWN|真便宜|https://www.openstreetmap.org/node/4667645004|D|car|vehicle parts
 BOL|Agroterra|https://www.openstreetmap.org/node/4668348414|D|car|vehicle parts
 RUS|Auto-Orsk|https://www.openstreetmap.org/node/4668530814|D|car|vehicle parts
 RUS|Блаксервис|https://www.openstreetmap.org/node/4668614789|D|car|vehicle parts
@@ -7943,6 +8001,7 @@ PRI|UDY|https://www.openstreetmap.org/node/4680679157|D|car|vehicle parts
 IRQ|Park|https://www.openstreetmap.org/node/4680717289|D|car|vehicle parts
 LTU|UAB Grąžulas|http://grazulas.lt/|D|car|vehicle parts
 DZA|Car parts - Dahlab|https://www.openstreetmap.org/node/4681047291|D|car|vehicle parts
+TWN|阿得汽車音響百貨|https://www.openstreetmap.org/node/4681232495|D|car|vehicle parts
 NAM|Diesel Electric|http://diesel-electric.co.za/|D|car|vehicle parts
 NAM|Marko Spares (Autozone)|http://autozone.co.za/|D|car|vehicle parts
 NAM|Otjiwarongo Differentials & Gearboxes|https://www.openstreetmap.org/node/4681666292|D|car|vehicle parts
@@ -8078,6 +8137,7 @@ DOM|Repuestos Alberto|https://www.openstreetmap.org/node/4710425689|D|car|vehicl
 RUS|Камаз маз урал|https://www.openstreetmap.org/node/4711165990|D|car|vehicle parts
 RUS|Лада автомагазин|https://www.openstreetmap.org/node/4711240892|D|car|vehicle parts
 CAN|Carquest Auto Parts|http://carquest.ca/|D|car|vehicle parts
+XKX|Auto xhama|https://www.openstreetmap.org/node/4711998791|D|car|vehicle parts
 ITA|Modena Freni|http://modenafreni.it/|D|car|vehicle parts
 LVA|Divupe 2|https://www.openstreetmap.org/node/4712490092|D|car|vehicle parts
 PHL|Best Colt|https://www.openstreetmap.org/node/4712600989|D|car|vehicle parts
@@ -8165,6 +8225,7 @@ UKR|Зевс|https://www.openstreetmap.org/node/4733418133|D|car|vehicle parts
 UKR|Піддубний|https://www.openstreetmap.org/node/4733418222|D|car|vehicle parts
 UKR|Магазин Піддубний|https://www.openstreetmap.org/node/4733418326|D|car|vehicle parts
 UKR|Ринок автозапчастин|https://www.openstreetmap.org/node/4733425622|D|car|vehicle parts
+XKX|Bmw Makcar L.L.C|https://www.openstreetmap.org/node/4733480422|D|car|vehicle parts
 UKR|Колісниченко Валера|https://www.openstreetmap.org/node/4733488139|D|car|vehicle parts
 UKR|Хулян Галина|https://www.openstreetmap.org/node/4733538922|D|car|vehicle parts
 UKR|Данильцев Сергей|https://www.openstreetmap.org/node/4733564821|D|car|vehicle parts
@@ -8316,6 +8377,7 @@ VEN|repuestos zulje el junquito|https://www.openstreetmap.org/node/4747244621|D|
 IRN|پاساژ کوشش|https://www.openstreetmap.org/node/4747525838|D|car|vehicle parts
 GEO|Вулканизация|https://www.openstreetmap.org/node/4747766125|D|car|vehicle parts
 PHL|Morthred Performance Parts and Service|https://www.openstreetmap.org/node/4747772523|D|car|vehicle parts
+TWN|真便宜汽車百貨|https://www.openstreetmap.org/node/4747899122|D|car|vehicle parts
 RUS|Такси Вояж|https://www.openstreetmap.org/node/4749363521|D|car|vehicle parts
 VEN|repuestos dinamita ejido|https://www.openstreetmap.org/node/4749878322|D|car|vehicle parts
 CYP|Temel Yolcu Motors|https://www.openstreetmap.org/node/4750659121|D|car|vehicle parts
@@ -8823,6 +8885,7 @@ TTO|AutoMents Ltd|https://www.openstreetmap.org/node/4833720621|D|car|vehicle pa
 TTO|Dee Jays Auto|https://www.openstreetmap.org/node/4833739222|D|car|vehicle parts
 POL|Sklep motoryzacyjny AUTO-FIX|http://auto-fix.pl/|D|car|vehicle parts
 AGO|Peças Auto|https://www.openstreetmap.org/node/4834685449|D|car|vehicle parts
+TWN|協益汽車材料|https://www.openstreetmap.org/node/4834761217|D|car|vehicle parts
 QAT|Abdullah Abdulghani & Bros|https://www.openstreetmap.org/node/4835402218|D|car|vehicle parts
 QAT|Andalib Car Accesories|https://www.openstreetmap.org/node/4835407209|D|car|vehicle parts
 QAT|Al Mohtaref|https://www.openstreetmap.org/node/4835441394|D|car|vehicle parts
@@ -8867,6 +8930,7 @@ ARG|Servicios Viales de Santa Fe|http://serviciosviales.com.ar/|D|car|vehicle pa
 IRN|لوازم یدکی فستیوال|https://www.openstreetmap.org/node/4839326024|D|car|vehicle parts
 UKR|АвтоЛіон|https://www.openstreetmap.org/node/4839652769|D|car|vehicle parts
 RUS|Автозапчпсти|https://www.openstreetmap.org/node/4839853336|D|car|vehicle parts
+XKX|Autopjesë Delta Impex|https://www.openstreetmap.org/node/4839891925|D|car|vehicle parts
 BOL|Repuestos Lada NIVA|https://www.openstreetmap.org/node/4840274521|D|car|vehicle parts
 PSE|Atef car parts|https://www.openstreetmap.org/node/4840471140|D|car|vehicle parts
 PHL|Carlitos|https://www.openstreetmap.org/node/4840790723|D|car|vehicle parts
@@ -8921,6 +8985,7 @@ DOM|Repuestos Manene|https://www.openstreetmap.org/node/4853971625|D|car|vehicle
 RUS|УралРосАвто|https://www.openstreetmap.org/node/4854020222|D|car|vehicle parts
 FRA|Point Immat|http://pointimmat.com/|D|car|vehicle parts
 ECU|New Car Autopartes|https://www.openstreetmap.org/node/4854445421|D|car|vehicle parts
+TWN|聯誠汽車用品|https://www.openstreetmap.org/node/4854672160|D|car|vehicle parts
 PHL|Janvill Auto Supply|https://www.openstreetmap.org/node/4855132525|D|car|vehicle parts
 AGO|Ango Almadina|https://www.openstreetmap.org/node/4855309754|D|car|vehicle parts
 AGO|Soamagal (pneus) - Sociedade Angola|https://www.openstreetmap.org/node/4855309756|D|car|vehicle parts
@@ -9669,6 +9734,7 @@ OMN|Auto Spare Parts|https://www.openstreetmap.org/node/4953774696|D|car|vehicle
 OMN|Car Decoration & Upholstery|https://www.openstreetmap.org/node/4953780392|D|car|vehicle parts
 OMN|Zahrat Dubai Spare Parts|https://www.openstreetmap.org/node/4953803920|D|car|vehicle parts
 OMN|Car Spare Parts|https://www.openstreetmap.org/node/4953804295|D|car|vehicle parts
+XKX|Arti AN Eurodelta partner|https://www.openstreetmap.org/node/4954437124|D|car|vehicle parts
 BLR|автоБАТ|http://bat.by/|D|car|vehicle parts
 BLR|Запчасти К Французским Авто|https://www.openstreetmap.org/node/4954596217|D|car|vehicle parts
 OMN|Salaar Automotive|https://www.openstreetmap.org/node/4955315707|D|car|vehicle parts
@@ -9786,6 +9852,7 @@ COL|Galautos|https://www.openstreetmap.org/node/4971416222|D|car|vehicle parts
 KAZ|Установка газ на авто|https://www.openstreetmap.org/node/4971507328|D|car|vehicle parts
 KGZ|Рома|https://www.openstreetmap.org/node/4971729323|D|car|vehicle parts
 AZE|Maşın ölüxanası|https://www.openstreetmap.org/node/4972058021|D|car|vehicle parts
+XKX|Universal Auto servis|https://www.openstreetmap.org/node/4972700922|D|car|vehicle parts
 DOM|Repuesto white doo pedro abreu|https://www.openstreetmap.org/node/4972848122|D|car|vehicle parts
 DOM|Repuesto talleres nandito|https://www.openstreetmap.org/node/4972848124|D|car|vehicle parts
 DOM|Repuesto refri hotel v y v|https://www.openstreetmap.org/node/4972848125|D|car|vehicle parts
@@ -9988,6 +10055,7 @@ LKA|C.I.Motors|https://www.openstreetmap.org/node/5002543696|D|car|vehicle parts
 LBN|Samo2il|https://www.openstreetmap.org/node/5002546222|D|car|vehicle parts
 IRQ|جیهانی چینیی|https://www.openstreetmap.org/node/5002587221|D|car|vehicle parts
 RUS|BIGМаляр|http://sharkon.org/|D|car|vehicle parts
+XKX|N.T.P. Union|https://www.openstreetmap.org/node/5004286822|D|car|vehicle parts
 SDN|Al-Imtiyaz Integrated for Korean Parts|https://www.openstreetmap.org/node/5004435570|D|car|vehicle parts
 SDN|Mohamed Khatim Al-Haj Spare Parts|https://www.openstreetmap.org/node/5004445135|D|car|vehicle parts
 SDN|United for Heavy Machines Parts|https://www.openstreetmap.org/node/5004958765|D|car|vehicle parts
@@ -10167,6 +10235,7 @@ SAU|محطة الفحص الدوري|https://www.openstreetmap.org/node/50303447
 GRC|Mega Sound|http://megasound.com.gr/|D|car|vehicle parts
 BLR|Автоопт на Конева|https://www.openstreetmap.org/node/5030571123|D|car|vehicle parts
 LVA|SIA Iveda|https://www.openstreetmap.org/node/5031177324|D|car|vehicle parts
+TWN|SUM優質車商聯盟-新國隆汽車|https://www.openstreetmap.org/node/5032146623|D|car|vehicle parts
 UZB|Автоэлектрик|https://www.openstreetmap.org/node/5032163223|D|car|vehicle parts
 UZB|Замена масло|https://www.openstreetmap.org/node/5032167735|D|car|vehicle parts
 BLR|Гараж Инструменты|https://www.openstreetmap.org/node/5032172986|D|car|vehicle parts
@@ -11310,6 +11379,7 @@ USA|Volkswagen|http://herzog-meiervw.com/|D|car|vehicle parts
 USA|Mazda|http://beavertonmazda.com/|D|car|vehicle parts
 BGD|Sahjahan Motors, Chittagong - Rangamati-Khagrachhari Rd, Chattogram|https://www.openstreetmap.org/node/5154846577|D|car|vehicle parts
 BGD|Zero Enterprise জিরো এন্টারপ্রাইজ|https://www.openstreetmap.org/node/5154846688|D|car|vehicle parts
+TWN|CCYS TAIWAN WH Plant 梧棲廠|https://www.openstreetmap.org/node/5155207022|D|car|vehicle parts
 IRQ|معرض باشا الكبير|https://www.openstreetmap.org/node/5155515585|D|car|vehicle parts
 RUS|Автостекло-НН|https://www.openstreetmap.org/node/5155782923|D|car|vehicle parts
 SRB|Пионир филтерс|https://www.openstreetmap.org/node/5155998088|D|car|vehicle parts
@@ -11641,6 +11711,7 @@ MOZ|Mimar Peças|https://www.openstreetmap.org/node/5174419407|D|car|vehicle par
 IRN|فروشگاه باطری صبا|https://www.openstreetmap.org/node/5174767327|D|car|vehicle parts
 PER|Pintura|https://www.openstreetmap.org/node/5175691024|D|car|vehicle parts
 ECU|Cauchosa|https://www.openstreetmap.org/node/5176666921|D|car|vehicle parts
+XKX|Auto Pjesë Muriqi|https://www.openstreetmap.org/node/5177348421|D|car|vehicle parts
 COL|Bombilleria|https://www.openstreetmap.org/node/5178332140|D|car|vehicle parts
 COL|Solo Car's|https://www.openstreetmap.org/node/5178600717|D|car|vehicle parts
 COL|Moto Odyscuash Lavado|https://www.openstreetmap.org/node/5178602021|D|car|vehicle parts
@@ -12644,6 +12715,7 @@ GBR|Zeppelin Trading Company|http://cheapivecoparts.com/|D|car|vehicle parts
 DZA|Accessoires Auto Adel Stickage|https://www.openstreetmap.org/node/5376136096|D|car|vehicle parts
 BOL|Ironman 4x4 Bolivia|http://ironman4x4.com.bo/|D|car|vehicle parts
 MAR|Pièces Autos Al Hayane|https://www.openstreetmap.org/node/5377603123|D|car|vehicle parts
+XKX|Union ntp|https://www.openstreetmap.org/node/5377896121|D|car|vehicle parts
 RUS|Точка опоры|https://www.openstreetmap.org/node/5380831991|D|car|vehicle parts
 IRQ|كماليات سيارات|https://www.openstreetmap.org/node/5381160621|D|car|vehicle parts
 POL|Sklep ROLNICZO-MOTORYZACYJNY Olszański|http://olszanski.com.pl/|D|car|vehicle parts
@@ -12906,6 +12978,7 @@ RUS|Автозапчасти Хамзата|https://www.openstreetmap.org/node/5
 TZA|Zaruza Auto Spares|https://www.openstreetmap.org/node/5491226558|D|car|vehicle parts
 TZA|Caliper Auto Spare Parts|https://www.openstreetmap.org/node/5491226564|D|car|vehicle parts
 TZA|Kwayu Auto Spare Parts|https://www.openstreetmap.org/node/5491226589|D|car|vehicle parts
+XKX|M9 Tire Center|https://www.openstreetmap.org/node/5492030021|D|car|vehicle parts
 MEX|Reaccionaria Fanny|https://www.openstreetmap.org/node/5492369125|D|car|vehicle parts
 UZB|замена масла|https://www.openstreetmap.org/node/5492556331|D|car|vehicle parts
 MEX|Ciosa Autopartes|http://ciosa.com/|D|car|vehicle parts
@@ -12968,6 +13041,7 @@ RUS|Субарист|http://subaruperm.ru/|D|car|vehicle parts
 LBY|حي المجابرة|https://www.openstreetmap.org/node/5517821821|D|car|vehicle parts
 IRQ|كراج جسر سعد|https://www.openstreetmap.org/node/5517843363|D|car|vehicle parts
 LBY|OPEL Spare parts|https://www.openstreetmap.org/node/5518613349|D|car|vehicle parts
+TWN|麗車坊汽車百貨|https://www.openstreetmap.org/node/5518665412|D|car|vehicle parts
 PER|Repuestos Diesel el Progreso Eirl|https://www.openstreetmap.org/node/5518912824|D|car|vehicle parts
 UKR|Автопартнер|http://avto-partner.net/|D|car|vehicle parts
 UKR|Фарбовий центр №2|https://www.openstreetmap.org/node/5519488018|D|car|vehicle parts
@@ -13142,6 +13216,7 @@ PRI|irumec hose & fitting|https://www.openstreetmap.org/node/5569599523|D|car|ve
 PRI|Parker store hose fittinh|https://www.openstreetmap.org/node/5569599524|D|car|vehicle parts
 VNM|Pujceni motorky|https://www.openstreetmap.org/node/5570269521|D|car|vehicle parts
 BIH|Auto djelovi Nešo|https://www.openstreetmap.org/node/5571106825|D|car|vehicle parts
+XKX|Pasha Commerce|https://www.openstreetmap.org/node/5571123323|D|car|vehicle parts
 PRY|Lubrax|https://www.openstreetmap.org/node/5572042875|D|car|vehicle parts
 PHL|PAP Trade Enterprises|https://www.openstreetmap.org/node/5572855522|D|car|vehicle parts
 RUS|Техноплаза|https://www.openstreetmap.org/node/5573800621|D|car|vehicle parts
@@ -13180,6 +13255,7 @@ UKR|Автотоп|https://www.openstreetmap.org/node/5584427639|D|car|vehicle p
 FIN|Joensuun Laakeri|http://joensuunlaakeri.fi/|D|car|vehicle parts
 POL|Auto-Motor|https://www.openstreetmap.org/node/5585505125|D|car|vehicle parts
 UKR|Запчастини Івеко|https://www.openstreetmap.org/node/5585755843|D|car|vehicle parts
+TWN|宏大車用音響|https://www.openstreetmap.org/node/5585775136|D|car|vehicle parts
 GEO|Eliavi|https://www.openstreetmap.org/node/5586304424|D|car|vehicle parts
 AGO|Joebik Comercial, Lda|https://www.openstreetmap.org/node/5586548911|D|car|vehicle parts
 RUS|Траксервис|http://etsp.ru/|D|car|vehicle parts
@@ -13192,6 +13268,7 @@ TUR|Ağar Oto Egzoz San. Tic.A.Ş|http://agaregzoz.com.tr/|D|car|vehicle parts
 SWE|thansen|http://thansen.se/|D|car|vehicle parts
 UKR|АвтоMIX|https://www.openstreetmap.org/node/5590708422|D|car|vehicle parts
 UKR|Автозапчастини магазин|https://www.openstreetmap.org/node/5590981909|D|car|vehicle parts
+TWN|松本汽車材料行|https://www.openstreetmap.org/node/5591400221|D|car|vehicle parts
 UZB|Автозапчасти для китайских авто|https://www.openstreetmap.org/node/5591437721|D|car|vehicle parts
 BLR|Машинный двор АгроНеман|https://www.openstreetmap.org/node/5591470321|D|car|vehicle parts
 RUS|Лукост|https://www.openstreetmap.org/node/5591577282|D|car|vehicle parts
@@ -13223,6 +13300,7 @@ FRA|Color Glass Vitres Teintée|http://color-glass.net/|D|car|vehicle parts
 RUS|Атонавто|https://www.openstreetmap.org/node/5599826313|D|car|vehicle parts
 UZB|Ravon|https://www.openstreetmap.org/node/5602031586|D|car|vehicle parts
 CUB|Piezas de automóviles|https://www.openstreetmap.org/node/5602190721|D|car|vehicle parts
+TWN|永新電池行|http://0937644740.com/|D|car|vehicle parts
 ECU|Automotriz Mazuki|https://www.openstreetmap.org/node/5603390225|D|car|vehicle parts
 VNM|Hiệp Thịnh|https://www.openstreetmap.org/node/5603641474|D|car|vehicle parts
 UZB|Офис AVG Tyre|http://avg.uz/|D|car|vehicle parts
@@ -13262,6 +13340,7 @@ VEN|Repuestos Garcés|https://www.openstreetmap.org/node/5625129722|D|car|vehicl
 IRN|نماینگی فومن شیمی|https://www.openstreetmap.org/node/5625156821|D|car|vehicle parts
 LTU|Nerilis|https://www.openstreetmap.org/node/5625190021|D|car|vehicle parts
 NIC|Venta de respuesto y Aceite A.CRUZ|https://www.openstreetmap.org/node/5625365535|D|car|vehicle parts
+XKX|Copora Thule partner|https://www.openstreetmap.org/node/5625538021|D|car|vehicle parts
 COL|iMotriz Autopartes|http://imotriz.com/|D|car|vehicle parts
 BGR|Смяна на масла|https://www.openstreetmap.org/node/5628575479|D|car|vehicle parts
 RUS|У Алика|https://www.openstreetmap.org/node/5628588821|D|car|vehicle parts
@@ -13379,6 +13458,7 @@ MWI|Car Breakers|https://www.openstreetmap.org/node/5685165824|D|car|vehicle par
 TKM|Awtoşaýlary|https://www.openstreetmap.org/node/5685421434|D|car|vehicle parts
 USA|Dynasty Auto Tops & Upholstery|http://dynastyautotop.com/|D|car|vehicle parts
 IRQ|وەستا شێروان ئەمریکی|https://www.openstreetmap.org/node/5687468538|D|car|vehicle parts
+XKX|Auto Ostral|https://www.openstreetmap.org/node/5689030821|D|car|vehicle parts
 BGR|Auto Box|http://autobox.bg/|D|car|vehicle parts
 BGR|Bub'z MotoShop|https://www.openstreetmap.org/node/5690754737|D|car|vehicle parts
 AGO|Don Wilson Trading II|https://www.openstreetmap.org/node/5691247918|D|car|vehicle parts
@@ -13481,6 +13561,7 @@ PHL|Jay-88 Battery Shop|https://www.openstreetmap.org/node/5760936266|D|car|vehi
 MKD|71-ТАЈ|https://www.openstreetmap.org/node/5761106923|D|car|vehicle parts
 MKD|Југо автоделови|https://www.openstreetmap.org/node/5761128525|D|car|vehicle parts
 MNG|autoplaza 2|https://www.openstreetmap.org/node/5761258137|D|car|vehicle parts
+XKX|Auto MILOTI|https://www.openstreetmap.org/node/5761509200|D|car|vehicle parts
 BLR|avto-ve.by|http://avto-ve.by/|D|car|vehicle parts
 GBR|Autorack.co.uk|http://autorack.co.uk/|D|car|vehicle parts
 MEX|“medellín” Parking Lotst|https://www.openstreetmap.org/node/5764772853|D|car|vehicle parts
@@ -13823,6 +13904,7 @@ AGO|Dumbo Comercial|https://www.openstreetmap.org/node/5921287557|D|car|vehicle 
 CIV|KG Piéce Auto|https://www.openstreetmap.org/node/5922759795|D|car|vehicle parts
 NOR|Bilxtra Holmestrand|https://www.openstreetmap.org/node/5923170490|D|car|vehicle parts
 USA|Add-On's at Sounds Unlimited|http://myautotruckstuff.com/|D|car|vehicle parts
+TWN|順利成汽車精品百貨|https://www.openstreetmap.org/node/5924195121|D|car|vehicle parts
 CIV|Ets salam pièce auto|https://www.openstreetmap.org/node/5924383999|D|car|vehicle parts
 CIV|Tresor pièce auto|https://www.openstreetmap.org/node/5924692632|D|car|vehicle parts
 CIV|Doum pièce auto|https://www.openstreetmap.org/node/5924692775|D|car|vehicle parts
@@ -14212,6 +14294,7 @@ UKR|Гідрохаус|https://www.openstreetmap.org/node/5967221521|D|car|vehic
 ECU|Álex Olvera|https://www.openstreetmap.org/node/5967697385|D|car|vehicle parts
 TJK|Магазин Автозапчасти Пайкон|https://www.openstreetmap.org/node/5968460697|D|car|vehicle parts
 CIV|magasin de vente de lubrifiant|https://www.openstreetmap.org/node/5970004133|D|car|vehicle parts
+TWN|鉦富汽車電機|https://www.openstreetmap.org/node/5970357109|D|car|vehicle parts
 POL|Protector|http://tuning1.com/|D|car|vehicle parts
 BLR|Автозапчасти Zapki.by|http://zapki.by/|D|car|vehicle parts
 DZA|Auto parts and oils|https://www.openstreetmap.org/node/5972032789|D|car|vehicle parts
@@ -14339,6 +14422,7 @@ NOR|Norsk Bildelsenter|https://www.openstreetmap.org/node/6052891478|D|car|vehic
 POL|Moto-Raj|http://moto-raj.pl/|D|car|vehicle parts
 BGR|Автохит|https://www.openstreetmap.org/node/6054226785|D|car|vehicle parts
 BLR|svt.by|http://svt.by/|D|car|vehicle parts
+XKX|Eco Motors|https://www.openstreetmap.org/node/6056588785|D|car|vehicle parts
 DZA|Dif Miwan|https://www.openstreetmap.org/node/6056964891|D|car|vehicle parts
 DZA|Pièce détachée kia|https://www.openstreetmap.org/node/6056964892|D|car|vehicle parts
 DZA|Dardouri kamel|https://www.openstreetmap.org/node/6057007286|D|car|vehicle parts
@@ -14373,6 +14457,7 @@ POL|Suder & Suder - O. Kielce|http://suder.eu/|D|car|vehicle parts
 CRI|Repuestos Conejo|https://www.openstreetmap.org/node/6076248579|D|car|vehicle parts
 USA|412 Motoring|http://412motoring.lxsite.com/|D|car|vehicle parts
 LBY|صابر ابوفناس لقطع غيار الشاحنات|https://www.openstreetmap.org/node/6077113599|D|car|vehicle parts
+TWN|油夠便宜|https://www.openstreetmap.org/node/6078310821|D|car|vehicle parts
 IRQ|مركز صحي|https://www.openstreetmap.org/node/6078917918|D|car|vehicle parts
 IRQ|بئر البو زعيان|https://www.openstreetmap.org/node/6078935095|D|car|vehicle parts
 RUS|Apex.ru|http://apex.ru/|D|car|vehicle parts
@@ -14410,6 +14495,7 @@ RUS|Эл-Авто|https://www.openstreetmap.org/node/6095055402|D|car|vehicle pa
 RUS|Авторазборка "Japan Service|https://www.openstreetmap.org/node/6095124220|D|car|vehicle parts
 DZA|Boulevard de pièces automobiles|https://www.openstreetmap.org/node/6095241385|D|car|vehicle parts
 DEU|Sadi Autoteile|http://sadi.de/|D|car|vehicle parts
+TWN|德國馬牌輪胎|https://www.openstreetmap.org/node/6095916918|D|car|vehicle parts
 MEX|Autopartes Garibaldi|https://www.openstreetmap.org/node/6096570534|D|car|vehicle parts
 KAZ|Avtobolshekter|https://www.openstreetmap.org/node/6098848785|D|car|vehicle parts
 UZB|ТЦ "eliwbay|https://www.openstreetmap.org/node/6098984285|D|car|vehicle parts
@@ -14430,6 +14516,7 @@ BGR|Автостъкла / Ксиви|https://www.openstreetmap.org/node/6109330
 ARG|Rulemanes y Retenes. Cajas De Velocidades|http://rulemanesyretenescajadevelocidades.negocio.site/|D|car|vehicle parts
 SAU|جبل الستار ، شعب العضيان|https://www.openstreetmap.org/node/6111832785|D|car|vehicle parts
 RUS|Автобаза|https://www.openstreetmap.org/node/6111875586|D|car|vehicle parts
+TWN|武士安全帽|https://www.openstreetmap.org/node/6112504137|D|car|vehicle parts
 TTO|Rogers Auto|https://www.openstreetmap.org/node/6113187685|D|car|vehicle parts
 RUS|Ойл Групп|http://oilgroupdv.ru/|D|car|vehicle parts
 SAU|النوق|https://www.openstreetmap.org/node/6113345485|D|car|vehicle parts
@@ -14453,6 +14540,7 @@ RUS|PS Tuning Творческая автомастерская|http://ps-tuning
 IRN|یدکی قلیزاده|https://www.openstreetmap.org/node/6119542885|D|car|vehicle parts
 DZA|قطع غيار السيارات الإخوة زيبها|https://www.openstreetmap.org/node/6119891585|D|car|vehicle parts
 BLR|Автомастерская TRW|https://www.openstreetmap.org/node/6120024685|D|car|vehicle parts
+XKX|Egzoni Auto Pjese & Servis|https://www.openstreetmap.org/node/6120285085|D|car|vehicle parts
 BGD|Noor Motors নূর মটরস|https://www.openstreetmap.org/node/6120924069|D|car|vehicle parts
 IRQ|Pasha Auto Parts|https://www.openstreetmap.org/node/6121825188|D|car|vehicle parts
 LVA|Jēkabsonu firma Jēkabs|https://www.openstreetmap.org/node/6122187654|D|car|vehicle parts
@@ -14528,6 +14616,7 @@ PRY|Hidraulic Siemens|https://www.openstreetmap.org/node/6139973971|D|car|vehicl
 PRY|TractO|http://tractorepuestos.com.py/|D|car|vehicle parts
 PHL|RKT Trading|https://www.openstreetmap.org/node/6140244404|D|car|vehicle parts
 AGO|Joec Auto Peças|https://www.openstreetmap.org/node/6141186507|D|car|vehicle parts
+TWN|洸銳汽車安卓影音|https://www.openstreetmap.org/node/6141634417|D|car|vehicle parts
 RUS|Asgpart.com|http://asgpart.com/|D|car|vehicle parts
 RUS|Автомаркет-НК|http://amhk.ru/|D|car|vehicle parts
 IRQ|Camp Artawi|https://www.openstreetmap.org/node/6144655185|D|car|vehicle parts
@@ -14790,6 +14879,7 @@ DEU|Klebwerk|http://klebwerk.de/|D|car|vehicle parts
 RUS|СТО Форсаж|https://www.openstreetmap.org/node/6272190586|D|car|vehicle parts
 LUX|Autos Pièces et Industrie|http://autospiecesetindustries.be/|D|car|vehicle parts
 LBY|طب شعبي لأمراض النساء|https://www.openstreetmap.org/node/6274128587|D|car|vehicle parts
+XKX|Goodyear|https://www.openstreetmap.org/node/6275109307|D|car|vehicle parts
 VEN|Mangueras y Correas Táchira CA|https://www.openstreetmap.org/node/6275707185|D|car|vehicle parts
 VEN|Rodamientos y Esptoperas CA|https://www.openstreetmap.org/node/6276098586|D|car|vehicle parts
 UKR|НОК інтернешнл, ТОВ|http://noc.ua/|D|car|vehicle parts
@@ -15198,6 +15288,7 @@ RUS|Мото (Дмитрий Кутузов)|https://www.openstreetmap.org/node/
 PER|Repuestos Uldarico|https://www.openstreetmap.org/node/6450780285|D|car|vehicle parts
 RUS|МотоДел|https://www.openstreetmap.org/node/6451477632|D|car|vehicle parts
 UZB|Авто весы|https://www.openstreetmap.org/node/6451517285|D|car|vehicle parts
+TWN|Model shop|https://www.openstreetmap.org/node/6454032386|D|car|vehicle parts
 RUS|Большие детали|http://bigdetails.ru/|D|car|vehicle parts
 UKR|ЖонТехБат|https://www.openstreetmap.org/node/6458125997|D|car|vehicle parts
 TUR|Dermas Spor Malzemeleri Tic|http://demasspor.com.tr/|D|car|vehicle parts
@@ -15322,11 +15413,13 @@ MEX|Saraí Refaccionaria|https://www.openstreetmap.org/node/6530774685|D|car|veh
 ECU|Argetunning|https://www.openstreetmap.org/node/6532433875|D|car|vehicle parts
 UKR|Мегаметиз маркет|https://www.openstreetmap.org/node/6532877980|D|car|vehicle parts
 UZB|Овул Узбекистан-17|https://www.openstreetmap.org/node/6533325087|D|car|vehicle parts
+TWN|車麗屋汽車百貨|https://www.openstreetmap.org/node/6533504768|D|car|vehicle parts
 EGY|mohamed hind|https://www.openstreetmap.org/node/6533892186|D|car|vehicle parts
 NIC|Impressa Repuestos|https://www.openstreetmap.org/node/6534426737|D|car|vehicle parts
 POL|Faurecia S.A|http://faurecia.com/|D|car|vehicle parts
 IRQ|Lalish 2 hole|https://www.openstreetmap.org/node/6535118920|D|car|vehicle parts
 LTU|Filtas|http://filtas.lt/|D|car|vehicle parts
+XKX|Autopjesë "Bashkimi|https://www.openstreetmap.org/node/6539901901|D|car|vehicle parts
 RUS|For auto|https://www.openstreetmap.org/node/6539997168|D|car|vehicle parts
 HND|Motorepuestos Jireth|https://www.openstreetmap.org/node/6540567290|D|car|vehicle parts
 ESP|Pro Mak S.L.U|http://promak-slu.mycorreosecommerce.com/|D|car|vehicle parts
@@ -15345,6 +15438,7 @@ UKR|Драйв|https://www.openstreetmap.org/node/6550682124|D|car|vehicle parts
 IRN|باتری فروشی طاها|https://www.openstreetmap.org/node/6550759454|D|car|vehicle parts
 IRN|تعویض روغنی ساسان گرکز|https://www.openstreetmap.org/node/6550759455|D|car|vehicle parts
 AUT|Porsche Wr. Neudorf|http://porschewrneudorf.at/|D|car|vehicle parts
+TWN|Wave Car Detailing|https://www.openstreetmap.org/node/6551165284|D|car|vehicle parts
 HUN|SRacing|http://sracing.hu/|D|car|vehicle parts
 COL|Repuestos San Judas|https://www.openstreetmap.org/node/6551937397|D|car|vehicle parts
 POL|Dynex|http://dynex.pl/|D|car|vehicle parts
@@ -15445,6 +15539,7 @@ IRQ|شركة المعول لتحريات التربه|https://www.openstreetmap.
 LKA|Udara Motors|https://www.openstreetmap.org/node/6626945358|D|car|vehicle parts
 LKA|Parts Kade|https://www.openstreetmap.org/node/6626945360|D|car|vehicle parts
 LKA|Top Level Performance International|https://www.openstreetmap.org/node/6626986840|D|car|vehicle parts
+TWN|金弘笙汽車精品百貨|https://www.openstreetmap.org/node/6627300469|D|car|vehicle parts
 RUS|РМС-Авто|https://www.openstreetmap.org/node/6627464797|D|car|vehicle parts
 LBY|ورشة|https://www.openstreetmap.org/node/6627569194|D|car|vehicle parts
 DEU|Heinzmann KG|http://heinzmann-autotechnik.de/|D|car|vehicle parts
@@ -15590,6 +15685,7 @@ IRQ|dana wayarman|https://www.openstreetmap.org/node/6732664685|D|car|vehicle pa
 SYR|طارق زغبور|https://www.openstreetmap.org/node/6732786387|D|car|vehicle parts
 SYR|nabil mousa|https://www.openstreetmap.org/node/6732844985|D|car|vehicle parts
 PRY|Acumuladores Arias Baterias|https://www.openstreetmap.org/node/6732974386|D|car|vehicle parts
+XKX|“SHALA” - Mercedes Benz|https://www.openstreetmap.org/node/6733371185|D|car|vehicle parts
 IRQ|متوسطة بلاد النهرين للبنين|https://www.openstreetmap.org/node/6733432986|D|car|vehicle parts
 DZA|Batterie, Graissage & pneumatique|https://www.openstreetmap.org/node/6736963922|D|car|vehicle parts
 CHL|Comercial Arco Iris|https://www.openstreetmap.org/node/6737034671|D|car|vehicle parts
@@ -15691,6 +15787,7 @@ VEN|Autoparabrisas Guárico|https://www.openstreetmap.org/node/6780282731|D|car|
 AZE|Status avto ehtiyyat hissələri|https://www.openstreetmap.org/node/6780286085|D|car|vehicle parts
 AZE|Avtosistem ehtiyyat hissələri|https://www.openstreetmap.org/node/6780286086|D|car|vehicle parts
 AZE|Cəliloğlu avto ehtiyyat hissələri|https://www.openstreetmap.org/node/6780286185|D|car|vehicle parts
+XKX|Kryqi i Kuq|https://www.openstreetmap.org/node/6781337785|D|car|vehicle parts
 POL|Bestoils.pl|http://bestoils.pl/|D|car|vehicle parts
 SRB|Auto moto shop|https://www.openstreetmap.org/node/6782874205|D|car|vehicle parts
 MDA|SRL Comagroteh|https://www.openstreetmap.org/node/6785057486|D|car|vehicle parts
@@ -15902,6 +15999,7 @@ IRN|لوازم یدکی میرابراهیمی|https://www.openstreetmap.org/nod
 IRN|لوازم یدکی یوسفی (شرکتی و بازاری|https://www.openstreetmap.org/node/6898151557|D|car|vehicle parts
 USA|Farris Auto Salvage|http://farrissalvage.com/|D|car|vehicle parts
 RUS|масла, шины|https://www.openstreetmap.org/node/6899846660|D|car|vehicle parts
+TWN|Autobacs|https://www.openstreetmap.org/node/6900290966|D|car|vehicle parts
 RUS|МК-Авто|https://www.openstreetmap.org/node/6900724186|D|car|vehicle parts
 IRQ|مركز شرطة النيل|https://www.openstreetmap.org/node/6901303285|D|car|vehicle parts
 HUN|olajwebshop|http://olajwebshop.hu/|D|car|vehicle parts
@@ -15920,6 +16018,7 @@ USA|MG Appearance Products|http://mgappearance.com/|D|car|vehicle parts
 NOR|Bileko Car Parts|https://www.openstreetmap.org/node/6913640531|D|car|vehicle parts
 BOL|Autopartes Peñavol|https://www.openstreetmap.org/node/6914221313|D|car|vehicle parts
 PHL|Freewill Auto Supply|https://www.openstreetmap.org/node/6914488546|D|car|vehicle parts
+XKX|Auto Kadiu|https://www.openstreetmap.org/node/6915305364|D|car|vehicle parts
 IRN|لوازم یدکی ماشین|https://www.openstreetmap.org/node/6916060790|D|car|vehicle parts
 IRN|لوازم یدکی مبارکی|https://www.openstreetmap.org/node/6916198095|D|car|vehicle parts
 IRN|لوازم یدکی ایران ۴۷|https://www.openstreetmap.org/node/6916198096|D|car|vehicle parts
@@ -16021,6 +16120,7 @@ MWI|Trinity Auto Parts & Accessories|https://www.openstreetmap.org/node/69890453
 MWI|C.C.A. Auto Parts & Accessories|https://www.openstreetmap.org/node/6989076485|D|car|vehicle parts
 USA|Parts Plus|http://m.acipartsplus.com/|D|car|vehicle parts
 RUS|Гидро мастер|http://hydroscand.ru/|D|car|vehicle parts
+TWN|世達汽車百貨|https://www.openstreetmap.org/node/7001356651|D|car|vehicle parts
 BLR|Белагро BY|http://belagrobel.by/|D|car|vehicle parts
 RUS|Альта-Картер|http://alta-karter.ru/|D|car|vehicle parts
 RUS|Следи за авто|http://sledi-za-auto.ru/|D|car|vehicle parts
@@ -16242,6 +16342,7 @@ PHL|William Auto Suooly Store|https://www.openstreetmap.org/node/7140534111|D|ca
 SYR|منزل احمد محيو الابراهييم|https://www.openstreetmap.org/node/7140846585|D|car|vehicle parts
 SYR|شريف قيطاز|https://www.openstreetmap.org/node/7141112885|D|car|vehicle parts
 IRN|لوازم یدکی تویوتا داودی|https://www.openstreetmap.org/node/7141409820|D|car|vehicle parts
+XKX|Auto Folia LiLi|https://www.openstreetmap.org/node/7143250685|D|car|vehicle parts
 CUB|Piezas de Fiat Polaco|https://www.openstreetmap.org/node/7143787186|D|car|vehicle parts
 CUB|Piezas de Fiat Polacos|https://www.openstreetmap.org/node/7143787285|D|car|vehicle parts
 RUS|КоРоссАвто+|http://korros.ru/|D|car|vehicle parts
@@ -16359,6 +16460,7 @@ PHL|Goodluck Auto Supply|https://www.openstreetmap.org/node/7161740058|D|car|veh
 CAN|North Shore Off-Road Centre|http://nsor.com/|D|car|vehicle parts
 ECU|Mangueras Hidráulicas JORGE SÁNCHEZ|https://www.openstreetmap.org/node/7165333886|D|car|vehicle parts
 VEN|Carfloca|https://www.openstreetmap.org/node/7167371785|D|car|vehicle parts
+XKX|Auto Pjese Nexhmedini|https://www.openstreetmap.org/node/7168705817|D|car|vehicle parts
 CMR|Alex Auto|https://www.openstreetmap.org/node/7168932315|D|car|vehicle parts
 CMR|Woodtech Consulting|https://www.openstreetmap.org/node/7168938101|D|car|vehicle parts
 CMR|Metakou Vip Pneumatique|https://www.openstreetmap.org/node/7168952420|D|car|vehicle parts
@@ -16374,6 +16476,7 @@ CMR|Ventes Pieces|https://www.openstreetmap.org/node/7171578808|D|car|vehicle pa
 CMR|Ets J.m Automobile|https://www.openstreetmap.org/node/7171592155|D|car|vehicle parts
 IRQ|علي جمعه|https://www.openstreetmap.org/node/7173297985|D|car|vehicle parts
 IRQ|هاند هوله|https://www.openstreetmap.org/node/7173298085|D|car|vehicle parts
+XKX|Auto Pjes Ardi|https://www.openstreetmap.org/node/7178771986|D|car|vehicle parts
 MEX|Autopartes Bardahl|https://www.openstreetmap.org/node/7179127029|D|car|vehicle parts
 RUS|Аккумуляторный центр 12 Volt|https://www.openstreetmap.org/node/7179470239|D|car|vehicle parts
 VEN|Repuestos Ruben La 19|https://www.openstreetmap.org/node/7179566686|D|car|vehicle parts
@@ -16432,6 +16535,7 @@ LTU|ADS Auto|http://adsauto.lt/|D|car|vehicle parts
 NIC|Moto Repuestos Lacayo|https://www.openstreetmap.org/node/7214772618|D|car|vehicle parts
 MEX|Refaccionaria automart|https://www.openstreetmap.org/node/7216918447|D|car|vehicle parts
 FRA|CAL|http://calsarl.fr/|D|car|vehicle parts
+XKX|Auto Dekor Ambra|https://www.openstreetmap.org/node/7220761192|D|car|vehicle parts
 USA|Cliff's Auto Parts|http://cliffs-auto-parts.myshopify.com/|D|car|vehicle parts
 ITA|Unione ricambi auto|https://www.openstreetmap.org/node/7221230204|D|car|vehicle parts
 IRQ|Ameenalaskary|https://www.openstreetmap.org/node/7221482285|D|car|vehicle parts
@@ -16583,6 +16687,7 @@ BGR|Нико Мотор|http://nikomotor.com/|D|car|vehicle parts
 IRN|لوازم یدکی کاظمی|https://www.openstreetmap.org/node/7279908933|D|car|vehicle parts
 KAZ|СВС-Астана|https://www.openstreetmap.org/node/7281546986|D|car|vehicle parts
 JOR|محلات النسيم لقطع السيارات|https://www.openstreetmap.org/node/7282321894|D|car|vehicle parts
+XKX|S V Filter Technik Dega në Kosovë|http://svfilter.com/|D|car|vehicle parts
 GRC|Γνήσια ανταλλακτικά OPEL|https://www.openstreetmap.org/node/7282714458|D|car|vehicle parts
 FRA|Spadautopiece|http://spadautopieces.com/|D|car|vehicle parts
 BLR|АвтоЛега|http://sairavto.shate-mag.by/|D|car|vehicle parts
@@ -16619,6 +16724,9 @@ UZB|Гарант|https://www.openstreetmap.org/node/7312144485|D|car|vehicle par
 ETH|Mahir spare parts|https://www.openstreetmap.org/node/7312492596|D|car|vehicle parts
 RUS|AvtoDarom|https://www.openstreetmap.org/node/7312858985|D|car|vehicle parts
 IRN|amin rasekh|https://www.openstreetmap.org/node/7313915188|D|car|vehicle parts
+XKX|AutoDekor "Buli|https://www.openstreetmap.org/node/7316057882|D|car|vehicle parts
+XKX|Auto Lami|https://www.openstreetmap.org/node/7316057912|D|car|vehicle parts
+XKX|Auto Europa|https://www.openstreetmap.org/node/7316057991|D|car|vehicle parts
 SYR|جامع اسامة إبن زيد|https://www.openstreetmap.org/node/7318161485|D|car|vehicle parts
 SYR|بيت فارس|https://www.openstreetmap.org/node/7318161585|D|car|vehicle parts
 POL|Auto Traf|http://auto-traf.pl/|D|car|vehicle parts
@@ -16634,8 +16742,10 @@ LVA|APSHOP.LV|http://apshop.lv/|D|car|vehicle parts
 RUS|Сибирский рубеж|https://www.openstreetmap.org/node/7328634781|D|car|vehicle parts
 DEU|Teile-Handel-Kfz|http://teile-handel-kfz.de/|D|car|vehicle parts
 FRA|Restart Auto|http://restart-auto.fr/|D|car|vehicle parts
+XKX|Auto Bokshi|https://www.openstreetmap.org/node/7340593585|D|car|vehicle parts
 RUS|Авторынок на БСИ|https://www.openstreetmap.org/node/7340697224|D|car|vehicle parts
 RUS|Сокол|https://www.openstreetmap.org/node/7341398653|D|car|vehicle parts
+XKX|Auto pjesë Berati 1|https://www.openstreetmap.org/node/7341706054|D|car|vehicle parts
 SAU|متجر كمليات سيارات|https://www.openstreetmap.org/node/7342629039|D|car|vehicle parts
 RUS|АльянсТракс|http://alliance-trucks.ru/|D|car,truck|vehicle parts, trucks
 RUS|Forsage|https://www.openstreetmap.org/node/7343709183|D|car|vehicle parts
@@ -16654,6 +16764,7 @@ RUS|Ровер Ленд 4х4|http://roverland4x4.ru/|D|car|vehicle parts
 RUS|ООО VINPART&VINSERVICE|http://nskgm.ru/|D|car|vehicle parts
 RUS|Автотехцентр|http://atckoltsovo.mya5.ru/|D|car|vehicle parts
 RUS|Автоузел|https://www.openstreetmap.org/node/7366466236|D|car|vehicle parts
+XKX|Auto Llapi|https://www.openstreetmap.org/node/7366572252|D|car|vehicle parts
 SAU|محلات بن صالح|https://www.openstreetmap.org/node/7367627950|D|car|vehicle parts
 UKR|Шіномонтаж Азов Шина|http://azovshina.com.ua/|D|car|vehicle parts
 IRN|دنیای یدک|https://www.openstreetmap.org/node/7370678494|D|car|vehicle parts
@@ -17366,6 +17477,8 @@ SYR|منزل اسماعيل قيطاز|https://www.openstreetmap.org/node/781605
 SYR|منزل شريف قيطاز|https://www.openstreetmap.org/node/7816260585|D|car|vehicle parts
 SYR|منزل بدر قيطاز|https://www.openstreetmap.org/node/7816637885|D|car|vehicle parts
 RUS|Застава|http://zastava124.ru/|D|car|vehicle parts
+TWN|力匠電池|https://www.openstreetmap.org/node/7818778789|D|car|vehicle parts
+TWN|興欣汽車裝湟|https://www.openstreetmap.org/node/7818778814|D|car|vehicle parts
 CUB|chapa parabrisas|https://www.openstreetmap.org/node/7821062085|D|car|vehicle parts
 OMN|Scrap car ariaf hormooz|https://www.openstreetmap.org/node/7821670990|D|car|vehicle parts
 LTU|UAB Dreamvita|https://www.openstreetmap.org/node/7822525695|D|car|vehicle parts
@@ -17434,6 +17547,9 @@ DEU|Auto-Teile-Center|http://auto-teile-center.de/|D|car|vehicle parts
 FRA|France Plaques|http://franceplaques.fr/|D|car|vehicle parts
 SRB|Auto delovi|https://www.openstreetmap.org/node/7859368608|D|car|vehicle parts
 COD|Yamaha|https://www.openstreetmap.org/node/7859545931|D|car|vehicle parts
+TWN|順發汽車電機|https://www.openstreetmap.org/node/7860356571|D|car|vehicle parts
+TWN|大衆輪胎行|https://www.openstreetmap.org/node/7860356572|D|car|vehicle parts
+TWN|聯慶輪胎百貨行|https://www.openstreetmap.org/node/7860356573|D|car|vehicle parts
 RUS|Прибамбас|https://www.openstreetmap.org/node/7862377840|D|car|vehicle parts
 SAU|رزق لقطع الغيار|https://www.openstreetmap.org/node/7865845279|D|car|vehicle parts
 IRN|شیشه اتومبیل افسانه|https://www.openstreetmap.org/node/7867121149|D|car|vehicle parts
@@ -17652,6 +17768,7 @@ CMR|Garage De La Vente De Pièces Détachées|https://www.openstreetmap.org/node
 CMR|Maître SyLimbloc Vente De Pièces Détachées|https://www.openstreetmap.org/node/8047455952|D|car|vehicle parts
 IRQ|پارچەی یەدەک|https://www.openstreetmap.org/node/8050336285|D|car|vehicle parts
 YEM|مزرعة عيسى قرشي|https://www.openstreetmap.org/node/8059176386|D|car|vehicle parts
+TWN|旭益汽車|https://www.openstreetmap.org/node/8061243059|D|car|vehicle parts
 IRQ|فاضل مجيد|https://www.openstreetmap.org/node/8061420185|D|car|vehicle parts
 IRQ|Taya w patry Baban|https://www.openstreetmap.org/node/8062835085|D|car|vehicle parts
 PHL|Extremeworld Auto Supply|https://www.openstreetmap.org/node/8062926214|D|car|vehicle parts
@@ -17780,6 +17897,7 @@ MMR|YGN MOTO Motorcycles & Safety Gear|https://www.openstreetmap.org/node/816600
 AUS|G M Millane & Co Motor Trimmer|http://millanetrimmers.com.au/|D|car|vehicle parts
 RUS|25567|https://www.openstreetmap.org/node/8167311218|D|car|vehicle parts
 HUN|Detektorbolt|http://detektorbolt.hu/|D|car|vehicle parts
+XKX|Autopjes HOTI|https://www.openstreetmap.org/node/8168887818|D|car|vehicle parts
 NIC|Diésel Nic|https://www.openstreetmap.org/node/8169064517|D|car|vehicle parts
 MEX|Refaccionaria Martinez|https://www.openstreetmap.org/node/8172812058|D|car|vehicle parts
 VEN|Doyma|http://grupodoyma.com/|D|car|vehicle parts
@@ -17921,6 +18039,7 @@ IRN|باطری سازی پارسا|https://www.openstreetmap.org/node/8297094341
 IRL|Quality Motor Parts|http://qmp.ie/|D|car|vehicle parts
 PAN|Repuestos Casa Chang|https://www.openstreetmap.org/node/8300365321|D|car|vehicle parts
 PHL|Tapnio Auto Supply|https://www.openstreetmap.org/node/8302236780|D|car|vehicle parts
+XKX|AutoPjese& Gomisteria NEGA|https://www.openstreetmap.org/node/8303048329|D|car|vehicle parts
 LTU|Pas Adą|https://www.openstreetmap.org/node/8303217939|D|car|vehicle parts
 VEN|El Mundo de La Batería|https://www.openstreetmap.org/node/8304560483|D|car|vehicle parts
 RUS|Mr. Car|https://www.openstreetmap.org/node/8305336843|D|car|vehicle parts
@@ -18115,6 +18234,7 @@ PHL|B. Saulo-Cervantes Trading|https://www.openstreetmap.org/node/8425726517|D|c
 PHL|Benz Racing Muffler Tech|https://www.openstreetmap.org/node/8427521317|D|car|vehicle parts
 IRN|عبد العظيم|https://www.openstreetmap.org/node/8428495018|D|car|vehicle parts
 IRN|لوازم یدکی صادقی سایپا|https://www.openstreetmap.org/node/8428614412|D|car|vehicle parts
+XKX|Auto pjese "Musa & Ademi|https://www.openstreetmap.org/node/8430097317|D|car|vehicle parts
 IRN|شرکت مراد صنعت سامه|https://www.openstreetmap.org/node/8430212473|D|car|vehicle parts
 GHA|Asanteco Genuine Parts|https://www.openstreetmap.org/node/8431926116|D|car|vehicle parts
 VEN|Autorepuestos M.R.G. (Repuestos La Catira)|https://www.openstreetmap.org/node/8432260964|D|car|vehicle parts
@@ -18144,6 +18264,7 @@ BEL|Autoparts B&V|http://autopartsbv.be/|D|car|vehicle parts
 USA|Kustom Car Toys|http://kustomcartoys.com/|D|car|vehicle parts
 IRN|سپاهان باطری قدیر|https://www.openstreetmap.org/node/8456437051|D|car|vehicle parts
 KAZ|StarLine|https://www.openstreetmap.org/node/8456740034|D|car|vehicle parts
+XKX|Active Parts L.L.C|http://activeparts-ks.com/|D|car|vehicle parts
 BRA|Baterias Luxfor Ltda|https://www.openstreetmap.org/node/8458442724|D|car|vehicle parts
 UZB|StarLine|https://www.openstreetmap.org/node/8458480858|D|car|vehicle parts
 UKR|StarLine|https://www.openstreetmap.org/node/8458480862|D|car|vehicle parts
@@ -18207,6 +18328,7 @@ KAZ|ИП Бородин|https://www.openstreetmap.org/node/8495701680|D|car|vehi
 LTU|Saleksas, UAB|https://www.openstreetmap.org/node/8497552089|D|car|vehicle parts
 SRB|Amazon|https://www.openstreetmap.org/node/8498035538|D|car|vehicle parts
 VEN|Lubricar|https://www.openstreetmap.org/node/8498415845|D|car|vehicle parts
+TWN|友立汽車精品|https://www.openstreetmap.org/node/8499144504|D|car|vehicle parts
 RUS|ИП Светышев|https://www.openstreetmap.org/node/8499522817|D|car|vehicle parts
 GEO|Авторынок|https://www.openstreetmap.org/node/8500499817|D|car|vehicle parts
 IRN|تعمیرگاه خودروهای دوگانه سوز باقری|https://www.openstreetmap.org/node/8500543688|D|car|vehicle parts
@@ -18364,6 +18486,7 @@ MYS|Gp Autohauz|http://gpautohauz.com/|D|car|vehicle parts
 NOR|Nokian dekk|https://www.openstreetmap.org/node/8544061790|D|car|vehicle parts
 GBR|Hedleys Towing Centre|http://hedley-towbars.co.uk/|D|car|vehicle parts
 MEX|Servicio electrico automotriz Oscar|https://www.openstreetmap.org/node/8550509634|D|car|vehicle parts
+XKX|Auto Pjese ALTI|https://www.openstreetmap.org/node/8551659568|D|car|vehicle parts
 RUS|Семицвет Авто|https://www.openstreetmap.org/node/8552077767|D|car|vehicle parts
 RUS|РосАгро|https://www.openstreetmap.org/node/8552077772|D|car|vehicle parts
 BMU|Autobahn Accessories|https://www.openstreetmap.org/node/8554712195|D|car|vehicle parts
@@ -18408,6 +18531,7 @@ IRQ|Humood Nissan|https://www.openstreetmap.org/node/8582631717|D|car|vehicle pa
 CIV|Confiance Pièces Auto|https://www.openstreetmap.org/node/8584469793|D|car|vehicle parts
 BLR|Леаўта|http://leavto.by/|D|car|vehicle parts
 CIV|Top Auto|https://www.openstreetmap.org/node/8586904777|D|car|vehicle parts
+XKX|Auto Pjese Fahria|https://www.openstreetmap.org/node/8588032925|D|car|vehicle parts
 PHL|WRM Auto Supply|https://www.openstreetmap.org/node/8590614474|D|car|vehicle parts
 PHL|YGM Auto Supply|https://www.openstreetmap.org/node/8590614475|D|car|vehicle parts
 PHL|EBL Auto Supply|https://www.openstreetmap.org/node/8590614477|D|car|vehicle parts
@@ -18478,6 +18602,8 @@ RUS|Автобосс|http://hadex.ru/|D|car|vehicle parts
 RUS|ЧайнаАвто|https://www.openstreetmap.org/node/8635430136|D|car|vehicle parts
 USA|Cen-Tex Equipment Used Parts|http://cen-texequipusedparts.com/|D|car|vehicle parts
 VEN|Auto Repuestos Yanito|http://repuestosyanito.com/|D|car|vehicle parts
+XKX|AutoPjese- servis NITI|https://www.openstreetmap.org/node/8636786117|D|car|vehicle parts
+XKX|Auto Japan|https://www.openstreetmap.org/node/8637534058|D|car|vehicle parts
 DEU|Nette|http://nette-fachmarkt.de/|D|car|vehicle parts
 TGO|Ets For us Good|https://www.openstreetmap.org/node/8641632610|D|car|vehicle parts
 KAZ|Мобил|https://www.openstreetmap.org/node/8646348237|D|car|vehicle parts
@@ -18684,6 +18810,7 @@ FRA|ATP|http://atp.auto-dealer.fr/|D|car|vehicle parts
 IRQ|KH Truck parts store|https://www.openstreetmap.org/node/8768389517|D|car|vehicle parts
 PHL|Automoto Parts Center|https://www.openstreetmap.org/node/8768935701|D|car|vehicle parts
 PHL|New European Auto Parts|https://www.openstreetmap.org/node/8768935702|D|car|vehicle parts
+TWN|晟龍汽車材料百貨|https://www.openstreetmap.org/node/8769298756|D|car|vehicle parts
 SYR|منزل أكرم قيطاز|https://www.openstreetmap.org/node/8771537719|D|car|vehicle parts
 SYR|منزل احمد شريف قيطاز|https://www.openstreetmap.org/node/8771561017|D|car|vehicle parts
 SYR|باسل صلاح قيطاز|https://www.openstreetmap.org/node/8771561018|D|car|vehicle parts
@@ -18766,7 +18893,9 @@ PHL|Arflor Marketing|https://www.openstreetmap.org/node/8819391517|D|car|vehicle
 PHL|Supreme Star Marketing|https://www.openstreetmap.org/node/8819436717|D|car|vehicle parts
 IRN|روحی|http://caracaltuning.com/|D|car|vehicle parts
 DZA|Pièces détachées asiatiques|https://www.openstreetmap.org/node/8823424419|D|car|vehicle parts
+TWN|晉興汽車材料有限公司|https://www.openstreetmap.org/node/8823518479|D|car|vehicle parts
 BGR|Alarmsyst|http://alarmsyst-bg.com/|D|car|vehicle parts
+XKX|Auto Zone “Arti”|https://www.openstreetmap.org/node/8825936052|D|car|vehicle parts
 ITA|Car System F.P|http://carsystemfp.com/|D|car|vehicle parts
 IRQ|صيانة سبالت|https://www.openstreetmap.org/node/8827260818|D|car|vehicle parts
 PHL|Mavz Auto Supply|https://www.openstreetmap.org/node/8827730701|D|car|vehicle parts
@@ -18785,6 +18914,7 @@ CIV|Ferraille|https://www.openstreetmap.org/node/8831845070|D|car|vehicle parts
 MEX|Radial LLantas|https://www.openstreetmap.org/node/8832739801|D|car|vehicle parts
 GRC|Ηλεκτρολογίο Τικταπανίδης|https://www.openstreetmap.org/node/8832745317|D|car|vehicle parts
 CIV|Karyn's Group|https://www.openstreetmap.org/node/8832849841|D|car|vehicle parts
+XKX|Auto “Bardhi”|https://www.openstreetmap.org/node/8833517126|D|car|vehicle parts
 CIV|Sylla Logistique|https://www.openstreetmap.org/node/8833620240|D|car|vehicle parts
 PAN|Repuestos 2008|https://www.openstreetmap.org/node/8833760732|D|car|vehicle parts
 IRN|تزینات اتومبیل فربد|https://www.openstreetmap.org/node/8833845482|D|car|vehicle parts
@@ -18850,6 +18980,7 @@ RUS|Ветеран|https://www.openstreetmap.org/node/8855111179|D|car|vehicle p
 IRN|دوزندگی اتومبیل آدینه|https://www.openstreetmap.org/node/8855583917|D|car|vehicle parts
 RUS|Samauto.pro|https://www.openstreetmap.org/node/8855703060|D|car|vehicle parts
 DOM|Repuesto Li|https://www.openstreetmap.org/node/8857313017|D|car|vehicle parts
+XKX|Auto pjesë FATI|https://www.openstreetmap.org/node/8857633949|D|car|vehicle parts
 MKD|Екстра Под|https://www.openstreetmap.org/node/8857655216|D|car|vehicle parts
 DOM|Repuesto jacobo|https://www.openstreetmap.org/node/8857662917|D|car|vehicle parts
 DEU|Autoteile Gektor|http://autoteile-gektor.de/|D|car|vehicle parts
@@ -19135,6 +19266,7 @@ SVK|COMCO, s.r.o|http://comco.sk/|D|car|vehicle parts
 DOM|Auto centro danilo Rodriguez|https://www.openstreetmap.org/node/9020402518|D|car|vehicle parts
 PHL|Three Auto Supply|https://www.openstreetmap.org/node/9020762799|D|car|vehicle parts
 BOL|Repuestos Toyosa|https://www.openstreetmap.org/node/9021398287|D|car|vehicle parts
+TWN|高點電池(大里店)|https://www.openstreetmap.org/node/9022197569|D|car|vehicle parts
 GBR|Key Performance Parts|http://keysperformanceparts.co.uk/|D|car|vehicle parts
 ARG|Sermat SA|http://sermat.com.ar/|D|car|vehicle parts
 GRC|Auto House - Αξεσουάρ Αυτοκινήτων|https://www.openstreetmap.org/node/9023411462|D|car|vehicle parts
@@ -19433,6 +19565,7 @@ PHL|Mhadoyz Custom Car Audio|https://www.openstreetmap.org/node/9160815533|D|car
 PHL|MJR Bullbars Mufflers & Auto Accessories|https://www.openstreetmap.org/node/9160815534|D|car|vehicle parts
 PHL|Kamura Auto Supply|https://www.openstreetmap.org/node/9160815543|D|car|vehicle parts
 SVK|Rajčula|http://rajcula.sk/|D|car|vehicle parts
+TWN|建正汽車電機行|https://www.openstreetmap.org/node/9162109854|D|car|vehicle parts
 RUS|Регион 83|https://www.openstreetmap.org/node/9162864725|D|car|vehicle parts
 IRN|Lifan Parts Store|https://www.openstreetmap.org/node/9163303917|D|car|vehicle parts
 CAN|Automotive Trade Supply|http://atsl.ca/|D|car|vehicle parts
@@ -19495,6 +19628,7 @@ PHL|MBP Motosports|https://www.openstreetmap.org/node/9188088087|D|car|vehicle p
 PHL|Bon Von Auto Supply|https://www.openstreetmap.org/node/9188090068|D|car|vehicle parts
 DOM|Repuesto cirilo|https://www.openstreetmap.org/node/9188404817|D|car|vehicle parts
 SWE|inWRAP i Väst AB|http://inwrap.se/|D|car|vehicle parts
+XKX|Auspuh Servis “KURTI”|https://www.openstreetmap.org/node/9189974318|D|car|vehicle parts
 IRQ|Taxi dukan w piramagrun|https://www.openstreetmap.org/node/9190164818|D|car|vehicle parts
 DZA|Auto West Diesel|https://www.openstreetmap.org/node/9190463531|D|car|vehicle parts
 SVK|Stúrocar - Mefosport|http://motokros.sk/|D|car|vehicle parts
@@ -19659,9 +19793,15 @@ PHL|Battpoint Battery Center|https://www.openstreetmap.org/node/9264478533|D|car
 DEU|Stoßdämpferservice Schwarz|http://stossdaempfer-schwarz.de/|D|car|vehicle parts
 UKR|Автоімпульс|https://www.openstreetmap.org/node/9266054017|D|car|vehicle parts
 BRA|Pitamax Mangueiras e Peças Automotivas|https://www.openstreetmap.org/node/9267257418|D|car|vehicle parts
+TWN|奕達汽車材料|https://www.openstreetmap.org/node/9267638443|D|car|vehicle parts
+TWN|儲昇汽車材料|https://www.openstreetmap.org/node/9267638444|D|car|vehicle parts
+TWN|維大汽車材料|https://www.openstreetmap.org/node/9267638445|D|car|vehicle parts
+TWN|源昌汽車音響|https://www.openstreetmap.org/node/9267638447|D|car|vehicle parts
+TWN|承諦汽車材料|https://www.openstreetmap.org/node/9267638448|D|car|vehicle parts
 BRA|Auto Peças Guadalupe de Atibaia|http://auto-pecas-guadalupe-de-atibaia.negocio.site/|D|car|vehicle parts
 DOM|Auto villa verde|https://www.openstreetmap.org/node/9268053817|D|car|vehicle parts
 USA|Baxter's Auto Parts #10|http://baxterautoparts.com/|D|car|vehicle parts
+XKX|Auto Dekor Diari|https://www.openstreetmap.org/node/9270180206|D|car|vehicle parts
 IRN|لوازم یدکی خودرو دستاران|https://www.openstreetmap.org/node/9270422751|D|car|vehicle parts
 KGZ|Автобот|http://t.me/|D|car|vehicle parts
 AZE|Oqtay Avto Hissələr|https://www.openstreetmap.org/node/9271771917|D|car|vehicle parts
@@ -19731,6 +19871,7 @@ CAN|Pièces d'autos Jean Leblanc|http://pajl.qc.ca/|D|car|vehicle parts
 RUS|Диз авто|https://www.openstreetmap.org/node/9309461592|D|car|vehicle parts
 RUS|КАМАЗ запчасти|https://www.openstreetmap.org/node/9309461597|D|car|vehicle parts
 DEU|Weindel|http://weindel.net/|D|car|vehicle parts
+TWN|允發汽車電機|https://www.openstreetmap.org/node/9314363229|D|car|vehicle parts
 IRQ|hemn dabl|https://www.openstreetmap.org/node/9317956717|D|car|vehicle parts
 FIN|Moposport|http://moposport.fi/|D|car|vehicle parts
 FIN|Southwest Trade|http://southwesttrade.fi/|D|car|vehicle parts
@@ -19988,6 +20129,7 @@ RUS|autotol|http://autotol.ru/|D|car|vehicle parts
 ESP|Recambios Infra, S.L|https://www.openstreetmap.org/node/9445278308|D|car|vehicle parts
 PHL|Saraza and Son Auto Parts|https://www.openstreetmap.org/node/9445303184|D|car|vehicle parts
 IRN|تویوتا شاپ|https://www.openstreetmap.org/node/9447827419|D|car|vehicle parts
+XKX|Autodiagnoza Kosove|https://www.openstreetmap.org/node/9448289390|D|car|vehicle parts
 MDA|ATG|http://atg.md/|D|car|vehicle parts
 IRQ|Car Control|https://www.openstreetmap.org/node/9449885759|D|car|vehicle parts
 BRA|União Auto Peças|http://uniaopecas.com.br/|D|car|vehicle parts
@@ -20108,6 +20250,7 @@ ESP|Evosound|http://evosoundsevilla.es/|D|car|vehicle parts
 PHL|TETS Auto Parts Supply|https://www.openstreetmap.org/node/9514381781|D|car|vehicle parts
 PHL|5J1R Battery|https://www.openstreetmap.org/node/9514381793|D|car|vehicle parts
 PHL|E.R.T. Auto Supply|https://www.openstreetmap.org/node/9514381795|D|car|vehicle parts
+TWN|Ji 汽車音響工作坊|https://www.openstreetmap.org/node/9514601308|D|car|vehicle parts
 PHL|Belda Auto Supply|https://www.openstreetmap.org/node/9514620296|D|car|vehicle parts
 PHL|BMV Auto Supply|https://www.openstreetmap.org/node/9514657018|D|car|vehicle parts
 LKA|Universal Motors|https://www.openstreetmap.org/node/9515426923|D|car|vehicle parts
@@ -20218,6 +20361,7 @@ ZWE|Wholesale Spares|https://www.openstreetmap.org/node/9568311662|D|car|vehicle
 ZWE|Autoways|https://www.openstreetmap.org/node/9568311663|D|car|vehicle parts
 RUS|КомТранс|https://www.openstreetmap.org/node/9570623691|D|car|vehicle parts
 FRA|Schmitt|http://schmittsa.fr/|D|car|vehicle parts
+TWN|益成汽車玻璃行|https://www.openstreetmap.org/node/9573085057|D|car|vehicle parts
 USA|Wrapdx|http://wrapdx.com/|D|car|vehicle parts
 MYS|Tai Teik Hung Trading Sdn Bhd|https://www.openstreetmap.org/node/9576872915|D|car|vehicle parts
 SVK|Autosendek|http://gurumotors.sk/|D|car|vehicle parts
@@ -20450,6 +20594,8 @@ UKR|Спринт|https://www.openstreetmap.org/node/9740305267|D|car|vehicle par
 RUS|100 Колес|http://100koles43.ru/|D|car|vehicle parts
 FRA|Premium Auto Pièces|http://premium-autopieces.fr/|D|car|vehicle parts
 POL|getparts.pl|http://getparts.pl/|D|car|vehicle parts
+TWN|建安帆布行|https://www.openstreetmap.org/node/9742836738|D|car|vehicle parts
+TWN|富統專業汽車皮飾|https://www.openstreetmap.org/node/9742836739|D|car|vehicle parts
 LBY|حمزه|https://www.openstreetmap.org/node/9743631017|D|car|vehicle parts
 VEN|mendocita|https://www.openstreetmap.org/node/9744011612|D|car|vehicle parts
 VEN|autoelectricos jhoan|https://www.openstreetmap.org/node/9744011614|D|car|vehicle parts
@@ -20967,6 +21113,7 @@ VEN|Inversiones El Enroque|https://www.openstreetmap.org/node/9949868342|D|car|v
 MEX|Refacciones Sánchez|https://www.openstreetmap.org/node/9950211103|D|car|vehicle parts
 AGO|The Muffler Kings|https://www.openstreetmap.org/node/9950918011|D|car|vehicle parts
 POL|Tłumiki.eu|http://tlumiki.eu/|D|car|vehicle parts
+XKX|Auto Pjesë|https://www.openstreetmap.org/node/9951115721|D|car|vehicle parts
 PHL|CK Auto Parts|https://www.openstreetmap.org/node/9951136270|D|car|vehicle parts
 COL|Pesacol|https://www.openstreetmap.org/node/9951246275|D|car|vehicle parts
 AZE|Avto Ehtiyyat Hisələri|https://www.openstreetmap.org/node/9951543959|D|car|vehicle parts
@@ -21107,6 +21254,7 @@ BLR|Магазин Авто +|https://www.openstreetmap.org/node/10028402017|D|c
 FRA|Pma-Tools France|http://pma-tools.fr/|D|car|vehicle parts
 PHL|Part Square Enterprises|https://www.openstreetmap.org/node/10031873626|D|car|vehicle parts
 PHL|Cruiser Parts Center|https://www.openstreetmap.org/node/10031873627|D|car|vehicle parts
+TWN|汽車百貨機車材料|https://www.openstreetmap.org/node/10032343036|D|car|vehicle parts
 IRQ|BG 5603|https://www.openstreetmap.org/node/10033052517|D|car|vehicle parts
 BRA|Evolução Auto Latas|http://evolucaoautolatas.com.br/|D|car|vehicle parts
 IRQ|شارع الدبات|https://www.openstreetmap.org/node/10035236819|D|car|vehicle parts
@@ -21287,6 +21435,7 @@ PHL|Kean Auto Supply|https://www.openstreetmap.org/node/10130784594|D|car|vehicl
 COL|EuroPartes del Café|https://www.openstreetmap.org/node/10131716191|D|car|vehicle parts
 BIH|Auto-Set Ramljak|https://www.openstreetmap.org/node/10132760686|D|car|vehicle parts
 VEN|LubriYa|https://www.openstreetmap.org/node/10133919941|D|car|vehicle parts
+XKX|Klima Service Muhameti & Restaurant Klima|https://www.openstreetmap.org/node/10134546361|D|car|vehicle parts
 BGR|Автоактив|https://www.openstreetmap.org/node/10136125976|D|car|vehicle parts
 FRA|Alpes Batteries|http://alpesbatteries.com/|D|car|vehicle parts
 DEU|Autoverwertung Wulfhorst|http://autoteile-shop.nrw/|D|car|vehicle parts
@@ -21383,6 +21532,7 @@ VEN|Smart vez|https://www.openstreetmap.org/node/10184302769|D|car|vehicle parts
 VEN|Decoautos|https://www.openstreetmap.org/node/10184302771|D|car|vehicle parts
 VEN|Lubrisilva|https://www.openstreetmap.org/node/10184419442|D|car|vehicle parts
 VEN|Japón & Korea|https://www.openstreetmap.org/node/10184419447|D|car|vehicle parts
+XKX|Auto Performance|https://www.openstreetmap.org/node/10184994417|D|car|vehicle parts
 MNG|Идэр|https://www.openstreetmap.org/node/10185018717|D|car|vehicle parts
 RUS|Авто.рф|https://www.openstreetmap.org/node/10186509488|D|car|vehicle parts
 URY|Lubricantes 46|https://www.openstreetmap.org/node/10187404753|D|car|vehicle parts
@@ -21480,6 +21630,9 @@ VEN|Aiko Repuestos|https://www.openstreetmap.org/node/10247986838|D|car|vehicle 
 MDA|EvaDrive|https://www.openstreetmap.org/node/10250086771|D|car|vehicle parts
 IRN|Parabass|http://para-bass.com/|D|car|vehicle parts
 IRN|رادیو پخش ترنجی پور|https://www.openstreetmap.org/node/10250427303|D|car|vehicle parts
+XKX|Jehona Auto Pjesë|https://www.openstreetmap.org/node/10250550485|D|car|vehicle parts
+XKX|KADIU Auto Pjesë|https://www.openstreetmap.org/node/10250555430|D|car|vehicle parts
+XKX|PARTNER Auto Pjesë|https://www.openstreetmap.org/node/10250555431|D|car|vehicle parts
 RUS|Автомагазин "ШЕКИ|https://www.openstreetmap.org/node/10252452725|D|car|vehicle parts
 NZL|Bellars Motor Works|http://bellas.co.nz/|D|car|vehicle parts
 IRN|فروشگاه باطری مرکزی رشت|http://batterymarkazi.ir/|D|car|vehicle parts
@@ -21560,6 +21713,7 @@ UKR|Гальмівна колодка|http://158168-ua.all.biz/|D|car|vehicle pa
 MEX|Refacciones Amados|https://www.openstreetmap.org/node/10292573319|D|car|vehicle parts
 MEX|Accesorios Andrade|https://www.openstreetmap.org/node/10292573711|D|car|vehicle parts
 MEX|Baterias Multimarcas|https://www.openstreetmap.org/node/10292573909|D|car|vehicle parts
+XKX|Auto Pjesë & Servis LINDI|https://www.openstreetmap.org/node/10294368709|D|car|vehicle parts
 PHL|Noks Trading|https://www.openstreetmap.org/node/10294542694|D|car|vehicle parts
 AZE|Osram Lampaları|https://www.openstreetmap.org/node/10295737327|D|car|vehicle parts
 MEX|El Neto|https://www.openstreetmap.org/node/10296048639|D|car|vehicle parts
@@ -21911,11 +22065,21 @@ IRN|اوراقی قطعات استوک انواع اتومبیل سنگین و �
 UKR|Гудзон|https://www.openstreetmap.org/node/10687909529|D|car|vehicle parts
 USA|Mobile Music|http://mobilemusic.com/|D|car|vehicle parts
 IRQ|جاسم حداوي|https://www.openstreetmap.org/node/10690097405|D|car|vehicle parts
+TWN|極靜化-靜化論汽車隔音膠條安裝工程|https://www.openstreetmap.org/node/10690243792|D|car|vehicle parts
+TWN|錦祥汽車材料有限公司|https://www.openstreetmap.org/node/10690243801|D|car|vehicle parts
+TWN|進興汽車材料行|https://www.openstreetmap.org/node/10690243804|D|car|vehicle parts
 USA|GoodSpeed USA|http://goodspeedusa.com/|D|car|vehicle parts
 DEU|KBN Kühlerbau Neu-Ulm|http://kbn-shop.de/|D|car|vehicle parts
 DEU|K-F-Z GmbH Autoteile|http://k-f-z-autoteile.de/|D|car|vehicle parts
 BGR|TIR авточасти|https://www.openstreetmap.org/node/10691954367|D|car|vehicle parts
 USA|Crutchman Truck Accessories|http://crutchman.com/|D|car|vehicle parts
+TWN|和昌汽車材料行|https://www.openstreetmap.org/node/10692580247|D|car|vehicle parts
+TWN|長榮汽車|https://www.openstreetmap.org/node/10692584567|D|car|vehicle parts
+TWN|松下汽車電池|https://www.openstreetmap.org/node/10692584568|D|car|vehicle parts
+TWN|弘群汽車用品|https://www.openstreetmap.org/node/10692584738|D|car|vehicle parts
+TWN|丞品汽機車電池|https://www.openstreetmap.org/node/10692584767|D|car|vehicle parts
+TWN|嘉益汽車配件精品|https://www.openstreetmap.org/node/10692584810|D|car|vehicle parts
+TWN|亨達汽車精品|https://www.openstreetmap.org/node/10692886482|D|car|vehicle parts
 UKR|АвтоМода|https://www.openstreetmap.org/node/10693057265|D|car|vehicle parts
 PRI|LL Performance|https://www.openstreetmap.org/node/10693203922|D|car|vehicle parts
 DEU|House Of Carstyle|http://houseofcarstyle.de/|D|car|vehicle parts
@@ -22183,6 +22347,7 @@ IRN|لوازم یدکی مجتبی|https://www.openstreetmap.org/node/1080433306
 RUS|Подшипники Урала|http://ekb-podshipnik.ru/|D|car|vehicle parts
 FIN|Osaset|https://www.openstreetmap.org/node/10805239001|D|car|vehicle parts
 IRN|هایپر یدک شکوهی|https://www.openstreetmap.org/node/10805241611|D|car|vehicle parts
+XKX|Auto Balkans|https://www.openstreetmap.org/node/10805504905|D|car|vehicle parts
 IRN|فروشگاه آقای سیلندر|https://www.openstreetmap.org/node/10807164221|D|car|vehicle parts
 RUS|X-drive|http://xdrive.2gis.biz/|D|car|vehicle parts
 RUS|Автозапчасти на Ермолова|https://www.openstreetmap.org/node/10807441149|D|car|vehicle parts
@@ -22381,6 +22546,7 @@ BOL|Micro Repuestos Cars B|https://www.openstreetmap.org/node/10911791134|D|car|
 NAM|Cymot|https://www.openstreetmap.org/node/10913994705|D|car|vehicle parts
 AUT|DA & SP Lackservice|http://lack-service.at/|D|car|vehicle parts
 PHL|Fortune Auto Glass|https://www.openstreetmap.org/node/10915476589|D|car|vehicle parts
+TWN|偉勁電池|https://www.openstreetmap.org/node/10916146511|D|car|vehicle parts
 MEX|Refaccionaria Saucedo|https://www.openstreetmap.org/node/10916600435|D|car|vehicle parts
 SVK|RWK Unit|http://olejrwk.sk/|D|car|vehicle parts
 BLR|Тарик|https://www.openstreetmap.org/node/10919425421|D|car|vehicle parts
@@ -22682,6 +22848,7 @@ BLR|4 Колеса|https://www.openstreetmap.org/node/11041754614|D|car|vehicle 
 HUN|Autóalkatrészek|http://fortunabt.hu/|D|car|vehicle parts
 IRN|فروشگاه رینگ و لاستیک قنبری|https://www.openstreetmap.org/node/11042864450|D|car|vehicle parts
 IRN|رسول اسپرت|https://www.openstreetmap.org/node/11043296849|D|car|vehicle parts
+TWN|明騰汽車百貨|https://www.openstreetmap.org/node/11043924293|D|car|vehicle parts
 IRN|مدیران پارت علی یاری|https://www.openstreetmap.org/node/11044075335|D|car|vehicle parts
 BIH|Auto kuća Bošnjak|http://akbosnjak.com/|D|car|vehicle parts
 BEL|Eurauto|http://eurauto.be/|D|car|vehicle parts
@@ -22825,6 +22992,8 @@ RUS|Formula звука|http://f-sound.ru/|D|car|vehicle parts
 RUS|Авточехлы и автоаксессуары|https://www.openstreetmap.org/node/11104694118|D|car|vehicle parts
 RUS|Кроне-Сервис|http://krone-servis.ru/|D|car|vehicle parts
 RUS|Амк глонасс|http://amkglonass.com/|D|car|vehicle parts
+XKX|Auto France|https://www.openstreetmap.org/node/11104867506|D|car|vehicle parts
+XKX|Bashkimi Auto Pjese|https://www.openstreetmap.org/node/11104902606|D|car|vehicle parts
 IRN|لوازم يدكي زارعي|https://www.openstreetmap.org/node/11105614428|D|car|vehicle parts
 MNE|Auto start|https://www.openstreetmap.org/node/11105854026|D|car|vehicle parts
 RUS|Сибоил|http://sib-oil.ru/|D|car|vehicle parts
@@ -22835,6 +23004,8 @@ MEX|Yonke Del Angel|https://www.openstreetmap.org/node/11108770319|D|car|vehicle
 MEX|Auto partes en Cuero|https://www.openstreetmap.org/node/11108770320|D|car|vehicle parts
 MEX|Refaccionaria Marvick|https://www.openstreetmap.org/node/11108950447|D|car|vehicle parts
 IRN|کارلنت البرز|http://carlentalborz.com/|D|car|vehicle parts
+XKX|Auto Pjese Partner|https://www.openstreetmap.org/node/11110348406|D|car|vehicle parts
+XKX|Miloti-M|https://www.openstreetmap.org/node/11110359905|D|car|vehicle parts
 GBR|South West Transmissions|http://southwesttransmissions.co.uk/|D|car|vehicle parts
 HUN|Suzuki|http://suzuminn.hu/|D|car|vehicle parts
 MEX|Automarket Corporativo Tulancingo|https://www.openstreetmap.org/node/11113137216|D|car|vehicle parts
@@ -22992,6 +23163,7 @@ RUS|Поворот|https://www.openstreetmap.org/node/11180672089|D|car|vehicle 
 ALB|Henk Auto|https://www.openstreetmap.org/node/11180940737|D|car|vehicle parts
 BRA|Volcom|http://volcompecas.com/|D|car|vehicle parts
 NAM|Pupkewitz Motors|https://www.openstreetmap.org/node/11183152213|D|car|vehicle parts
+TWN|茂勝電池|http://msbattery.com.tw/|D|car|vehicle parts
 BGR|автоморга Централ|https://www.openstreetmap.org/node/11184918011|D|car|vehicle parts
 FRA|Dispro Fitz|http://dispro-fitz.fr/|D|car|vehicle parts
 RUS|Детали Достали|https://www.openstreetmap.org/node/11185581418|D|car|vehicle parts
@@ -23009,6 +23181,7 @@ MDV|jayas|https://www.openstreetmap.org/node/11186258753|D|car|vehicle parts
 IRN|تزیینات و سیستم آبار|https://www.openstreetmap.org/node/11186684551|D|car|vehicle parts
 NAM|Namibia Lubricants (Fuchs)|https://www.openstreetmap.org/node/11187817038|D|car|vehicle parts
 ECU|Centro de lubricación|https://www.openstreetmap.org/node/11188122192|D|car|vehicle parts
+TWN|萊司龍小吳電池|https://www.openstreetmap.org/node/11188160199|D|car|vehicle parts
 IRN|لوازم یدکی قدس یدک|https://www.openstreetmap.org/node/11189772334|D|car|vehicle parts
 RUS|Югпром|https://www.openstreetmap.org/node/11190560296|D|car|vehicle parts
 CZE|Beneš|http://autodilybenes.cz/|D|car|vehicle parts
@@ -23060,12 +23233,16 @@ LVA|APE Motors|http://apemotors.lv/|D|car|vehicle parts
 UKR|АСМ|https://www.openstreetmap.org/node/11228227100|D|car|vehicle parts
 IRN|لوازم یدکی نادر|https://www.openstreetmap.org/node/11228432872|D|car|vehicle parts
 ESP|El Museo del Recambio|http://elmuseodelrecambio.es/|D|car|vehicle parts
+XKX|Kadiu|https://www.openstreetmap.org/node/11228830964|D|car|vehicle parts
+XKX|Auto Gallery|https://www.openstreetmap.org/node/11228830976|D|car|vehicle parts
+XKX|Lisi-M|https://www.openstreetmap.org/node/11228830986|D|car|vehicle parts
 SRB|KI battery shop|https://www.openstreetmap.org/node/11229162725|D|car|vehicle parts
 SRB|Master auto|https://www.openstreetmap.org/node/11229601816|D|car|vehicle parts
 SRB|Kijo|https://www.openstreetmap.org/node/11229620797|D|car|vehicle parts
 PAN|Auto Piezas Casa Japón|https://www.openstreetmap.org/node/11229947175|D|car|vehicle parts
 UKR|StarClean|http://starclean.prom.ua/|D|car|vehicle parts
 IRN|renault yadak|https://www.openstreetmap.org/node/11230530037|D|car|vehicle parts
+XKX|Auto Plus|https://www.openstreetmap.org/node/11230819268|D|car|vehicle parts
 IRN|لوازم یدکی سلطانی|https://www.openstreetmap.org/node/11230967482|D|car|vehicle parts
 IRN|مجموعه تسلا ایر پنوماتیک|https://www.openstreetmap.org/node/11230997886|D|car|vehicle parts
 SRB|Auto laguna|https://www.openstreetmap.org/node/11232644396|D|car|vehicle parts
@@ -23558,6 +23735,7 @@ DZA|Auto part group Ziad great wall|https://www.openstreetmap.org/node/116309813
 DEU|EAH Customs|http://eah-customs.de/|D|car|vehicle parts
 PHL|Red Dragon Auto Supply|https://www.openstreetmap.org/node/11631047719|D|car|vehicle parts
 VNM|Đức Toàn Auto Part|https://www.openstreetmap.org/node/11633541279|D|car|vehicle parts
+TWN|利原汽車材料|https://www.openstreetmap.org/node/11633647802|D|car|vehicle parts
 UKR|Тюнінг плюс|https://www.openstreetmap.org/node/11633984832|D|car|vehicle parts
 BEL|Mecanique Car|http://mecaniquecar.be/|D|car|vehicle parts
 PHL|Crank Auto Baguio|https://www.openstreetmap.org/node/11637367795|D|car|vehicle parts
@@ -23797,6 +23975,7 @@ RUS|ДизельПро 38|http://dieselpro38.ru/|D|car|vehicle parts
 GRC|Γιαννόπουλος|https://www.openstreetmap.org/node/11824524080|D|car|vehicle parts
 PHL|Jalzena Banawe Car Accessories|https://www.openstreetmap.org/node/11827065137|D|car|vehicle parts
 GRC|Βογιατζής - Skoda|https://www.openstreetmap.org/node/11827252607|D|car|vehicle parts
+XKX|Truck Zone|https://www.openstreetmap.org/node/11829154324|D|car|vehicle parts
 IRN|شرکت پاتیگ|http://patig.ir/|D|car|vehicle parts
 BGR|Zeta-Parts|http://zeta-parts.com/|D|car|vehicle parts
 GRC|Elas Oil|https://www.openstreetmap.org/node/11830361725|D|car|vehicle parts
@@ -23927,6 +24106,7 @@ NAM|Direct Auto|https://www.openstreetmap.org/node/11907095790|D|car|vehicle par
 BIH|Motorex d.o.o|https://www.openstreetmap.org/node/11907787964|D|car|vehicle parts
 COL|XTREM AUDIO Radios y Sonido para Carro 7 de Agosto|https://www.openstreetmap.org/node/11907861270|D|car|vehicle parts
 VEN|Hidromáticos Boleita|https://www.openstreetmap.org/node/11908901109|D|car|vehicle parts
+XKX|Sonax|https://www.openstreetmap.org/node/11909136101|D|car|vehicle parts
 UZB|Avtoaksessuar|https://www.openstreetmap.org/node/11909241287|D|car|vehicle parts
 RUS|Маслотехсервис|http://masloteh.ru/|D|car|vehicle parts
 RUS|Авто Бро|https://www.openstreetmap.org/node/11909653793|D|car|vehicle parts
@@ -23965,6 +24145,7 @@ LUX|Luximmatriculation|http://luxsignalisation.lu/|D|car|vehicle parts
 IRN|لوازم ماشین سنگین رضازاده|https://www.openstreetmap.org/node/11921726920|D|car|vehicle parts
 IRN|فروشگاه یونیک سپاهان (خالو فیلتر)|https://www.openstreetmap.org/node/11922965590|D|car|vehicle parts
 UZB|Avtamabil ehtiyoq qismlari|https://www.openstreetmap.org/node/11924654178|D|car|vehicle parts
+XKX|Haxhijaha Trade|https://www.openstreetmap.org/node/11924857716|D|car|vehicle parts
 MDG|Marina Auto|https://www.openstreetmap.org/node/11925120009|D|car|vehicle parts
 MDG|Vet Auto|https://www.openstreetmap.org/node/11925125911|D|car|vehicle parts
 UZB|Avtomobil ehtiyot qismlari|https://www.openstreetmap.org/node/11925285960|D|car|vehicle parts
@@ -24243,6 +24424,8 @@ RUS|Слон|https://www.openstreetmap.org/node/12041536955|D|car|vehicle parts
 IRN|هیدرولیک تک|https://www.openstreetmap.org/node/12042093888|D|car|vehicle parts
 RUS|Электромикс / Инженерный отдел|https://www.openstreetmap.org/node/12043023469|D|car|vehicle parts
 ISR|בבה פארטס- אביזרים לרכב|https://www.openstreetmap.org/node/12043088506|D|car|vehicle parts
+XKX|Auto Duraku|https://www.openstreetmap.org/node/12043345841|D|car|vehicle parts
+XKX|Japanparts Kosova|http://japanparts-ks.com/|D|car|vehicle parts
 PRT|EM4x4.com|http://em4x4.com/|D|car|vehicle parts
 DOM|moto centro js|https://www.openstreetmap.org/node/12044785933|D|car|vehicle parts
 SAU|silver rockets|https://www.openstreetmap.org/node/12044971068|D|car|vehicle parts
@@ -24491,6 +24674,7 @@ FRA|MB Motors 06|http://mbmotors06.fr/|D|car|vehicle parts
 CZE|Auto Moto Příplata|http://moto.priplata.cz/|D|car|vehicle parts
 USA|August Pohl Auto Parts|http://augustpohl.com/|D|car|vehicle parts
 IRN|فروشگاه تک رادیال-شکرشاد|https://www.openstreetmap.org/node/12163242642|D|car|vehicle parts
+XKX|Rrotta|https://www.openstreetmap.org/node/12163254078|D|car|vehicle parts
 GBR|Grimsby Tyres & Auto Centre|http://taac.co.uk/|D|car|vehicle parts
 IRN|فروشگاه لوازم یدکی ماشین عباسی|https://www.openstreetmap.org/node/12163526307|D|car|vehicle parts
 RUS|kolesaPro|http://kolesapro.ru/|D|car|vehicle parts
@@ -25183,6 +25367,7 @@ RUS|Auto media market|https://www.openstreetmap.org/node/12600043102|D|car|vehic
 IRN|فروشگاه ایران اسپرت|https://www.openstreetmap.org/node/12600085908|D|car|vehicle parts
 NIC|Lubricentro Ferreyra|https://www.openstreetmap.org/node/12601775195|D|car|vehicle parts
 COL|DG Equipos y Partes de Colombia|http://dgequiposypartes.com.co/|D|car|vehicle parts
+TWN|耐途耐|https://www.openstreetmap.org/node/12603453941|D|car|vehicle parts
 URY|R. Sosa Escapes|https://www.openstreetmap.org/node/12603736739|D|car|vehicle parts
 ROU|EVShop|http://evshop.eu/|D|car|vehicle parts
 CZE|Mojenosiče.cz sklad|http://mojenosice.cz/|D|car|vehicle parts
@@ -25415,6 +25600,7 @@ IRN|لوازم یدکی پرشین|https://www.openstreetmap.org/node/1276004563
 IRN|استوک یدک نمونه|https://www.openstreetmap.org/node/12761797214|D|car|vehicle parts
 DNK|Rundtombilen|http://rundtombilen.dk/|D|car|vehicle parts
 MEX|Seg Automotive Mexico Sales|https://www.openstreetmap.org/node/12762694792|D|car|vehicle parts
+XKX|AutoPjes Buki|https://www.openstreetmap.org/node/12763197001|D|car|vehicle parts
 VEN|Daitona 58|http://repuestosdaytona58.com/|D|car|vehicle parts
 SRB|Top Start|https://www.openstreetmap.org/node/12766915830|D|car|vehicle parts
 IRN|لوازم يدكی رستمی|https://www.openstreetmap.org/node/12768042311|D|car|vehicle parts
@@ -25510,6 +25696,7 @@ MEX|Refaccionaría AutoZone|https://www.openstreetmap.org/node/12843246687|D|car
 VEN|Autorepuestos Lider Taxi|https://www.openstreetmap.org/node/12843258569|D|car|vehicle parts
 IRN|فروشگاه لنت سنتر|https://www.openstreetmap.org/node/12843764320|D|car|vehicle parts
 ITA|Autoricambi Buono|http://buonoricambi.it/|D|car|vehicle parts
+TWN|九太汽車|https://www.openstreetmap.org/node/12844397891|D|car|vehicle parts
 CZE|Pokr|http://pneupokr.com/|D|car|vehicle parts
 BRA|Brmann Bombas de Água e Cabos|http://brmann.com.br/|D|car|vehicle parts
 IRN|فروشگاه لوازم یدکی رنو زندی|https://www.openstreetmap.org/node/12848542765|D|car|vehicle parts
@@ -25551,6 +25738,7 @@ BGR|Лира 2000|https://www.openstreetmap.org/node/12871586468|D|car|vehicle p
 IRN|لوازم بدنه خودروی دهباشی|https://www.openstreetmap.org/node/12873040499|D|car|vehicle parts
 RUS|Автотрактор Деталь|https://www.openstreetmap.org/node/12873308837|D|car|vehicle parts
 MNP|Kang Truck Parts|https://www.openstreetmap.org/node/12874678608|D|car|vehicle parts
+XKX|Auto Zone|https://www.openstreetmap.org/node/12875146263|D|car|vehicle parts
 GRC|Βασιλικός|https://www.openstreetmap.org/node/12875533854|D|car|vehicle parts
 IRN|امداد باطری شبانه روزی|https://www.openstreetmap.org/node/12876773108|D|car|vehicle parts
 KOR|오토사운드21|http://autosound21.co.kr/|D|car|vehicle parts
@@ -25616,6 +25804,7 @@ RUS|Оил Маркет (огромный выбор автомасел)|https:/
 AZE|Avto Ehtiyyat Hissələri \ Xan Qərvənd|https://www.openstreetmap.org/node/12922037723|D|car|vehicle parts
 GUF|M.L. Auto|https://www.openstreetmap.org/node/12922105604|D|car|vehicle parts
 LTU|Guoliai|https://www.openstreetmap.org/node/12922156438|D|car|vehicle parts
+TWN|一德汽車電機行|https://www.openstreetmap.org/node/12923696971|D|car|vehicle parts
 MLT|Natu Auto Parts|https://www.openstreetmap.org/node/12925294270|D|car|vehicle parts
 HUN|Woco Ipartechnika Magyarország Kft|http://wocogroup.com/|D|car|vehicle parts
 GRC|Καλογρίτσας|https://www.openstreetmap.org/node/12925947670|D|car|vehicle parts
@@ -25678,6 +25867,7 @@ BRA|Eaparts Produtos Automotivos|https://www.openstreetmap.org/node/12990043191|
 UKR|OilHouse|https://www.openstreetmap.org/node/12990561882|D|car|vehicle parts
 SLV|Inversiones Automotrices JN|https://www.openstreetmap.org/node/12990758519|D|car|vehicle parts
 IRN|فروشگاه لوازم یدکی اسعدی|https://www.openstreetmap.org/node/12991055730|D|car|vehicle parts
+XKX|Autopjesë Kosova|https://www.openstreetmap.org/node/12991097111|D|car|vehicle parts
 UKR|Baterka|https://www.openstreetmap.org/node/12992115655|D|car|vehicle parts
 IRN|نمایندگی انحصاری امکو|https://www.openstreetmap.org/node/12992259525|D|car|vehicle parts
 POL|MOTOBUS Sp. z o.o|http://motobus.pl/|D|car|vehicle parts
@@ -25751,6 +25941,7 @@ IRN|فروشگاه قطعات هیوندای و کیا حسام|https://www.open
 IRN|فروشگاه باتري غفوري|https://www.openstreetmap.org/node/13036968984|D|car|vehicle parts
 GBR|Powerflow Exhausts|http://powerflowexhausts.co.uk/|D|car|vehicle parts
 COL|Almacén Tuercas y Tornillos|https://www.openstreetmap.org/node/13037259980|D|car|vehicle parts
+XKX|Auto One|https://www.openstreetmap.org/node/13037487240|D|car|vehicle parts
 MDA|Vionik Truck Parts|https://www.openstreetmap.org/node/13038027015|D|car|vehicle parts
 DZA|Pieces des taches AEK|https://www.openstreetmap.org/node/13038324412|D|car|vehicle parts
 VEN|Repuestos Forema 97|https://www.openstreetmap.org/node/13038451300|D|car|vehicle parts
@@ -25906,6 +26097,7 @@ IRN|تزیینات اتومبیل رحمانی|https://www.openstreetmap.org/nod
 GBR|Millfield Auto Parts|http://millfieldautoparts.co.uk/|D|car|vehicle parts
 CHL|Wagenexpress|https://www.openstreetmap.org/node/13131467747|D|car|vehicle parts
 ROU|Top Express - Piese Auto|http://topexpress.ro/|D|car|vehicle parts
+TWN|京亮精緻汽車美容|https://www.openstreetmap.org/node/13134459275|D|car|vehicle parts
 POL|Kolmot|http://kolmot.com.pl/|D|car|vehicle parts
 BRA|Garagem Total|http://garagemtotal.com.br/|D|car|vehicle parts
 GRC|Carklips|https://www.openstreetmap.org/node/13135578605|D|car|vehicle parts
@@ -25914,10 +26106,15 @@ GRC|Υπεραγορά Μπαταρίας|https://www.openstreetmap.org/node/131
 IRN|باطری سازی امیر|https://www.openstreetmap.org/node/13136155568|D|car|vehicle parts
 GRC|Loukas Motoparts|https://www.openstreetmap.org/node/13136505152|D|car|vehicle parts
 FRA|Auto Pièces Service Montélimar - vente de pièces détachées automobiles neuves toutes marqu|http://autopieceservice.com/|D|car|vehicle parts
+TWN|聯豪汽車-服務中心|https://www.openstreetmap.org/node/13136578075|D|car|vehicle parts
+TWN|東欣汽車坊|https://www.openstreetmap.org/node/13136578091|D|car|vehicle parts
+TWN|建豐汽車|https://www.openstreetmap.org/node/13136580210|D|car|vehicle parts
+TWN|超宇汽車|https://www.openstreetmap.org/node/13136580211|D|car|vehicle parts
 RUS|Корейские автозапчасти iXPART|https://www.openstreetmap.org/node/13137869555|D|car|vehicle parts
 BGR|Транспортер Костенурка|https://www.openstreetmap.org/node/13140362289|D|car|vehicle parts
 IRN|پخش روغن فیلتر گریس حاج حسینعلی کاشانی جعفری|https://www.openstreetmap.org/node/13140508922|D|car|vehicle parts
 POL|AUTO Części|http://sk-moto.pl/|D|car|vehicle parts
+TWN|禾益汽車保養廠|https://www.openstreetmap.org/node/13142341104|D|car|vehicle parts
 SRB|Агро Атина|https://www.openstreetmap.org/node/13143335647|D|car|vehicle parts
 GRC|Καλουμενος Στεφ. Νικολαος|https://www.openstreetmap.org/node/13144390403|D|car|vehicle parts
 IRN|لوازم یدکی 133 مرجع تخصصی خودروهای چینی|https://www.openstreetmap.org/node/13144390838|D|car|vehicle parts
@@ -25996,6 +26193,7 @@ RUS|Мост|https://www.openstreetmap.org/node/13189228506|D|car|vehicle parts
 PAN|Auto Repuesto La Nueva Bionica|https://www.openstreetmap.org/node/13189862218|D|car|vehicle parts
 ECU|Blinda Car|https://www.openstreetmap.org/node/13191566956|D|car|vehicle parts
 AZE|Avto 326 ehtiyyat hissələri|https://www.openstreetmap.org/node/13194325950|D|car|vehicle parts
+XKX|Parts Center|https://www.openstreetmap.org/node/13195417879|D|car|vehicle parts
 FIN|Osatuonti Felke Hyvinkää|http://felke.fi/|D|car|vehicle parts
 PHL|Manileña Auto Parts & Supply|https://www.openstreetmap.org/node/13197361134|D|car|vehicle parts
 IRN|دنا لوکس|https://www.openstreetmap.org/node/13197370147|D|car|vehicle parts
@@ -26227,6 +26425,7 @@ PHL|Lucas Motor Vehicle Parts & Accessories|https://www.openstreetmap.org/node/1
 IRN|گوهران تراک (گوهریان)|https://www.openstreetmap.org/node/13315944955|D|car|vehicle parts
 SRB|AP Sporting|http://ap-sporting.rs/|D|car|vehicle parts
 IRN|قطعات بدنه دورچین|https://www.openstreetmap.org/node/13316513007|D|car|vehicle parts
+TWN|上群隔熱紙|https://www.openstreetmap.org/node/13317067390|D|car|vehicle parts
 NZL|Hutt City Auto Parts|https://www.openstreetmap.org/node/13318408957|D|car|vehicle parts
 NZL|Chase|http://chase.co.nz/|D|car|vehicle parts
 BEL|API Auto Parts International|http://cockaerts.eu/|D|car|vehicle parts
@@ -26311,6 +26510,7 @@ IRN|فروشگاه دانیال|https://www.openstreetmap.org/node/13358163501|D
 BEL|Auto5|http://autocenter.auto5.be/|D|car|vehicle parts
 IRN|لوازم یدکی ولیعصر( شیخ الاسلام )|https://www.openstreetmap.org/node/13358566967|D|car|vehicle parts
 IRN|لوازم یدکی شاد|https://www.openstreetmap.org/node/13358773420|D|car|vehicle parts
+XKX|Fiat-Impex|https://www.openstreetmap.org/node/13359663771|D|car|vehicle parts
 USA|Fenix U-Pull Elmira|http://fenixupull.com/|D|car|vehicle parts
 MAR|Alliance Auto|https://www.openstreetmap.org/node/13360538743|D|car|vehicle parts
 GTM|Auto Repuestos Los Tres Reyes|https://www.openstreetmap.org/node/13362793901|D|car|vehicle parts
@@ -26338,6 +26538,7 @@ AUS|ARB|http://smartbar.com.au/|D|car|vehicle parts
 IRN|لوازم یدکی ماکسیما و ریچ سیامک|https://www.openstreetmap.org/node/13373560935|D|car|vehicle parts
 IRN|لوازم یدکی حیدر سایپا|https://www.openstreetmap.org/node/13373591748|D|car|vehicle parts
 TUR|Mert Tunç Oto Lastik|http://bandirmaotolastik.com/|D|car|vehicle parts
+XKX|Stella LK|https://www.openstreetmap.org/node/13374152207|D|car|vehicle parts
 IRN|باتری فرسوده گل محمدی|https://www.openstreetmap.org/node/13375538814|D|car|vehicle parts
 REU|Saci|https://www.openstreetmap.org/node/13377521593|D|car|vehicle parts
 AUT|OBD-Tuning|http://obd-tuning.at/|D|car|vehicle parts
@@ -26682,6 +26883,8 @@ FRA|RS Auto|http://rsauto.fr/|D|car|vehicle parts
 FRA|Ragues|http://shop.ragues.fr/|D|car|vehicle parts
 GEO|Broparts|https://www.openstreetmap.org/node/13646244849|D|car|vehicle parts
 COL|Mora Partes|https://www.openstreetmap.org/node/13646795651|D|car|vehicle parts
+TWN|銘益汽車材料有限公司(超群)|https://www.openstreetmap.org/node/13647193801|D|car|vehicle parts
+TWN|蓮發汽車材料行|https://www.openstreetmap.org/node/13647200301|D|car|vehicle parts
 GMB|Thomex Enterprises|https://www.openstreetmap.org/node/13648171101|D|car|vehicle parts
 PER|La Casa de las Baterías|https://www.openstreetmap.org/node/13648403549|D|car|vehicle parts
 POL|Sonax|http://sonax.katowice.pl/|D|car|vehicle parts
@@ -26870,6 +27073,10 @@ USA|Tarpboss|http://tarpboss.net/|D|car|vehicle parts
 USA|Anchor Mobile Home Supply|http://anchormobilehome.com/|D|car|vehicle parts
 NZL|Tyre Centre|https://www.openstreetmap.org/node/13799936603|D|car|vehicle parts
 LSO|Carzone Autoparts|https://www.openstreetmap.org/node/13801058567|D|car|vehicle parts
+TWN|Forza方向盤|https://www.openstreetmap.org/node/13805657473|D|car|vehicle parts
+TWN|統力電池|https://www.openstreetmap.org/node/13805657478|D|car|vehicle parts
+TWN|大輪車業|https://www.openstreetmap.org/node/13805657514|D|car|vehicle parts
+TWN|世國汽車輪胎電機行|https://www.openstreetmap.org/node/13805657534|D|car|vehicle parts
 ESP|Jaime y Ramón Otero Caritón, S.L|http://oterocariton.es/|D|car|vehicle parts
 NZL|Tip Top|https://www.openstreetmap.org/node/13807286401|D|car|vehicle parts
 MEX|Gorillas Kustom|https://www.openstreetmap.org/node/13807337543|D|car|vehicle parts
@@ -26954,6 +27161,7 @@ IRN|قطعات بابکت سعید|https://www.openstreetmap.org/node/1387564707
 RUS|Автозапуск35|http://avtozapusk35.ru/|D|car|vehicle parts
 MEX|Refaccionaria motor Oil Lerma|https://www.openstreetmap.org/node/13878437849|D|car|vehicle parts
 AZE|Seymur Avtohissələr|https://www.openstreetmap.org/node/13878645633|D|car|vehicle parts
+TWN|大誠輪胎行|https://www.openstreetmap.org/node/13879391722|D|car|vehicle parts
 GRC|CTD|https://www.openstreetmap.org/node/13882769168|D|car|vehicle parts
 UKR|Prokuzov|https://www.openstreetmap.org/node/13883680337|D|car|vehicle parts
 AZE|Sahiboğlu Avtohissələr \ Dəhnə|https://www.openstreetmap.org/node/13884551345|D|car|vehicle parts
@@ -27086,6 +27294,8 @@ VEN|Talle JJ23|https://www.openstreetmap.org/node/13943905432|D|car|vehicle part
 HND|LTH|http://comercialmaega.com/|D|car|vehicle parts
 RUS|Zap11|http://st.zap11.ru/|D|car|vehicle parts
 IRN|ایساکو نصیر خانی|https://www.openstreetmap.org/node/13944964895|D|car|vehicle parts
+XKX|Azemi|https://www.openstreetmap.org/node/13945618742|D|car|vehicle parts
+XKX|Liri|https://www.openstreetmap.org/node/13945618743|D|car|vehicle parts
 SRB|Sanel|https://www.openstreetmap.org/node/13947008194|D|car|vehicle parts
 IRN|تیونینگ ایران (تیونینگ یدک)|https://www.openstreetmap.org/node/13947035996|D|car|vehicle parts
 GRC|Γεωργιάδης Χάρης και Υιός|http://frenaxaris.gr/|D|car|vehicle parts
@@ -27112,6 +27322,7 @@ NZL|Great Wall Foton Chery LFB|https://www.openstreetmap.org/node/13959167112|D|
 NZL|SpareX - agricultural parts|https://www.openstreetmap.org/node/13959167413|D|car|vehicle parts
 NZL|Blairs 7|https://www.openstreetmap.org/node/13959168102|D|car|vehicle parts
 RUS|Авто Тайм|https://www.openstreetmap.org/node/13959414209|D|car|vehicle parts
+TWN|興嘉汽車材料行|https://www.openstreetmap.org/node/13959824137|D|car|vehicle parts
 AUS|TAG Towbar Fitment Centre|http://tagtowbars.com.au/|D|car|vehicle parts
 RUS|Автомотив Групп|https://www.openstreetmap.org/node/13961049113|D|car|vehicle parts
 MKD|Евростил|http://euro-stil.mk/|D|car|vehicle parts
@@ -27163,6 +27374,7 @@ IRN|لوازم یدکی شکری|https://www.openstreetmap.org/node/13987605564|
 IRN|بازرگانی همتی|https://www.openstreetmap.org/node/13987808324|D|car|vehicle parts
 IRN|فروشگاه لوازم یدکی ابراهیمی|https://www.openstreetmap.org/node/13987833107|D|car|vehicle parts
 IRN|سیستم صوتی دنا|https://www.openstreetmap.org/node/13987846712|D|car|vehicle parts
+XKX|Geti|https://www.openstreetmap.org/node/13988104480|D|car|vehicle parts
 SRB|Smitran|https://www.openstreetmap.org/node/13988261542|D|car|vehicle parts
 PHL|Caloy's Car Aircon and Auto Electrical Shop|https://www.openstreetmap.org/node/13989228394|D|car|vehicle parts
 NPL|Maa vindhyavasini auto care|https://www.openstreetmap.org/node/13990477903|D|car|vehicle parts
@@ -27186,10 +27398,12 @@ NZL|Hybrid Batteries|https://www.openstreetmap.org/node/13996737207|D|car|vehicl
 NZL|Genuine Parts & Service|https://www.openstreetmap.org/node/13996742302|D|car|vehicle parts
 REU|Centre pièces popids lourd|http://centre-pieces-poids-lourds-974.fr/|D|car|vehicle parts
 IRN|شرکت G.P.K پارت کامیون اردستانی|https://www.openstreetmap.org/node/13997649590|D|car|vehicle parts
+TWN|新豐汽車材料行|https://www.openstreetmap.org/node/13999591730|D|car|vehicle parts
 RUS|ТСТ|https://www.openstreetmap.org/node/14002391712|D|car|vehicle parts
 GRC|Μ. Μπαλάσης|https://www.openstreetmap.org/node/14002582348|D|car|vehicle parts
 KEN|Metro Motor Spares Ltd|http://mms.co.ke/|D|car|vehicle parts
 GRC|KyRad|https://www.openstreetmap.org/node/14004270140|D|car|vehicle parts
+TWN|錡德實業|http://ghiter.com.tw/|D|car|vehicle parts
 RUS|Запчасть|https://www.openstreetmap.org/node/14004491095|D|car|vehicle parts
 BHS|Beat The Heat|https://www.openstreetmap.org/node/14005098501|D|car|vehicle parts
 VEN|Toyokarr, C.A|https://www.openstreetmap.org/node/14005287617|D|car|vehicle parts
@@ -27405,6 +27619,7 @@ RUS|Юz-i|https://www.openstreetmap.org/node/14087835001|D|car|vehicle parts
 ZAF|CK Auto Spares|http://spares007.co.za/|D|car|vehicle parts
 LTU|Akumuliatorių servisas|http://akumuliatoriai24.lt/|D|car|vehicle parts
 POL|MOTO-ART Przedwojski|http://motoart.net.pl/|D|car|vehicle parts
+TWN|台聯汽車商行|https://www.openstreetmap.org/node/14091109780|D|car|vehicle parts
 MDA|AutoFix|https://www.openstreetmap.org/node/14091887702|D|car|vehicle parts
 USA|U-Pull-It Auto Parts|http://go2upullit.com/|D|car|vehicle parts
 USA|All American Car Care Products|http://allamericancarcareproducts.com/|D|car|vehicle parts
@@ -27813,6 +28028,8 @@ IRN|فروشگاه لوازم یدکی شاهد مرکزی|https://www.openstree
 CHL|Baterías Velmau|http://velmau.cl/|D|car|vehicle parts
 HUN|Avalking|http://avalking.hu/|D|car|vehicle parts
 IRN|لوازم یدکی رهاورد انصاری|https://www.openstreetmap.org/node/14340275087|D|car|vehicle parts
+XKX|Tim Oil Bell doo|https://www.openstreetmap.org/node/14340318901|D|car|vehicle parts
+XKX|ANA Parts|https://www.openstreetmap.org/node/14340391801|D|car|vehicle parts
 UKR|AtomAuto.com.ua - Автозапчасти|https://www.openstreetmap.org/node/14341298195|D|car|vehicle parts
 UKR|Авто Кактус|http://avto-cactus.com.ua/|D|car|vehicle parts
 GRC|Makina|https://www.openstreetmap.org/node/14341811440|D|car|vehicle parts
@@ -28033,6 +28250,7 @@ TUR|Metin Oto Yedek Parça|http://metinotoyedekparca.com/|D|car|vehicle parts
 FIN|QZ Vinyls|http://qzvinyls.fi/|D|car|vehicle parts
 ISL|RS Parts|https://www.openstreetmap.org/node/14489458973|D|car|vehicle parts
 IRN|باطری فروشی حصارکی شمال غرب تهران|https://www.openstreetmap.org/node/14489533869|D|car|vehicle parts
+TWN|吉祥汽車電料行|https://www.openstreetmap.org/node/14491233116|D|car|vehicle parts
 IRN|لوازم یدکی گل محمدزاده|https://www.openstreetmap.org/node/14491675368|D|car|vehicle parts
 MEX|Accesorios y Refacciones Meño|https://www.openstreetmap.org/node/14491787988|D|car|vehicle parts
 MEX|Car Audio Jb|https://www.openstreetmap.org/node/14491796159|D|car|vehicle parts
@@ -28866,10 +29084,12 @@ USA|Koontz Paint & Body Works Inc|http://koontzpaintandbody.com/|D|car|vehicle p
 POL|Dziechciowski Sklep Motoryzacyjny|http://dziechciowski.pl/|D|car|vehicle parts
 RUS|38 регион|https://www.openstreetmap.org/way/253195839|D|car|vehicle parts
 SVN|Avtodeli Ciak|https://www.openstreetmap.org/way/253760970|D|car|vehicle parts
+XKX|Auto Pjese Besniku|https://www.openstreetmap.org/way/254052101|D|car|vehicle parts
 ESP|Recanvis Martorell|http://rmartorell.com/|D|car|vehicle parts
 DEU|Bertelsbeck Automotive GmbH|http://myalfagroup.com/|D|car|vehicle parts
 RUS|Формула масла|https://www.openstreetmap.org/way/254448866|D|car|vehicle parts
 USA|Bond Auto Parts|http://bondauto.com/|D|car|vehicle parts
+TWN|台灣黃帽汽車百貨維修保養館|https://www.openstreetmap.org/way/255751649|D|car|vehicle parts
 NOR|Autoplug|https://www.openstreetmap.org/way/255897151|D|car|vehicle parts
 USA|Glass Plus Auto Glass|http://glassplusautoglass.com/|D|car|vehicle parts
 SVN|Zanič|https://www.openstreetmap.org/way/256077969|D|car|vehicle parts
@@ -29076,6 +29296,7 @@ KAZ|Арал|https://www.openstreetmap.org/way/307987488|D|car|vehicle parts
 MEX|Refacionarias California|https://www.openstreetmap.org/way/308102025|D|car|vehicle parts
 RUS|The Oil Shop "South Pole|https://www.openstreetmap.org/way/308529078|D|car|vehicle parts
 FIN|Varaosamiehet|https://www.openstreetmap.org/way/308946634|D|car|vehicle parts
+TWN|萬國汽車零件材料行|https://www.openstreetmap.org/way/309032520|D|car|vehicle parts
 NZL|Spartan 4 Toyota|https://www.openstreetmap.org/way/309376361|D|car|vehicle parts
 RUS|Отечественный автопром|https://www.openstreetmap.org/way/309447736|D|car|vehicle parts
 COL|Repuestos Poly|https://www.openstreetmap.org/way/310528874|D|car|vehicle parts
@@ -29213,6 +29434,7 @@ UKR|SDK-Автобан|http://sdk-avtoban.com/|D|car|vehicle parts
 PHL|Feljam Auto Supply|https://www.openstreetmap.org/way/336086356|D|car|vehicle parts
 USA|Rim Source Motorsports|http://rimsourcemotorsports.com/|D|car|vehicle parts
 RUS|Автолебанон|http://autolebanon.ru/|D|car|vehicle parts
+TWN|VSN車體包膜|https://www.openstreetmap.org/way/336604250|D|car|vehicle parts
 BGR|Europart|https://www.openstreetmap.org/way/337051986|D|car|vehicle parts
 UKR|Авто-1|https://www.openstreetmap.org/way/337194307|D|car|vehicle parts
 UKR|Авто-, мото-, велозапчастини|https://www.openstreetmap.org/way/337249538|D|car|vehicle parts
@@ -29269,6 +29491,7 @@ RUS|AM Parts|https://www.openstreetmap.org/way/360856185|D|car|vehicle parts
 MEX|Refaccionaria "El paisano D|http://elpaisanod.com/|D|car|vehicle parts
 TZA|Chagulani Car and Fabrications Service Bay|https://www.openstreetmap.org/way/361391646|D|car|vehicle parts
 USA|Victory Lane|http://victorylane.net/|D|car|vehicle parts
+XKX|Alberti ABS|https://www.openstreetmap.org/way/362660267|D|car|vehicle parts
 SXM|Philipsburg Auto Accesories|https://www.openstreetmap.org/way/362879855|D|car|vehicle parts
 SXM|The Parts Beehive|https://www.openstreetmap.org/way/362879965|D|car|vehicle parts
 NAM|Defy|https://www.openstreetmap.org/way/363013506|D|car|vehicle parts
@@ -31154,6 +31377,7 @@ PER|DAP|https://www.openstreetmap.org/way/437842913|D|car|vehicle parts
 PER|Davalos Amortiguadores|https://www.openstreetmap.org/way/437855388|D|car|vehicle parts
 PER|La Casa del Turbo|https://www.openstreetmap.org/way/437855389|D|car|vehicle parts
 PER|Lubrirepuestos Jadee|https://www.openstreetmap.org/way/437886017|D|car|vehicle parts
+TWN|同益汽車百貨|https://www.openstreetmap.org/way/437901892|D|car|vehicle parts
 PER|Baldeón Diésel|https://www.openstreetmap.org/way/437986300|D|car|vehicle parts
 PER|Repuestos GaBa|https://www.openstreetmap.org/way/437986301|D|car|vehicle parts
 PER|Lubricantes Virgen Del Carmen|https://www.openstreetmap.org/way/437986303|D|car|vehicle parts
@@ -31165,6 +31389,7 @@ GBR|Montracon Truck & Trailer Parts|http://montraconparts.com/|D|car|vehicle par
 PER|Autosur|https://www.openstreetmap.org/way/438640715|D|car|vehicle parts
 PER|Lubricentro Autofrio|https://www.openstreetmap.org/way/438893628|D|car|vehicle parts
 PER|Shell Helix|https://www.openstreetmap.org/way/439070143|D|car|vehicle parts
+TWN|晉達汽車多媒體科技|https://www.openstreetmap.org/way/439118320|D|car|vehicle parts
 PER|MultiMuelles|https://www.openstreetmap.org/way/439172272|D|car|vehicle parts
 PER|Iza Motors|https://www.openstreetmap.org/way/439175992|D|car|vehicle parts
 BOL|Primer Dentro De Baterias|https://www.openstreetmap.org/way/439211152|D|car|vehicle parts
@@ -31561,6 +31786,7 @@ BOL|Agroman|https://www.openstreetmap.org/way/473835163|D|car|vehicle parts
 PHL|Fine Choice Car Accessories|http://carryboy.ph/|D|car|vehicle parts
 BRA|Autopeças Padre Cícero|http://pecicero.com.br/|D|car|vehicle parts
 HUN|Autó Kelly Cegléd Kft|http://auto-kelly.hu/|D|car|vehicle parts
+TWN|民雄汽車保養廠|https://www.openstreetmap.org/way/475838580|D|car|vehicle parts
 MKD|Едел-Пром|http://edelprom.mk/|D|car|vehicle parts
 SVN|Džauš rabljeni avtodeli|https://www.openstreetmap.org/way/476720362|D|car|vehicle parts
 USA|Accessories Unlimited|http://eaccessoriesunlimited.com/|D|car|vehicle parts
@@ -31940,6 +32166,7 @@ MEX|Rolcar Servipartes Refaccionarias|https://www.openstreetmap.org/way/55244099
 DEU|Ts Autoteile Oldenburg|http://ts-autoteile.com/|D|car|vehicle parts
 MEX|AutoShop GR|https://www.openstreetmap.org/way/553318095|D|car|vehicle parts
 MEX|Mercado de Refacciones MR 06|https://www.openstreetmap.org/way/555971898|D|car|vehicle parts
+TWN|車之輪汽車百貨|https://www.openstreetmap.org/way/556296671|D|car|vehicle parts
 BRA|Atacado União Autopeças|http://atacarejouniao.com.br/|D|car|vehicle parts
 TUN|Amen Service Auto|https://www.openstreetmap.org/way/557416214|D|car|vehicle parts
 RUS|у Иванова|https://www.openstreetmap.org/way/558013076|D|car|vehicle parts
@@ -31982,11 +32209,13 @@ AUT|Ste-Po-Technik|http://ste-po-technik.at/|D|car|vehicle parts
 DEU|ABS Autoteile|http://abs-autoteile.de/|D|car|vehicle parts
 HUN|Kövesdi festékbolt|http://autolakk.hu/|D|car|vehicle parts
 GBR|Stratton Discount Autoparts|http://a1motoringlimited.co.uk/|D|car|vehicle parts
+TWN|車麗屋|https://www.openstreetmap.org/way/581691709|D|car|vehicle parts
 BRA|Autopeças Cruzeiro|http://autopecascruzeiro.com.br/|D|car|vehicle parts
 FIN|Rengas Planet|http://rengasplanet.fi/|D|car|vehicle parts
 URY|Filar S. A|https://www.openstreetmap.org/way/584795644|D|car|vehicle parts
 RUS|Колтан АВТО|https://www.openstreetmap.org/way/585321356|D|car|vehicle parts
 BEL|Autofix|http://autofix.be/|D|car|vehicle parts
+XKX|Autopjese ERS-8|https://www.openstreetmap.org/way/587129995|D|car|vehicle parts
 LTU|Rotoksema|https://www.openstreetmap.org/way/587314560|D|car|vehicle parts
 IRN|لوازم یدکی و پخش باطری شاپور(بلالی)|https://www.openstreetmap.org/way/588414562|D|car|vehicle parts
 USA|Centerville Trailer Parts|http://centrevilletrailer.com/|D|car|vehicle parts
@@ -32013,6 +32242,7 @@ GBR|Arjay Factors|http://arjay-factors.business.site/|D|car|vehicle parts
 PNG|Auto World Ltd|https://www.openstreetmap.org/way/606030031|D|car|vehicle parts
 PNG|Gazelle Motor Company|https://www.openstreetmap.org/way/606034459|D|car|vehicle parts
 BLR|Механик|https://www.openstreetmap.org/way/609560345|D|car|vehicle parts
+TWN|800 Yaoya|https://www.openstreetmap.org/way/610245813|D|car|vehicle parts
 PHL|Sendong Auto Works Auto Repair Shop|https://www.openstreetmap.org/way/610388700|D|car|vehicle parts
 DEU|Ahnendorp|http://ahnendorp.com/|D|car|vehicle parts
 GTM|Hector Repuestos # 2|https://www.openstreetmap.org/way/611664351|D|car|vehicle parts
@@ -32047,6 +32277,7 @@ PER|GERMSA Repuestos|https://www.openstreetmap.org/way/632646367|D|car|vehicle p
 NAM|Off Road Centre|http://offroad-centre.com/|D|car|vehicle parts
 MEX|Yonke Atlanta|https://www.openstreetmap.org/way/634087654|D|car|vehicle parts
 MEX|Yonke Continental 2|https://www.openstreetmap.org/way/634087723|D|car|vehicle parts
+XKX|Auto Jehona|https://www.openstreetmap.org/way/634101676|D|car|vehicle parts
 PHL|Daraga Tire Supply and Vulcanizing Shop|https://www.openstreetmap.org/way/634224057|D|car|vehicle parts
 RUS|Магазин "Движок|https://www.openstreetmap.org/way/634679616|D|car|vehicle parts
 BLR|Автотакт|https://www.openstreetmap.org/way/635621546|D|car|vehicle parts
@@ -32055,6 +32286,7 @@ USA|PGW autoglass|http://pgwautoglass.com/|D|car|vehicle parts
 JPN|S:iz|http://s-iz.net/|D|car|vehicle parts
 ABW|Japoto car parts & repair|https://www.openstreetmap.org/way/640796781|D|car|vehicle parts
 VEN|Suzuki|http://solosonimport.com/|D|car|vehicle parts
+TWN|八百屋汽車生活館|https://www.openstreetmap.org/way/642233666|D|car|vehicle parts
 ESP|Navarro Hermanos|http://navarrohermanosalmeria.com/|D|car|vehicle parts
 GBR|Tyres 2 U|http://tyres-2-u.co.uk/|D|car|vehicle parts
 NPL|Bumper Welding Workshop|https://www.openstreetmap.org/way/643309207|D|car|vehicle parts
@@ -32095,6 +32327,7 @@ IRQ|Auto Parcha|https://www.openstreetmap.org/way/665417825|D|car|vehicle parts
 AUT|Autoersatzteile Nake|http://auto-nake.at/|D|car|vehicle parts
 BRA|Castrillon Auto Peças|http://castrillon.com.br/|D|car|vehicle parts
 RUS|Легион плюс|https://www.openstreetmap.org/way/666503187|D|car|vehicle parts
+XKX|hoti|https://www.openstreetmap.org/way/668446472|D|car|vehicle parts
 USA|Dusenbery's|http://dusenberys.com/|D|car|vehicle parts
 USA|Interstate Battery System|http://interstatebatteriespa.com/|D|car|vehicle parts
 ECU|Lmjr|https://www.openstreetmap.org/way/669857516|D|car|vehicle parts
@@ -32106,6 +32339,7 @@ MEX|El Lagunero|https://www.openstreetmap.org/way/671152382|D|car|vehicle parts
 CAN|Baywood Glass|http://baywoodglass.ca/|D|car|vehicle parts
 CAN|Hub City Springs & Machine Ltd|http://hubcityspringandmachine.com/|D|car|vehicle parts
 CHL|Don Aliro|https://www.openstreetmap.org/way/672366688|D|car|vehicle parts
+TWN|旭益汽車豐原店|https://www.openstreetmap.org/way/672436496|D|car|vehicle parts
 CHL|Cambio de Aceite|https://www.openstreetmap.org/way/672803369|D|car|vehicle parts
 IRN|فروشگاه قطعات یدکی بهمن خودرو|https://www.openstreetmap.org/way/675134384|D|car|vehicle parts
 PRY|Strike Brasil - Ponta Porã|http://strikebrasil.com.br/|D|car|vehicle parts
@@ -32326,6 +32560,7 @@ ALB|Auto Servis|https://www.openstreetmap.org/way/791428603|D|car|vehicle parts
 BRA|Maxi Placas - Fábrica de Placas para Veículos|http://maxiplacas.com/|D|car|vehicle parts
 PNG|Ctmel|https://www.openstreetmap.org/way/792542444|D|car|vehicle parts
 PNG|100 Motors|https://www.openstreetmap.org/way/792542454|D|car|vehicle parts
+XKX|Auto Pjese Beka 3|https://www.openstreetmap.org/way/793205792|D|car|vehicle parts
 USA|Sper Auto Parts|http://sperautoparts.com/|D|car|vehicle parts
 KGZ|Пункт замены масла|https://www.openstreetmap.org/way/794315794|D|car|vehicle parts
 KGZ|Замена аккамуляторов|https://www.openstreetmap.org/way/794315795|D|car|vehicle parts
@@ -32547,6 +32782,7 @@ GTM|Reparaautos, S.A|https://www.openstreetmap.org/way/954367906|D|car|vehicle p
 PHL|Cedasco Hardware Store|https://www.openstreetmap.org/way/957429630|D|car|vehicle parts
 POL|Giełda Samochodowo-Handlowa w Krakowie|http://gieldakrakow.com/|D|car|vehicle parts
 USA|Evart Parts Plus|http://acipartsplus.com/|D|car|vehicle parts
+TWN|海馬汽車腳踏墊|https://www.openstreetmap.org/way/957873235|D|car|vehicle parts
 USA|Gault Auto Detail Shop|http://gaultauto.com/|D|car|vehicle parts
 USA|Pantera Performance Center|http://panteraperformance.com/|D|car|vehicle parts
 HUN|Presch Autóalkatrész|http://presch.uw.hu/|D|car|vehicle parts
@@ -32624,6 +32860,7 @@ BRA|Vargas Motopeças|http://vargasmotos.com.br/|D|car|vehicle parts
 BOL|Imporbol Corani|https://www.openstreetmap.org/way/1006963512|D|car|vehicle parts
 CHL|AutoBrand|https://www.openstreetmap.org/way/1007152710|D|car|vehicle parts
 USA|Bryans Auto Parts|http://ebryans.com/|D|car|vehicle parts
+TWN|電池專家|https://www.openstreetmap.org/way/1009488205|D|car|vehicle parts
 RUS|Разбор и ремонт КамАЗов|https://www.openstreetmap.org/way/1009557895|D|car|vehicle parts
 GBR|P&M Panels|http://pmpanels.co.uk/|D|car|vehicle parts
 ESP|Recambios Sanz|http://recambiossanz.es/|D|car|vehicle parts
@@ -32662,6 +32899,7 @@ VEN|Lubrilandia|https://www.openstreetmap.org/way/1030963554|D|car|vehicle parts
 UZB|Avtoservis|https://www.openstreetmap.org/way/1031982092|D|car|vehicle parts
 ECU|Autolujos Joseph|https://www.openstreetmap.org/way/1033097409|D|car|vehicle parts
 TJK|Авто Дубай|https://www.openstreetmap.org/way/1034789709|D|car|vehicle parts
+TWN|車麗屋汽車百貨 中壢店|https://www.openstreetmap.org/way/1034843301|D|car|vehicle parts
 HUN|BER-MOT Kft. - Motorikus alkatrészek boltja|http://bermot.hu/|D|car|vehicle parts
 DEU|Carmotec|http://carmotec.de/|D|car|vehicle parts
 CRI|Repuestos Arroyo Cruz|https://www.openstreetmap.org/way/1036703982|D|car|vehicle parts
@@ -32799,12 +33037,14 @@ IRL|AC Auto Spares|https://www.openstreetmap.org/way/1111138194|D|car|vehicle pa
 ECU|Automotriz Astudillo|https://www.openstreetmap.org/way/1111837492|D|car|vehicle parts
 ROU|MAVI Piese de schimb|http://maviprod.ro/|D|car|vehicle parts
 DEU|KS AUTOGLAS ZENTRUM Weilheim-Achalaich|http://weilheim-achalaich.ksautoglas.com/|D|car|vehicle parts
+TWN|極緻排氣管|https://www.openstreetmap.org/way/1113643998|D|car|vehicle parts
 VEN|Chivera Repuestos Banana|https://www.openstreetmap.org/way/1115397309|D|car|vehicle parts
 VEN|Chivera Autopartes Bacile|http://autopartesbacile.com/|D|car|vehicle parts
 SVN|Avtodeli Davinči|https://www.openstreetmap.org/way/1117243712|D|car|vehicle parts
 SLV|Proyesa|https://www.openstreetmap.org/way/1118140797|D|car|vehicle parts
 LUX|Agri-Distribution|http://wowey.eu/|D|car|vehicle parts
 ARG|Chaperman S.R.L|http://chapermanneuquen.com.ar/|D|car|vehicle parts
+XKX|Xhevati|https://www.openstreetmap.org/way/1120744448|D|car|vehicle parts
 COL|Turnicenter|http://servitecaturincenter.com/|D|car|vehicle parts
 UKR|Акумол+|https://www.openstreetmap.org/way/1121832108|D|car|vehicle parts
 CHL|Leo Loa|https://www.openstreetmap.org/way/1122819968|D|car|vehicle parts
@@ -32867,6 +33107,7 @@ DZA|قطع غيار السيرات كل المركات|https://www.openstreetmap
 USA|Rovers North, Inc|http://roversnorth.com/|D|car|vehicle parts
 ARG|Focus|http://focusautopartes.com.ar/|D|car|vehicle parts
 USA|Rhino Linings of Baton Rouge|http://rhinoliningsbatonrouge.com/|D|car|vehicle parts
+TWN|遠東汽車百貨大賣場|https://www.openstreetmap.org/way/1175269216|D|car|vehicle parts
 PRT|Stance Island|http://stanceisland.pt/|D|car|vehicle parts
 MUS|Appa|https://www.openstreetmap.org/way/1183926527|D|car|vehicle parts
 BRA|Mercadocar|http://mercadocar.com.br/|D|car|vehicle parts
@@ -33048,6 +33289,7 @@ PAN|Euro Repuestos|https://www.openstreetmap.org/way/1322724583|D|car|vehicle pa
 SLV|Accesorios Martinez|https://www.openstreetmap.org/way/1325290023|D|car|vehicle parts
 RUS|Автотехцентр Вираж|https://www.openstreetmap.org/way/1327158544|D|car|vehicle parts
 SLV|Repuestos El Trailero|https://www.openstreetmap.org/way/1327273071|D|car|vehicle parts
+TWN|龍易汽車皮飾|https://www.openstreetmap.org/way/1328396783|D|car|vehicle parts
 GBR|Pat Williams|http://patwilliams.co.uk/|D|car|vehicle parts
 VIR|AutoZone|https://www.openstreetmap.org/way/1337614325|D|car|vehicle parts
 USA|King Auto Parts|http://speedkolorking.com/|D|car|vehicle parts
@@ -33309,6 +33551,7 @@ CRI|Mangueras y Acoples|https://www.openstreetmap.org/way/1555858182|D|car|vehic
 COL|Universal de aceites|https://www.openstreetmap.org/way/1556559441|D|car|vehicle parts
 MEX|BMW Used Parts|http://bmwused.com.mx/|D|car|vehicle parts
 CRI|Radiadores M y V|https://www.openstreetmap.org/way/1558652078|D|car|vehicle parts
+TWN|宏宥汽車回收廠|http://hongyoucar.com.tw/|D|car|vehicle parts
 CRI|Motorepuestos ReyMor|https://www.openstreetmap.org/way/1561936205|D|car|vehicle parts
 UKR|Магазин автозапчастин "Ковель Партс|https://www.openstreetmap.org/way/1563518240|D|car|vehicle parts
 USA|Bumper & Auto of Omaha|http://bumperauto.com/|D|car|vehicle parts
@@ -34515,6 +34758,7 @@ USA|Kranky's ATV & Cycle Parts|http://krankys.net/|D|moto|motorcycle parts
 PHL|Motokalikot Motorcycle Parts and Repair Shop|https://www.openstreetmap.org/node/2798343763|D|moto|motorcycle parts
 DEU|Schakelonderdelen|http://schakelonderdelen.nl/|D|moto|motorcycle parts
 PHL|Headway Motorcycle Hub|https://www.openstreetmap.org/node/2845972968|D|moto|motorcycle parts
+TWN|龍騎士機車材料行|https://www.openstreetmap.org/node/3009710139|D|moto|motorcycle parts
 NPL|Motorcycle Parts Center|https://www.openstreetmap.org/node/3402495773|D|moto|motorcycle parts
 TZA|Dedea Motorcycle Spare Parts|https://www.openstreetmap.org/node/3444553778|D|moto|motorcycle parts
 TZA|Technic Motorcycle Spare Parts|https://www.openstreetmap.org/node/3600194676|D|moto|motorcycle parts
@@ -35001,6 +35245,7 @@ ITA|Erre-SC|http://erre-sc.com/|D|moto|motorcycle parts
 UKR|Offrodo Garage|https://www.openstreetmap.org/node/13961837336|D|moto|motorcycle parts
 PHL|CHI Moto Mandalondon|https://www.openstreetmap.org/node/13989228374|D|moto|motorcycle parts
 AUS|Motocity Wollongong Parts|http://motocity.com.au/|D|moto|motorcycle parts
+TWN|The Six Sister|http://6sister.com.tw/|D|moto|motorcycle parts
 MEX|Motoro II|https://www.openstreetmap.org/node/14054216108|D|moto|motorcycle parts
 TZA|Trump Duka la vifaa vya pikipiki|https://www.openstreetmap.org/node/14074597299|D|moto|motorcycle parts
 TZA|Shimbwe duka vifaa vya pikipiki|https://www.openstreetmap.org/node/14074618323|D|moto|motorcycle parts
@@ -36946,6 +37191,7 @@ USA|Constellium Aluminum Plant|http://constellium.com/|P|car,truck|vehicle parts
 FRA|Fournier|https://www.openstreetmap.org/way/1064429653|B|trailer|trailers
 USA|IPS Houston Service Center|http://ips.us/|P|car,truck|vehicle parts
 USA|Pratt & Whitney|https://www.openstreetmap.org/way/1097424284|P|car,truck|vehicle parts
+TWN|臺灣湯淺電池|https://www.openstreetmap.org/way/1115183147|P|car,truck|vehicle parts
 ESP|Endurance Motive|https://www.openstreetmap.org/way/1116067993|P|car,truck|vehicle parts
 USA|Ryko Car Wash Solutions|https://www.openstreetmap.org/way/1135718257|V|car|vehicles
 BIH|Remus Innovation|https://www.openstreetmap.org/way/1145939239|P|car,truck|vehicle parts
