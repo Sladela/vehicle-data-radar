@@ -74,5 +74,6 @@ for k in I['c']:
             if o[5]>=0: NETS[k][q['n'][o[5]]]+=1
             for x in o[8] if len(o)>8 and o[8] else []: NETS[k][x]+=1
 I['nw']={k:[[n,v] for n,v in NETS[k].most_common() if n in ISNET and (v>1 or (k,n) in LOC)] for k in NETS}; I['nw']={k:v for k,v in I['nw'].items() if v}
+import networks_official as NO; NO.apply(I)
 I['cn']=sorted(I['cn']+[r for r in(['TWN','Taiwan','Asia','Eastern Asia'],['XKX','Kosovo','Europe','Southern Europe']) if r[0] not in {x[0] for x in I['cn']}],key=lambda x:x[1].replace('Å','A'))
 wr(D+'index.json',I); print(len(I['nw']),'countries with networks',sum(len(v) for v in I['nw'].values()),len({n for v in I['nw'].values() for n,_ in v})); print(sum(TOT.values()),sum(v[0] for v in I['c'].values()),len(I['c'])); json.dump({k:v.most_common(400) for k,v in NETS.items()},open(SRC+'/nets_found.json','w'),ensure_ascii=False)
