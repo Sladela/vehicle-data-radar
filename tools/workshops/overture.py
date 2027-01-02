@@ -16,6 +16,8 @@ nz=lambda s:re.sub(r'[\W_]','',unicodedata.normalize('NFKD',s.lower())); BADW=re
 I=rd(D+'index.json'); I['r']={k:[x for x in v if not x[0].endswith('-OV')] for k,v in I['r'].items()}; I['r']={k:v for k,v in I['r'].items() if v}; I['g'].update(GR); os.makedirs(D+'r',exist_ok=True); TOT=C.Counter(); NETS=C.defaultdict(C.Counter); hv=[x for x in c.execute(f"select cc,count(*) from '{SRC}/p*.parquet' where k in ({K}) and cf>=.6 and (os is null or os='open') and cc is not null group by 1").fetchall()]; hv=dict(hv)
 allc=[x[0] for x in c.execute(f"select distinct cc from '{SRC}/p*.parquet' where k in ({K}) and cc is not null").fetchall()]
 only=set(sys.argv[3].split(',')) if len(sys.argv)>3 else None
+# chains of one country or a few, known by the name on the sign
+NMS=[[*x,re.compile(x[0],re.I)] for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'networks_names.json'),encoding='utf8'))]; LOC=set()
 for i2 in sorted(allc):
     k=I2.get(i2)
     if not k or only and k not in only: continue
@@ -41,8 +43,8 @@ for i2 in sorted(allc):
         sh,sv=SH[cat]; t={'name':n,'shop':sh} if sh else {'name':n,'amenity':'vehicle_inspection'}
         if sv and sv!='i': t['service']=sv
         if en: t['name:en']=en
-        nw=world(n,w); nw='' if 'New Zealand' in nw and k!='NZL' else nw; L.append(((1 if nw else 0)*2+(1 if w else 0)+cf,n,w,t,nw,la,lo))
-    few=C.Counter(x[4] for x in L if x[4]); sure={x[4] for x in L if x[4] and HOSTS.get(host(x[2]))==x[4]}; ok=lambda x:x if x and (few[x]>=3 or x in sure) else ''
+        loc=next((x[1] for x in NMS if k in x[2] and x[3].search(n)),''); nw=loc or world(n,w); nw='' if 'New Zealand' in nw and k!='NZL' else nw; loc and LOC.add((k,nw)); L.append(((1 if nw else 0)*2+(1 if w else 0)+cf,n,w,t,nw,la,lo))
+    few=C.Counter(x[4] for x in L if x[4]); sure={x[4] for x in L if x[4] and HOSTS.get(host(x[2]))==x[4]}; ok=lambda x:x if x and (few[x]>=3 or x in sure or (k,x) in LOC) else ''
     L.sort(key=lambda x:-x[0]); W=[];P={};N={}
     for s,n,w,t,nw,la,lo in L:
         if len(W)>=CAP: break
@@ -63,7 +65,7 @@ for i2 in sorted(allc):
     if A: I['c'][k]=[len(A),[sum(i in o[3] for o in A) for i in range(len(I['v']))],[sum(i in o[4] for o in A) for i in range(len(I['t']))]]
     TOT[k]=len(W); print(k,len(base['w']),'+',len(W),flush=True)
 import networks as NN
-ISNET=set(HOSTS.values())|{x[0] for x in __import__('networks_world').X}|set(I['g'])|{x[0] for x in NN.N}
+ISNET={x[1] for x in NMS}|set(HOSTS.values())|{x[0] for x in __import__('networks_world').X}|set(I['g'])|{x[0] for x in NN.N}
 NETS=C.defaultdict(C.Counter)
 for k in I['c']:
     for f in [k]+['r/'+r[0] for r in I['r'].get(k,[])]:
@@ -71,5 +73,6 @@ for k in I['c']:
         for o in q['w']:
             if o[5]>=0: NETS[k][q['n'][o[5]]]+=1
             for x in o[8] if len(o)>8 and o[8] else []: NETS[k][x]+=1
-I['nw']={k:[[n,v] for n,v in NETS[k].most_common() if n in ISNET and v>1] for k in NETS}; I['nw']={k:v for k,v in I['nw'].items() if v}
+I['nw']={k:[[n,v] for n,v in NETS[k].most_common() if n in ISNET and (v>1 or (k,n) in LOC)] for k in NETS}; I['nw']={k:v for k,v in I['nw'].items() if v}
+I['cn']=sorted(I['cn']+[r for r in(['TWN','Taiwan','Asia','Eastern Asia'],['XKX','Kosovo','Europe','Southern Europe']) if r[0] not in {x[0] for x in I['cn']}],key=lambda x:x[1].replace('Å','A'))
 wr(D+'index.json',I); print(len(I['nw']),'countries with networks',sum(len(v) for v in I['nw'].values()),len({n for v in I['nw'].values() for n,_ in v})); print(sum(TOT.values()),sum(v[0] for v in I['c'].values()),len(I['c'])); json.dump({k:v.most_common(400) for k,v in NETS.items()},open(SRC+'/nets_found.json','w'),ensure_ascii=False)

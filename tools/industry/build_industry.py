@@ -42,7 +42,7 @@ for x in L:
     w=URL.get((cc,n),w); c=dict(c,eff='') if c and (cc,n) in URL else c
     if c and c['st'] in('000','404') and x['cc']!='BLR' and (x['cc'],n0) not in KNOWN and (x['src'] in(['Wikidata'],['Company website']) if x['cc'] not in('DEU','ITA','FRA') else (c['st']=='404' or c['st']=='000' and (x['cc'],n0) in DEAD) and x['src'] in(['Wikidata'],['Company website'])): continue   # its page does not open: we do not show it
     if n in OVER: cats=dict.fromkeys(OVER[n],'dir')
-    k=(cc,re.sub(r'[^a-z0-9]','',n.lower())); r=R.get(k)
+    k=(cc,re.sub(r'[\W_]','',n.lower())); r=R.get(k)
     if r: r['c']|=set(cats); r['s']|=set(x['src']); r['m']=list(dict.fromkeys(r['m']+x['what'])); continue
     R[k]=dict(cc=cc,n=n,k=K.index(x['kind']) if cc in BIG else KIND.get(n,K.index(x['kind'])),c=set(cats),m=list(x['what']),w=w if (cc,n) in URL else '' if (x['cc'],n0) in DEAD else (c or {}).get('eff') if c and c['st'].startswith('200') and len((c or {}).get('eff') or '')<len(w)+12 else w,s=set(x['src']),nu=(c or {}).get('nu') or '',cat=((c or {}).get('cat') or [''])[0],st=st,o=(x['cc'],x['n']))
 import china; china.apply(R)
@@ -54,14 +54,14 @@ for r in R.values():
 from nhtsa import core
 for f in sorted(os.listdir(HERE)):   # makers in the register of the US road safety agency: only those that we do not have yet
     if not re.fullmatch(r'nhtsa_[A-Z]{3}\.json',f): continue
-    cc=f[6:9]; H2={}; add=rep=0; same=core if cc=='CHN' else lambda n:re.sub(r'[^a-z0-9]','',re.sub(r'\(.*?\)','',n.lower()))   # in the other countries only the same name
+    cc=f[6:9]; H2={}; add=rep=0; same=core if cc=='CHN' else lambda n:re.sub(r'[\W_]','',re.sub(r'\(.*?\)','',n.lower()))   # in the other countries only the same name
     for r in R.values():
         if r['cc']==cc: H2[same(r['n'])]=r
     for n,k,v,m,t in json.load(open(HERE+'/'+f,encoding='utf8')):
         r=H2.get(same(n))
         if r:
             rep+=1; r['s'].add('NHTSA register'); r['m']+=[x for x in m if x not in r['m'] and len(r['m'])<5]; r['c']|=set(v) if r['k'] in(0,1) else set(); continue
-        kk=(cc,'n:'+re.sub(r'[^a-z0-9]','',n.lower()))
+        kk=(cc,'n:'+re.sub(r'[\W_]','',n.lower()))
         if kk in R: continue
         R[kk]=dict(cc=cc,n=n,k=k,c=set(v),m=m+([t] if t and t.lower() not in n.lower() else []),w='',s={'NHTSA register'},nu='',cat='',st=None,o=(cc,'n:'+n)); add+=1
     print(f,'new',add,'already here',rep)

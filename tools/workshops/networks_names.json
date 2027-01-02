@@ -1,0 +1,683 @@
+[
+[
+"auto ?xpress",
+"AutoXpress",
+[
+"KEN",
+"TZA",
+"UGA",
+"RWA"
+]
+],
+[
+"kingsway tyres",
+"Kingsway Tyres",
+[
+"KEN"
+]
+],
+[
+"somken tyres",
+"Somken Tyres",
+[
+"KEN"
+]
+],
+[
+"kwik ?fit",
+"Kwik Fit Zambia",
+[
+"ZMB"
+]
+],
+[
+"tiger wheel",
+"Tiger Wheel & Tyre",
+[
+"ZWE"
+]
+],
+[
+"^tyrezim",
+"TyreZim",
+[
+"ZWE"
+]
+],
+[
+"excel taller",
+"Excel Talleres",
+[
+"SLV"
+]
+],
+[
+"^unillantas",
+"Unillantas",
+[
+"SLV"
+]
+],
+[
+"servicios el rey",
+"Llantas y Servicios El Rey",
+[
+"SLV"
+]
+],
+[
+"^lubricantes el chino",
+"Lubricantes El Chino",
+[
+"NIC"
+]
+],
+[
+"claren collision",
+"Claren Collision Center",
+[
+"NIC"
+]
+],
+[
+"^milansa",
+"Milansa",
+[
+"NIC"
+]
+],
+[
+"^lubricantes b[oó]er",
+"Lubricantes Bóer",
+[
+"NIC"
+]
+],
+[
+"^n1\\b.*(bíla|hjól|dekk|verkst)",
+"N1 Bílaþjónusta",
+[
+"ISL"
+]
+],
+[
+"nesdekk",
+"Nesdekk",
+[
+"ISL"
+]
+],
+[
+"dekkjah[öo]llin",
+"Dekkjahöllin",
+[
+"ISL"
+]
+],
+[
+"a[ðd]alsko[ðd]un",
+"Aðalskoðun",
+[
+"ISL"
+]
+],
+[
+"quartz auto",
+"Quartz Auto Services",
+[
+"KHM",
+"IND",
+"VNM",
+"MMR",
+"LAO",
+"MAR",
+"SEN",
+"CMR",
+"GHA",
+"CIV",
+"JOR",
+"LBN",
+"EGY"
+]
+],
+[
+"autolube plus",
+"AutoLube Plus",
+[
+"KHM"
+]
+],
+[
+"laugfs eco",
+"LAUGFS Eco Sri (emission test)",
+[
+"LKA"
+]
+],
+[
+"auto miraj",
+"Auto Miraj",
+[
+"LKA"
+]
+],
+[
+"tegeta",
+"Tegeta Motors",
+[
+"GEO"
+]
+],
+[
+"vianor",
+"Vianor",
+[
+"GEO",
+"KAZ"
+]
+],
+[
+"tyre ?(&|and) ?service",
+"Tyre&Service",
+[
+"KAZ"
+]
+],
+[
+"^эйкос",
+"Эйкос",
+[
+"KAZ"
+]
+],
+[
+"desire autoworks",
+"Desire Autoworks",
+[
+"MMR"
+]
+],
+[
+"^luckyman",
+"Luckyman",
+[
+"MMR"
+]
+],
+[
+"pit ?& ?go",
+"PIT&GO",
+[
+"MMR"
+]
+],
+[
+"馳加|驰加|tyreplus",
+"TyrePlus",
+[
+"TWN"
+]
+],
+[
+"^sum\\b",
+"SUM 汽車保修聯盟",
+[
+"TWN"
+]
+],
+[
+"普利司通",
+"Bridgestone",
+[
+"TWN"
+]
+],
+[
+"hot ?保修",
+"HOT 保修大聯盟",
+[
+"TWN"
+]
+],
+[
+"best ?drive",
+"BestDrive",
+[
+"TWN"
+]
+],
+[
+"耐途耐",
+"NTN 耐途耐",
+[
+"TWN"
+]
+],
+[
+"michelin|米其林輪胎",
+"Michelin",
+[
+"TWN"
+]
+],
+[
+"車之輪",
+"車之輪",
+[
+"TWN"
+]
+],
+[
+"maxxis|瑪吉斯",
+"Maxxis",
+[
+"TWN"
+]
+],
+[
+"途虎养车",
+"Tuhu 途虎养车",
+[
+"CHN"
+]
+],
+[
+"天猫养车",
+"Tmall Auto Care 天猫养车",
+[
+"CHN"
+]
+],
+[
+"京东养车",
+"JD Auto Service 京东养车",
+[
+"CHN"
+]
+],
+[
+"驰加|驰加",
+"TyrePlus 驰加",
+[
+"CHN"
+]
+],
+[
+"小拇指",
+"Xiaomuzhi 小拇指",
+[
+"CHN"
+]
+],
+[
+"车享家",
+"Chexiangjia 车享家",
+[
+"CHN"
+]
+],
+[
+"华胜",
+"Harson 华胜",
+[
+"CHN"
+]
+],
+[
+"车工坊",
+"Caremore 车工坊",
+[
+"CHN"
+]
+],
+[
+"百援精养",
+"Baiyuan 百援精养",
+[
+"CHN"
+]
+],
+[
+"美孚1号",
+"Mobil 1 Center",
+[
+"CHN"
+]
+],
+[
+"信義汽車玻璃",
+"Xinyi Auto Glass 信義汽車玻璃",
+[
+"HKG"
+]
+],
+[
+"tire ?zone",
+"Tirezone",
+[
+"HTI"
+]
+],
+[
+"^tyre warehouse",
+"Tyre Warehouse",
+[
+"JAM"
+]
+],
+[
+"liqui ?moly",
+"Liqui Moly Madagascar",
+[
+"MDG"
+]
+],
+[
+"hassells?",
+"Hassell's Muffler",
+[
+"SXM"
+]
+],
+[
+"tyres republic",
+"Tyres Republic",
+[
+"NGA"
+]
+],
+[
+"coscharis",
+"Coscharis",
+[
+"NGA"
+]
+],
+[
+"nexus ?truck",
+"NexusTruck",
+[
+"LTU"
+]
+],
+[
+"^melga",
+"Melga",
+[
+"LTU"
+]
+],
+[
+"revisiones t[eé]cnicas del per[uú]",
+"Revisiones Técnicas del Perú",
+[
+"PER"
+]
+],
+[
+"^diveimport",
+"Diveimport",
+[
+"PER"
+]
+],
+[
+"quick lane",
+"Quick Lane",
+[
+"DOM",
+"ARE",
+"SAU",
+"KWT",
+"QAT"
+]
+],
+[
+"khansa",
+"Khansa Tires",
+[
+"LBN"
+]
+],
+[
+"double king tires",
+"Double King Tires",
+[
+"JOR"
+]
+],
+[
+"toronto car care",
+"Toronto Car Care",
+[
+"JOR"
+]
+],
+[
+"hybrid battery center",
+"Hybrid Battery Center",
+[
+"JOR"
+]
+],
+[
+"^mowafaq haroun",
+"Mowafaq Haroun",
+[
+"JOR"
+]
+],
+[
+"dunlop zone",
+"Dunlop Zone",
+[
+"NAM"
+]
+],
+[
+"^cfao (mo|au|eq|se)",
+"CFAO",
+[
+"GAB",
+"CMR",
+"COD",
+"COG",
+"MDG",
+"MLI",
+"NER",
+"BEN",
+"TCD",
+"TGO",
+"GHA",
+"BFA",
+"GMB",
+"CAF",
+"LBR"
+]
+],
+[
+"bosch (car )?serv",
+"Bosch Car Service",
+[
+"AZE",
+"KGZ",
+"XKX",
+"JOR",
+"COD",
+"MDG",
+"MMR",
+"TTO",
+"LTU",
+"ALB",
+"ARM",
+"LBN",
+"GHA",
+"NGA",
+"KEN",
+"MOZ",
+"ZMB"
+]
+],
+[
+"best ?drive",
+"BestDrive",
+[
+"SWZ",
+"LIE",
+"BIH",
+"NAM",
+"BWA",
+"LSO"
+]
+],
+[
+"dunlop (zone|express)",
+"Dunlop",
+[
+"SWZ",
+"LSO"
+]
+],
+[
+"rapid auto",
+"Rapid Auto",
+[
+"TTO"
+]
+],
+[
+"precision auto",
+"Precision Auto Care",
+[
+"TTO"
+]
+],
+[
+"^midas\\b",
+"Midas",
+[
+"BEN",
+"BFA",
+"TGO",
+"MLI",
+"MOZ",
+"CMR",
+"GAB"
+]
+],
+[
+"^speedy\\b",
+"Speedy",
+[
+"MCO",
+"NCL",
+"PYF",
+"GUF"
+]
+],
+[
+"euromaster",
+"Euromaster",
+[
+"LIE",
+"IMN",
+"SMR"
+]
+],
+[
+"tire ?track",
+"TireTrack",
+[
+"GUM",
+"VGB"
+]
+],
+[
+"tyre ?plus",
+"TyrePlus",
+[
+"BRB",
+"LBN"
+]
+],
+[
+"^point ?s\\b",
+"Point S",
+[
+"SPM",
+"MLT",
+"NCL",
+"PYF"
+]
+],
+[
+"a klasse",
+"A Klasse",
+[
+"MMR"
+]
+],
+[
+"klinik bateri",
+"Klinik Bateri",
+[
+"BRN"
+]
+],
+[
+"car ?doctor",
+"Car Doctor",
+[
+"MNG"
+]
+],
+[
+"akuma",
+"Akuma",
+[
+"MNG"
+]
+],
+[
+"goldies garage",
+"Goldies Garage",
+[
+"IMN"
+]
+],
+[
+"car clinic",
+"Car Clinic",
+[
+"CYM"
+]
+],
+[
+"muffler world",
+"Muffler World",
+[
+"BHS"
+]
+],
+[
+"bosch car",
+"Bosch Car Service",
+[
+"MAC"
+]
+],
+[
+"total ?energies",
+"Quartz Auto Services",
+[
+"SOM"
+]
+],
+[
+"goodyear autocare",
+"Goodyear Autocare",
+[
+"GHA"
+]
+]
+]
