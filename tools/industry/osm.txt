@@ -524,6 +524,1017 @@ ARG|Revimack Agro|http://revimackagro.com/|D|agri|farm machines
 RUS|Минские трактора|http://minskietraktora.ru/|D|agri|farm machines
 FRA|Vital Concept (Équidéos)|http://equideos.com/|D|agri|farm machines
 GBR|Andrew Smith & Son|http://andrewsmithandson.co.uk/|D|agri|farm machines
+AUT|Gramer KFZ und Landmaschinen|http://gramer.at/|D|agri|farm machines
+DEU|Kimmann Gartentechnik|http://kimmann-gartentechnik.de/|D|agri|farm machines
+DEU|Hefele Landtechnik|http://landtechnik-hefele.de/|D|agri|farm machines
+DEU|Eugen Unkauf|http://unkauf.de/|D|agri|farm machines
+DEU|Bernd Sommer Metall-Technik|http://sommer-metall-technik.de/|D|agri|farm machines
+DEU|Proschwitz & Schröder Baumaschinen GmbH|http://proschwitz-schroeder.de/|D|agri|farm machines
+CHE|Schild AG Landtechnik|http://schildag.ch/|D|agri|farm machines
+DEU|Bühler Technik|http://buehler-technik.de/|D|agri|farm machines
+DEU|ABC Bruns|http://abc-bruns.de/|D|agri|farm machines
+DEU|REBO Landmaschinen GmbH – Bordelum|http://rebo-landmaschinen.de/|D|agri|farm machines
+DEU|Agravis|http://agravis.de/|D|agri|farm machines
+DEU|Land- und Kfz-Technik Möller|http://landundkfztechnik.de/|D|agri|farm machines
+DEU|Schlichting Landmaschinen|http://schlichting-landmaschinen.de/|D|agri|farm machines
+DEU|Schacht Forst- und Gartentechnik|http://schacht-gartentechnik.de/|D|agri|farm machines
+FRA|Roques et Lecoeur Motoculture|http://roquesetlecoeur-motoculture.fr/|D|agri|farm machines
+RUS|Ремонт колхозной техники|https://www.openstreetmap.org/node/1885366726|D|agri|farm machines
+FRA|ETS Ruffenach|http://ruffenach-sa.com/|D|agri|farm machines
+HRV|Colibri|http://obrtnici.info/|D|agri|farm machines
+DEU|Schmahl HaGe Landtechnik GmbH|http://schmahl-hage.de/|D|agri|farm machines
+DEU|Grüssing|https://www.openstreetmap.org/node/2093076015|D|agri|farm machines
+PHL|Pimentel|https://www.openstreetmap.org/node/2147382216|D|agri|farm machines
+IRL|East Bros|https://www.openstreetmap.org/node/2181777001|D|agri|farm machines
+COL|Almacen taller Stihl|https://www.openstreetmap.org/node/2232346221|D|agri|farm machines
+DEU|Unimog Huber GbR|http://unimog-huber.de/|D|agri|farm machines
+BEL|FP Mécanique|http://fp-mecanique.husqvarnadealers.be/|D|agri|farm machines
+DEU|Ph. Roden Nachf. - Landtechnik, Kommunaltechnik, Motorgeräte|http://roden-landtechnik.de/|D|agri|farm machines
+DEU|Kuhn|http://kuhn.greenbase-fachhaendler.de/|D|agri,car|farm machines, vehicle parts
+DEU|Brockschmidt Forst- Garten- & Landtechnik|http://hbfg-info.de/|D|agri|farm machines
+DEU|Haar Kommunal und Gartengeräte|http://haar-kommunal.net/|D|agri|farm machines
+NLD|Impulse Pumps B.V|http://impulsebv.com/|D|agri|farm machines
+NLD|Technigroen|http://technigroen.nl/|D|agri|farm machines
+ITA|Mattedi Snc - Rimorchi Anhänger|http://mattedi-rimorchi.com/|D|agri|farm machines
+NLD|De Kruyf Mechanisatie|http://dekruyf.nl/|D|agri|farm machines
+NLD|Aantjes Goudriaan Machinery|http://aantjesgoudriaan.nl/|D|agri|farm machines
+NLD|Mister Agri|http://misteragri.com/|D|agri|farm machines
+NLD|Groenoord / John Deere dealer|http://groenoordbv.nl/|D|agri|farm machines
+NLD|Holvo|http://holvo.nl/|D|agri|farm machines
+NLD|Gebr. Ezendam|http://ezendam.info/|D|agri|farm machines
+NLD|Geertsema Mechanisatie|http://lmbgeertsema.nl/|D|agri|farm machines
+NLD|Machine Service Rivierenland|http://msrivierenland.com/|D|agri|farm machines
+NLD|Vencotec|http://vencotec.nl/|D|agri|farm machines
+DEU|LVD Bernard Krone|http://krone-agropark.com/|D|agri|farm machines
+DEU|D.O.B. Landtechnik GmbH|http://dob-landtechnik.de/|D|agri|farm machines
+NLD|Broekens Gorredijk|http://broekens.nl/|D|agri|farm machines
+UKR|Сільськогосподарські угіддя|https://www.openstreetmap.org/node/2972193896|D|agri|farm machines
+DEU|Claas Groß Germersleben|http://claas-braunschweig.de/|D|agri|farm machines
+NLD|Verhoeven Mechanisatie|http://verhoevenmechanisatie.nl/|D|agri|farm machines
+NLD|Homburg Holland|http://homburg-holland.com/|D|agri|farm machines
+USA|HOLT CAT Industrial Engine & Generator Irving|http://holtcat.com/|D|agri|farm machines
+USA|Bill's Service Center|https://www.openstreetmap.org/node/3158993556|D|agri|farm machines
+DEU|Landtechnik Eggert Konrad|http://eggert-konrad.de/|D|agri|farm machines
+CHE|Siegrist Landtechnik AG|http://siegrist.landtechnik.ch/|D|agri|farm machines
+DEU|Webers GmbH|http://webers-gmbh.de/|D|agri|farm machines
+DEU|Landmaschinen Linden|http://jan-linden.de/|D|agri|farm machines
+DEU|Albert Egler gmbH|http://egler-lm.de/|D|agri|farm machines
+DEU|Metallbau, Landmaschinen Aßmann|http://assmann-pont.de/|D|agri|farm machines
+DEU|Busch Landtechnik|http://busch.jd-partner.de/|D|agri|farm machines
+UKR|Майстерня інструментів|https://www.openstreetmap.org/node/3466161155|D|agri|farm machines
+NIC|Interagro|https://www.openstreetmap.org/node/3520120811|D|agri|farm machines
+DEU|Doormann+Kopplin Agrartechnologien|http://doormann-kopplin.de/|D|agri|farm machines
+FRA|Méthivier|http://gilbertmethivier.fr/|D|agri|farm machines
+ESP|Imtrac Agrícola|http://imtrac.com/|D|agri|farm machines
+DEU|Penzkofer Landtechnik|http://penzkofer-landtechnik.de/|D|agri|farm machines
+DEU|HCH-Agrarservice GmbH|http://hch-agrarservice.de/|D|agri|farm machines
+AUT|CMC|http://kompostmaschinen.at/|D|agri|farm machines
+DEU|Karl Bach GmbH & Co. Haus der Landtechnik Standort Eiersheim|http://bach-landtechnik.de/|D|agri|farm machines
+DEU|Hauf|http://hauf-immenstadt.de/|D|agri|farm machines
+AUT|Erdbewegung Nadegger|http://nadegger.com/|D|agri|farm machines
+DEU|Steinhage Landtechnik GmbH|http://steinhage-prenzlau.de/|D|agri|farm machines
+GRC|Γεωπονικό Κέντρο Αθηνών|https://www.openstreetmap.org/node/4016999478|D|agri|farm machines
+USA|Lake Norman Small Engine|http://lknsmallengine.com/|D|agri|farm machines
+DEU|Garten- und Landmaschinen|http://freese-gartengeraete.de/|D|agri|farm machines
+DEU|Worch Landtechnik GmbH|http://worch-landtechnik.de/|D|agri|farm machines
+CHL|Maquinaria Agrícola Frutimaq|https://www.openstreetmap.org/node/4234638903|D|agri|farm machines
+DEU|Nagel Landtechnik|http://nagel-landtechnik.de/|D|agri|farm machines
+TWN|興農農產品供應商|https://www.openstreetmap.org/node/4294756869|D|agri|farm machines
+DEU|Dürr Bau- und Landmaschinen|http://duerr-landtechnik.de/|D|agri|farm machines
+LBY|محل معدات زراعية|https://www.openstreetmap.org/node/4309570390|D|agri|farm machines
+ECU|Ferretería Del Artesano|https://www.openstreetmap.org/node/4321587981|D|agri|farm machines
+BEN|Moulin à maïs|https://www.openstreetmap.org/node/4323337209|D|agri|farm machines
+ARM|Agricultural tractor park|https://www.openstreetmap.org/node/4382553791|D|agri|farm machines
+DEU|CLAAS Traktoren Centrum Molbergen|http://molbergen.claas-partner.de/|D|agri|farm machines
+AUT|Schwaighofer Fahrzeug- und Landmaschinenbau GmbH|http://schwaighofer.co.at/|D|agri|farm machines
+ITA|Cmac|http://cmac.it/|D|agri|farm machines
+FRA|Pages Motoculture|http://pages-motoculture.fr/|D|agri|farm machines
+IRN|تعمییر ادوات کشاورزی|https://www.openstreetmap.org/node/4562028293|D|agri|farm machines
+SUR|Doosan|https://www.openstreetmap.org/node/4563523865|D|agri|farm machines
+DEU|Reith Landtechnik|http://reithlandtechnik.jd-partner.de/|D|agri|farm machines
+DEU|Wittrock Landtechnik|http://wittrock-landtechnik.de/|D|agri|farm machines
+DEU|Gartengeräteservice & Mietstation|http://ods-bz.de/|D|agri|farm machines
+DEU|LVB-Steinbrink Filiale Nordheide|http://lvb-steinbrink.de/|D|agri|farm machines
+DEU|DUTZI Agrar Systeme GmbH|http://dutzi.com/|D|agri|farm machines
+DEU|Mollenkopf Land- Forst- und Gartentechnik|http://mollenkopf.info/|D|agri|farm machines
+DEU|Motor & Technik Holtum GmbH|http://mt-holtum.de/|D|agri|farm machines
+DEU|Hans Völk GmbH / Niederlassung Soyen|http://schomavoelk.de/|D|agri|farm machines
+DEU|AMP Landtechnik|http://amp-landtechnik.de/|D|agri|farm machines
+DEU|Raiffeisen Technik Westküste|http://rt-westkueste.de/|D|agri|farm machines, tractors
+AUT|Landtechnik Prossinger|https://www.openstreetmap.org/node/5150856016|D|agri|farm machines
+CHE|DeLaval AG|http://delaval.com/|D|agri|farm machines
+CHL|Lechería|https://www.openstreetmap.org/node/5275684985|D|agri|farm machines
+GBR|Canal Head Garden Machinery|http://chgm.co.uk/|D|agri|farm machines
+AUT|Josef Hirschbichler Landtechnik & Krananlagen|http://krananlagen.at/|D|agri|farm machines
+CIV|Yitwo|https://www.openstreetmap.org/node/5486466653|D|agri|farm machines
+CHE|Hinden AG|http://agri.hinden.com/|D|agri|farm machines
+DEU|Meifort|http://meifort.de/|D|agri|farm machines
+DEU|Tiemann Landtechnik GmbH & Co. KG Rotenburg|http://tiemann-landtechnik.de/|D|agri|farm machines
+FRA|NOVA matériel Agricole|http://nova-groupe.fr/|D|agri|farm machines
+BEL|d'Hoker|http://agrotron.be/|D|agri|farm machines
+DEU|Wolfsperger Landmaschinen|http://wolfsperger-landmaschinen.de/|D|agri|farm machines
+MDA|Agromotor|https://www.openstreetmap.org/node/5610859921|D|agri|farm machines
+SVN|G - servis|https://www.openstreetmap.org/node/5710660159|D|agri|farm machines
+DEU|Schmidt Land- und Kommunaltechnik|http://schmidt-landundkommunaltechnik.de/|D|agri|farm machines
+BLR|Механічная майстэрня службы механіка к/цэха|https://www.openstreetmap.org/node/5772444689|D|agri|farm machines
+BLR|ШІГ Штампа інструментальная гаспадарка|https://www.openstreetmap.org/node/5772444690|D|agri|farm machines
+BLR|ЦКиУ-СГП Участок отгрузки комплектации и ТНП|https://www.openstreetmap.org/node/5789652678|D|agri|farm machines
+CUB|Taller de Tractores|https://www.openstreetmap.org/node/5802575053|D|agri|farm machines
+AUS|Alfs Machinery|http://alfsmachinery.com.au/|D|agri|farm machines
+FRA|Méheust|http://meheust.net/|D|agri|farm machines
+DEU|Hermann Wagener|http://hermann-wagener.de/|D|agri|farm machines
+DEU|Ströbl|http://stroebl-beilngries.de/|D|agri|farm machines
+MLI|Fumure organique yiriwa nogo|https://www.openstreetmap.org/node/6136485095|D|agri|farm machines
+DEU|Schäfer Landtechnik|http://landmaschinen-schaefer.de/|D|agri|farm machines
+NIC|Ragrisa|https://www.openstreetmap.org/node/6185115182|D|agri|farm machines
+PHL|Dam|https://www.openstreetmap.org/node/6213023947|D|agri|farm machines
+LBY|SABA Company for Agricultural Equipment|https://www.openstreetmap.org/node/6299254690|D|agri|farm machines
+CHL|Anasac|https://www.openstreetmap.org/node/6309105685|D|agri|farm machines
+DEU|Kotschenreuther Forst- & Landtechnik|http://kotschenreuther.eu/|D|agri|farm machines
+FRA|Laty Machines Agricoles|http://materiel-agricole-jardin.com/|D|agri|farm machines
+DEU|Bischof Motors|http://bischofmotors.de/|D|agri|farm machines
+FRA|Mécagri|http://mecagri38.com/|D|agri|farm machines
+SEN|Éléphant vert Sénégal|https://www.openstreetmap.org/node/6609825145|D|agri|farm machines
+DEU|Jenne Landmaschinen GmbH|http://jenne-landmaschinen.de/|D|agri|farm machines
+DEU|Aldag|http://aldag-hamersen.de/|D|agri|farm machines
+UKR|Тракторний стан|https://www.openstreetmap.org/node/6690841300|D|agri|farm machines
+DEU|Brechtel Spezialfahrzeugbau|http://brechtel.de/|D|agri|farm machines
+DEU|Rottenegger Land- und Gartentechnik|http://rottenegger-bobingen.de/|D|agri|farm machines
+DEU|Steinbeißer Landtechnik|http://landtechnik-steinbeisser.de/|D|agri|farm machines
+PRT|Zursigma|http://zursigma.com/|D|agri|farm machines
+NLD|L.M.B. Vorden|http://lmbvorden.nl/|D|agri|farm machines
+NLD|Mechanisatie Lochem BV|http://mechanisatielochem.nl/|D|agri|farm machines
+FRA|Thiémé|http://thieme-agri.com/|D|agri|farm machines
+ECU|Tecnoscape Cumbaya|https://www.openstreetmap.org/node/6867488500|D|agri|farm machines
+KEN|Meru Show Ground|https://www.openstreetmap.org/node/6882011865|D|agri|farm machines
+DEU|Michalek GmbH|http://michalek-wv.de/|D|agri|farm machines
+SDN|تنقور الزراعية|https://www.openstreetmap.org/node/6959739640|D|agri|farm machines
+TWN|農具店|https://www.openstreetmap.org/node/6992727943|D|agri|farm machines
+DEU|Meels GmbH & Co. Fahrzeugbau und Computertechnik Vertriebs KG|http://meels.de/|D|agri|farm machines
+DEU|Bau- und Landmaschinenservice Kemmerer GmbH|http://baumaschinen-kemmerer.com/|D|agri|farm machines
+FRA|Meca'Mick|http://mecamick.fr/|D|agri|farm machines
+USA|First Products|http://1stproducts.com/|D|agri|farm machines
+DEU|Landtechnik Reiter Spenglerei|http://landtechnik-reiter.de/|D|agri|farm machines
+SAU|مؤسسة الرشيد الزراعية|https://www.openstreetmap.org/node/7149270948|D|agri|farm machines
+DNK|PK Engineers|http://pke-group.de/|D|agri|farm machines
+UKR|Akyurek|https://www.openstreetmap.org/node/7183924034|D|agri|farm machines
+FRA|Ducharne Agridiffusion|http://ducharne.fr/|D|agri|farm machines
+FRA|Sovetrag|http://sovetrag.fr/|D|agri|farm machines
+DEU|Forst- und Gartengeräte Fa. Michael Köhler|http://haendler.husqvarna.com/|D|agri|farm machines
+DEU|M. Wetzel GmbH|http://landmaschinen-wetzel.de/|D|agri|farm machines
+DEU|Humbert - Land-und Baumaschinen|http://humbert-landtechnik.de/|D|agri|farm machines
+XKX|Agrokultura|https://www.openstreetmap.org/node/7340280484|D|agri|farm machines
+XKX|Shehu-A|https://www.openstreetmap.org/node/7340336057|D|agri|farm machines
+IRN|مکانیک|https://www.openstreetmap.org/node/7341057580|D|agri|farm machines
+DEU|ProHaDi|http://prohadi.de/|D|agri|farm machines
+USA|Erb & Henry Equipment|http://erbhenry.com/|D|agri|farm machines
+LUX|Briggs & Stratton Kleis|https://www.openstreetmap.org/node/7443316722|D|agri|farm machines
+DEU|Landtechnik Oppenborn|http://landopp.de/|D|agri|farm machines
+DEU|Manfred Bonn Landtechnik|http://bonn-landtechnik.de/|D|agri|farm machines
+CUB|Taller de Maquinarias|https://www.openstreetmap.org/node/7489285106|D|agri|farm machines
+USA|Nutrien Ag Solutions|http://nutrienagsolutions.com/|D|agri|farm machines
+FRA|Doal Rectification|http://doalrectification.fr/|D|agri|farm machines
+FRA|Pialot Motoculture|http://pialotmotoculture.fr/|D|agri|farm machines
+KEN|Metro Water Services Ltd|https://www.openstreetmap.org/node/7553576213|D|agri|farm machines
+CHL|Master Wladi|https://www.openstreetmap.org/node/7555403735|D|agri|farm machines
+FRA|Noble S.A|http://noble.fr/|D|agri|farm machines
+DNK|CS Maskinservice & Diamantskæring|http://21703655.dk/|D|agri|farm machines
+POL|HBT|http://hbt.com.pl/|D|agri|farm machines
+SRB|Poljocentar|https://www.openstreetmap.org/node/7713246743|D|agri|farm machines
+YEM|مركز ناصر للتجارة|https://www.openstreetmap.org/node/7730331212|D|agri|farm machines
+FIN|Suokone|http://suokone.com/|D|agri|farm machines
+FRA|pm-pro - concessionnaire john deere|http://pm-pro.fr/|D|agri|farm machines
+RUS|АгроСервисЗапчасть|https://www.openstreetmap.org/node/7775120854|D|agri|farm machines
+GHA|Department of Agriculture|https://www.openstreetmap.org/node/7779567739|D|agri|farm machines
+FIN|Valtra Traktorit Ylivieska|https://www.openstreetmap.org/node/7792300473|D|agri|farm machines
+DNK|Stallex|http://stallex.dk/|D|agri|farm machines
+FIN|Agrihuolto|https://www.openstreetmap.org/node/7807609016|D|agri|farm machines
+BOL|Omasuyos|https://www.openstreetmap.org/node/7828382529|D|agri|farm machines
+DEU|Josef Karg Landtechnik & Motorgeräte|http://karg-landtechnik.de/|D|agri|farm machines
+ITA|Landmaschinen Gruber|http://gruberlandmaschinen.com/|D|agri|farm machines
+FRO|Bil- & Maskinverkstaðið|https://www.openstreetmap.org/node/7857230617|D|agri|farm machines
+FRA|Équip'Jardin|http://concessions.equipjardin.com/|D|agri|farm machines
+BGR|Пепо Ремонт|https://www.openstreetmap.org/node/7887139444|D|agri|farm machines
+CHE|Sennhauser Rasenmäher|http://sennhauserrasenmaeher.ch/|D|agri|farm machines
+DEU|Franz Heift Landtechnik|http://heift-landtechnik.de/|D|agri|farm machines
+DEU|Newtec Rusbend|http://newtec.info/|D|agri|farm machines
+BLR|Фиксик-сервис|https://www.openstreetmap.org/node/7988053830|D|agri|farm machines
+DEU|Holger Lampe Landtechnik GmbH & Co. KG|http://landtechnik-lampe.de/|D|agri|farm machines
+ITA|Karl Illmer Landmaschinen|http://illmer.it/|D|agri|farm machines
+ITA|Huppenkothen Baumaschinen|http://huppenkothen.com/|D|agri|farm machines
+AUT|Landmaschinen Rettenbacher|http://rettmich.at/|D|agri|farm machines
+ITA|Steiner|http://sprayers.bz/|D|agri|farm machines
+CHE|Gebrüder Berwert|http://berwertlandmaschinen.ch/|D|agri|farm machines
+IRN|مکانیکی اصغر|https://www.openstreetmap.org/node/8140066995|D|agri|farm machines
+FIN|Konehuolto Lasse Salmela|http://konehuoltosalmela.com/|D|agri|farm machines
+DEU|Raiffeisen Technik Nord West GmbH|http://technik-nordwest.de/|D|agri|farm machines
+IRN|الکتروموتور ، سیم پیچی انواع الکتروموتور های صنعتی کشاورزی|https://www.openstreetmap.org/node/8261074236|D|agri|farm machines
+UGA|Yatts Engineering Company Limited|https://www.openstreetmap.org/node/8268192313|D|agri|farm machines
+AUT|Maschinenring Innsbruck-Land|http://maschinenring.at/|D|agri|farm machines
+AUT|Steyr Center Kilb|http://steyr-noewest.at/|D|agri|farm machines
+FRA|Gaubert Bretin|http://gaubertbretin.fr/|D|agri|farm machines
+DEU|Tec Profi|http://tec-profi.de/|D|agri|farm machines
+USA|Al's Excavation LLC|http://als-excavation.com/|D|agri|farm machines
+FRA|Mortier Censerey|http://groupemortier.com/|D|agri|farm machines
+DEU|Baarck Landtechnik|http://baarck-technik.de/|D|agri|farm machines
+DEU|Pausch Land- und Gartentechnik|http://oeffnungszeitenbuch.de/|D|agri|farm machines
+DEU|H. Bremer Rührwerke für die Landwirtschaft und Brunnenbau GmbH|http://bremer-gmbh.com/|D|agri|farm machines
+DEU|Forst- & Gartengeräte Hommel|http://hommel-gartengeraete.de/|D|agri|farm machines
+CHL|Taller Mecánico La Orilla|https://www.openstreetmap.org/node/8441944904|D|agri|farm machines
+XKX|Agro Duhani|https://www.openstreetmap.org/node/8462546030|D|agri|farm machines
+DEU|Fehrenbach Forst- und Gartengeräte|http://fehrenbach-forsttechnik.de/|D|agri|farm machines
+DEU|Land- und Baumaschinenservice|http://dickmann-landtechnik.de/|D|agri|farm machines
+DEU|Agrartechnik Meyer|http://meyer-agrartechnik.de/|D|agri|farm machines
+USA|Bagley Landscaping|http://bagleylandscape.com/|D|agri|farm machines
+DEU|Rückert Landtechnik|http://rueckert-dottenheim.de/|D|agri|farm machines
+FRA|Michel Poids Lourds|http://micheldemo.com/|D|agri|farm machines
+CHE|Uetz und Söhne GmbH|http://uetz-soehne.ch/|D|agri|farm machines
+LKA|Lathe Workshop|https://www.openstreetmap.org/node/8601034389|D|agri|farm machines
+NER|Onaha|https://www.openstreetmap.org/node/8625337822|D|agri|farm machines
+DEU|BRIOL Maschinenbau GmbH|http://briol.de/|D|agri|farm machines
+DNK|Volsager Mini Teknik|http://volsagerminiteknik.dk/|D|agri|farm machines
+UKR|Амако|http://amacoint.com/|D|agri|farm machines
+UKR|ТОВ "алс Вест|http://alswest.com.ua/|D|agri|farm machines
+CHE|Peter Brack|http://peterbrack.ch/|D|agri|farm machines
+DEU|CLAAS Thüringen. 4|http://claas-thueringen.de/|D|agri|farm machines
+DEU|Traktor & mehr GmbH|http://traktorundmehr.de/|D|agri|farm machines
+USA|Agricultural Mechanics Center|http://bristolaggie.org/|D|agri|farm machines
+DEU|Bachmeier Melktechnik|http://klima-kaelte-bachmeier.de/|D|agri|farm machines
+BGR|Кантар|https://www.openstreetmap.org/node/8829118523|D|agri|farm machines
+ITA|Lanza Volpe Calogero|http://lanza-volpe-calogero.business.site/|D|agri|farm machines
+RUS|Агроснаб19|http://agrosnab19.ru/|D|agri|farm machines
+AUT|Willingshofer|http://willingshofer.com/|D|agri|farm machines
+DEU|Zickler GmbH|http://zickler-gmbh.de/|D|agri|farm machines
+PNG|UMW Niugini|http://umw.com.pg/|D|agri|farm machines
+FRA|Aima Sèvre et Maine|http://aima-groupe.fr/|D|agri|farm machines
+DEU|Motorgeräte Forst Garten|http://mfg-motorgeraete.de/|D|agri|farm machines
+DEU|Gruber Agrartechnik|http://gruber-agrartechnik.de/|D|agri|farm machines
+DEU|Trautwein GmbH|http://trautwein.gmbh/|D|agri|farm machines
+DEU|Rolf Mulz|http://mulz.de/|D|agri|farm machines
+CHE|Crettenand Machines Agricoles|http://crettenand-vs.ch/|D|agri|farm machines
+DEU|Seibert Gerätebau GmbH|http://rebenbindegeraet.de/|D|agri|farm machines
+DEU|Deppe|http://deppe-stuecker.de/|D|agri|farm machines
+DEU|Land- & Gartentechnik Tietz|http://tietz-gartentechnik.de/|D|agri|farm machines
+MEX|Taller Roisa Rodríguez y Ordóñez|https://www.openstreetmap.org/node/9159503071|D|agri|farm machines
+DEU|Lely|http://lely.com/|D|agri|farm machines
+FRA|Martin|http://martin-agri-motoculture.fr/|D|agri|farm machines
+NIC|Agrototal|https://www.openstreetmap.org/node/9243942368|D|agri|farm machines
+DEU|Landtechnik Rainer Kußmann|http://landtechnik-kussmann.de/|D|agri|farm machines
+IRN|مکانیکی رضا|https://www.openstreetmap.org/node/9307943123|D|agri|farm machines
+IRN|جلو بندی سید|https://www.openstreetmap.org/node/9307943126|D|agri|farm machines
+IRN|باطری عدالت|https://www.openstreetmap.org/node/9307956403|D|agri|farm machines
+IRN|برق و نقاشی خودرو بخش آبادی|https://www.openstreetmap.org/node/9307957494|D|agri|farm machines
+IRN|باطری اطمینان|https://www.openstreetmap.org/node/9307957502|D|agri|farm machines
+IRN|جلوبندی سازی سعید|https://www.openstreetmap.org/node/9307995889|D|agri|farm machines
+IRN|لوازم یدکی جعفر آبادی|https://www.openstreetmap.org/node/9307995890|D|agri|farm machines
+IRN|باطری سامقانی|https://www.openstreetmap.org/node/9307995891|D|agri|farm machines
+IRN|لوازم یدکی موتور سیکلت محمدی|https://www.openstreetmap.org/node/9307995900|D|agri|farm machines
+IRN|لوازم یدکی برادران زورآبادی|https://www.openstreetmap.org/node/9308026917|D|agri|farm machines
+IRN|تعمیرگاه مرسدس|https://www.openstreetmap.org/node/9308086853|D|agri|farm machines
+IRN|لوازم یدکی علی|https://www.openstreetmap.org/node/9308800182|D|agri,car|farm machines, vehicle parts
+IRN|تعمیرگاه مهدی|https://www.openstreetmap.org/node/9308800183|D|agri|farm machines
+IRN|لوازم یدکی صالح|https://www.openstreetmap.org/node/9308800184|D|agri|farm machines
+IRN|تعمیرگاه تخصصی مرسدس|https://www.openstreetmap.org/node/9308800185|D|agri|farm machines
+IRN|باتری سازی نرقانی|https://www.openstreetmap.org/node/9308800188|D|agri|farm machines
+IRN|جلوبندی سازی وحید|https://www.openstreetmap.org/node/9308800190|D|agri|farm machines
+IRN|تعمیر گاه CNG|https://www.openstreetmap.org/node/9308800191|D|agri|farm machines
+IRN|اتو سرویس قائم|https://www.openstreetmap.org/node/9308846673|D|agri|farm machines
+IRN|تعمیرگاه تخصصی کاظم|https://www.openstreetmap.org/node/9308846674|D|agri|farm machines
+DEU|Erich Rau|http://erich-rau.de/|D|agri|farm machines
+ESP|Maquinaria Agrícola Horpiso|http://horpiso.com/|D|agri|farm machines
+ARG|Villa María Repuestos SRL|http://villamariarepuestos.com.ar/|D|agri|farm machines
+SVN|AVTOELEKTRIKA Saražin Darko, s.p|https://www.openstreetmap.org/node/9339798566|D|agri|farm machines
+USA|Front Range Kubota, Inc|http://frontrangekubota.com/|D|agri|farm machines
+CAN|Machinerie CH - Nicolet|http://terapro.ca/|D|agri|farm machines
+ITA|Marco Zambrelli Autoriparazioni|http://officinazambrellimarco.it/|D|agri|farm machines
+TZA|Camartec|https://www.openstreetmap.org/node/9566706390|D|agri|farm machines
+USA|W.H. Preuss Sons Inc|http://whpreuss.com/|D|agri|farm machines
+PRT|Amílcar Gonçalves|http://amilcargoncalves.pt/|D|agri|farm machines
+CHE|Garage Willy Berger|http://willyberger.ch/|D|agri|farm machines
+FRA|Equip Agri|http://equipagri38.com/|D|agri|farm machines
+TUR|Kütahya Mürpa NEW Holland Bayi̇|http://murpapazarlama.com.tr/|D|agri|farm machines
+CHE|G. Sonderegger AG|http://sonderegger-motorgeraete.ch/|D|agri|farm machines
+GBR|Campbell Agri Eng|http://campbellagri.com/|D|agri|farm machines
+AUT|Deimel KFZ-Technik|http://deimel-kfz.at/|D|agri|farm machines
+DEU|Gerstle Landtechnik e.K|http://gerstle-sulzberg.de/|D|agri|farm machines
+DEU|Staiger Maschinen|http://staiger-maschinen.de/|D|agri|farm machines
+CHE|Mäder AG|http://maeder-ag.ch/|D|agri|farm machines
+DEU|Holzinger Landmaschinen|http://holzinger-landmaschinen.de/|D|agri|farm machines
+CUB|Centro de Mecanización Agropecuaria|https://www.openstreetmap.org/node/9775670458|D|agri|farm machines
+DEU|Maschmann Landmaschinen|http://maschmann-landmaschinen.de/|D|agri|farm machines
+NPL|ACE Tractors Genuine Parts|https://www.openstreetmap.org/node/9803783315|D|agri|farm machines
+NPL|Sunil Tractors|https://www.openstreetmap.org/node/9803807119|D|agri|farm machines
+NPL|Krishi Engineering Udhyog|https://www.openstreetmap.org/node/9804007900|D|agri|farm machines
+NPL|Raj Tractor Parts|https://www.openstreetmap.org/node/9805555412|D|agri|farm machines
+NPL|Ashoka Krishi Traders|https://www.openstreetmap.org/node/9806016387|D|agri|farm machines
+NPL|Bishal Machinery Stores|https://www.openstreetmap.org/node/9806442924|D|agri|farm machines
+NPL|Chhatra Dev Tools & machinery|https://www.openstreetmap.org/node/9806442925|D|agri|farm machines
+NPL|SIddhi Machinery Store|https://www.openstreetmap.org/node/9806442972|D|agri|farm machines
+NPL|Siddhartha Machinery House|https://www.openstreetmap.org/node/9806629745|D|agri|farm machines
+NPL|Sonalika Krishi Pharma Pvt. Ltd|https://www.openstreetmap.org/node/9807358285|D|agri|farm machines
+NPL|Rijal Trading Tractor Parts|https://www.openstreetmap.org/node/9808206760|D|agri|farm machines
+NPL|Tejbhakta International P. Ltd|https://www.openstreetmap.org/node/9808317008|D|agri|farm machines
+NPL|Nepal Tractors|https://www.openstreetmap.org/node/9808378936|D|agri|farm machines
+NPL|Hemant Tractors|https://www.openstreetmap.org/node/9808378954|D|agri,car|farm machines, vehicle parts
+NPL|Phase International Bhairahawa|https://www.openstreetmap.org/node/9808568301|D|agri|farm machines
+NPL|Bishwa Mitra Aashram Krishi Yantra Suppliers|https://www.openstreetmap.org/node/9808568305|D|agri|farm machines
+NPL|Rachana Enterprises|https://www.openstreetmap.org/node/9808568313|D|agri|farm machines
+BGD|Dewan works|https://www.openstreetmap.org/node/9810599806|D|agri|farm machines
+FRA|Motoculture landaise|http://motoculture-landaise40.fr/|D|agri|farm machines
+BEL|Firma Thomas|http://firmathomas.be/|D|agri|farm machines
+HND|Grupo AgroLibano|https://www.openstreetmap.org/node/9867203502|D|agri|farm machines
+FRA|Le Loulay AMB|http://leloulay-amb.fr/|D|agri|farm machines
+BGR|Galfarm OOD|https://www.openstreetmap.org/node/9886120671|D|agri|farm machines
+PER|John Deere|https://www.openstreetmap.org/node/9894225703|D|agri|farm machines
+DEU|Avant Tecno Deutschland Gmbh|http://avanttecno.com/|D|agri|farm machines
+MEX|Maquinaria Agricola Zolorzano|https://www.openstreetmap.org/node/9945728042|D|agri|farm machines
+MEX|Motortech|https://www.openstreetmap.org/node/9945845631|D|agri|farm machines
+IRL|Matty Reilly|https://www.openstreetmap.org/node/9947333850|D|agri|farm machines
+MEX|Servicio Mecanico López|https://www.openstreetmap.org/node/9949773924|D|agri|farm machines
+MEX|Electrico Automotriz|https://www.openstreetmap.org/node/9949777201|D|agri|farm machines
+DEU|Hammerschmitt Motorgeräte|http://fachhandel.stihl.de/|D|agri|farm machines
+FRA|Côtière Motoculture|http://cotiere-motoculture.fr/|D|agri|farm machines
+CAN|Stewart's Equipment - Stayner|http://stewartsequip.com/|D|agri|farm machines
+FRA|Espace Motoculture 38|http://espacemotoculture38.fr/|D|agri|farm machines
+DEU|WA Wolfgang Auell|http://auell.eu/|D|agri|farm machines
+MDA|Magazin de tehnică agricolă „Dimilin-S”|https://www.openstreetmap.org/node/10053143230|D|agri|farm machines
+DEU|Franz Eisele u. Söhne GmbH & Co. KG|http://eisele.de/|D|agri|farm machines
+FRA|GDM motoculture|http://gdmotoculture.fr/|D|agri|farm machines
+BOL|mecanico de motos|https://www.openstreetmap.org/node/10077678746|D|agri|farm machines
+TZA|Kabugama Company Limited|https://www.openstreetmap.org/node/10111039933|D|agri|farm machines
+DEU|WENK Motorland|http://wenk-reisbach.com/|D|agri|farm machines
+USA|Mobile Mower Repair|http://onsitemowerrepairs.com/|D|agri|farm machines
+FRA|Ternois Moteurs Loisirs|http://ternois-moteurs-loisirs.fr/|D|agri|farm machines
+AUS|Roger Moore Pty Ltd|http://rogermoorewarialda.com/|D|agri|farm machines
+LBY|معدات زراعية|https://www.openstreetmap.org/node/10171255510|D|agri|farm machines
+TZA|New Holland|https://www.openstreetmap.org/node/10173812632|D|agri|farm machines
+FIN|Konekeskus Mikola|http://konekeskusmikola.fi/|D|agri|farm machines
+PRT|Urmi - Unidade de Reparações de Máquinas Industriais, S.A|http://urmi.pt/|D|agri|farm machines
+CHE|Felix Eberhard|http://felix-eberhard.ch/|D|agri|farm machines
+DEU|Palandt Landmaschinen|http://palandt-landmaschinen.de/|D|agri|farm machines
+BIH|Agroglamox|https://www.openstreetmap.org/node/10264425793|D|agri|farm machines
+SYR|Abbar Trading|https://www.openstreetmap.org/node/10294446233|D|agri|farm machines
+DEU|LTW|http://ltwgmbh.de/|D|agri|farm machines
+GBR|Oakleaf Garden & Estate Machinery|http://oakleafgardenmachinery.co.uk/|D|agri|farm machines
+DEU|Nagel Landmaschinen GmbH|http://nagel-landmaschinen.de/|D|agri|farm machines
+DEU|Werner Kamper|http://kamper-landtechnik.de/|D|agri|farm machines
+BEL|Hyundai HMB|http://hyundai-hmb.be/|D|agri|farm machines
+GHA|Farmer's Friend|https://www.openstreetmap.org/node/10608607314|D|agri|farm machines
+AUT|Hochkofler GmbH|http://hochkofler.at/|D|agri|farm machines
+DEU|Roland Ring Baumaschinen Service|http://bms-ring.de/|D|agri|farm machines
+DEU|Stenglein GmbH|http://stenglein-landtechnik.de/|D|agri|farm machines
+DEU|Garten- & Forsttechnik GmbH Sven Buckow|http://gfb-buckow.de/|D|agri|farm machines
+USA|Lake Country Small Engine Repair|http://lakecountrymarina.com/|D|agri|farm machines
+FRA|DS Motoculture 27|http://dsmotoculture27.business.site/|D|agri|farm machines
+DEU|Nates GmbH|http://nates.de/|D|agri|farm machines
+BGD|Milon Machineries Store|https://www.openstreetmap.org/node/10718516190|D|agri|farm machines
+BGD|M/S Ma Machineries & Hardware|https://www.openstreetmap.org/node/10718530228|D|agri|farm machines
+FIN|Sopimushuolto Juha Eeva|http://sophuolto.net/|D|agri|farm machines
+USA|Sam's Tree Services|http://sams-treeservice.com/|D|agri|farm machines
+UGA|Vqex machinery|https://www.openstreetmap.org/node/10789696606|D|agri|farm machines
+IRQ|قسم بحوث تكريت|https://www.openstreetmap.org/node/10805328957|D|agri|farm machines
+IRN|خرید و فروش موتورآلات حسینی اصل|https://www.openstreetmap.org/node/10813891223|D|agri|farm machines
+IRQ|kshtukali safin|https://www.openstreetmap.org/node/10840499800|D|agri|farm machines
+USA|Allegiance Ag and Turf, LLC|http://allegianceag.farm/|D|agri|farm machines
+RWA|Agricultural|https://www.openstreetmap.org/node/10852877963|D|agri|farm machines
+DEU|Mengel u. Sohn GbR|http://mengel-landtechnik.de/|D|agri|farm machines
+FIN|Suupohjan Konehuolto|http://suupohjankonehuolto.fi/|D|agri|farm machines
+COL|Laboratorio mecanización agrícola|https://www.openstreetmap.org/node/10877071248|D|agri|farm machines
+AUT|Prinz Landtechnik|http://prinz-landtechnik.at/|D|agri|farm machines
+DEU|Geratech Landmaschinen GmbH|http://geratech.de/|D|agri|farm machines
+KEN|Ausdquest farmy|https://www.openstreetmap.org/node/10941417795|D|agri|farm machines
+KEN|Ago venture|https://www.openstreetmap.org/node/10941467142|D|agri|farm machines
+DEU|Landmaschinen Breit|http://landmaschinen-breit.de/|D|agri|farm machines
+USA|Capital Repair Services|http://capitalrepairservices.com/|D|agri|farm machines
+GBR|The Double A Trading Company|http://doublea.co.uk/|D|agri|farm machines
+GBR|Meldrums|http://meldrums.co.uk/|D|agri|farm machines
+GBR|Agricar Cupar|http://agricar.co.uk/|D|agri|farm machines
+DEU|Alfred Sebald oHG|http://sebald-landmaschinen.de/|D|agri|farm machines
+FIN|Agrihuolto Pitkänen|http://agrihuoltopitkanen.fi/|D|agri|farm machines
+IND|Ram Brothers Industries|https://www.openstreetmap.org/node/11047932754|D|agri|farm machines
+DEU|Wieland Landtechnik|http://wieland-eberstadt.de/|D|agri|farm machines
+CHE|Elmer Maschinen + Geräte GmbH|http://elmerservice.ch/|D|agri|farm machines
+DEU|Büsch Hebe- & Ladetechnik|http://buesch-hebe-ladetechnik.de/|D|agri|farm machines
+NGA|Alhaji mai lambus farm|https://www.openstreetmap.org/node/11107353280|D|agri|farm machines
+BOL|RiegoTEC|https://www.openstreetmap.org/node/11112538077|D|agri|farm machines
+CHE|Proxilia GmbH|http://proxilia.ch/|D|agri|farm machines
+USA|Kubota Rental|http://southalabamakubota.com/|D|agri|farm machines
+BGD|M/S MOSTAFA TRADING, Sonaichhari, Salimpur, Salimpur Union, Chattogram|https://www.openstreetmap.org/node/11140996965|D|agri|farm machines
+FRA|ITT Vimo (Concession New Holland)|http://vimo.itt1878.fr/|D|agri|farm machines
+BEL|Gs-Mat Sa|http://gs-mat.be/|D|agri|farm machines
+VNM|Dịch vụ Cơ điện Thế Đông|https://www.openstreetmap.org/node/11159386703|D|agri|farm machines
+DZA|Batterio|https://www.openstreetmap.org/node/11188698131|D|agri|farm machines
+BGD|ডেজার হাউজ, Machine construction|https://www.openstreetmap.org/node/11201549251|D|agri|farm machines
+DEU|VMI Group|http://vmi-group.com/|D|agri|farm machines
+SRB|AgroMoto|https://www.openstreetmap.org/node/11229162730|D|agri|farm machines
+FRA|David Motoculture|http://chaillesmotoculture.fr/|D|agri|farm machines
+RUS|Ремонт бензоинструментов, садовой техники, снегоуборочной техники|https://www.openstreetmap.org/node/11248597821|D|agri|farm machines
+MAR|Agri Moto|https://www.openstreetmap.org/node/11283950119|D|agri|farm machines
+SLV|Taller y Lubricantes "lubricars|https://www.openstreetmap.org/node/11308753031|D|agri|farm machines
+BGD|Shipping equipment industry|https://www.openstreetmap.org/node/11361278736|D|agri|farm machines
+DEU|Landw. Lohnunternehmen Bernhard Hollenbeck|http://lu-hollenbeck.de/|D|agri|farm machines
+IRN|لوازم يدكي تراكتور افضلي|https://www.openstreetmap.org/node/11371024548|D|agri|farm machines
+BOL|Mecánico AutomotrizAUTOTEZ|https://www.openstreetmap.org/node/11395030804|D|agri|farm machines
+AUT|Jungwirth Metallbau - Landtechnik GmbH|http://metallbau-jungwirth.at/|D|agri|farm machines
+BGD|Modon engineering workshops, M. A Aziz Rd, Chattogram|https://www.openstreetmap.org/node/11430380107|D|agri|farm machines
+ESP|Amosur|http://amosur.es/|D|agri|farm machines
+DEU|Lohnbetrieb Kläranlagenbau Haak|http://haak-lohnbetrieb.de/|D|agri|farm machines
+DEU|Landtechnik Neumann|http://neumann-landtechnik.de/|D|agri|farm machines
+AUT|Land- & Forsttechnik Gutmann Gregor e.U|http://hydraulik-gutmann.at/|D|agri|farm machines
+DEU|Landtechnik Hellmanns GmbH|http://landtechnik-hellmanns.de/|D|agri|farm machines
+ITA|Rudy's Landmaschinenservice|http://rudyslandmaschinen.com/|D|agri|farm machines
+MDA|EstAgroTeh|https://www.openstreetmap.org/node/11563502717|D|agri|farm machines
+MDA|AgroMotorPremium|https://www.openstreetmap.org/node/11563904548|D|agri|farm machines
+ESP|Agrimar|http://agrimar.net/|D|agri|farm machines
+AUT|Glack Landtechnik|http://glack.at/|D|agri|farm machines
+DNK|Slots Servicecenter|http://slotsservicecenter.dk/|D|agri|farm machines
+NOR|Mogard traktorservice|https://www.openstreetmap.org/node/11731607937|D|agri|farm machines
+DNK|PEMA Teknik|http://pema.dk/|D|agri|farm machines
+BGD|Bangladesh Agricultural Development Centre, CDA Avenue, Chattogram|https://www.openstreetmap.org/node/11768121019|D|agri|farm machines
+DEU|Rinckhoff Landtechnik GbR|http://rinckhoff-landtechnik.de/|D|agri|farm machines
+IRL|Murphy's Motors Ltd|https://www.openstreetmap.org/node/11780198542|D|agri|farm machines
+USA|Tractor & Equipment Company|http://tec1943.com/|D|agri|farm machines
+IRL|Cavan Agri Machinery|https://www.openstreetmap.org/node/11805016850|D|agri|farm machines
+PER|Mecanico de motos torito|https://www.openstreetmap.org/node/11813708065|D|agri|farm machines
+CHE|Titan Service SA|http://titan-service.ch/|D|agri|farm machines
+GRC|Αφοί Εμμανουηλίδη|https://www.openstreetmap.org/node/11827252608|D|agri|farm machines
+CHE|Lauber Machines Agricoles|http://lauber-agri.ch/|D|agri|farm machines
+DNK|Hans Holm Maskinforretning|http://hansholm.dk/|D|agri|farm machines
+DEU|Heinrich Moerschen GmbH|http://moerschen.de/|D|agri|farm machines
+MEX|Mecánico AUTOMOTOR|https://www.openstreetmap.org/node/11885082033|D|agri|farm machines
+MEX|Vulcanizadora|https://www.openstreetmap.org/node/11885082034|D|agri|farm machines
+PRY|Agrisur SA|https://www.openstreetmap.org/node/11905106983|D|agri|farm machines
+PRY|Kurosu & Cia. S.A|https://www.openstreetmap.org/node/11905294522|D|agri|farm machines
+PRT|MecGreen|http://mec.green/|D|agri|farm machines
+LTU|Agrotekma|http://agrotekma.lt/|D|agri|farm machines
+MMR|စက်မှုလယ်ယာရုံး|https://www.openstreetmap.org/node/11941684004|D|agri|farm machines
+NGA|Osun State Agricultural Development Programme|https://www.openstreetmap.org/node/11944678277|D|agri|farm machines
+DEU|Werkstatt Land- Bau- und Forsttechnik|http://lorenz-steinhard.de/|D|agri|farm machines
+DEU|Happach Ulrich Landtechnik|http://happach-landtechnik.de/|D|agri|farm machines
+BGD|Abu said engineering work shop|https://www.openstreetmap.org/node/11966326395|D|agri|farm machines
+PHL|RC Lagula Agri Machineries|https://www.openstreetmap.org/node/11993388573|D|agri|farm machines
+IRL|Breens Ennis|https://www.openstreetmap.org/node/12046147843|D|agri|farm machines
+DNK|ADM maskinfabrik|http://admaskinfabrik.dk/|D|agri|farm machines
+ECU|Diseño y Constrccíon Industrial|https://www.openstreetmap.org/node/12064728379|D|agri|farm machines
+ECU|Taller Mecánico|https://www.openstreetmap.org/node/12066482741|D|agri|farm machines
+FRA|Motoculture Lorguaise|http://motoculture-lorguaise.com/|D|agri|farm machines
+CHE|Gujer Landmaschinen AG|http://gujerland.com/|D|agri|farm machines
+DEU|Dreymann|http://dreymann-motorgeraete.de/|D|agri|farm machines
+IRN|نوین صنعت کلاله|https://www.openstreetmap.org/node/12093091818|D|agri|farm machines
+DEU|Baier Gabelstapler GmbH|http://baier-gabelstapler.de/|D|agri|farm machines
+POL|Rol-brat|http://rol-brat.pl/|D|agri|farm machines
+IRL|O'Donovan Agri Group|https://www.openstreetmap.org/node/12141468897|D|agri|farm machines
+ITA|Calgaro Lucio - Riparazione Macchine Movimento Terra|http://calgarolucio.it/|D|agri|farm machines
+IRN|تعمیرگاه موتورآلات کشاورزی مقدم|https://www.openstreetmap.org/node/12170469796|D|agri|farm machines
+PER|Mecanico|https://www.openstreetmap.org/node/12179502059|D|agri|farm machines
+PHL|EJ Agri Trading|https://www.openstreetmap.org/node/12188238347|D|agri|farm machines
+PHL|Carol's Agri Supply and Grains|https://www.openstreetmap.org/node/12188255007|D|agri|farm machines
+BGD|The Metal (Pvt.) Limited, Agricultural service|https://www.openstreetmap.org/node/12208769177|D|agri|farm machines
+CHE|Wartmann AG|http://wartmanngarten.ch/|D|agri|farm machines
+DEU|Mecklenburger Landtechnik GmbH Reddelich|http://mecklenburger-lt.de/|D|agri|farm machines
+CHE|Mechaniker Moser|http://mechanikermoser.ch/|D|agri|farm machines
+DEU|Landtechnik Kern|http://landtechnik-kern.de/|D|agri|farm machines
+IRN|ماشین سازی بهاران|http://baharan-machine.ir/|D|agri|farm machines
+ECU|Servicio de torno y cepillado|https://www.openstreetmap.org/node/12277681537|D|agri|farm machines
+DEU|Manz Landtechnik|http://manz-landtechnik.kubotahaendler.de/|D|agri|farm machines
+FRA|Depussay|http://depussay.com/|D|agri|farm machines
+CAN|Équipements Agricoles G.Lynch & Fils Inc|http://equipementslynch.com/|D|agri|farm machines
+BGD|Fresh Mart Sourcing Hub- Ghatail|https://www.openstreetmap.org/node/12404570542|D|agri|farm machines
+RUS|Россельмаш|https://www.openstreetmap.org/node/12408796310|D|agri|farm machines
+ITA|Motorgarden|http://motorgarden.com/|D|agri|farm machines
+FRA|SV pro|http://sv-pro.com/|D|agri|farm machines
+FRA|Nodimat|http://ouvrard.com/|D|agri|farm machines
+ARG|Alfredo Criolani|http://criolani.com.ar/|D|agri|farm machines
+BGD|Agriculture Training Centre, Agricultural service|https://www.openstreetmap.org/node/12452892996|D|agri|farm machines
+DEU|Bader Service GmbH|http://bader-service.eu/|D|agri|farm machines
+CUB|Taller de la CPA La Reforma|https://www.openstreetmap.org/node/12499122651|D|agri|farm machines
+DEU|Motorgeräte Warm|http://motorgeraete-warm.de/|D|agri|farm machines
+MEX|Mecánica Especializada|https://www.openstreetmap.org/node/12522281313|D|agri|farm machines
+DEU|Landtechnik Breindl|http://landtechnik-breindl.de/|D|agri|farm machines
+MEX|Mecánica especializada "Servicio, refacciones y ventas|https://www.openstreetmap.org/node/12543053625|D|agri|farm machines
+DEU|Bobcat / Doosan Niederlassung Idstein|http://bobcat.de/|D|agri|farm machines
+MEX|Maquinaria Uniaq|http://maquinariaunimaq.com/|D|agri|farm machines
+DEU|Klekler|http://klekler.de/|D|agri|farm machines
+MMR|အမှတ် (၆၉) စက်မှုလယ်ယာစခန်း|https://www.openstreetmap.org/node/12564866948|D|agri|farm machines
+MDA|Magazin agricol|https://www.openstreetmap.org/node/12565555143|D|agri|farm machines
+MEX|Igenieria Mecanica Automotriz Gruas Vega|https://www.openstreetmap.org/node/12590516620|D|agri|farm machines
+ITA|Multi Agri Cri|http://multiagricri.it/|D|agri|farm machines
+SRB|Пољосервис Кљакић|http://poljoserviskljakic.com/|D|agri|farm machines
+DNK|Underbjerg|http://usv.dk/|D|agri|farm machines
+DEU|Anton Kneißl Maschinen|http://ak-maschinen.de/|D|agri|farm machines
+RUS|Альтаир СМ|https://www.openstreetmap.org/node/12734673531|D|agri|farm machines
+DEU|Forstmaschinen Nuhn|http://nuhn.de/|D|agri|farm machines
+BGD|Bahadur Shah Agro Enterprise, Agricultural service|https://www.openstreetmap.org/node/12736455695|D|agri|farm machines
+AZE|Emalatxana|https://www.openstreetmap.org/node/12737099355|D|agri|farm machines
+ECU|Clínica Agropecuaria|https://www.openstreetmap.org/node/12768659254|D|agri|farm machines
+IRN|مکانیکی|https://www.openstreetmap.org/node/12778475416|D|agri|farm machines
+DNK|JSJ Grader & Markservice|http://jsj-grader.dk/|D|agri|farm machines
+BGD|Hazi Mosarof Sweet Orange Garden, Agricultural production|https://www.openstreetmap.org/node/12811553741|D|agri|farm machines
+FRA|Sama|http://sama14.fr/|D|agri|farm machines
+USA|B&B Fluid Power|http://bbmfgpower.com/|D|agri|farm machines
+AUT|Unser Lagerhaus|http://lagerhaus.at/|D|agri|farm machines
+DNK|Jels Entreprenør Service|http://jels-es.dk/|D|agri|farm machines
+FRA|Tardy Motoculture|http://tardycom.com/|D|agri|farm machines
+PER|Multiservicios El Pitbull|https://www.openstreetmap.org/node/12913027096|D|agri|farm machines
+THA|สมตระกูลกลการ สาขานิคมคำสร้อย อะไหล่รถแทรกเตอร์ครบวงจร|http://maps.app.goo.gl/|D|agri|farm machines
+FRA|Garage Lefeuvre|http://garagelefeuvre.fr/|D|agri|farm machines
+DEU|Landtechnik & Reifenservice Brandl|http://landtechnik-brandl.de/|D|agri|farm machines
+BGD|Maxim Agro, Plant nursery|https://www.openstreetmap.org/node/13001505655|D|agri|farm machines
+BOL|Venta De Tractores|https://www.openstreetmap.org/node/13023737365|D|agri|farm machines
+DEU|Kerschbaum Technik für Land, Forst und Garten|http://kerschbaum-technik.de/|D|agri|farm machines
+CHE|Robert Aebi|http://robert-aebi.ch/|D|agri|farm machines
+AUT|Erdbau Kracker|http://erdbau-kracker.at/|D|agri|farm machines
+AUT|Landtechnik Steiner GmbH|http://landtechnik-steiner.at/|D|agri|farm machines
+GRC|Διαμαντόπουλος Αρτέμης|https://www.openstreetmap.org/node/13071449670|D|agri|farm machines
+BGD|Supreme Seed Company Ltd., Agricultural organization|https://www.openstreetmap.org/node/13096237735|D|agri|farm machines
+DEU|Martin Sicking GmbH|http://sicking-stadtlohn.de/|D|agri|farm machines
+FRA|Balthazard|http://ets-balthazard.fr/|D|agri|farm machines, tractors
+ECU|Mecanica de Motos Flores|https://www.openstreetmap.org/node/13137010285|D|agri|farm machines
+ECU|Mecanica: GDMS|https://www.openstreetmap.org/node/13137100260|D|agri|farm machines
+ECU|Mecanica|https://www.openstreetmap.org/node/13137107769|D|agri,car|farm machines, vehicle parts
+ECU|Mecanica Privada, GDMS|https://www.openstreetmap.org/node/13137107770|D|agri|farm machines
+ECU|Botiquín|https://www.openstreetmap.org/node/13137107775|D|agri|farm machines
+ECU|C.E.U. Transportes|https://www.openstreetmap.org/node/13142339259|D|agri|farm machines
+ECU|Mecánico|https://www.openstreetmap.org/node/13142699395|D|agri|farm machines
+SRB|Аврамовић|https://www.openstreetmap.org/node/13161746349|D|agri|farm machines
+COL|Agromotores Calarcá|https://www.openstreetmap.org/node/13174212859|D|agri|farm machines
+DEU|Nägele Land- und Gartentechnik|http://landtechnik-naegele.de/|D|agri|farm machines
+VNM|Gara Ôtô Hùng Linh|https://www.openstreetmap.org/node/13180090043|D|agri|farm machines
+CHL|Taller Mecánico Jimenez Car|https://www.openstreetmap.org/node/13184122325|D|agri|farm machines
+FRA|A&MS Agri et Motoculture Services|http://ams-tecnagri.com/|D|agri|farm machines
+IRN|Abedini agricultural machinery|https://www.openstreetmap.org/node/13250430914|D|agri|farm machines
+USA|Barnes Equipment|http://barnesequipment.com/|D|agri|farm machines
+DEU|Krone Landmaschinen|http://pallor.de/|D|agri|farm machines
+DEU|Koch & Sohn Landtechnik|http://koch-und-sohn.de/|D|agri|farm machines
+DZA|The new ST departement|https://www.openstreetmap.org/node/13320145050|D|agri|farm machines
+DZA|Méacnicien Naser|https://www.openstreetmap.org/node/13388352670|D|agri|farm machines
+FRA|Cadis|http://cadis-85.fr/|D|agri|farm machines
+DEU|Sanktjohanser Landmaschinen|http://sanktjohanser-lt.de/|D|agri|farm machines
+IRN|اجرای استخر های کشاورزی|https://www.openstreetmap.org/node/13423197351|D|agri|farm machines
+FIN|T:mi Konekorjaamo Ilosalo|https://www.openstreetmap.org/node/13433450223|D|agri|farm machines
+DEU|Fürst Landtechnik|http://karl-fuerst.de/|D|agri|farm machines
+FRA|Lecoustre|http://lecoustre76.fr/|D|agri|farm machines
+DEU|Raiffeisen Technik Mitte GmbH|http://rw.net/|D|agri|farm machines
+DEU|LVB-Steinbrink - Filiale Groß Münzel|http://lvbsteinbrink.de/|D|agri|farm machines
+DEU|Karl Fricker Bau- und Landmaschinen|http://frickertec.de/|D|agri|farm machines
+MEX|Massey Ferguson|https://www.openstreetmap.org/node/13510393280|D|agri|farm machines
+FRA|Julien Eymard|http://julieneymard.com/|D|agri|farm machines
+TUR|Kadıoğlu Makina|http://kadmec.com/|D|agri|farm machines
+DNK|Avant - Sorring Maskinhandel A/S|http://avant.dk/|D|agri|farm machines
+DNK|Låsby Smede- Og Maskinfabrik ApS|http://laasbysmeden.dk/|D|agri|farm machines
+DNK|Færch Hydraulik|http://fhyd.dk/|D|agri|farm machines
+CHE|Hausheer und Sidler Landmaschinen AG|http://sidlerlandtechnik.ch/|D|agri|farm machines
+GTM|MAQ Tecno Agri|https://www.openstreetmap.org/node/13556670953|D|agri|farm machines
+USA|Bradford's Equipment Service & Parts|http://fastline.com/|D|agri|farm machines
+FRA|Piveteau|http://piveteau-agri.fr/|D|agri|farm machines
+ITA|BerMarTec|http://bermartec.com/|D|agri|farm machines
+DEU|AMD Landservice|http://amdlandservice.de/|D|agri|farm machines
+FRA|SM3 Claas|http://sm3claas.fr/|D|agri|farm machines
+ESP|Serex|http://serex.es/|D|agri|farm machines
+DNK|Stemas|http://stemas.dk/|D|agri|farm machines
+NZL|Palmer Agriparts Direct|https://www.openstreetmap.org/node/13651612029|D|agri|farm machines
+AUT|AHS Service|http://ahs-service.at/|D|agri|farm machines
+COL|montallantas|https://www.openstreetmap.org/node/13663969540|D|agri,car|farm machines, vehicle parts
+PER|Mecanico de motores|https://www.openstreetmap.org/node/13675156811|D|agri|farm machines
+PER|Electricista Automotriz Anquise|https://www.openstreetmap.org/node/13675213194|D|agri|farm machines
+BEL|Ets Cantraine|http://cantraine.com/|D|agri|farm machines
+DEU|Landtechnik Potthoff|http://landtechnik-potthoff.de/|D|agri|farm machines
+FRA|Jamo Motoculture|http://jamo-motoculture.com/|D|agri|farm machines
+DEU|Thorsten Greif|http://md-greif.com/|D|agri|farm machines
+CHE|Brack Landtechnik AG|http://landtechnik.brack-ag.ch/|D|agri|farm machines
+DNK|Vermeer|http://vermeerdanmark.dk/|D|agri|farm machines
+FRA|T.S. Motoculture|https://www.openstreetmap.org/node/13736884670|D|agri|farm machines
+DEU|Agrar Team Renchtal|http://agrar-team-renchtal.de/|D|agri|farm machines
+FRA|Scar Espaces Verts|http://scar.fr/|D|agri|farm machines
+DNK|Skydebjerg Smede- & Maskinforretning A/S|http://skydebjerg-smede.dk/|D|agri|farm machines
+CHL|Derco Maq|https://www.openstreetmap.org/node/13812631688|D|agri|farm machines
+AUT|Huemer Landmaschinentechnik GmbH|http://huemer-lt.at/|D|agri|farm machines
+IRL|Inishowen Agri - Parts|https://www.openstreetmap.org/node/13840435864|D|agri|farm machines
+USA|Baker Implement Co. Kennett, MO|http://bakerimplement.com/|D|agri|farm machines
+DNK|Entreprenør Svend E. Madsen|http://svendemadsen.dk/|D|agri|farm machines
+DNK|Bjerringbro Smede- og Industrimontage|http://bs-i.dk/|D|agri|farm machines
+DEU|Heinrich Moog|http://moog-lahntal.de/|D|agri|farm machines, tractors
+FRA|Agri Farmer|http://agrifarmer.fr/|D|agri|farm machines
+MEX|Rectificaciones Oriental|https://www.openstreetmap.org/node/13964186943|D|agri|farm machines
+CHE|Maillefer Tondeuses|http://maillefertondeuses.ch/|D|agri|farm machines
+DNK|Auning Traktor- Og Maskinværksted A/S|http://auningtraktor.dk/|D|agri|farm machines
+FRA|Ets Forestier Leblond|http://leblond-agri.com/|D|agri|farm machines
+FRA|Lhermite Agri|http://lhermite-agri.com/|D|agri|farm machines
+MDA|Basadoro Agroteh|https://www.openstreetmap.org/node/13991897670|D|agri|farm machines
+CHL|Oregon|https://www.openstreetmap.org/node/13993590585|D|agri|farm machines
+BIH|Feromerkur|https://www.openstreetmap.org/node/13996009054|D|agri|farm machines
+ETH|Gedeb Engineering PLC (John Deere)|https://www.openstreetmap.org/node/13997066127|D|agri|farm machines
+USA|Jordan's Performance|http://jordansperformance.com/|D|agri|farm machines
+CHE|KramerShop|http://kramershop.ch/|D|agri|farm machines
+AUT|SOMA Land- und Forsttechnik|http://soma.at/|D|agri|farm machines
+DEU|Gstöttner & Niedermeier|http://landmaschine.de/|D|agri|farm machines
+DEU|Landmaschinenservice Dittrich|http://lms-dittrich.de/|D|agri|farm machines
+ITA|Ranieri Macchine Agricole|http://ranieri-tractors.com/|D|agri|farm machines
+MEX|Taller Motores|https://www.openstreetmap.org/node/14086294813|D|agri|farm machines
+UKR|Колгосп|https://www.openstreetmap.org/node/14093101936|D|agri|farm machines
+FRA|Pagot Caput|http://pagot-caput.fr/|D|agri|farm machines
+TUR|Kartal Tarımsal Sulama Sistemleri|http://kartaltarimsal.com/|D|agri|farm machines
+CHL|Corsud Repuestos|https://www.openstreetmap.org/node/14123214773|D|agri|farm machines
+NZL|IMG|https://www.openstreetmap.org/node/14156332801|D|agri|farm machines
+ECU|Rectificadora De Motor Ambato|https://www.openstreetmap.org/node/14170836394|D|agri|farm machines
+GRC|Νίκος Κρισάφης|https://www.openstreetmap.org/node/14172940880|D|agri|farm machines
+IRN|تعمیرگاه کشاورزی فیضی|https://www.openstreetmap.org/node/14180093307|D|agri|farm machines
+CYP|Kioti|https://www.openstreetmap.org/node/14183557755|D|agri|farm machines
+DEU|VR PLUS Technik Osterburg|http://vrplus.de/|D|agri|farm machines
+RUS|Сельхозцентр|http://2pts.ru/|D|agri|farm machines
+DEU|BayWa AG Technik Werkstatt|http://standorte.baywa.de/|D|agri|farm machines
+DEU|Franz Noll|http://landtechnik-noll.de/|D|agri|farm machines
+ECU|MULTISERVICIOS MORAN - Tecnicentros, Llantas, Aros y Baterías en Puyo Ecuador+|https://www.openstreetmap.org/node/14220751720|D|agri|farm machines
+AUT|Wohllaib Karl GesmbH|http://wohllaib.at/|D|agri|farm machines
+RUS|Mps|http://mps-66.ru/|D|agri|farm machines
+CHE|Atelier mécanique Gilles Tanner|http://ateliertanner.ch/|D|agri|farm machines
+ESP|Radiadors Comas|https://www.openstreetmap.org/node/14322088163|D|agri|farm machines
+NLD|Landbouwmechanisatiebedrijf Oosterhof B.V|http://caseih.lmb-oosterhof.nl/|D|agri|farm machines
+DEU|Karl-Heinz Neemann GmbH|http://neemann-lohnunternehmen.de/|D|agri|farm machines
+IRN|جهان تراکتور امین امیری|https://www.openstreetmap.org/node/14415363787|D|agri|farm machines
+CHL|Sumak|https://www.openstreetmap.org/node/14427100173|D|agri|farm machines
+DEU|Brachat&Schönle Land und Gartentechnik|http://brachat-schoenle.de/|D|agri|farm machines
+CHL|Agroteck|https://www.openstreetmap.org/node/14476746380|D|agri|farm machines
+DNK|AL Maskinværksted|https://www.openstreetmap.org/node/14491137999|D|agri|farm machines
+SEN|Magasin Anacard|https://www.openstreetmap.org/node/14498656501|D|agri|farm machines
+MEX|Taller Najera|https://www.openstreetmap.org/node/14500566608|D|agri|farm machines
+DEU|Landtechnik Schletter|http://schletter-landtechnik.de/|D|agri|farm machines
+FRA|Loxagri Motoculture Lambin|http://lambin.fr/|D|agri|farm machines
+DEU|MotorSchulte|http://motorschulte.de/|D|agri|farm machines
+DEU|Landtechnik Rester|http://rester-lt.de/|D|agri|farm machines
+DEU|Ewers Landtechnik|http://ewers-landtechnik.de/|D|agri|farm machines
+DEU|Frank, Hoffmann & Co. GmbH|http://frank-hoffmann-gmbh.de/|D|agri|farm machines
+DEU|Eckel & Sohn KG|http://eckel-sohn.de/|D|agri|farm machines
+CHE|Good Maschinencenter AG|http://goodmaschinencenter.ch/|D|agri|farm machines
+ESP|Naves Gromber|http://richana.com/|D|agri|farm machines
+RUS|Трактородеталь|http://traktorodetal.ru/|D|agri,car|farm machines, vehicle parts
+ESP|Santidrián|http://santidrian.es/|D|agri|farm machines
+FRA|GreenMech|http://greenmech.fr/|D|agri|farm machines
+USA|Bowersox Equipment Company|http://bowersoxequipmentco.com/|D|agri|farm machines
+FRA|L'atelier à la ferme|http://atelieralaferme.fr/|D|agri|farm machines
+FRA|Chevillard Chablais|http://chevillard-agri.com/|D|agri|farm machines
+EST|Asektor|https://www.openstreetmap.org/way/73517417|D|agri|farm machines
+DEU|Johann Claassen Landtechnik|http://claassen-landtechnik.net/|D|agri|farm machines
+AUT|Josef Duben KG Sitzendorf|http://duben.at/|D|agri|farm machines
+DEU|Grafmüller Landmaschinen|http://grafmueller.com/|D|agri|farm machines
+DEU|Sietrac GmbH|http://sietrac-kommunal.de/|D|agri|farm machines
+DEU|Alois Höflschweiger|http://hoeflschweiger.de/|D|agri|farm machines
+DEU|Halle Fa. Dachser|http://centrumpfaehle.de/|D|agri|farm machines
+DEU|Claßen|http://classen24.de/|D|agri|farm machines
+DEU|Huppertz Gartentechnik|http://huppertz-gartentechnik.de/|D|agri|farm machines
+DEU|CLAAS Centrum Wittstock|http://claas.de/|D|agri|farm machines
+DEU|A. Blancke Metallbau eK|http://blancke-metallbau.de/|D|agri|farm machines
+DEU|Porst Landtechnik GmbH|http://porstlandtechnik.de/|D|agri|farm machines
+GBR|Ripon Farm Services|http://riponfarmservices.com/|D|agri|farm machines
+DEU|Gruma|http://gruma.de/|D|agri|farm machines
+RUS|РММ|https://www.openstreetmap.org/way/104243756|D|agri|farm machines
+DEU|Landmaschinen Wilhelm Mayer|http://wm-gottenheim.de/|D|agri|farm machines
+DEU|Forst- und Gartentechnik Dietmar Hoffmann|http://hoffmann-gartentechnik.de/|D|agri|farm machines
+DEU|Hans Willibald|http://hans-willibald.de/|D|agri|farm machines
+DEU|Impex|http://impex-forstmaschinen.de/|D|agri|farm machines
+AUT|Landtechnik Peter Eidenhammer GmbH & Co KG|http://eidenhammer-stveit.com/|D|agri|farm machines
+AUT|Landtechnik Wiedemayr|http://wiedemayr.at/|D|agri|farm machines
+DEU|Landtechnik Wagner|http://landtechnik-wagner.de/|D|agri|farm machines
+DEU|Max Ismaier|http://ismaier.de/|D|agri|farm machines
+DEU|BSS heavy machinery GmbH|http://bss.net/|D|agri|farm machines
+DEU|Meier-Bunge Landtechnik|http://meier-bunge.de/|D|agri|farm machines
+NZL|Foot Engineering|https://www.openstreetmap.org/way/131478884|D|agri|farm machines
+ITA|Argenterio|http://c-argenterio.it/|D|agri|farm machines
+SWE|Staffare|http://staffare.se/|D|agri,off|farm machines, construction machines
+ITA|Centro senese macchine agricole|http://centrosenese.it/|D|agri|farm machines
+DEU|Landtechnik J. Bergsma|http://bergsma-landtechnik.de/|D|agri|farm machines
+COL|Distribución de Motores Cummins|https://www.openstreetmap.org/way/140932634|D|agri|farm machines
+DEU|SLH-Werkstatt|http://slh-nordhausen.de/|D|agri|farm machines
+DEU|S&L|http://sundlconnect.de/|D|agri|farm machines
+DNK|Stadil Smede- og Maskinforretning|http://stadil.dk/|D|agri|farm machines
+FRA|Lenormand constructeur|http://lenormand-constructeur.com/|D|agri|farm machines
+DEU|Erwin Preising GmbH|http://pre-la.de/|D|agri|farm machines
+DEU|RESS Landtechnik|http://ress-landtechnik.de/|D|agri|farm machines
+AUT|Landtechnik Eidenhammer GmbH|http://eidenhammer-marchtrenk.at/|D|agri|farm machines
+DEU|land- u. Gartentechnik Henkel|http://henkel-landtechnik.de/|D|agri|farm machines
+FRA|Garnier|http://garnier-ma.fr/|D|agri|farm machines
+DEU|EFKA-Tec Freilinger GmbH|http://freilinger-landmaschinen.de/|D|agri|farm machines
+AUT|Roman Leitgeb / Land- & Baumaschinentechnik|http://roman-leitgeb.at/|D|agri|farm machines
+DEU|Landtechnik Häfele|http://landtechnik-haefele.de/|D|agri|farm machines
+DEU|Dorn Landtechnik GmbH|http://dorn-landtechnik.de/|D|agri|farm machines
+AUT|Hiebel & Hess|http://hiebel.cc/|D|agri|farm machines
+FRA|Costedoat ets|http://ets-costedoat.com/|D|agri|farm machines
+HRV|Đano trade|http://djano.hr/|D|agri|farm machines
+DEU|Landtechnik Krengel|http://krengel.de/|D|agri|farm machines
+WSM|Ott Engineering Services - Hydraulink|https://www.openstreetmap.org/way/190497181|D|agri|farm machines
+AUT|Landtechnik Wimmer e.U|http://landtechnik.cc/|D|agri|farm machines
+AUT|Wachter|http://wachter-landtechnik.at/|D|agri|farm machines
+DEU|Thomas Müller Kommunal-, Garten-, Forstgeraete|http://mueller-gartentechnik.de/|D|agri|farm machines
+AUT|Fercher Baumaschinen|http://fercher-baumaschinen.at/|D|agri|farm machines
+DEU|Amazonen-Werke H. Dreyer GmbH & Co. KG|http://amazone.de/|D|agri|farm machines
+DEU|B & J Motorgeräte GmbH|http://b-u-j-motorgeraete.de/|D|agri|farm machines
+DEU|Landtechnik Michael Grüß|http://mgruess.chayns.net/|D|agri|farm machines
+DEU|Pöpsel Power GmbH Landmaschinen u. Motorradtechnik|http://poepsel-power.com/|D|agri|farm machines
+RUS|Мастерские|https://www.openstreetmap.org/way/198411256|D|agri|farm machines
+USA|Farmers Cooperative Co|http://midwestfarmers.coop/|D|agri|farm machines
+DEU|Wierk Landmaschinen|http://wierk-landmaschinen.de/|D|agri|farm machines
+ALB|Baza Bujqësore|https://www.openstreetmap.org/way/200370019|D|agri|farm machines
+RUS|Агропромсервис|https://www.openstreetmap.org/way/200432137|D|agri,car|farm machines, vehicle parts
+DEU|Höhle GmbH|http://hoehle-nutzfahrzeuge.de/|D|agri|farm machines
+DEU|Rahmsdorf|http://rahmsdorf.de/|D|agri|farm machines
+DEU|Bau- und Landtechnik|http://bltherzberg.de/|D|agri,truck|farm machines, truck service
+DEU|Landmaschinen Seipel|http://seipel-gmbh.de/|D|agri|farm machines
+CHE|Hans Schweri Landmaschinen AG|http://hschweri.ch/|D|agri|farm machines
+DEU|Ernst Holm Landtechnik|http://ernst-holm.de/|D|agri|farm machines
+DEU|Landmaschinen- und Fahrzeug-Service Blume & Raneberg|http://lfs-genthin.de/|D|agri|farm machines
+DEU|Rolfes Landmaschinen GmbH|http://rolfes-landmaschinen-gmbh.chayns.net/|D|agri|farm machines
+DEU|Landtechnik Oberlausitz GmbH|http://landtechnik-oberlausitz.de/|D|agri|farm machines
+DEU|LVB Gifhorn|http://lvb.jd-partner.de/|D|agri|farm machines
+CHE|Truniger Landmaschinen AG|http://truniger-landmaschinen.ch/|D|agri|farm machines
+DEU|Quast Landmaschinen|http://quast-landtechnik.de/|D|agri|farm machines
+DNK|Thorsted's Maskinværksted|http://thorsteds.dk/|D|agri|farm machines
+DEU|Maschinenhalle|http://landwirtschaftlicherverein-wetzlar.de/|D|agri|farm machines
+USA|C&B Operations|http://deerequipment.com/|D|agri|farm machines
+BLR|Сталярная майстэрня|https://www.openstreetmap.org/way/223351798|D|agri|farm machines
+FRA|Pro Culture Equipement|http://pro-culture-equipement.com/|D|agri|farm machines
+FRA|Juilles Creuse Motoculture|http://menue-culture.fr/|D|agri|farm machines
+DEU|Walter Schulze Landmaschinen GmbH & Co KG|http://schulze-schwiepke.de/|D|agri|farm machines
+CHE|Niklaus Landtechnik|http://niklaus-landtechnik.ch/|D|agri|farm machines
+DEU|Fösten Landmaschinen|http://foesten.de/|D|agri|farm machines
+DEU|Udo Grimm Nutzfahrzeugtechnik|http://grimm-ocholt.de/|D|agri|farm machines
+FRA|Kubota Garage de la Frise|http://garage-de-la-frise.kubotaconcessionnaire.fr/|D|agri|farm machines
+DEU|Nikol Landtechnik|http://nikol-landtechnik.de/|D|agri|farm machines, tractors
+DEU|Unruh Gabelstapler und Landmaschinen|http://unruh-gabelstapler.de/|D|agri|farm machines
+DEU|CTS-Cramer|https://www.openstreetmap.org/way/243166806|D|agri|farm machines
+DEU|Brüggen|http://brueggen-westrum.de/|D|agri|farm machines
+DEU|Agrartechnik Altenberge GmbH|http://agrartechnik-altenberge.de/|D|agri|farm machines
+LUX|Anc. Ets Cloos & Kraus|http://clooskraus.lu/|D|agri|farm machines
+DEU|RWZ Agrartechnik Piesport|http://hoffmannlandmaschinen.de/|D|agri|farm machines
+DEU|RWZ-Agrartechnik Wittlich|http://rwz.de/|D|agri|farm machines
+DEU|Hölscher Landtechnik GmbH & Co. KG|http://hoelscher-landtechnik.de/|D|agri|farm machines
+DEU|Ordemann & Sohn|http://ordemann.info/|D|agri|farm machines
+DEU|Maschinen- und Ersatzteilhandel|http://brumme-gartentechnik.de/|D|agri|farm machines
+CUB|Transporte y Maquinaria|https://www.openstreetmap.org/way/258860249|D|agri|farm machines
+CHE|Norépièces Sàrl|http://norepieces.ch/|D|agri|farm machines
+DEU|LTK Land- und Kommunlatechnik|http://ltk-landtechnik.de/|D|agri|farm machines
+DEU|Agrartechnik Vertrieb Sachsen GmbH|http://agrartechnik-sachsen.de/|D|agri|farm machines
+DEU|Raiffeisen Waren GmbH|http://geno.raiffeisen.com/|D|agri|farm machines
+DEU|Ried-Landtechnik|http://ried-landtechnik.de/|D|agri|farm machines
+DEU|Peiffer Land- und Gartentechnik|http://peiffer.de/|D|agri|farm machines
+FRA|Terra Centre Groupe Savas|http://groupesavas.com/|D|agri|farm machines
+DEU|H. H. Peters|http://h-h-peters.de/|D|agri|farm machines
+DEU|Wein- & Obstbautechnik Adolf Menk|http://amenk.de/|D|agri|farm machines
+DEU|Betten Landtechnik|http://betten-landtechnik.de/|D|agri|farm machines
+DEU|Landmaschinen- und Gerätehandel Günther|http://landmaschinen-guenther.de/|D|agri|farm machines
+RUS|ОАО "Камагросервис|https://www.openstreetmap.org/way/286880402|D|agri|farm machines
+DEU|LVA Süplingen|http://lvaltenweddingen.de/|D|agri|farm machines
+DEU|Drümmer GmbH|http://druemmer-gmbh.de/|D|agri|farm machines
+UKR|Фермерское хозяйство "Фортуна|https://www.openstreetmap.org/way/293602399|D|agri|farm machines
+TWN|順義農機行|https://www.openstreetmap.org/way/293670631|D|agri|farm machines
+DEU|Schwanitz|http://schwanitz.eu/|D|agri|farm machines
+TWN|伍氏農業機械|https://www.openstreetmap.org/way/294106592|D|agri|farm machines
+CHE|Martin Alther Landmaschinen AG|http://martin-alther.ch/|D|agri|farm machines
+DEU|Wüstenberg Landtechnik|http://wuestenberg-landtechnik.de/|D|agri|farm machines
+CHE|Brülisauer Landtechnik|http://bruelisauer-gmbh.ch/|D|agri|farm machines
+FRA|BL PRO|http://bl-pro.fr/|D|agri|farm machines
+BEL|Hermoye michel|http://hermoye.be/|D|agri|farm machines
+DEU|Landtechnik Schuierer|http://schuierer-landtechnik.de/|D|agri|farm machines
+DEU|Abrell Landtechnik GmbH|http://abrell-landtechnik.de/|D|agri|farm machines
+ITA|Js servis|http://jservis.si/|D|agri|farm machines
+DEU|Hörig Landtechnik|http://hoerig-landtechnik.de/|D|agri|farm machines
+SWE|GJ Maskin AB|http://gjmaskin.se/|D|agri|farm machines
+DEU|Bunjes GmbH & Co. KG|http://bunjes-littel.de/|D|agri|farm machines
+ALB|Paisje Mekanike Bujqesore|https://www.openstreetmap.org/way/329376827|D|agri|farm machines
+ESP|Talleres José Luis|http://tjlvargas.com/|D|agri|farm machines
+DEU|Fischer Landmaschinen|http://fischer-landmaschinen.de/|D|agri|farm machines
+AUT|Helmuth Tomberger e.U|http://tomberger.co.at/|D|agri|farm machines
+SVN|Madjar gradbeništvo in storitve d.o.o|https://www.openstreetmap.org/way/337354512|D|agri|farm machines
+AUT|Reiß Helmut|http://reiss-helmut.at/|D|agri|farm machines
+DEU|CLAAS Centrum Hockenheim|http://claas-hockenheim.de/|D|agri|farm machines
+RUS|Колхозная мастерская|https://www.openstreetmap.org/way/342422669|D|agri|farm machines
+CHE|Amstad Service|http://amstadservice.ch/|D|agri|farm machines
+DEU|Tibasch Maschinenhandel GmbH|http://tibasch.de/|D|agri|farm machines
+DEU|Landtechnik & Schlosserei Keller|http://keller-landtechnik.de/|D|agri|farm machines
+HUN|Budapest Szerviz Kft|http://budapestszerviz.hu/|D|agri|farm machines
+BEL|Agra-centrale|http://agracentrale.be/|D|agri|farm machines
+DEU|Forsttechnik Pabst|http://forsttechnik-pabst.de/|D|agri|farm machines
+ARG|Paraná Maquinarias|http://pm.com.ar/|D|agri|farm machines
+ITA|Geier GmbH Raupenfahrzeuge - Geier Srl Veicoli cingolati|http://geier.it/|D|agri|farm machines
+AUT|Perchtold & Sohn|http://perchtold.com/|D|agri|farm machines
+AUT|BayWaLamag Technik|http://baywa-technik.at/|D|agri|farm machines
+GBR|Chandlers|http://chandlers.co.uk/|D|agri|farm machines
+DEU|Ebert Land- und Gartentechnik|http://landtechnik-ebert.de/|D|agri|farm machines
+DEU|Schmid Landtechnik GmbH & Co.KG|http://landtechnik-schmid.de/|D|agri|farm machines
+DNK|Bramming Maskinstation|http://brammingmaskinstation.weebly.com/|D|agri|farm machines
+FIN|Konevälitys Pääkkö|https://www.openstreetmap.org/way/378873552|D|agri|farm machines
+FIN|T. Ojalehto|https://www.openstreetmap.org/way/378873553|D|agri|farm machines
+DEU|Leibing Maschinenbau|http://dieter-leibing.de/|D|agri|farm machines
+USA|Southwest Mower Services Center|http://southwestmower.com/|D|agri|farm machines
+IRL|Tractamotors Agri|https://www.openstreetmap.org/way/386823775|D|agri|farm machines
+DNK|JLM Teknik|http://jlmteknik.dk/|D|agri|farm machines
+PHL|Nia-Trip Dam|https://www.openstreetmap.org/way/399145509|D|agri|farm machines
+AUT|LMB Landmaschinen Burtscher|http://lmb.at/|D|agri|farm machines
+DEU|Landtechnik Drebber|http://landtechnik-drebber.de/|D|agri|farm machines
+NZL|Yale|https://www.openstreetmap.org/way/409364352|D|agri|farm machines
+DEU|Eggers|http://landmaschineneggers.de/|D|agri|farm machines
+DEU|SR Landtechnik Stefan Rosenberger|http://traktorpool.de/|D|agri|farm machines
+SVN|Popravilo motornih žag|https://www.openstreetmap.org/way/411997451|D|agri|farm machines
+POL|Agros-Wrońscy sp. z o.o|http://agros-wronscy.pl/|D|agri|farm machines
+DEU|Land- und Gartentechnik|http://scharnagl-jp.de/|D|agri|farm machines
+CHE|Ritter Landtechnik AG|http://ritter-landtechnik.ch/|D|agri|farm machines
+FRA|Ets Bousquié|http://ets-bousquie.com/|D|agri|farm machines
+DEU|Landtechnik Borrosch|http://landtechnik-borrosch.de/|D|agri|farm machines
+DEU|Meyko Gmbh|http://meyko.eu/|D|agri|farm machines
+CUB|EMA Cumanayagua|https://www.openstreetmap.org/way/443829167|D|agri|farm machines
+CUB|Talleres Maquinaria Agropecuaria|https://www.openstreetmap.org/way/444377123|D|agri|farm machines
+IRL|Malone|https://www.openstreetmap.org/way/445295757|D|agri|farm machines
+DEU|Meier HM|http://meier-forsttechnik.de/|D|agri|farm machines
+CUB|Empresa de Talleres Agropecuarios|https://www.openstreetmap.org/way/456651920|D|agri|farm machines
+CHE|Hersche Landtechnik|http://hersche-landtechnik.ch/|D|agri|farm machines
+CAN|Redhead Equipment|http://redheadequipment.ca/|D|agri|farm machines
+UKR|Тотус Трактор|http://traktor.od.ua/|D|agri|farm machines
+USA|Salford Group Parts Warehouse|http://salfordgroup.com/|D|agri|farm machines
+FRA|Boischaut Motoculture|http://boischautmotoculture.fr/|D|agri|farm machines
+DEU|Dörr Motorgeräte|http://doerr-motorgeraete.de/|D|agri|farm machines
+DEU|Schütz Landmaschinen|http://landmaschinen-schuetz.de/|D|agri|farm machines
+DEU|Diewald Garten-Land-Forst|http://adiewa.de/|D|agri|farm machines
+DEU|Weitner Landtechnik|http://weitner-landtechnik.de/|D|agri|farm machines
+DEU|Pfeifer Landmaschinen|http://pfeifer-landmaschinen.de/|D|agri|farm machines
+DEU|Reuter Gartentechnik|http://reuter-gartentechnik.de/|D|agri|farm machines
+DEU|Asmussen Landtechnik|http://asmussen-landtechnik.de/|D|agri|farm machines
+GBR|Seddons Plant & Engineers|http://seddonplant.co.uk/|D|agri|farm machines
+ITA|Fratelli Braglia|http://fllibraglia.it/|D|agri|farm machines
+BGD|Kalu Engineering Workshop, Bogra - Natore Hwy, Natore|https://www.openstreetmap.org/way/620419147|D|agri|farm machines
+AUT|Hochrather Landtechnik - Aschbach|http://hochrather.at/|D|agri|farm machines
+SVN|Pomoč motornim vozilom na terenu in vzdrževanje obdelovalnih strojev|https://www.openstreetmap.org/way/622108617|D|agri|farm machines
+FRA|Auriau|http://auriausas.com/|D|agri|farm machines
+DEU|Sämann Landmaschinen|http://saemann-landmaschinen.de/|D|agri|farm machines
+UKR|Астра|https://www.openstreetmap.org/way/680970999|D|agri|farm machines
+FRA|Andreux|http://andreuxsas.argo-dealer.com/|D|agri|farm machines
+AZE|Maşın-Traktor Stansiyası|https://www.openstreetmap.org/way/689972063|D|agri|farm machines
+DEU|Schlüter Schmiede Jensen|http://schlueter-traktoren.de/|D|agri|farm machines
+LUX|De Verband|https://www.openstreetmap.org/way/690757615|D|agri|farm machines
+CUB|Taller CPA 17 de Mayo|https://www.openstreetmap.org/way/696751533|D|agri|farm machines
+DEU|Denz & Söhne|http://denz-greifswald.de/|D|agri|farm machines
+DEU|Grote Industrie- u. Landtechnik|http://grote-bevern.de/|D|agri|farm machines
+MEX|McCormick|https://www.openstreetmap.org/way/706817816|D|agri|farm machines
+XKX|Gzimi Company|https://www.openstreetmap.org/way/708231919|D|agri|farm machines
+USA|Kulm Service|http://kulmservice.com/|D|agri|farm machines
+MEX|Figagras|https://www.openstreetmap.org/way/717173472|D|agri|farm machines
+FRA|Ajimatériel|http://ajimateriel.eu/|D|agri|farm machines
+AUS|Bega Mower Centre|http://bega-mowercentre.stihl-dealer.com.au/|D|agri|farm machines
+FRA|Entreprise J. Marié|http://etsmarie.com/|D|agri|farm machines
+FIN|Ä-live|http://finder.fi/|D|agri|farm machines
+DEU|Sailer Landmaschinen|http://landmaschinen-sailer.de/|D|agri|farm machines
+MDA|Atelier mecanic|https://www.openstreetmap.org/way/743248456|D|agri|farm machines
+DEU|Landtechnik Malzer|http://malzer-landtechnik.de/|D|agri|farm machines
+FRO|Áway|https://www.openstreetmap.org/way/756394535|D|agri|farm machines
+IRL|Comerford's TFM (John Deere)|https://www.openstreetmap.org/way/761457726|D|agri|farm machines
+USA|Mag Small Engine Shop|http://magsmallengineshop.com/|D|agri|farm machines
+DEU|Brase Metallbau und Landmaschinen|http://brase-gmbh.de/|D|agri|farm machines
+GBR|Hamilton Ross Group|http://hamiltonrossgroup.co.uk/|D|agri|farm machines
+NZL|Dipton Engineering|https://www.openstreetmap.org/way/790886051|D|agri|farm machines
+USA|Erwin Precision|http://erwin-precision-inc.com/|D|agri|farm machines
+NLD|Dolf Sloetjes|http://dolfsloetjes.nl/|D|agri|farm machines
+IRL|Martins Garage Limited|https://www.openstreetmap.org/way/815457885|D|agri|farm machines
+CAN|Pentagon Farm Centre|http://pentagonfarm.com/|D|agri|farm machines
+JPN|ひだか東農協 幌別整備工場|http://hidaka.or.jp/|D|agri|farm machines
+JPN|日高中部農協機械センター|http://hidaka-mc.com/|D|agri,truck|farm machines, truck service
+MEX|John Deere|https://www.openstreetmap.org/way/845574678|D|agri,car|farm machines, vehicle parts
+IRN|تعمیرگاه ماشین سنگین|https://www.openstreetmap.org/way/846387877|D|agri|farm machines
+PHL|Prri|https://www.openstreetmap.org/way/854270946|D|agri|farm machines
+COL|Maquinas Agricolas|https://www.openstreetmap.org/way/860859390|D|agri|farm machines
+RUS|Ремонт инструмента, заточка цепей|https://www.openstreetmap.org/way/865652956|D|agri|farm machines
+DEU|Landmaschinen Zieger|http://zieger-landtechnik.de/|D|agri|farm machines
+GRC|Καλέργης ελαστικά|https://www.openstreetmap.org/way/878137453|D|agri|farm machines
+DEU|Agrom|http://agrom-gmbh.de/|D|agri|farm machines
+IRN|مکانیکی تراکتور|https://www.openstreetmap.org/way/889056445|D|agri|farm machines
+DNK|Sdr. Malle Maskinstation|http://sdr-malle.dk/|D|agri|farm machines
+PNG|Brian Bell Service Centre|https://www.openstreetmap.org/way/897212132|D|agri|farm machines
+FRA|VIA Motoculture|http://via-motoculture-montpellier.fr/|D|agri|farm machines
+DEU|Heinz Lämmle|http://hl-maschinen.de/|D|agri|farm machines
+DEU|Reiner Hart GmbH - Maschinen-Service und Gartentechnik|http://gartentechnik-hart.de/|D|agri|farm machines
+USA|Farmers Cooperative Carmen|http://carmencoop.com/|D|agri|farm machines
+XKX|Barnatore bujqësore Zeqiraj|https://www.openstreetmap.org/way/931077979|D|agri|farm machines
+BLR|Машына-трактарны парк|https://www.openstreetmap.org/way/945212612|D|agri|farm machines
+FRA|LR Tracteur|http://lrtracteur.com/|D|agri|farm machines
+ARG|Grupo Paglia|http://grupopaglia.com/|D|agri|farm machines
+DEU|MST Maschinentechnik|http://mst-ochtrup.de/|D|agri|farm machines
+USA|Beltz Lawn & Garden Equipment|http://beltzonline.com/|D|agri|farm machines
+FRA|Lacan|http://lacan-et-fils.fr/|D|agri|farm machines
+USA|Farmers Cooperative Association of Alva|http://alvacoop.com/|D|agri|farm machines
+DEU|Raiffeisen Technik-Trak|http://rt-techni-trak.de/|D|agri|farm machines
+DEU|Erwin Harms Agrartechnik GmbH|http://harms-agrartechnik.de/|D|agri|farm machines
+USA|Global Equipment Exporters|http://globalequipmentexporters.com/|D|agri|farm machines
+ESP|AgroNac Maquinària Agrícola|http://agronac.com/|D|agri|farm machines
+TWN|達嶸農機行|https://www.openstreetmap.org/way/1008768673|D|agri|farm machines
+HUN|DM-Ker Zrt|http://dmker.hu/|D|agri|farm machines
+DEU|Landtechnik Sauerbier & Stiller|http://lss-agrio.de/|D|agri|farm machines
+BEL|Kumetco|http://kumetco.be/|D|agri|farm machines
+BGR|Работилница за селскостопанска техника|https://www.openstreetmap.org/way/1025750151|D|agri|farm machines
+FRA|Nova Arles|http://nova.concession-jd.com/|D|agri|farm machines
+DEU|FID - Ottendorf|http://fid-ottendorf.de/|D|agri|farm machines
+DEU|Agrartechnik Müller|http://agrartechnik-mueller.de/|D|agri|farm machines
+ECU|Casa/mecánica|https://www.openstreetmap.org/way/1033095692|D|agri|farm machines
+DEU|Ebner, Forst- und Landtechnik e.K|http://ebner-landtechnik.de/|D|agri|farm machines
+FRA|Brossard Rousselière Motoculture|http://brossard-motoculture79.fr/|D|agri|farm machines
+DEU|Politz Werksvertretungen|http://so-spritzt-man-spargel.de/|D|agri|farm machines
+IRN|نمایندگی تراکتورسازی بناب|https://www.openstreetmap.org/way/1058083695|D|agri|farm machines
+ITA|Aramini S.R.L|http://araminiagri.it/|D|agri|farm machines
+COL|TMT|https://www.openstreetmap.org/way/1072755921|D|agri|farm machines
+IRL|Zetor|https://www.openstreetmap.org/way/1076440114|D|agri|farm machines
+IRL|Gerard Lambe Diesel Engineering|https://www.openstreetmap.org/way/1076444741|D|agri|farm machines
+GBR|Mark Garrick|http://markgarrickltd.co.uk/|D|agri|farm machines
+MEX|Mecanico y Electrico en General|https://www.openstreetmap.org/way/1086756311|D|agri|farm machines
+MEX|Transmisiones Automaticas Aquilar|https://www.openstreetmap.org/way/1086756312|D|agri|farm machines
+HUN|Noran Technologies|http://norantech.hu/|D|agri|farm machines
+XKX|V-Mrasori|https://www.openstreetmap.org/way/1096207449|D|agri|farm machines
+DOM|Los Cibaeños|https://www.openstreetmap.org/way/1100727870|D|agri|farm machines
+CAN|Pattison Agriculture|http://pattisonag.com/|D|agri|farm machines
+PHL|CEIT Building|https://www.openstreetmap.org/way/1107941898|D|agri|farm machines
+UKR|Майстерня|https://www.openstreetmap.org/way/1110134748|D|agri|farm machines
+GBR|Sovereign Agricultural Servies|http://sovereignagriculturalservices.com/|D|agri|farm machines
+GTM|Hermanos Copher|https://www.openstreetmap.org/way/1114763299|D|agri,car|farm machines, vehicle parts
+IRL|Seamus Lee LTD, Tractor and Plant sales and service|https://www.openstreetmap.org/way/1117895033|D|agri|farm machines
+SRB|ЛК Апе|https://www.openstreetmap.org/way/1118736303|D|agri|farm machines
+DEU|Landtechnik Möckern|http://landtechnik-moeckern.de/|D|agri|farm machines
+DEU|Geue Landtechnik, Tor und Fahrzeug|http://geue-gmbh.de/|D|agri|farm machines
+MEX|Mecánico|https://www.openstreetmap.org/way/1135779818|D|agri|farm machines
+MEX|Taller agrícola|https://www.openstreetmap.org/way/1137111727|D|agri|farm machines
+HUN|Agropark Szerviz|http://agroparkszerviz.hu/|D|agri|farm machines
+CUB|EMA|https://www.openstreetmap.org/way/1150434837|D|agri|farm machines
+DEU|Heininger Landtechnik|http://heininger-landtechnik.de/|D|agri|farm machines, tractors
+BGD|C. P. Bangladesh Co., Ltd., Bara Kumira Old Highway, Kumira, Chittagong|https://www.openstreetmap.org/way/1192565813|D|agri|farm machines
+CRI|Taller de mecánica y electromecánica|https://www.openstreetmap.org/way/1196919910|D|agri|farm machines
+GBR|Hunt Forest Group (Blashford)|http://huntforest.com/|D|agri|farm machines
+RUS|Duntian Agricultural Machinery|https://www.openstreetmap.org/way/1213740609|D|agri|farm machines
+FRA|AS Moteur|http://asmoteur.fr/|D|agri|farm machines
+LTU|Dalaudas Agro UAB|https://www.openstreetmap.org/way/1239059485|D|agri|farm machines
+DEU|Schulze & Tüngler|https://www.openstreetmap.org/way/1239514268|D|agri|farm machines
+CZE|Soller GmbH|http://soller-gmbh.de/|D|agri|farm machines
+USA|A.R. Beatty Diesel, Inc|http://arbeatty.com/|D|agri|farm machines
+GBR|Garden Machinery Sales & Service|http://bathgardenmachinery.co.uk/|D|agri|farm machines
+CUB|Taller de combinadas|https://www.openstreetmap.org/way/1283101280|D|agri|farm machines
+DEU|Wilhelm Filmer|http://wilhelm-filmer.de/|D|agri|farm machines
+AZE|MTS|https://www.openstreetmap.org/way/1303519548|D|agri|farm machines
+AZE|Aqrar servis|https://www.openstreetmap.org/way/1304872796|D|agri|farm machines
+USA|Tyler's Small Engine|http://tylerssmallengine.com/|D|agri|farm machines
+DEU|Eidam Landtechnik GmbH|http://eidam-landtechnik.de/|D|agri|farm machines
+PHL|Rhon Agrivet Supply|https://www.openstreetmap.org/way/1316925561|D|agri|farm machines
+DEU|Agrartechnik Support|http://agrartechnik-support.de/|D|agri|farm machines
+USA|Johnson City Kubota and Equipment Co|http://johnsoncitykubota.com/|D|agri|farm machines
+CUB|Taller de Transporte|https://www.openstreetmap.org/way/1336308623|D|agri|farm machines
+LBY|ورشة صيانة مضخات|https://www.openstreetmap.org/way/1336902706|D|agri|farm machines
+CHL|Bodega de maquinaria agrícola y aplicaciones|https://www.openstreetmap.org/way/1358676098|D|agri|farm machines
+MEX|Mecanizaciones Agropecuarias Azteca|https://www.openstreetmap.org/way/1359419405|D|agri|farm machines
+CUB|Taller|https://www.openstreetmap.org/way/1366156495|D|agri|farm machines
+CUB|Taller de UBPC Rafael Moreno|https://www.openstreetmap.org/way/1367485144|D|agri|farm machines
+AZE|Traktor stansiyası|https://www.openstreetmap.org/way/1375695751|D|agri|farm machines
+DEU|Hofelich Landtechnik GmbH|http://hofelichlandtechnik.de/|D|agri|farm machines
+GRC|Σίνος Κατασκευές Γεωργικών Μηχανημάτων|https://www.openstreetmap.org/way/1420341580|D|agri|farm machines
+COL|Javier Aceros|https://www.openstreetmap.org/way/1422566993|D|agri|farm machines
+ECU|Mecánica Municipal|https://www.openstreetmap.org/way/1429101979|D|agri|farm machines
+ECU|Menor|https://www.openstreetmap.org/way/1436958070|D|agri|farm machines
+DEU|Agrinuba|http://agrinuba.de/|D|agri|farm machines
+ECU|John Deere|https://www.openstreetmap.org/way/1443106933|D|agri|farm machines
+ECU|Motrac|https://www.openstreetmap.org/way/1443106934|D|agri|farm machines
+BLR|Мех двор КСУП совбел 2016|https://www.openstreetmap.org/way/1443683297|D|agri|farm machines
+GGY|The Avenue Workshop|https://www.openstreetmap.org/way/1443714256|D|agri|farm machines
+LAO|คูโบต้าเจริญชัย มุกดาหาร|https://www.openstreetmap.org/way/1444304005|D|agri|farm machines
+ARG|Lombardi|https://www.openstreetmap.org/way/1446963145|D|agri|farm machines
+ECU|Hard Rock Buckets|https://www.openstreetmap.org/way/1447458303|D|agri|farm machines
+DEU|Böckl Landtechnik|http://boeckl-landtechnik.de/|D|agri|farm machines
+ECU|I.L.G.A - Maquinaria Agrícola|https://www.openstreetmap.org/way/1448332509|D|agri|farm machines
+ECU|Agromaninsa|https://www.openstreetmap.org/way/1448332510|D|agri|farm machines
+ECU|Parqueo - I.L.G.A - Maquinaria Agrícola|https://www.openstreetmap.org/way/1448332513|D|agri|farm machines
+USA|Northern Engine & Supply|http://northernengine.com/|D|agri|farm machines
+TZA|Kibidula Workshop|https://www.openstreetmap.org/way/1479317629|D|agri|farm machines
+DEU|Mietpark Nord|http://nb-baumaschinen.de/|D|agri|farm machines
+CAN|Anchor-Edbar Precision Machining|http://anchor-edbar.ca/|D|agri|farm machines
+DEU|Werkstatt/Halle|http://agroxx.de/|D|agri|farm machines
+DEU|Laesecke Landtechnik|http://laesecke-landtechnik.de/|D|agri|farm machines
+DEU|Agrar-Service und Handelsgesellschaft Flessau|http://asf-landtechnik.de/|D|agri|farm machines
+USA|Ziegler CAT|http://zieglercat.com/|D|agri|farm machines
+PNG|Sideia Mission Workshop|https://www.openstreetmap.org/way/1519714340|D|agri|farm machines
+KEN|Mechanics Workshop|https://www.openstreetmap.org/way/1524524461|D|agri|farm machines
+ECU|TractoCentro|https://www.openstreetmap.org/way/1532008217|D|agri|farm machines
+RUS|Авион|https://www.openstreetmap.org/way/1549124243|D|agri|farm machines
+DEU|Egelseer Traktoren|http://egelseer-traktoren.de/|D|agri|farm machines
+DEU|Justus Becker GmbH|http://justus-becker.com/|D|agri|farm machines
+DEU|B+S Landtechnik GmbH|http://bs-landtechnik.de/|D|agri|farm machines
+CAN|Brandt Tractor|http://brandt.ca/|D|agri|farm machines
+UKR|Сільськогосподарська техніка|https://www.openstreetmap.org/way/1576009002|D|agri|farm machines
+RUS|Стоянка СХ техники|https://www.openstreetmap.org/way/1580154144|D|agri|farm machines
+DEU|Oswald Agrartechnik|http://oswald-agrartechnik.de/|D|agri|farm machines, tractors
+MEX|Raiker|https://www.openstreetmap.org/way/1588446129|D|agri|farm machines
+DEU|Dambach Landtechnik|http://dambach-landtechnik.de/|D|agri|farm machines, tractors
+RUS|Мособлагроснаб|https://www.openstreetmap.org/relation/2212578|D|agri|farm machines
+DEU|Fortuna Fahrzeugbau / Werk II|http://fortuna.de/|D|agri|farm machines
+NLD|Birza wagenbouw|http://birza.net/|B|bus,truck|bodies
+GBR|Trek Overland|https://www.openstreetmap.org/node/6067347906|B|bus,truck|bodies
+ITA|Autocarrozzeria Velato|https://www.openstreetmap.org/node/7317206826|B|bus,truck|bodies
+GBR|Heritage Motor Works|http://heritagemotorworks.co.uk/|B|bus,truck|bodies
+DEU|Lackierbetrieb Groß|https://www.openstreetmap.org/way/94500051|B|bus,truck|bodies
+FRA|Reynald Marchand|https://www.openstreetmap.org/way/881415548|B|bus,truck|bodies
+CAN|Drive Star|http://drive-star.com/|D|truck|trucks
+ESP|Casvisa|http://casvisa.com/|D|truck|trucks
+RUS|Стоянка автомобилей "АвтомобилиЯ|https://www.openstreetmap.org/way/518677899|D|truck|trucks
+BOL|Importadora Rodabol|https://www.openstreetmap.org/way/930815315|D|truck|trucks
 ITA|Maserati S.p.a|http://maserati.it/|P|car|vehicle parts
 FRA|FPT|https://www.openstreetmap.org/way/42017008|P|car|vehicle parts
 SWE|Stallbacka Företagspark|https://www.openstreetmap.org/way/127715586|P|car|vehicle parts
@@ -556,6 +1567,8 @@ USA|Stellantis Mount Eliott Tool and Die|https://www.openstreetmap.org/relation/
 ITA|Zona Industriale di Atessa|https://www.openstreetmap.org/relation/9184835|P|car|vehicle parts
 JPN|Ichikoh Fujioka|https://www.openstreetmap.org/relation/12930086|P|car|vehicle parts
 CHN|新桥智能电动汽车产业园|https://www.openstreetmap.org/relation/15716709|P|car|vehicle parts
+MCO|Venturi|http://venturi.com/|P|car|vehicle parts
+DEU|Harman Becker Automotive Systems GmbH|https://www.openstreetmap.org/node/11128810287|P|car|vehicle parts
 DEU|Hepping Landmaschinen|http://hepping.de/|D|agri|farm machines
 NLD|Landbouwmechanisatiebedrijf Oosterhof|http://lmb-oosterhof.nl/|D|agri|farm machines
 AUT|Bruno Beer|http://beer.co.at/|D|agri|farm machines
@@ -568,9 +1581,6 @@ DEU|Mager & Wedemeyer Gebrauchtmaschinenzentrum|http://muw.de/|D|agri|farm machi
 DEU|Endress|http://endress-shop.de/|D|agri|farm machines
 BRA|Matopiba Máquinas Agro|http://matopibamaquinasagro.com/|D|agri|farm machines
 DEU|Melk- und Kühltechnik van Bergerem|http://melk-kuehltechnik.de/|D|agri|farm machines
-DEU|Steinhage|http://steinhage-prenzlau.de/|D|agri|farm machines
-DEU|CLAAS Braunschweig GmbH|http://claas-braunschweig.de/|D|agri|farm machines
-DEU|Franz Rock Forts & Gartengeräte|http://haendler.husqvarna.com/|D|agri|farm machines
 DEU|Seippel Landmaschinen|http://seippel-landmaschinen.de/|D|agri|farm machines
 GBR|Rickerby - Claas|http://rickerby.claas-dealer.co.uk/|D|agri|farm machines
 DEU|Neitzel|http://neitzel-technik.de/|D|agri|farm machines
@@ -709,7 +1719,7 @@ HUN|Steiner Autohof|http://steinerautohof.hu/|D|car|vehicle parts
 RUS|Автоскорес|https://www.openstreetmap.org/node/370227235|D|car|vehicle parts
 RUS|Автомир|https://www.openstreetmap.org/node/370227238|D|car|vehicle parts
 RUS|Автомастер|http://avtomaster54.ru/|D|car|vehicle parts
-RUS|Автосила|http://avtosila-ufa.ru/|D|car|vehicle parts
+RUS|Автосила|http://avtosila-ufa.ru/|D|car,truck|vehicle parts, truck service
 RUS|Автолюбитель|http://plattforma.ru/|D|car|vehicle parts
 RUS|Patriot|https://www.openstreetmap.org/node/370228808|D|car|vehicle parts
 DEU|ATP Rahden|http://atp-autotreffpunkt.de/|D|car|vehicle parts
@@ -1004,7 +2014,6 @@ NOR|thansen|http://thansen.no/|D|car|vehicle parts
 PHL|MYKPARTS Automotive Spare Parts Trading|https://www.openstreetmap.org/node/1185637884|D|car|vehicle parts
 LTU|Olmio|https://www.openstreetmap.org/node/1186231087|D|car|vehicle parts
 COL|Montallantas Cruz|https://www.openstreetmap.org/node/1186464817|D|car|vehicle parts
-COL|Montallantas|https://www.openstreetmap.org/node/1186585728|D|car|vehicle parts
 COL|Multirepuestos CM|https://www.openstreetmap.org/node/1186620439|D|car|vehicle parts
 BLR|Евроавто|https://www.openstreetmap.org/node/1186972753|D|car|vehicle parts
 RUS|АвтоШоп|https://www.openstreetmap.org/node/1189004441|D|car|vehicle parts
@@ -1491,7 +2500,7 @@ RUS|Нива трофи клуб|https://www.openstreetmap.org/node/1784374787|D
 RUS|Вилс|https://www.openstreetmap.org/node/1785752812|D|car|vehicle parts
 RUS|Автолига-Иномарки|https://www.openstreetmap.org/node/1785753159|D|car|vehicle parts
 RUS|Форсаж - Авто|http://forsage-auto.com/|D|car|vehicle parts
-POL|Auto-Land|http://auto-land.pl/|D|car|vehicle parts
+POL|Auto-Land|http://auto-land.pl/|D|car,truck|vehicle parts
 FIN|Parthouse|https://www.openstreetmap.org/node/1787394383|D|car|vehicle parts
 PHL|Battery Masters|https://www.openstreetmap.org/node/1788496426|D|car|vehicle parts
 PHL|DD Dacanay|https://www.openstreetmap.org/node/1790785792|D|car|vehicle parts
@@ -4054,7 +5063,6 @@ JAM|O.B.'s Auto Parts|https://www.openstreetmap.org/node/3775289843|D|car|vehicl
 JAM|B&R Auto Parts|https://www.openstreetmap.org/node/3775335821|D|car|vehicle parts
 JAM|Auto Focus|https://www.openstreetmap.org/node/3775773009|D|car|vehicle parts
 RUS|Планета япония|https://www.openstreetmap.org/node/3776639441|D|car|vehicle parts
-SVN|GMT avtodeli|https://www.openstreetmap.org/node/3777210344|D|car|vehicle parts
 DZA|Daewoo Chevrolet|https://www.openstreetmap.org/node/3778449720|D|car|vehicle parts
 LKA|Last Chance Auto Parts|https://www.openstreetmap.org/node/3779141955|D|car|vehicle parts
 UKR|Авто магазин|https://www.openstreetmap.org/node/3779504153|D|car|vehicle parts
@@ -5115,7 +6123,7 @@ RUS|Римекс|https://www.openstreetmap.org/node/4175228689|D|car|vehicle par
 HND|Moto Partes Eyk|https://www.openstreetmap.org/node/4179287506|D|car|vehicle parts
 HND|Auto Partes Isaac|https://www.openstreetmap.org/node/4179300140|D|car|vehicle parts
 NZL|RV Supplies|https://www.openstreetmap.org/node/4180431787|D|car|vehicle parts
-RUS|Моторс|https://www.openstreetmap.org/node/4180718502|D|car|vehicle parts
+RUS|Моторс|http://motorsplus.ru/|D|car,truck|vehicle parts, truck service
 HND|Autorepuestos JKB|https://www.openstreetmap.org/node/4181508239|D|car|vehicle parts
 SVN|CFMoto|http://rpm-team.si/|D|car|vehicle parts
 UKR|DSV Avto|http://dsv-avto.com.ua/|D|car|vehicle parts
@@ -8098,7 +9106,6 @@ IRQ|محل هاني|https://www.openstreetmap.org/node/4699065889|D|car|vehicle 
 UZB|Avtomobil extiyot qismlari do'koni|https://www.openstreetmap.org/node/4699120791|D|car|vehicle parts
 POL|NM Autoczęści|http://autoczescikrakow.eu/|D|car|vehicle parts
 VEN|autopartes ftt 2013 Valencia|https://www.openstreetmap.org/node/4699174990|D|car|vehicle parts
-ECU|Mecánica|https://www.openstreetmap.org/node/4699269692|D|car|vehicle parts
 VEN|toy motors Maracay|https://www.openstreetmap.org/node/4699564095|D|car|vehicle parts
 VEN|mafrexpress turmero|https://www.openstreetmap.org/node/4699620490|D|car|vehicle parts
 VEN|Repuestos La Paz|https://www.openstreetmap.org/node/4699620491|D|car|vehicle parts
@@ -10914,7 +11921,6 @@ IRN|لوازم یدکی سید قلعه|https://www.openstreetmap.org/node/51224
 IRN|رالی اسپرت مهرعلیان|https://www.openstreetmap.org/node/5122438024|D|car|vehicle parts
 IRN|لوازم یدکی سپاهان.شاه سنایی|https://www.openstreetmap.org/node/5122438045|D|car|vehicle parts
 IRN|یدک پیکان. استاد احمد|https://www.openstreetmap.org/node/5122438059|D|car|vehicle parts
-IRN|لوازم یدکی علی|https://www.openstreetmap.org/node/5122438097|D|car|vehicle parts
 IRN|لوازم یدکی شومالی و پسران|https://www.openstreetmap.org/node/5122438521|D|car|vehicle parts
 UZB|Pandora-Володя|https://www.openstreetmap.org/node/5123712526|D|car|vehicle parts
 BGD|Sagor Machineries & Motors সাগর মেশিনারি ও মটরস|https://www.openstreetmap.org/node/5124016540|D|car|vehicle parts
@@ -12000,7 +13006,6 @@ COL|Diesel comuneros LTDR|https://www.openstreetmap.org/node/5217084454|D|car|ve
 COL|Ferrinet|https://www.openstreetmap.org/node/5217098850|D|car|vehicle parts
 COL|Diesel Repuestos|https://www.openstreetmap.org/node/5217120366|D|car|vehicle parts
 COL|Nissan calle 6|https://www.openstreetmap.org/node/5217120367|D|car|vehicle parts
-MEX|John Deere|https://www.openstreetmap.org/node/5217138121|D|car|vehicle parts
 RUS|Магазин света|https://www.openstreetmap.org/node/5217322192|D|car|vehicle parts
 KEN|New wa Kariuki used parts shop|https://www.openstreetmap.org/node/5217408323|D|car|vehicle parts
 VEN|Fiat Líder|https://www.openstreetmap.org/node/5218111021|D|car|vehicle parts
@@ -12779,10 +13784,8 @@ MAR|Pièces Autos El Hassane|https://www.openstreetmap.org/node/5407132624|D|car
 MAR|Pièces Autos Occasion|https://www.openstreetmap.org/node/5407250326|D|car|vehicle parts
 RUS|АвтоКлуб|https://www.openstreetmap.org/node/5407579257|D|car|vehicle parts
 NGA|Sunny Eru Motors|https://www.openstreetmap.org/node/5407647721|D|car|vehicle parts
-MDA|Agro piese TGR|http://agro.md/|D|car|vehicle parts
 ECU|Autorepuestos AutoCar|https://www.openstreetmap.org/node/5407725322|D|car|vehicle parts
 CAN|Edmonds Batteries|http://edmondsbatteries.com/|D|car|vehicle parts
-RUS|Трактородеталь|http://traktorodetal.ru/|D|car|vehicle parts
 TZA|Mbotoni Auto Spare Parts|https://www.openstreetmap.org/node/5409494712|D|car|vehicle parts
 RUS|Особняк|https://www.openstreetmap.org/node/5409597223|D|car|vehicle parts
 MWI|Chimex venture|https://www.openstreetmap.org/node/5409655321|D|car|vehicle parts
@@ -16747,7 +17750,7 @@ RUS|Авторынок на БСИ|https://www.openstreetmap.org/node/7340697224
 RUS|Сокол|https://www.openstreetmap.org/node/7341398653|D|car|vehicle parts
 XKX|Auto pjesë Berati 1|https://www.openstreetmap.org/node/7341706054|D|car|vehicle parts
 SAU|متجر كمليات سيارات|https://www.openstreetmap.org/node/7342629039|D|car|vehicle parts
-RUS|АльянсТракс|http://alliance-trucks.ru/|D|car,truck|vehicle parts, trucks
+RUS|АльянсТракс|http://alliance-trucks.ru/|D|car,truck|vehicle parts, trucks, truck service
 RUS|Forsage|https://www.openstreetmap.org/node/7343709183|D|car|vehicle parts
 ZAF|HJ Bosch & Sons|http://hjbosch-sons.co.za/|D|car|vehicle parts
 RUS|Эргон|https://www.openstreetmap.org/node/7345762652|D|car|vehicle parts
@@ -19877,7 +20880,6 @@ FIN|Moposport|http://moposport.fi/|D|car|vehicle parts
 FIN|Southwest Trade|http://southwesttrade.fi/|D|car|vehicle parts
 IRN|ویگور-صبا - پاورسل -دوپکس- آذر - وایا -کرمان|http://novinbat.com/|D|car|vehicle parts
 DEU|Axhess GmbH & Co. KG|http://axhess.de/|D|car|vehicle parts
-DEU|Kühn GmbH|http://kuehn-fahrzeugbauteile.de/|D|car|vehicle parts
 DOM|Emil Comercial|https://www.openstreetmap.org/node/9321743369|D|car|vehicle parts
 DOM|Magnauris Auto Adorno|https://www.openstreetmap.org/node/9321743370|D|car|vehicle parts
 RUS|Грузовые и импортные|https://www.openstreetmap.org/node/9322290622|D|car|vehicle parts
@@ -20735,7 +21737,6 @@ NPL|Sagun Auto Parts|https://www.openstreetmap.org/node/9808378945|D|car|vehicle
 NPL|Jaya Durga Motor Parts|https://www.openstreetmap.org/node/9808378949|D|car|vehicle parts
 NPL|Kabir Supplier|https://www.openstreetmap.org/node/9808378952|D|car|vehicle parts
 NPL|Asian Motors|https://www.openstreetmap.org/node/9808378953|D|car|vehicle parts
-NPL|Hemant Tractors|https://www.openstreetmap.org/node/9808378954|D|car|vehicle parts
 DEU|Coparts Plus|http://gc-fahrzeugteile.de/|D|car|vehicle parts
 NPL|All-Phase Auto Spares|https://www.openstreetmap.org/node/9808568276|D|car|vehicle parts
 RUS|Раритет-тм|http://raritet-group.ru/|D|car|vehicle parts
@@ -21692,7 +22693,6 @@ PHL|Twin Battery Care & Charging Service|https://www.openstreetmap.org/node/1028
 AGO|Imporafrica|https://www.openstreetmap.org/node/10285682241|D|car|vehicle parts
 RUS|Кронос|http://cronos-auto.com/|D|car|vehicle parts
 GTM|Multipartes Japón|https://www.openstreetmap.org/node/10286919256|D|car|vehicle parts
-GTM|Hermanos Copher|https://www.openstreetmap.org/node/10286919257|D|car|vehicle parts
 GTM|Master Auto BOSCH|https://www.openstreetmap.org/node/10286919272|D|car|vehicle parts
 ITA|Autoricambi Fans|http://fansricambi.it/|D|car|vehicle parts
 IRN|خدمات تخصصی خودرویی نیایش|https://www.openstreetmap.org/node/10287440056|D|car|vehicle parts
@@ -22402,7 +23402,7 @@ RUS|Центр запчастей|https://www.openstreetmap.org/node/10829447169
 IRL|Kilkieran Service Station|https://www.openstreetmap.org/node/10830359605|D|car|vehicle parts
 IRN|دیسک و صفحه کلاچ مهدیار|https://www.openstreetmap.org/node/10831574828|D|car|vehicle parts
 GBR|SportsBikeShop|http://sportsbikeshop.co.uk/|D|car|vehicle parts
-MDA|Casa Auto|https://www.openstreetmap.org/node/10833526707|D|car|vehicle parts
+MDA|Casa Auto|http://casaauto.md/|D|car,truck|vehicle parts, truck service
 IRN|شیشه اتومبیل هشگرد(تعمیرآیینه بالابر قفل)|https://www.openstreetmap.org/node/10833768016|D|car|vehicle parts
 MKD|Auto Start|https://www.openstreetmap.org/node/10834917151|D|car|vehicle parts
 IRN|فروشگاه معین آیینه اتومبیل|https://www.openstreetmap.org/node/10835764669|D|car|vehicle parts
@@ -22453,7 +23453,7 @@ CUB|Tienda de retenes y rodamientos "Papito|https://www.openstreetmap.org/node/1
 KAZ|TNK|https://www.openstreetmap.org/node/10860571528|D|car|vehicle parts
 PHL|Total Motor Parts|https://www.openstreetmap.org/node/10860667208|D|car|vehicle parts
 UKR|Автозлом|https://www.openstreetmap.org/node/10860667263|D|car|vehicle parts
-VEN|Iveco|http://iveco.com/|D|car,truck|vehicle parts, trucks
+VEN|Iveco|http://iveco.com/|D|car,truck|vehicle parts, trucks, truck service
 VEN|Caripito|https://www.openstreetmap.org/node/10860835313|D|car|vehicle parts
 VEN|DM Diesel|https://www.openstreetmap.org/node/10861077876|D|car|vehicle parts
 RUS|АвтоТракторныц|https://www.openstreetmap.org/node/10861624789|D|car|vehicle parts
@@ -22746,9 +23746,9 @@ AZE|İşlənmiş Ehtiyyat Hissələri 6 mkr|https://www.openstreetmap.org/node/1
 BEN|Dieu merci maison Haojue|https://www.openstreetmap.org/node/10992703187|D|car|vehicle parts
 BEN|Oyinsco international|https://www.openstreetmap.org/node/10992746045|D|car|vehicle parts
 ITA|MilizianoKart|http://milizianokart.it/|D|car|vehicle parts
-PHL|Nazarene Truck Parts Trading|https://www.openstreetmap.org/node/10993215699|D|car|vehicle parts
+PHL|Nazarene Truck Parts Trading|https://www.openstreetmap.org/node/10993215699|D|car,truck|vehicle parts, truck service
 PHL|Gabsam Auto Parts Supply|https://www.openstreetmap.org/node/10993215700|D|car|vehicle parts
-PHL|Edi-son Truck Parts|https://www.openstreetmap.org/node/10993215701|D|car|vehicle parts
+PHL|Edi-son Truck Parts|https://www.openstreetmap.org/node/10993215701|D|car,truck|vehicle parts, truck service
 ESP|Vidriocar SL (Ralarsa)|http://ralarsa.com/|D|car|vehicle parts
 ESP|Mercè Grau Solà SLU - Thetford|http://thetford-europe.com/|D|car|vehicle parts
 UGA|Kings Line|https://www.openstreetmap.org/node/10994632353|D|car|vehicle parts
@@ -23258,7 +24258,7 @@ TGO|Ets Ejiofor Auto|https://www.openstreetmap.org/node/11240061101|D|car|vehicl
 EGY|للزجاج والالومتال|https://www.openstreetmap.org/node/11240113637|D|car|vehicle parts
 USA|Schimka Auto|http://schimkaauto.com/|D|car|vehicle parts
 MUS|ASP|https://www.openstreetmap.org/node/11243483056|D|car|vehicle parts
-DEU|Sortimo|http://mysortimo.de/|D|car|vehicle parts
+DEU|Sortimo|http://mysortimo.de/|D|car,truck|vehicle parts, truck service
 RUS|Мосавтошина|http://mosautoshina.ru/|D|car|vehicle parts
 RUS|Автобит|http://autobit77.ru/|D|car|vehicle parts
 BLR|Avtoland|https://www.openstreetmap.org/node/11244279414|D|car|vehicle parts
@@ -23431,7 +24431,6 @@ BRA|Exclusive Auto Peças|http://exclusiveautopecas.com.br/|D|car|vehicle parts
 IRN|لوازم یدکی تویوتا و لکسوس اکسین|https://www.openstreetmap.org/node/11379010238|D|car|vehicle parts
 RUS|Автозапчасти КАМАZ|https://www.openstreetmap.org/node/11379054101|D|car|vehicle parts
 IRN|AMC|https://www.openstreetmap.org/node/11379275952|D|car|vehicle parts
-RUS|Агро Пром Сервис|https://www.openstreetmap.org/node/11379351829|D|car|vehicle parts
 IRN|لوازم برقی اتومبیل مجید|https://www.openstreetmap.org/node/11379390821|D|car|vehicle parts
 ECU|AYD|https://www.openstreetmap.org/node/11380185387|D|car|vehicle parts
 BEL|Auto M&M|http://automm.be/|D|car|vehicle parts
@@ -32268,7 +33267,7 @@ HUN|Quattro Ker Debrecen Kft|http://quattroker.hu/|D|car|vehicle parts
 ESP|Gruas y Desguaces Jon|http://gruasydesguacesjon.com/|D|car|vehicle parts
 USA|Brad's CarTunes|http://teamcartunes.com/|D|car|vehicle parts
 DEU|Autoteile Roiger|http://autoteileroiger.de/|D|car|vehicle parts
-USA|Turbo Diesel & Electric Systems|http://tdesystems.com/|D|car|vehicle parts
+USA|Turbo Diesel & Electric Systems|http://tdesystems.com/|D|car,truck|vehicle parts, truck service
 GBR|Finesse Quality Coatings|http://dodsims-garage.co.uk/|D|car|vehicle parts
 CAN|Warehouse Services Inc|http://store.wsionline.ca/|D|car|vehicle parts
 USA|Automotive Driveline Supply|http://automotivedriveshafts.com/|D|car|vehicle parts
@@ -32305,7 +33304,7 @@ ECU|Lubricantes LM|https://www.openstreetmap.org/way/652938036|D|car|vehicle par
 FRA|Alternatives Autoparts|http://enseignes.alternative-autoparts.fr/|D|car|vehicle parts
 USA|Billy Bob's Offroad|http://billybobsoffroad.com/|D|car|vehicle parts
 FRA|Vatat Carrosserie industrielle|http://vatat.fr/|D|car|vehicle parts
-FRA|AD Poids Lourds|http://ad-poidslourds-ile-de-france-pl.autodistribution.fr/|D|car|vehicle parts
+FRA|AD Poids Lourds|http://ad-poidslourds-ile-de-france-pl.autodistribution.fr/|D|car,truck|vehicle parts, truck service
 FRA|Garage Bohan|http://bohan-taxi-chatellerault.fr/|D|car|vehicle parts
 HUN|Hidro-Elem Kft|http://hidroelem.hu/|D|car|vehicle parts
 MEX|veca|https://www.openstreetmap.org/way/657076892|D|car|vehicle parts
@@ -34651,7 +35650,7 @@ USA|Walnut Ridge Family RV Sales|http://walnutridgerv.com/|D|car,trailer|motorho
 DEU|WohnWuddi|http://wohnmobilvermietung-muenster.de/|D|car,trailer|motorhomes and caravans
 USA|Skaggs RV Outlet|http://skaggsrv.com/|D|car,trailer|motorhomes and caravans
 CAN|Team Trailers|http://teamtrailers.ca/|D|car,trailer|motorhomes and caravans
-USA|Affordable RV Truck and Trailer Repair|http://affordablerv.net/|D|car,trailer|motorhomes and caravans
+USA|Affordable RV Truck and Trailer Repair|http://affordablerv.net/|D|car,trailer,truck|motorhomes and caravans, truck service
 USA|Price Right RV|http://pricerightrv.com/|D|car,trailer|motorhomes and caravans
 USA|Shelby's RV, LLC|http://shelbysrv.com/|D|car,trailer|motorhomes and caravans
 DEU|WS-Caravan|http://wohnwagen-scharein.de/|D|car,trailer|motorhomes and caravans
@@ -34672,7 +35671,6 @@ PHL|Hi-Thess Commercial RTW|https://www.openstreetmap.org/node/9896556062|D|off|
 KOR|푸른건설중기|https://www.openstreetmap.org/node/12374994057|D|off|construction machines
 USA|Bobcat of Brookings|https://www.openstreetmap.org/node/13184422361|D|off|construction machines
 USA|RDO Equipment Company|https://www.openstreetmap.org/way/119560988|D|off|construction machines
-SWE|Staffare|http://staffare.se/|D|off|construction machines
 USA|James River Equipment|http://jamesriverequipment.com/|D|off|construction machines
 CHE|Gurtner Baumaschinen AG|http://gurtner-baumaschinen.ch/|D|off|construction machines
 CRI|Maderas Camacho|https://www.openstreetmap.org/way/395850366|D|off|construction machines
@@ -35385,7 +36383,6 @@ NPL|Swaraj Tractor Showroom|https://www.openstreetmap.org/node/2803092674|D|agri
 NLD|Imha|http://imhalandbouwmachines.nl/|D|agri|tractors
 NLD|Grooten Euregiotrac|http://grooten-euregiotrac.nl/|D|agri|tractors
 NLD|Faber Agracentrum|http://faberagracentrum.nl/|D|agri|tractors
-DEU|Heinrich Moog|http://moog-lahntal.de/|D|agri|tractors
 GBR|Alkmonton Tractors|http://alkmontontractors.co.uk/|D|agri|tractors
 DNK|Stenderup A/S|http://stenderup.eu/|D|agri|tractors
 CAN|Kubota|http://kubota.ca/|D|agri|tractors, farm machines
@@ -35421,7 +36418,6 @@ BEL|Ets. Goose s.a|http://tracteuragricolegoosse.be/|D|agri|tractors
 IRL|Hogan Tractors|https://www.openstreetmap.org/node/10114485349|D|agri|tractors
 USA|Quality Equipment|http://qualityequip.com/|D|agri|tractors
 EST|Agraarkeskus|http://pytitalu.ee/|D|agri|tractors
-DEU|Raiffeisen Technik Westküste|http://rw.net/|D|agri|tractors
 USA|Southern Equipment Company|http://southernequipmentco.com/|D|agri|tractors
 CZE|PERAGRO Přísečná|http://peragro.cz/|D|agri|tractors
 SVN|Agroparts popravilo kmetijske in gozdarske mehanizacije|http://agro-parts.si/|D|agri|tractors
@@ -35442,11 +36438,9 @@ IRL|Brogan Tractor Sales|https://www.openstreetmap.org/node/13064318887|D|agri|t
 ITA|Casa del Trattore|http://casadeltrattore.it/|D|agri|tractors
 LTU|Remdeta|http://remdeta.lt/|D|agri|tractors
 FRA|Marvalin|http://marvalin.fr/|D|agri|tractors
-FRA|Balthazard|http://ets-balthazard.fr/|D|agri|tractors
 USA|Menk Machinery & Farm Supply|http://menkmachinery.com/|D|agri|tractors
 DEU|Garten-, Forst und Kommunaltechnik|http://willi-trompetter.de/|D|agri|tractors
 USA|Atlanta Equipment - Kubota|http://atlkubota.com/|D|agri|tractors
-DEU|Meyer Agrartechnnik|http://meyer-agrartechnik.de/|D|agri|tractors
 ITA|M.I.A.R|http://miarsnc.it/|D|agri|tractors
 USA|Stoltzfus Farm Service|https://www.openstreetmap.org/node/13652148391|D|agri|tractors
 SRB|Stevičić servis|https://www.openstreetmap.org/node/13722646623|D|agri|tractors
@@ -35458,7 +36452,6 @@ ESP|Millares Torrón|http://millarestorron.com/|D|agri|tractors
 DEU|Noak Landtechnik|http://noak-landtechnik.de/|D|agri|tractors
 NOR|Mathisens Landbruks-service|http://mlslandbruk.no/|D|agri|tractors
 NLD|Agriwerktuig|http://agriwerktuig.nl/|D|agri|tractors
-DEU|BayWa AG Technik Werkstatt Rottweil|http://standorte.baywa.de/|D|agri|tractors
 USA|Hardy's Equipment|http://hardysequipment.com/|D|agri|tractors
 HUN|Obsol Kft|http://obsol.hu/|D|agri|tractors
 DEU|Reese Land- und Gartentechnik|http://reese-24.de/|D|agri|tractors
@@ -35473,7 +36466,6 @@ USA|Sellers Tractor CO|http://sellersequipment.com/|D|agri|tractors
 ITA|Cristofari Giovanni srl|http://cristofarigiovanni.com/|D|agri|tractors
 USA|Champlain Valley Equipment|http://champlainvalleyequipment.com/|D|agri|tractors
 CZE|Zetor Gallery|http://zetorgallery.cz/|D|agri|tractors
-DEU|Nikol Landtechnik|http://nikol-landtechnik.de/|D|agri|tractors
 ITA|Spagnolo srl|http://spagnolotrattori.it/|D|agri|tractors
 ZMB|Bhbw Zambia Ltd|https://www.openstreetmap.org/way/283434010|D|agri|tractors
 USA|Northwest Tractor Co|http://findlay-imp.com/|D|agri|tractors
@@ -35511,7 +36503,6 @@ GBR|Emyr Evans|http://emyrevans.com/|D|agri|tractors
 HUN|Agromónus Gépek Kft|http://agromonus.hu/|D|agri|tractors
 SVN|Lagerhof d.o.o|https://www.openstreetmap.org/way/1106693239|D|agri|tractors
 LTU|Traktoriukai 24|https://www.openstreetmap.org/way/1116509986|D|agri|tractors
-DEU|Heininger Landtechnik|http://heininger-landtechnik.de/|D|agri|tractors
 POL|MASTER Płodowscy i wspólnicy spółka jawna|http://master-ciagniki.pl/|D|agri|tractors
 USA|McCoy's Lawn, Garden, & Construction|http://mccoyslawnandgarden.com/|D|agri|tractors
 USA|Elliott's Auto & Equipment|https://www.openstreetmap.org/way/1220609345|D|agri|tractors
@@ -35542,8 +36533,6 @@ GBR|D A Forgie|http://forgie.com/|D|agri|tractors
 USA|The Tractor Store|http://thetractorstoreinc.com/|D|agri|tractors
 BRA|Armac|http://armac.com.br/|D|agri|tractors
 USA|Lochen Equipment|http://mowtownequipment.com/|D|agri|tractors
-DEU|Oswald Agrartechnik|http://oswald-agrartechnik.de/|D|agri|tractors
-DEU|Dambach Landtechnik|http://dambach-landtechnik.de/|D|agri|tractors
 USA|Tri County Equipment|http://tricountyequipment.net/|D|agri|tractors
 BRA|Tritec|http://valtra.tritec.com.br/|D|agri|tractors
 RUS|DMI|http://dmi-russia.ru/|D|agri|tractors
@@ -35813,7 +36802,7 @@ NLD|Paashuis Bedrijfswagens|http://paashuis-trucks.nl/|D|truck|trucks
 CMR|Renault Trucks|https://www.openstreetmap.org/node/2725395534|D|truck|trucks
 NLD|Bluekens Volvo Truck & Bus|http://bluekenstruckenbus.nl/|D|truck|trucks
 NLD|Truckland Acht|http://truckland.nl/|D|truck|trucks
-NLD|BLOM-DSW (Diesel Service West BV)|http://blomdsw.nl/|D|truck|trucks
+NLD|BLOM-DSW (Diesel Service West BV)|http://blomdsw.nl/|D|truck|trucks, truck service
 DEU|Tiemann|http://tiemann-man.de/|D|truck|trucks
 MYS|Hino Motors Sales (Malaysia) Sdn Bhd|https://www.openstreetmap.org/node/2770088327|D|truck|trucks
 NLD|KW Trading & Rental|http://kwtrading.nl/|D|truck|trucks
@@ -35824,7 +36813,7 @@ NLD|Bakker|http://bakkerbedrijfswagens.nl/|D|truck|trucks
 NLD|Truck Service Friesland|http://tsfheerenveen.nl/|D|truck|trucks
 PHL|Hino|https://www.openstreetmap.org/node/2901203937|D|truck|trucks
 NLD|Vierboom Trucks|http://vierboomtrucks.nl/|D|truck|trucks
-BEL|Lavrijsen|http://lavrijsen-geel.be/|D|truck|trucks
+BEL|Lavrijsen|http://lavrijsen-geel.be/|D|truck|trucks, truck service
 NLD|Gomes Trucks|http://gomes.nl/|D|truck|trucks
 NLD|Rinsma Scania|http://rinsma.nl/|D|truck|trucks
 DEU|Frohnauer GmbH|http://frohnauer.de/|D|truck|trucks
@@ -35836,15 +36825,15 @@ CAN|Balzan Truck Centre|https://www.openstreetmap.org/node/3855608804|D|truck|tr
 DNK|Iveco|http://ivecoodense.dk/|D|truck|trucks
 DEU|Kraft Nutzfahrzeuge GmbH|http://kraft-truck.com/|D|truck|trucks
 DEU|Ali Baumaschinen & LKW|http://ali-auto.de/|D|truck|trucks
-DZA|Renault Trucks|https://www.openstreetmap.org/node/3945912275|D|truck|trucks
+DZA|Renault Trucks|https://www.openstreetmap.org/node/3945912275|D|truck|trucks, truck service
 CIV|Renault Trucks|http://socida.ci/|D|truck|trucks
 BEL|Thoen|https://www.openstreetmap.org/node/3975763959|D|truck|trucks
 NLD|Iveco Schouten|http://iveco-schouten.nl/|D|truck|trucks
-DEU|HT Truck Service und Handel GmbH|http://man-templin.de/|D|truck|trucks
+DEU|HT Truck Service und Handel GmbH|http://man-templin.de/|D|truck|trucks, truck service
 DEU|HAHN Nutzfahrzeuge GmbH|http://hahn-nutzfahrzeuge.de/|D|truck|trucks
 RUS|Дилерский центр Скания (Scania) в Кургане|http://kurganscan.ru/|D|truck|trucks, truck service
 POL|DAF Sprzedaż i serwis Grupa DBK|https://www.openstreetmap.org/node/4100650492|D|truck|trucks
-BRA|Iveco Autoviva|http://ivecoautoviva.com.br/|D|truck|trucks
+BRA|Iveco Autoviva|http://ivecoautoviva.com.br/|D|truck|trucks, truck service
 ECU|Freightliner|https://www.openstreetmap.org/node/4222485935|D|truck|trucks
 FRA|Scania|https://www.openstreetmap.org/node/4255833591|D|truck|trucks
 FRA|MAN Truck Service|https://www.openstreetmap.org/node/4255833592|D|truck|trucks
@@ -35852,12 +36841,12 @@ PHL|Fuso Otis Manila|https://www.openstreetmap.org/node/4265502392|D|truck|truck
 GBR|Iveco North East Truck & Van|http://northeasttruckandvan.com/|D|truck|trucks
 MYS|Auto Victoria Sdn Bhd|https://www.openstreetmap.org/node/4564624580|D|truck|trucks
 DEU|Pavic LKW-Fachhandel|http://lkwpavic.de/|D|truck|trucks
-DEU|Jacobsen Nutzfahrzeuge|http://jacobsen-trucks.de/|D|truck|trucks
+DEU|Jacobsen Nutzfahrzeuge|http://jacobsen-trucks.de/|D|truck|trucks, truck service
 BRA|Scania Varella|https://www.openstreetmap.org/node/4613181389|D|truck|trucks
 DEU|Scania Vertrieb und Service GmbH|https://www.openstreetmap.org/node/4636919573|D|truck|trucks
 USA|Neosho Freightliner|http://neoshofreightliner.com/|D|truck|trucks
 FRA|Iveco|http://ivecoest.com/|D|truck|trucks, truck service
-USA|Montana Peterbilt|http://montanapeterbilt.com/|D|truck|trucks
+USA|Montana Peterbilt|http://montanapeterbilt.com/|D|truck|trucks, truck service
 ARE|Al Manasood Commercial Vehicle & Equipment|https://www.openstreetmap.org/node/4927353878|D|truck|trucks
 PHL|Hino Motors Leyte|https://www.openstreetmap.org/node/4979802182|D|truck|trucks
 DEU|Jarkas Nutzfahrzeughandel|https://www.openstreetmap.org/node/5171385558|D|truck|trucks
@@ -35890,13 +36879,13 @@ CAN|Winslow-Gerolamy Motors|https://www.openstreetmap.org/node/6614722095|D|truc
 GBR|Solway DAF|http://solwaydaf.co.uk/|D|truck|trucks
 DEU|DAF Loven|http://loveneschweiler.de/|D|truck|trucks
 BRA|Volvo Dicave|https://www.openstreetmap.org/node/6796082424|D|truck|trucks
-USA|Sahling Kenworth|http://sahlingkenworth.com/|D|truck|trucks
+USA|Sahling Kenworth|http://sahlingkenworth.com/|D|truck|trucks, truck service
 FIN|Vehotrucks Kuopio|https://www.openstreetmap.org/node/6831430417|D|truck|trucks
 FIN|Scania Kuopio|https://www.openstreetmap.org/node/6831430418|D|truck|trucks
 NLD|AZI b.v|http://azibarneveld.net/|D|truck|trucks
 HUN|Skuba|http://skuba.hu/|D|truck|trucks
 FIN|Rajamäen autoliike|https://www.openstreetmap.org/node/6882092606|D|truck|trucks
-NLD|LVS Van der Linden van Sprankhuizen|http://dealer.volvotrucks.nl/|D|truck|trucks
+NLD|LVS Van der Linden van Sprankhuizen|http://dealer.volvotrucks.nl/|D|truck|trucks, truck service
 CAN|Équipement SMS|https://www.openstreetmap.org/node/6968840900|D|truck|trucks
 USA|Whited Peterbilt of Bangor|https://www.openstreetmap.org/node/7086840519|D|truck|trucks
 NLD|Swieringa Gorep|https://www.openstreetmap.org/node/7212733788|D|truck|trucks
@@ -35936,7 +36925,7 @@ PHL|Equipments & Trucks for Sale|https://www.openstreetmap.org/node/8902843824|D
 DEU|Truck Vertriebs- und Service GmbH|http://daf-tvs.de/|D|truck|trucks
 NAM|Scania|https://www.openstreetmap.org/node/8977918378|D|truck|trucks
 NAM|Iveco|https://www.openstreetmap.org/node/8977918379|D|truck|trucks
-CHE|Garage Charly Troillet SA|http://garagetroillet.ch/|D|truck|trucks
+CHE|Garage Charly Troillet SA|http://garagetroillet.ch/|D|truck|trucks, truck service
 FIN|Scania Oulu|https://www.openstreetmap.org/node/9091649678|D|truck|trucks
 PHL|Ancar Motors|https://www.openstreetmap.org/node/9178390833|D|truck|trucks
 BGR|Skuba|http://skuba.bg/|D|truck|trucks
@@ -35953,8 +36942,8 @@ PHL|FS Truck Parts|https://www.openstreetmap.org/node/9294049614|D|truck|trucks
 IND|TV sundaram|https://www.openstreetmap.org/node/9310218252|D|truck|trucks
 CAN|Douglas Truck Sales|http://douglastrucksales.com/|D|truck|trucks
 CAN|Super Équipement|https://www.openstreetmap.org/node/9325825597|D|truck|trucks
-DEU|Nutzfahrzeugcenter|http://nutzfahrzeugcenter-backnang.de/|D|truck|trucks
-SVK|Tempus Trans|http://tempustrans.sk/|D|truck|trucks
+DEU|Nutzfahrzeugcenter|http://nutzfahrzeugcenter-backnang.de/|D|truck|trucks, truck service
+SVK|Tempus Trans|http://tempustrans.sk/|D|truck|trucks, truck service
 SWE|Rejmes Lastvagnar Örebro|http://dealer.volvotrucks.se/|D|truck|trucks
 BEL|Neyts trucks|http://neyt-man.be/|D|truck|trucks
 FRA|Concessionnaire Poids Lourds Dubreu|https://www.openstreetmap.org/node/9469548291|D|truck|trucks
@@ -36000,14 +36989,14 @@ IRL|Renault Trucks|http://renault-trucks.co.uk/|D|truck|trucks
 IRN|نمایشگاه کامیون حسین آبادی|https://www.openstreetmap.org/node/10802463279|D|truck|trucks
 RUS|Омскмазцентр|http://maz-55.ru/|D|truck|trucks
 DNK|Scania|https://www.openstreetmap.org/node/10904500509|D|truck|trucks
-GBR|Commercial Motors (Wales)|http://commercial-motors.com/|D|truck|trucks
+GBR|Commercial Motors (Wales)|http://commercial-motors.com/|D|truck|trucks, truck service
 FRA|MAN|https://www.openstreetmap.org/node/10936853055|D|truck|trucks
 RUS|Трак плэнет|http://truck-planet.com/|D|truck|trucks
 BEL|Decotrucks|http://decotrucks.be/|D|truck|trucks
 USA|Kenworth of Louisiana|http://kwlouisiana.com/|D|truck|trucks
 DEU|Neuhaus|http://neuhaus-lkw.de/|D|truck|trucks
 RUS|Компас|http://sales.compasstrucks.ru/|D|truck|trucks
-GBR|IVECO Glenside Commercials|http://glencom.co.uk/|D|truck|trucks
+GBR|IVECO Glenside Commercials|http://glencom.co.uk/|D|truck|trucks, truck service
 GBR|Scania Specialists|https://www.openstreetmap.org/node/11076261232|D|truck|trucks
 RUS|Рст групп|http://rus-ap.ru/|D|truck|trucks
 RUS|Техкарресурс|http://tkresurs-nn.ru/|D|truck|trucks
@@ -36021,7 +37010,7 @@ FIN|Niemi-Korpi|http://niemikorpioy.com/|D|truck|trucks
 RUS|Аккран|http://akkran.ru/|D|truck|trucks
 ARG|Luxcar Usados|https://www.openstreetmap.org/node/11335109661|D|truck|trucks
 THA|Scania|https://www.openstreetmap.org/node/11337802269|D|truck|trucks
-DEU|Greifen-Fahrzeuge Greifswald GmbH|http://man-greifswald.de/|D|truck|trucks
+DEU|Greifen-Fahrzeuge Greifswald GmbH|http://man-greifswald.de/|D|truck|trucks, truck service
 RUS|Шакман-Рус|http://shacman-rus.ru/|D|truck|trucks
 DEU|Nutzfahrzeuge Wietholt|https://www.openstreetmap.org/node/11466208267|D|truck|trucks
 AUS|Forbes Truck Sales|https://www.openstreetmap.org/node/11553095647|D|truck|trucks
@@ -36032,14 +37021,14 @@ CZE|Skuba|http://skuba.cz/|D|truck|trucks
 HRV|Mlakar viličari|http://mlakar-vilicari.hr/|D|truck|trucks
 RUS|Ситрак Сибирь|https://www.openstreetmap.org/node/11696648752|D|truck|trucks
 RUS|Остров Машин|http://ostrovmashin.ru/|D|truck|trucks
-GUF|Renault Trucks|https://www.openstreetmap.org/node/11761232455|D|truck|trucks
+GUF|Renault Trucks|https://www.openstreetmap.org/node/11761232455|D|truck|trucks, truck service
 DEU|Novotruck Kühlfahrzeuge|http://novotruck.eu/|D|truck|trucks
 ARG|Ficamen Iveco San Juan|http://ficamensa.com.ar/|D|truck|trucks
 USA|Heavy Duty Trucks Memphis|http://tophercartwright-1ea3b.gr8.com/|D|truck|trucks
 SVN|Skuba|http://skuba.si/|D|truck|trucks
 FRA|Scania - Les Essarts|https://www.openstreetmap.org/node/11795525386|D|truck|trucks
 RUS|Еврогидросервис|http://hydroservicerus.ru/|D|truck|trucks
-CAN|Currie Truck Centre|http://currietruckcentre.com/|D|truck|trucks
+CAN|Currie Truck Centre|http://currietruckcentre.com/|D|truck|trucks, truck service
 RUS|Дельта-Сервис|https://www.openstreetmap.org/node/11909653821|D|truck|trucks
 RUS|АП-Сервис|https://www.openstreetmap.org/node/11909653824|D|truck|trucks
 DEU|Lemmermann-Nutzfahrzeuge GmbH|http://lemmermann-nutzfahrzeuge.de/|D|truck|trucks, truck service
@@ -36069,7 +37058,7 @@ RUS|ТР-Спецтех|https://www.openstreetmap.org/node/12183637629|D|truck|t
 GUF|Iveco|http://ivecoguyane.com/|D|truck|trucks
 FRA|TH Trucks - DAF - Nissan trucks|https://www.openstreetmap.org/node/12204732180|D|truck|trucks
 TUR|Iveco|https://www.openstreetmap.org/node/12211617070|D|truck|trucks
-IRL|MAN Trucks|http://settlement.man.eu/|D|truck|trucks
+IRL|MAN Trucks|http://settlement.man.eu/|D|truck|trucks, truck service
 ITA|Autotrasporti Tundis|https://www.openstreetmap.org/node/12222117843|D|truck|trucks
 USA|Anderson Equipment Company|https://www.openstreetmap.org/node/12241842841|D|truck|trucks
 USA|NTX Trucks|http://ntxtrucks.com/|D|truck|trucks
@@ -36119,7 +37108,7 @@ CAN|Centre du Camion Denis|http://camiondenis.com/|D|truck|trucks
 AUS|Black Truck & Ag|https://www.openstreetmap.org/node/12879880046|D|truck|trucks
 IND|Mahindra|https://www.openstreetmap.org/node/12956372760|D|truck|trucks
 ITA|ERMI Mezzi di Sollevamento S.R.L|http://ermiautogru.it/|D|truck|trucks
-ESP|Teimon Motor|http://teimon.com/|D|truck|trucks
+ESP|Teimon Motor|http://teimon.com/|D|truck|trucks, truck service
 USA|Tri-State Truck Center|https://www.openstreetmap.org/node/13028538160|D|truck|trucks
 ITA|Mjedis Itali S.r.l|http://mjedisitali.com/|D|truck|trucks
 DEU|Hersch KFZ|https://www.openstreetmap.org/node/13048313935|D|truck|trucks
@@ -36130,7 +37119,7 @@ FRA|Nueno Trucks Pyrénées|http://ntp-nueno-pau.fr/|D|truck|trucks
 FRA|Renault Trucks - Trucks Solutions Montélimar|http://trucks-solutions.com/|D|truck|trucks
 USA|Premeaux Truck Center|http://primeauxtrucks.com/|D|truck|trucks
 USA|Al Basit|https://www.openstreetmap.org/node/13272995739|D|truck|trucks
-DEU|Alakuzei Nutzfahrzeuge & Baumaschinen|http://alakuzei.de/|D|truck|trucks
+DEU|Alakuzei Nutzfahrzeuge & Baumaschinen|http://alakuzei.de/|D|truck|trucks, truck service
 ROU|Volvo Trucks|https://www.openstreetmap.org/node/13286920336|D|truck|trucks
 ZMB|Camco Equipment (Z) ltd|http://camco.cn/|D|truck|trucks
 IND|Maruti Suzuki Commercial|https://www.openstreetmap.org/node/13316889159|D|truck|trucks
@@ -36175,7 +37164,7 @@ USA|Custom Vehicle Solutions – Denton|http://cvsolutions.com/|D|truck|trucks
 CAN|Rush Truck Centres of Canada – Windsor|http://rushtruckcentres.ca/|D|truck|trucks
 ITA|Rao|https://www.openstreetmap.org/node/14073949829|D|truck|trucks
 GBR|Rygor Auto Chilcompton Van & Truck|http://rygor.co.uk/|D|truck|trucks
-NOR|Bertel O. Steen Lastebil og Buss|http://boslb.no/|D|truck|trucks
+NOR|Bertel O. Steen Lastebil og Buss|http://boslb.no/|D|truck|trucks, truck service
 CHE|Volvo Trucks|https://www.openstreetmap.org/node/14130842695|D|truck|trucks
 FRA|Pajot|https://www.openstreetmap.org/node/14135181647|D|truck|trucks
 CHL|Hino|https://www.openstreetmap.org/node/14155958988|D|truck|trucks
@@ -36209,8 +37198,8 @@ DEU|Gustke Nutzfahrzeuge GmbH|https://www.openstreetmap.org/way/34009145|D|truck
 GBR|Iveco Sherwood|http://iveco-dealership.co.uk/|D|truck|trucks
 FRA|Garage Guinchard|https://www.openstreetmap.org/way/37384656|D|truck|trucks
 FRA|Garage Richard|http://garage-poidslourds-pontarlier.fr/|D|truck|trucks
-DEU|Iveco Porzner|http://porzner-nutzfahrzeuge.de/|D|truck|trucks
-DEU|BFS Gmbh|http://bfs-siegen.de/|D|truck|trucks
+DEU|Iveco Porzner|http://porzner-nutzfahrzeuge.de/|D|truck|trucks, truck service
+DEU|BFS Gmbh|http://bfs-siegen.de/|D|truck|trucks, truck service
 DEU|IVECO Nord-Ost Nutzfahrzeuge GmbH|http://berlin.iveco.de/|D|truck|trucks
 CHE|Scania Schweiz|http://scania.ch/|D|truck|trucks
 FRA|At Optimat|https://www.openstreetmap.org/way/63475890|D|truck|trucks
@@ -36246,9 +37235,9 @@ DEU|JA Nutzfahrzeuge|https://www.openstreetmap.org/way/123542524|D|truck|trucks
 PHL|Sobida|https://www.openstreetmap.org/way/123745126|D|truck|trucks
 PHL|Seino Motor Corporation|https://www.openstreetmap.org/way/123745127|D|truck|trucks
 USA|CIT Trucks - Rockford|https://www.openstreetmap.org/way/125137851|D|truck|trucks
-FIN|Volvo Truck Center Tampere|http://volvotruckcenter.fi/|D|truck|trucks
+FIN|Volvo Truck Center Tampere|http://volvotruckcenter.fi/|D|truck|trucks, truck service
 CAN|RJames Western Star Freightliner|https://www.openstreetmap.org/way/125556440|D|truck|trucks
-FRA|Bassigny Poids Lourds|https://www.openstreetmap.org/way/126094473|D|truck|trucks
+FRA|Bassigny Poids Lourds|http://bassigny.com/|D|truck|trucks, truck service
 GBR|Scania Stansted|https://www.openstreetmap.org/way/128202308|D|truck|trucks
 DEU|MAN Nutzfahrzeuge Vertrieb GmbH|https://www.openstreetmap.org/way/130186285|D|truck|trucks
 ITA|alkè|http://alke.com/|D|truck|trucks
@@ -36262,7 +37251,7 @@ DEU|Wroblewski IVECO/DAF|https://www.openstreetmap.org/way/154199508|D|truck|tru
 DEU|IVECO GruberNutzfahrzeuge|https://www.openstreetmap.org/way/158631975|D|truck|trucks
 PHL|Sobida Motors Corporation|https://www.openstreetmap.org/way/158878479|D|truck|trucks
 FRA|Chereau C2|https://www.openstreetmap.org/way/162148745|D|truck|trucks
-DEU|Autohaus Erhard|http://autohaus-erhard.com/|D|truck|trucks
+DEU|Autohaus Erhard|http://autohaus-erhard.com/|D|truck|trucks, truck service
 ESP|Volvo Trucks|https://www.openstreetmap.org/way/173303903|D|truck|trucks
 DEU|Zorn Nutzfahrzeuge|http://zorn-nutzfahrzeuge.de/|D|truck|trucks
 BRA|Ford Caminhões Sperandio|https://www.openstreetmap.org/way/186140578|D|truck|trucks
@@ -36279,7 +37268,7 @@ USA|Freightliner of Arizona|https://www.openstreetmap.org/way/206654189|D|truck|
 BGR|Renault Trucks|https://www.openstreetmap.org/way/208376178|D|truck|trucks
 SRB|MAN truck & bus|http://man.eu/|D|truck|trucks
 USA|Pete Store|https://www.openstreetmap.org/way/213221431|D|truck|trucks
-DEU|Scania Braunschweig|http://scania.com/|D|truck|trucks
+DEU|Scania Braunschweig|http://scania.com/|D|truck|trucks, truck service
 DEU|K. Berendsen & Co. GmbH|http://berendsen-unimog.de/|D|truck|trucks
 USA|Potomac Truck Center|https://www.openstreetmap.org/way/222233975|D|truck|trucks
 USA|TransEdge Truck Centers|http://transedgetruck.com/|D|truck|trucks
@@ -36290,15 +37279,15 @@ FRA|Barriac V.I. 81|https://www.openstreetmap.org/way/237042156|D|truck|trucks
 USA|The Pete Store|http://thepetestore.com/|D|truck|trucks
 DEU|Truck Center Ducke|http://ducke.de/|D|truck|trucks
 BEL|Iveco|https://www.openstreetmap.org/way/245987288|D|truck|trucks
-USA|Freightliner Northwest|http://freightlinernorthwest.com/|D|truck|trucks
+USA|Freightliner Northwest|http://freightlinernorthwest.com/|D|truck|trucks, truck service
 USA|Milea Truck Sales & Leasing|http://mileatruck.com/|D|truck|trucks
 USA|Perfection Truck Parts & Equipment|http://perfectionequipment.com/|D|truck|trucks
 SVN|Scania Slovenija d.o.o|https://www.openstreetmap.org/way/256645014|D|truck|trucks
-DEU|TCB Truck Center Blumberg GmbH|http://daf-berlin.com/|D|truck|trucks
+DEU|TCB Truck Center Blumberg GmbH|http://daf-berlin.com/|D|truck|trucks, truck service
 BRA|Itaipu Máquinas e Veículos -Scania|http://itaipumg.com.br/|D|truck|trucks
 DEU|Nutzfahrzeuge Kreuzer|https://www.openstreetmap.org/way/261702404|D|truck|trucks
 PHL|Greenhills Autohaus Inc|https://www.openstreetmap.org/way/263474349|D|truck|trucks
-BRA|Carboni Iveco|http://carboniseminovos.com.br/|D|truck|trucks
+BRA|Carboni Iveco|http://carboniseminovos.com.br/|D|truck|trucks, truck service
 PHL|FAW Trucks Center|https://www.openstreetmap.org/way/265895020|D|truck|trucks
 DEU|Nutzfahrzeuge Haller|http://haller-nutzfahrzeuge.de/|D|truck|trucks
 ARG|Renault Trucks|https://www.openstreetmap.org/way/276005128|D|truck|trucks
@@ -36307,7 +37296,7 @@ USA|Peterbilt of Atlanta|http://peteatlanta.com/|D|truck|trucks
 GBR|Sherwood|https://www.openstreetmap.org/way/286802145|D|truck|trucks
 DEU|A+T Nutzfahrzeuge GmbH|http://at-nutzfahrzeuge.de/|D|truck|trucks
 NLD|Smilda Trucks|https://www.openstreetmap.org/way/289111069|D|truck|trucks
-DEU|Scania Fahrzeug- und Service-Haus Schmidt + Steinerstauch|http://fahrzeughaus-gotha.de/|D|truck|trucks
+DEU|Scania Fahrzeug- und Service-Haus Schmidt + Steinerstauch|http://fahrzeughaus-gotha.de/|D|truck|trucks, truck service
 POL|Scania Włocławek Hołowińscy-Scanserwis Sp. z o. o|https://www.openstreetmap.org/way/294980339|D|truck|trucks
 BRA|SANTA EMILIA CAMINHÕES - Volkswagen Trucks|https://www.openstreetmap.org/way/295037927|D|truck|trucks
 PHL|Diamond Auto Trucks and Heavy Equipment|https://www.openstreetmap.org/way/295039844|D|truck|trucks
@@ -36340,7 +37329,7 @@ ESP|Scania Autodiesel Salamanca|https://www.openstreetmap.org/way/361381443|D|tr
 BRA|Dicave Volvo Caminhões e Ônibus|https://www.openstreetmap.org/way/364431957|D|truck|trucks
 USA|Valley Freightliner|https://www.openstreetmap.org/way/367294878|D|truck|trucks
 ITA|FCA|http://fcaspa.com/|D|truck|trucks
-CAN|Le Réseau Dynamique - Camions International Élite|http://reseaudynamique.com/|D|truck|trucks
+CAN|Le Réseau Dynamique - Camions International Élite|http://reseaudynamique.com/|D|truck|trucks, truck service
 DEU|Gruber Nutzfahrzeuge GmbH|https://www.openstreetmap.org/way/370464446|D|truck|trucks
 DEU|Scania Bielefeld, Scania Vertrieb und Service GmbH|https://www.openstreetmap.org/way/373577113|D|truck|trucks
 BRA|Mecasul|http://mecasul.com.br/|D|truck|trucks
@@ -36400,7 +37389,7 @@ GBR|Paul Rhodes Commercials|https://www.openstreetmap.org/way/554662241|D|truck|
 FRA|Petit Forestier|https://www.openstreetmap.org/way/554992309|D|truck|trucks
 USA|The House of Trucks – Chicago|http://hottrucks.com/|D|truck|trucks
 DEU|Iveco Karlsruhe|http://karlsruhe.iveco.de/|D|truck|trucks
-DEU|Noll Nutzfahrzeuge|http://noll-nutzfahrzeuge.de/|D|truck|trucks
+DEU|Noll Nutzfahrzeuge|http://noll-nutzfahrzeuge.de/|D|truck|trucks, truck service
 USA|Premier Truck Group|http://premiertruck.com/|D|truck|trucks
 PHL|DAF Trucks|https://www.openstreetmap.org/way/587650439|D|truck|trucks
 BRA|Apta|http://aptacaminhoes.com.br/|D|truck|trucks
@@ -36418,11 +37407,11 @@ USA|Industrial Power Truck & Equipment|http://iptruck.com/|D|truck|trucks
 USA|Truck Country - Freightliner|http://truckcountry.com/|D|truck|trucks
 USA|Western Peterbilt Tacoma|https://www.openstreetmap.org/way/664916315|D|truck|trucks
 BRA|Rei da Batata Caminhões|https://www.openstreetmap.org/way/667925701|D|truck|trucks
-CAN|Berk's Intertruck|https://www.openstreetmap.org/way/671569767|D|truck|trucks
+CAN|Berk's Intertruck|https://www.openstreetmap.org/way/671569767|D|truck|trucks, truck service
 CAN|Vancouver Island Mack|http://vitrucks.com/|D|truck|trucks
 CAN|Peterbilt Atlantic - Moncton|https://www.openstreetmap.org/way/674017640|D|truck|trucks
 GBR|A&M Commercials|http://amcommercials.com/|D|truck|trucks
-ESP|Scania Hispania|http://scania.com/|D|truck|trucks
+ESP|Scania Hispania|http://scania.com/|D|truck|trucks, truck service
 USA|Freightliner of Augusta|https://www.openstreetmap.org/way/679065345|D|truck|trucks
 GBR|Volvo Trucks|https://www.openstreetmap.org/way/683324376|D|truck|trucks
 USA|Velocity Truck Centers Freightliner - Tolleson|https://www.openstreetmap.org/way/685028509|D|truck|trucks
@@ -36454,12 +37443,12 @@ PHL|Truck Star|https://www.openstreetmap.org/way/794217075|D|truck|trucks
 ESP|Renault Trucks - Motorisa|https://www.openstreetmap.org/way/803658086|D|truck|trucks
 DEU|Al Shogran|https://www.openstreetmap.org/way/804727548|D|truck|trucks
 NZL|Iveco|https://www.openstreetmap.org/way/825624138|D|truck|trucks
-GBR|DT Jones & Son|http://sunnybridgegarage.co.uk/|D|truck|trucks
+GBR|DT Jones & Son|http://sunnybridgegarage.co.uk/|D|truck|trucks, truck service
 AUS|Any Type Trucks|https://www.openstreetmap.org/way/839215431|D|truck|trucks
 PHL|Asahi Group|https://www.openstreetmap.org/way/841100372|D|truck|trucks
 BRA|Iveco Servel|https://www.openstreetmap.org/way/844066327|D|truck|trucks
 USA|Truck Centers, Inc|https://www.openstreetmap.org/way/852912481|D|truck|trucks
-AUS|Perth IVECO|http://perthiveco.com.au/|D|truck|trucks
+AUS|Perth IVECO|http://perthiveco.com.au/|D|truck|trucks, truck service
 GBR|Scania Gatwick|https://www.openstreetmap.org/way/854971469|D|truck|trucks
 CAN|Kenworth Maska|https://www.openstreetmap.org/way/901271160|D|truck|trucks
 PHL|Altaco Motor Corporation|https://www.openstreetmap.org/way/905070861|D|truck|trucks
@@ -36483,7 +37472,7 @@ PRY|Euro Camiones|https://www.openstreetmap.org/way/976831640|D|truck|trucks
 BGR|eltrak CAT|https://www.openstreetmap.org/way/983844888|D|truck|trucks
 DEU|MAN Truck & Bus TopUsed Center|https://www.openstreetmap.org/way/988585126|D|truck|trucks
 PHL|Uniwheels Trucking International - Kaizen Trucks|https://www.openstreetmap.org/way/998457036|D|truck|trucks
-USA|Border International|http://borderint.com/|D|truck|trucks
+USA|Border International|http://borderint.com/|D|truck|trucks, truck service
 USA|Four Star Freightliner|http://fourstarfreightliner.com/|D|truck|trucks
 ARG|TransVial Rufino|https://www.openstreetmap.org/way/1018540372|D|truck|trucks
 DEU|Truck Ainzadeh - Nutzfahrzeuge und Baumaschinen|http://truck-ainzadeh.de/|D|truck|trucks
@@ -36506,7 +37495,7 @@ USA|Lucas Truck Sales|http://lucastrucksales.net/|D|truck|trucks
 POL|Iveco Siltruck|https://www.openstreetmap.org/way/1088109690|D|truck|trucks
 USA|M&K Truck Centers|https://www.openstreetmap.org/way/1088319430|D|truck|trucks
 PHL|Autokid Truck Solutions|https://www.openstreetmap.org/way/1088720998|D|truck|trucks
-FRA|DAF Paris|http://dafparis.fr/|D|truck|trucks
+FRA|DAF Paris|http://dafparis.fr/|D|truck|trucks, truck service
 FRA|Renault Trucks Montluel – Bernard Trucks|http://bernardtrucks.com/|D|truck|trucks
 ESP|Iveco Audillisa|https://www.openstreetmap.org/way/1099499071|D|truck|trucks
 USA|Hogan Truck Leasing & Rental|http://hogan1.com/|D|truck|trucks
@@ -36531,7 +37520,6 @@ USA|Michiana Truck Center|https://www.openstreetmap.org/way/1195251044|D|truck|t
 BEL|Hydraulic Ram Trailer|http://hydraulicramtrailer.be/|D|truck|trucks
 IND|VMT Motors|https://www.openstreetmap.org/way/1199392722|D|truck|trucks
 USA|Dobbs Peterbilt|https://www.openstreetmap.org/way/1211138939|D|truck|trucks
-USA|Cummin's Sales and Service|https://www.openstreetmap.org/way/1213903443|D|truck|trucks
 FRA|Crau Truck Service|http://reseau.g-truck.fr/|D|truck|trucks
 ARG|PNC Remolques SRL|http://pncremolques.com.ar/|D|truck|trucks
 ITA|John Deere|https://www.openstreetmap.org/way/1230590965|D|truck|trucks
@@ -36546,7 +37534,7 @@ USA|Fitzgerald Peterbilt of Birmingham|http://fitzgeraldpeterbilt.com/|D|truck|t
 MYS|Zhong Ma Equipment Sdn Bhd|http://zhongma.com.my/|D|truck|trucks
 BEL|Eeckhout-Cardoen|http://eeckhoutcardoen.be/|D|truck|trucks
 USA|Hans’ Freightliner of Cleveland|https://www.openstreetmap.org/way/1278069586|D|truck|trucks
-ITA|VIP DAF|http://vipdaf.com/|D|truck|trucks
+ITA|VIP DAF|http://vipdaf.com/|D|truck|trucks, truck service
 USA|TransChicago Truck Group|http://transchicago.com/|D|truck|trucks
 GBR|Aquila Truck Centres|https://www.openstreetmap.org/way/1288955889|D|truck|trucks
 ESP|Covei Cantabria|http://covei.com/|D|truck|trucks
@@ -36770,7 +37758,6 @@ DEU|Federn Schulze Truck Service|http://fs-truckservice.de/|D|truck|truck servic
 DEU|Blötz|http://bloetz.net/|D|truck|truck service
 GBR|Sparks Commercial Services|http://sparkscs.co.uk/|D|truck|truck service
 DEU|TSS-Truck Service Storbeck GmbH|http://tss-truckservice.de/|D|truck|truck service
-DEU|Bau- und Landtechnik|http://bltherzberg.de/|D|truck|truck service
 NOR|Norsk Scania Lyngdal|https://www.openstreetmap.org/way/204835583|D|truck|truck service
 CAN|Shakespeare Truck Center|http://truckpro.ca/|D|truck|truck service
 DEU|Omnibus Fahrzeugtechnik|http://ah-busservice.de/|D|truck|truck service
@@ -36848,6 +37835,617 @@ TUR|Mert Karoser|http://mertkaroser.com/|D|truck|truck service
 USA|Shrader Tire & Oil|http://shradertireandoil.com/|D|truck|truck service
 ESP|Talleres Pablo García|http://talleres-pablo-garcia.com/|D|truck|truck service
 ITA|Man Truck Service Firenze|http://truck-service.it/|D|truck|truck service
+BRA|Toli Distribuidora|http://tolidistribuidora.com.br/|D|car,truck|vehicle parts
+GBR|E & M Motor Factors|http://eandmmotorfactors.co.uk/|D|car,truck|vehicle parts
+CHE|Seegarage Stäfa AG|http://seega.ch/|D|truck|truck service
+DEU|Genn GmbH|http://genn.de/|D|truck|truck service
+DEU|Auto Velte GmbH|http://autovelte.de/|D|truck|truck service
+FRO|MM Service|https://www.openstreetmap.org/node/444646331|D|truck|truck service
+AUS|Glen Waverley Automotive Services|http://cheapcarrepairsglenwaverley.com/|D|truck|truck service
+ECU|El Gran Escape|https://www.openstreetmap.org/node/765305829|D|truck|truck service
+DEU|Rosier Nutzfahrzeuge|http://rosier.de/|D|truck|truck service
+AUT|Hirschmugl GmbH & Co KG|http://hirschmugl.eu/|D|truck|truck service
+CAN|Diamond Deisel|http://diamonddiesel.ca/|D|truck|truck service
+DEU|MAN Truck & Bus Deutschland GmbH Service Köln Mülheim|http://ws-public.man-mn.com/|D|truck|truck service
+BEL|Citroën Garage Caers Gerry|http://garagecaersgerry.be/|D|truck|truck service
+ECU|Cortez|https://www.openstreetmap.org/node/1383978825|D|truck|truck service
+DEU|Autohaus Fiege GmbH & Co. KG|http://autohaus-fiege.de/|D|truck|truck service
+GBR|Gee Customs|http://geecustoms.co.uk/|D|truck|truck service
+DEU|Dolle Fahrzeugtechnik|http://dollegmbh.de/|D|truck|truck service
+DEU|Senger Ostwestfalen GmbH & Co. KG|http://auto-senger.de/|D|truck|truck service
+SVN|Avtomehanika Avsenik|http://avtomehanika-avsenik.si/|D|truck|truck service
+NLD|Carteam Autobedrijf Smink|http://autobedrijf-smink-amersfoort.nl/|D|truck|truck service
+DEU|Z+W Auto-Service|http://mercedes-benz-z-w.de/|D|truck|truck service
+NLD|Carteam Garagebedrijf van der Steege|http://garagebedrijfvdsteege.nl/|D|truck|truck service
+NLD|Carteam Garage de Hefbrug|http://dehefbrug.nl/|D|truck|truck service
+NLD|Carteam Kooij Onderhoud|http://carteamkooij.nl/|D|truck|truck service
+NLD|Carteam Autotrader Voorschoten|http://autotradervoorschoten.nl/|D|truck|truck service
+NLD|Carteam Jouw Autobedrijf|http://jouwautobedrijf.nl/|D|truck|truck service
+ITA|W. Erre|http://wr57.it/|D|truck|truck service
+NLD|Carteam Helm Garage / Helm Autoverhuur|http://helmgarage.nl/|D|truck|truck service
+NLD|Carteam Ruton Autoservice|http://ruton.nl/|D|truck|truck service
+NLD|Carteam Garage de Bruijn|http://garagedebruijn.nl/|D|truck|truck service
+NLD|Carteam Veldema Automotive|http://veldema-automotive.nl/|D|truck|truck service
+NLD|Carteam Garage Homan|http://garagehoman.nl/|D|truck|truck service
+NLD|Carteam Autoservice ACW|http://acwgarage.nl/|D|truck|truck service
+NLD|Garage Verbrugge|http://garageverbrugge.nl/|D|truck|truck service
+NLD|Carteam Autobedrijf Vinkel|http://autobedrijfvinkel.nl/|D|truck|truck service
+NLD|Carteam Autoservice Michiel Jonker|http://autoservicemichieljonker.nl/|D|truck|truck service
+NLD|Leithon|http://leithon.nl/|D|truck|truck service
+NLD|Carteam Garage Klimmert|http://garageklimmert.nl/|D|truck|truck service
+NLD|Carteam Autoservice de Gelder|http://autoservicedegelder.nl/|D|truck|truck service
+NLD|Carteam Autoservice Peter Luik|http://peterluik.nl/|D|truck|truck service
+NLD|Carteam Autoservice Westermaat|http://autoservicewestermaat.nl/|D|truck|truck service
+NLD|Carteam Autoservice van der Zee|http://autoservicevanderzee.nl/|D|truck|truck service
+NLD|Carteam Autoservice van Langen|http://van-langen.nl/|D|truck|truck service
+NLD|Carteam BJ Autoservice|http://bjautoservice.nl/|D|truck|truck service
+NLD|Carteam PD Auto Onderhoud|http://pdautoonderhoud.nl/|D|truck|truck service
+NLD|Carteam Autoservice Hem|http://autoservicehem.nl/|D|truck|truck service
+NLD|Carteam Autoservice Peerdeman|http://autoservicepeerdeman.nl/|D|truck|truck service
+NLD|Carteam Auto Dijkwel|http://autodijkwel.nl/|D|truck|truck service
+NLD|Carteam Garagebedrijf van den Bergh|http://garagebedrijfvandenbergh.nl/|D|truck|truck service
+NLD|Carteam Uithoorn|http://carteamuithoorn.nl/|D|truck|truck service
+NLD|Carteam Garage Pronk|http://garagepronk.nl/|D|truck|truck service
+NLD|Smeets Autogroep Heerlen|http://smeets-autogroep.nl/|D|truck|truck service
+NLD|Carteam Totaal Auto Budel|http://totaalautobudel.nl/|D|truck|truck service
+NLD|Carteam Auto Verdel|http://autoverdel.nl/|D|truck|truck service
+NLD|Carteam Flevo Autoservice|http://flevoautoservice.nl/|D|truck|truck service
+NLD|Carteam Autoservice Nova|http://autoservicenova.nl/|D|truck|truck service
+NLD|Carteam Autoservice Zandhorst|http://autoservicezandhorst.nl/|D|truck|truck service
+NLD|Carteam MC-Automotive|http://mc-automotive.nl/|D|truck|truck service
+NLD|Carteam Wheels & Deals|http://wheels-deals.com/|D|truck|truck service
+NLD|Autoservice van der Roest|http://autoservicevanderroest.nl/|D|truck|truck service
+NLD|Carteam Autobedrijf Boom|http://autobedrijfboom.nl/|D|truck|truck service
+NLD|Carteam Autobedrijf Van Yperen|http://vanyperen.nl/|D|truck|truck service
+NLD|Carteam Autobedrijf Garant|http://autobedrijfgarant.nl/|D|truck|truck service
+NLD|Carteam Autoservice Ronald Groot|http://ronaldgroot.com/|D|truck|truck service
+CZE|Viktoria Trans s.r.o|http://viktoriatrans.cz/|D|truck|truck service
+NLD|Carteam Paul Goeman Autoservice|http://paulgoeman.nl/|D|truck|truck service
+NLD|Carteam Rovee Veenis|http://rovee-veenis.nl/|D|truck|truck service
+NLD|Carteam Rijnsburg|http://carteamrijnsburg.nl/|D|truck|truck service
+NLD|Carteam Autobedrijf Timmerman|http://autobedrijftimmerman.nl/|D|truck|truck service
+NLD|Carteam EliteCar Alkmaar|http://elitecaralkmaar.nl/|D|truck|truck service
+NLD|Carteam Fatels & Van Beek|http://fatelsvanbeek.nl/|D|truck|truck service
+NLD|Automotive Vierhouten|http://automotivevierhouten.nl/|D|truck|truck service
+NLD|Carteam Autoservice Alkmaar|http://autoservicealkmaar.nl/|D|truck|truck service
+NLD|Carteam Autoservice Sint Pancras|https://www.openstreetmap.org/node/2907739892|D|truck|truck service
+NLD|Carteam Edward Smit Auto's|http://edwardsmitautos.nl/|D|truck|truck service
+NLD|Carteam Zonderwijk Autoservice|http://zonderwijkautoservice.nl/|D|truck|truck service
+NLD|Carteam BMF Garage|http://bmfgarage.nl/|D|truck|truck service
+NLD|Carteam Niecar|http://niecar.nl/|D|truck|truck service
+NLD|Carteam M.E. Automotive|http://meautomotive.nl/|D|truck|truck service
+NLD|Carteam Ewalds & Wijnen Autoservice|http://ewalds-wijnen.nl/|D|truck|truck service
+NLD|Carteam Stoebo Bolsward|http://stoebo.com/|D|truck|truck service
+NLD|Carteam Garage Gerrits|http://garagegerrits.nl/|D|truck|truck service
+NLD|Carteam Autoservice De Peel|http://autoservicedepeel.nl/|D|truck|truck service
+USA|Gerald Jones Subaru|http://geraldjonessubaru.com/|D|truck|truck service
+BLR|Тип-топ|https://www.openstreetmap.org/node/3198071201|D|truck|truck service
+DEU|Gebr. Recker GmbH|http://gebr-recker.de/|D|truck|truck service
+DEU|Werner Nutzfahrzeug-Service GmbH|http://wernerautomobile.de/|D|truck|truck service
+USA|Silverback Services|http://silverbacktowing.com/|D|truck|truck service
+RUS|ТИМФОРС-Сервис|http://taho54.ru/|D|truck|truck service
+BLR|Каміон Мотарс|https://www.openstreetmap.org/node/4212154792|D|truck|truck service
+NLD|Johnny Matthijsse Techniek|http://johnnymatthijsse.nl/|D|truck|truck service
+BLR|Дизель-сервис|http://expressdiesel.by/|D|truck|truck service
+BLR|Scania Сэрвіс|http://scania-minsk.by/|D|truck|truck service
+CAN|Riverview Automobile Ltd|http://riverviewgm.ca/|D|truck|truck service
+RUS|SM24|http://sm24.ru/|D|truck|truck service
+RUS|Green-auto|http://green-auto.ru/|D|truck|truck service
+BLR|Автосервис «Ржавый гараж»|http://rgarage.by/|D|truck|truck service
+KAZ|ЗапКазКамаз Актобе|https://www.openstreetmap.org/node/4833914056|D|truck|truck service
+ITA|Ford Carlo Mauri|http://carlomauri.it/|D|truck|truck service
+DEU|Nutzfahrzeug Service Ronsdorf GmbH & Co. KG|http://kfz-nutzfahrzeugserviceronsdorf.de/|D|truck|truck service
+BLR|СТО TIR|http://ctotir.by/|D|truck|truck service
+USA|CarCO Complete Auto Repair|http://carco1.com/|D|truck|truck service
+PHL|JHUNS Autocare Services|http://carsgensan.com/|D|truck|truck service
+PHL|Manarai Tire Supply|https://www.openstreetmap.org/node/5114815017|D|truck|truck service
+NZL|The Tractor Centre|http://thetractorcentre.co.nz/|D|truck|truck service
+ECU|Ampercar|https://www.openstreetmap.org/node/5136036563|D|truck|truck service
+RUS|Альянс-Авто, эвакуатор грузовой|https://www.openstreetmap.org/node/5295982069|D|truck|truck service
+RUS|Сервис Трак|http://s-truck.ru/|D|truck|truck service
+RUS|ИнтерТрансСервис|http://man-its.ru/|D|truck|truck service
+DEU|Mercedes Benz Nutzfahrzeuge Niederlassung München|http://mercedes-benz-muenchen.de/|D|truck|truck service
+CAN|Professional Auto Body LTD|http://professionalautobody.ca/|D|truck|truck service
+ITA|Autofficina Elettrauto Fdue Autoservice|http://fdueautoservice.it/|D|truck|truck service
+LTU|Techtransa|https://www.openstreetmap.org/node/5601793725|D|truck|truck service
+ROU|Midocar Otopeni|http://midocar-otopeni.ro/|D|truck|truck service
+POL|Reskor|http://reskor.pl/|D|truck|truck service
+DOM|Richard EuroService|https://www.openstreetmap.org/node/5908984746|D|truck|truck service
+NOR|Team Verksted Øst AS, avd. Jaren|https://www.openstreetmap.org/node/5909621472|D|truck|truck service
+ROU|Motorpext|http://motorpext.ro/|D|truck|truck service
+DEU|Pross & Schick Gmbh|http://pross-kfz.de/|D|truck|truck service
+NZL|Otamita Servicing|https://www.openstreetmap.org/node/6028820667|D|truck|truck service
+HUN|Duna Truck Hungária Kft|http://dunatruck.hu/|D|truck|truck service
+RUS|DBV Oil South|http://dbv-oil.ru/|D|truck|truck service
+MMR|Sonlay Service|https://www.openstreetmap.org/node/6189860741|D|truck|truck service
+GBR|Auto Body Care|http://auto-bodycarecentre.co.uk/|D|truck|truck service
+BGR|Тети 90 Еоод|https://www.openstreetmap.org/node/6404092129|D|truck|truck service
+BEL|Gregoor Trucks|http://gregoor.be/|D|truck|truck service
+MMR|စိုးစံ မိသားစု ကားဝပ်ရှော့|https://www.openstreetmap.org/node/6578428511|D|truck|truck service
+BGR|Сервиз за тахографи|http://tahografi.bg/|D|truck|truck service
+POL|Centrum Usług Motoryzacyjnych|http://ceramika-serwis.pl/|D|truck|truck service
+DEU|Weber Fahrzeugtechnik Gbr|http://weber-auto-service.de/|D|truck|truck service
+POL|Trans-Hol-Serwis Miki|http://trans-hol-serwis.pl/|D|truck|truck service
+BGR|P Auto|http://pauto.mobile.bg/|D|truck|truck service
+BGR|Avto Oils - Petko Petkov|http://avtooils.com/|D|truck|truck service
+IRQ|Duhok International General Terminal|http://kavin-group.com/|D|truck|truck service
+USA|Fort Frances GM|http://fortfrancesgm.com/|D|truck|truck service
+USA|Pro Automotive & Diesel|http://proautomotivediesel.com/|D|truck|truck service
+USA|Absolute Automotive|http://absoluteautomotive.org/|D|truck|truck service
+DEU|Kfz Schwirtlich|http://kfz-schwirtlich.de/|D|truck|truck service
+VNM|Suzuki|http://suzukivungtau.vn/|D|truck|truck service
+ITA|Carrozzeria Ferrari|http://carrozzeriaferrarialdo.it/|D|truck|truck service
+NLD|Carteam Garage de Waard|http://garagedewaard.nl/|D|truck|truck service
+DEU|Autohaus Straus|http://ford-straus-fladungen.de/|D|truck|truck service
+USA|Yes! Automotive|http://mytransmissionexperts.com/|D|truck|truck service
+USA|Suspension Shop Inc|http://suspensionshopinc.com/|D|truck|truck service
+RUS|Мир грузовиков М-4|http://mir-gruzovikov-m4.ru/|D|truck|truck service
+PRY|Taller Rocío|https://www.openstreetmap.org/node/7618822969|D|truck|truck service
+PER|El Taller de Hugo|https://www.openstreetmap.org/node/7647779538|D|truck|truck service
+NLD|Carteam Autobedrijf Ton de Wit|http://autobedrijftondewit.nl/|D|truck|truck service
+USA|Iron City Ford|http://ironcityford.com/|D|truck|truck service
+MEX|Crazy Horse Taller Mecánico|https://www.openstreetmap.org/node/7830887505|D|truck|truck service
+IRN|Setareh Parsian Jahan|https://www.openstreetmap.org/node/7848806651|D|truck|truck service
+USA|Apex Auto and Diesel Repair|http://apexautoanddieselrepair.com/|D|truck|truck service
+URY|Nicco Custom|https://www.openstreetmap.org/node/7932232549|D|truck|truck service
+BLR|Грузовое СТО|https://www.openstreetmap.org/node/7951216408|D|truck|truck service
+MDA|AutoShina|http://autoshina.md/|D|truck|truck service
+IRL|Pratts Garage|http://prattsgarage.ie/|D|truck|truck service
+SVN|Vodopivec trgovina, trgovina in servisiranje d.o.o|https://www.openstreetmap.org/node/8014566122|D|truck|truck service
+MKD|Auto Poliah|https://www.openstreetmap.org/node/8040644562|D|truck|truck service
+PHL|Juan Stop Garage|https://www.openstreetmap.org/node/8080222060|D|truck|truck service
+IRL|Billy Moran & Sons Ltd|http://billymoranandsons.ie/|D|truck|truck service
+ROU|EVW Holding|http://evwholding.ro/|D|truck|truck service
+JPN|I-Trade INC|http://itradeinc.co.jp/|D|truck|truck service
+BLR|СТО Омега-Пинск|http://omegapinsk.com/|D|truck|truck service
+BEL|T&G BAS|http://tgbas.be/|D|truck|truck service
+GBR|Knottingley Garage|http://knottingleygarage.co.uk/|D|truck|truck service
+EST|Raua Auto|http://rauaauto.ee/|D|truck|truck service
+XKX|Auto Servis Besimi|https://www.openstreetmap.org/node/8458032085|D|truck|truck service
+LKA|Meewatura Motors|http://meewathuramotors.business.site/|D|truck|truck service
+DEU|Auto-Häuser GmbH & Co. KG|http://autohaeuser-pohlheim.de/|D|truck|truck service
+CAN|Dieseltech|http://dieseltech.ca/|D|truck|truck service
+GIN|transport motorisé roulant|https://www.openstreetmap.org/node/8628796814|D|truck|truck service
+DEU|Auto Grill|http://auto-grill.de/|D|truck|truck service
+ITA|La Nuova Autoricambi Gregoriana|http://gregorianafrascati.it/|D|truck|truck service
+COL|Almacén y Taller Moto Torke|https://www.openstreetmap.org/node/8712513059|D|truck|truck service
+DZA|GSN|https://www.openstreetmap.org/node/8757155488|D|truck|truck service
+DEU|KFZ-ZENTRUM WIRGES – Meisterbetrieb und Reifenservice|http://ww-reifen.de/|D|truck|truck service
+NLD|Carteam Autoservice de Jong|http://autoservicedejong.nl/|D|truck|truck service
+DEU|Rickim Elektronik GmbH|http://kfzpix.de/|D|truck|truck service
+DEU|Autohof Nord Kfz Reparatur GmbH|http://autohof-nord.de/|D|truck|truck service
+DEU|Autohaus Königs|http://koenigs.de/|D|truck|truck service
+NLD|Carteam Auto Meerstad|http://automeerstad.nl/|D|truck|truck service
+UKR|DIESEL service|https://www.openstreetmap.org/node/9133465422|D|truck|truck service
+RUS|Евросервис|https://www.openstreetmap.org/node/9230379643|D|truck|truck service
+DEU|ARG Auto-Rheinland-GmbH|http://arg.de/|D|truck|truck service
+CAN|Shop4Tires Auto Services|http://shop4tires.ca/|D|truck|truck service
+CHE|Walde Carrosserie AG|http://walde-ag.ch/|D|truck|truck service
+USA|Normandin Chrysler Dodge Jeep Ram Fiat Service Center|http://normandinchryslerjeep.net/|D|truck|truck service
+USA|Rhino Truck Bed Liners Somerset|http://la.bossiercity.rhinotruckbedliners.com/|D|truck|truck service
+PHL|Hugo Bikes|http://hugobikes.com/|D|truck|truck service
+IRN|Oghab Afshan Dealership (Scania) Code 50003 Mashhad Naser Abbaszadeh|https://www.openstreetmap.org/node/9717967844|D|truck|truck service
+IDN|Bengkel Mobil A3|http://bengkelmobil-a3.business.site/|D|truck|truck service
+UKR|БОШ авто сервіс|http://liderservice.com.ua/|D|truck|truck service
+BEL|Remco Truck & Trailer Parts|http://remco.be/|D|truck|truck service
+CRI|Taller Mecánico Servicio Automotriz RH Motoring|https://www.openstreetmap.org/node/10090540694|D|truck|truck service
+KEN|Auto Village|https://www.openstreetmap.org/node/10121775091|D|truck|truck service
+ITA|Officina Pierino|http://autocarrozzeriapierino.it/|D|truck|truck service
+PHL|Banawexpress Car Repair Services|http://banawexpress.com/|D|truck|truck service
+UKR|Вітас|http://vitas.lviv.ua/|D|truck|truck service
+ITA|GP gomme|https://www.openstreetmap.org/node/10287693317|D|truck|truck service
+ITA|Autocogliati|http://autocogliati.it/|D|truck|truck service
+RUS|ЗТ Север|http://zt-sever.ru/|D|truck|truck service
+USA|Rexroad Mobile Auto Repair|http://rexroadauto.com/|D|truck|truck service
+DEU|Nutzfahrzeug Service Großenhain GmbH|http://man-grossenhain.de/|D|truck|truck service
+PNG|Ela Motors|https://www.openstreetmap.org/node/10718743198|D|truck|truck service
+EST|Eler Hydraulic|http://hydraulic.ee/|D|truck|truck service
+TUR|İLK-SER Oto Bakım Servisi|http://ilkseroto.com/|D|truck|truck service
+USA|Olsen's Auto Inc|http://olsensauto.com/|D|truck|truck service
+AUT|V3tech Mercedes|http://v3tech.at/|D|truck|truck service
+CZE|Iveco Strojservis Praha|http://strojservis.cz/|D|truck|truck service
+POL|Mercedes-Benz Trucks Grupa Wróbel|http://serwis-trucks.grupawrobel.pl/|D|truck|truck service
+FIN|Truck Service Lohja|https://www.openstreetmap.org/node/10853197336|D|truck|truck service
+IRN|نمایندگی شایان دیزل (دافران) کد ۱۴۰ مشهد عباس زاده|https://www.openstreetmap.org/node/10897234341|D|truck|truck service
+DEU|Autohaus Günster GmbH - Montabaur|http://autohaus-guenster.de/|D|truck|truck service
+USA|Brotherton Truck and Trailer Repair|http://brothertontt.com/|D|truck|truck service
+BLR|ООО «Трансконсалт Сервис»|http://truck-service.by/|D|truck|truck service
+IRN|امداد خودرو شیراز تاچارا|https://www.openstreetmap.org/node/10991382871|D|truck|truck service
+USA|Scotts Auto & Clutch Repair|http://slcautoshop.com/|D|truck|truck service
+FRA|Garage de la Renaissance Les Vans ACR|http://glrfrance.com/|D|truck|truck service
+CAN|JM Auto Repair and Sales|http://jmautoservice.ca/|D|truck|truck service
+UKR|СТО ШУТ|http://shut.com.ua/|D|truck|truck service
+UKR|TND Group|https://www.openstreetmap.org/node/11145628311|D|truck|truck service
+DEU|Hambloch|http://hambloch-nfz.de/|D|truck|truck service
+SAU|Et Gaeage|http://elitetouch.me/|D|truck|truck service
+RUS|СТО "Миг" ИП Кузьменко А.А|https://www.openstreetmap.org/node/11290155027|D|truck|truck service
+SLV|City Auto SPA|https://www.openstreetmap.org/node/11305652850|D|truck|truck service
+DZA|GSNautomotive|https://www.openstreetmap.org/node/11327625405|D|truck|truck service
+ITA|Gruppo Marini Srl|http://gruppomarini.it/|D|truck|truck service
+IRN|امداد خودرو - امداد باتری و لوازم یدکی بهبودی|http://emdadbehboudi.ir/|D|truck|truck service
+ESP|Hugo Bikes|http://hugobikes.com/|D|truck|truck service
+EST|GoCraft|http://gocraft.ee/|D|truck|truck service
+PRI|Taller Padilla|http://tallerpadilla.com/|D|truck|truck service
+USA|L.O. Auto Service|http://loautoservice.com/|D|truck|truck service
+PER|Autoexpress - Mecánica Integral|http://autoexpress.pe/|D|truck|truck service
+FIN|Turun Autotyö|http://turunautotyo.fi/|D|truck|truck service
+ITA|L'AV - Vivila srl|http://vivilasrl.it/|D|truck|truck service
+AUT|MZT|http://mzt.sk/|D|truck|truck service
+AUT|Good Car Service|http://goodcarservice.sk/|D|truck|truck service
+GRC|Μαραγκός Θ. & ΣΙΑ|http://truckservice-maragos.gr/|D|truck|truck service
+AUT|Maier Motors|http://maier-motors.world/|D|truck|truck service
+DEU|E-Werk Erwentraut|http://erwentraut.com/|D|truck|truck service
+IRN|باک سازی داریوش|https://www.openstreetmap.org/node/11865799033|D|truck|truck service
+IRQ|Sherwani Rongor شیروانی ڕۆنگۆڕ|https://www.openstreetmap.org/node/11922629466|D|truck|truck service
+POL|Auto Serwis Marcinczak & Synowie|http://mechanik-marcinczak.pl/|D|truck|truck service
+DEU|KFZ-Werkstatt Arneburg|http://royboehlke.de/|D|truck|truck service
+RUS|АО ИК Ренессанс Групп|https://www.openstreetmap.org/node/12091135570|D|truck|truck service
+ITA|BresciaClima Service|http://bresciaclimaservice.it/|D|truck|truck service
+CHE|Sterki AG|http://sterki.ch/|D|truck|truck service
+LTU|Litexim|http://litexim.lt/|D|truck|truck service
+GBR|CBB Commercials|https://www.openstreetmap.org/node/12160191485|D|truck|truck service
+CZE|Lesní společnost Přimda|http://lasprimda.com/|D|truck|truck service
+ITA|Pedraglio Autoservice|http://pedraglioautoservice.it/|D|truck|truck service
+RUS|Ампертрак|https://www.openstreetmap.org/node/12238902838|D|truck|truck service
+DEU|Truck Service Rhein-Neckar|http://truckservice-rn.de/|D|truck|truck service
+ITA|Carrozzeria Autopiu|http://autopiucarrozzeria.wordpress.com/|D|truck|truck service
+POL|Serwis Mobilny TIR - Przemysław Hezner|http://serwismobilnytir.pl/|D|truck|truck service
+IRN|تعمیر ترمز فوتون الوند|https://www.openstreetmap.org/node/12294108326|D|truck|truck service
+SVK|Procar|http://procar.sk/|D|truck|truck service
+IRN|باربند سازی جعفر درویشی|https://www.openstreetmap.org/node/12371062843|D|truck|truck service
+IRN|Renault Trucks|https://www.openstreetmap.org/node/12381824581|D|truck|truck service
+IRN|آریا دیزل|https://www.openstreetmap.org/node/12381871108|D|truck|truck service
+TWN|爬蟲類汽車保養廠|https://www.openstreetmap.org/node/12400853484|D|truck|truck service
+AUS|Brady's Truck & Automotive|http://bradystrucks.com.au/|D|truck|truck service
+DEU|Haase|http://haase-nutzfahrzeuge.de/|D|truck|truck service
+ROU|Select Service Auto Bucuresti|http://service-auto-bucuresti.ro/|D|truck|truck service
+BLR|Автоваб|https://www.openstreetmap.org/node/12466664269|D|truck|truck service
+JPN|カワバタ|http://kbmf.co.jp/|D|truck|truck service
+CAN|Bert's Automotive Transmissions|http://bertsautomotive.ca/|D|truck|truck service
+CHE|TM-Garage|http://tm-garage.ch/|D|truck|truck service
+MDG|Garage Rahery|https://www.openstreetmap.org/node/12615311882|D|truck|truck service
+USA|Badger Truck Services, LLC|http://badgerlogistics.com/|D|truck|truck service
+FRA|Optima|http://optima-system.fr/|D|truck|truck service
+RUS|Шиномонтаж грузовой легковой|https://www.openstreetmap.org/node/12651834421|D|truck|truck service
+RUS|Грузовой центр Советский|https://www.openstreetmap.org/node/12724370496|D|truck|truck service
+ESP|Talleres Daniel García Grande|http://talleres-daniel.com/|D|truck|truck service
+KAZ|Аргонная сварка и ремонт автокондиционеров|https://www.openstreetmap.org/node/12791485511|D|truck|truck service
+USA|Freedom Towing|http://freedomtownj.com/|D|truck|truck service
+IRN|تعمیرگاه می باخ|https://www.openstreetmap.org/node/13051597873|D|truck|truck service
+DEU|KFZ-Service Großenwiehe|http://kfz-grossenwiehe.de/|D|truck|truck service
+USA|Sherman’s Auto Repair LLC|http://shermansautorepair.com/|D|truck|truck service
+KHM|Auto Truck|https://www.openstreetmap.org/node/13083954136|D|truck|truck service
+FIN|Atoy Power|http://atoypower.fi/|D|truck|truck service
+FIN|Savon Raskashuolto|https://www.openstreetmap.org/node/13143324172|D|truck|truck service
+FIN|Originator Hyvinkää|https://www.openstreetmap.org/node/13168866942|D|truck|truck service
+VNM|Nội Thất Ô Tô Minh Sáng - ĐỘ XE|https://www.openstreetmap.org/node/13171794394|D|truck|truck service
+VNM|Gara Văn Đông|https://www.openstreetmap.org/node/13207970743|D|truck|truck service
+VNM|Gara Xuân Viện|https://www.openstreetmap.org/node/13250218129|D|truck|truck service
+VNM|Minh Phúc|https://www.openstreetmap.org/node/13277975809|D|truck|truck service
+USA|Glens tire|http://glenstire.net/|D|truck|truck service
+ESP|Euromaster|http://euromaster-neumaticos.es/|D|truck|truck service
+USA|Alliance Auto Service|http://allianceautoukiah.com/|D|truck|truck service
+USA|Global Truck & Trailer Repair|http://globaltruck.shop/|D|truck|truck service
+HND|Taller Rojas|https://www.openstreetmap.org/node/13325161724|D|truck|truck service
+SWE|Team Verkstad|http://teamverkstad.se/|D|truck|truck service
+USA|Davis Fleet Services|http://dfstruckrepair.com/|D|truck|truck service
+CAN|GreatWest Kenworth|http://greatwestkenworth.com/|D|truck|truck service
+DEU|OBMA Service GmbH|http://inninger-autohandel.de/|D|truck|truck service
+CZE|KAR|http://kar.cz/|D|truck|truck service
+GRC|Ι. Πιτσίλκας - Χ. Χασομέρης Ο.Ε|http://unimog.com.gr/|D|truck|truck service
+NLD|Carteam Garage Smits|http://garagesmits.nl/|D|truck|truck service
+USA|Outer Limits Truck Repair|http://outerlimitstruckrepair.com/|D|truck|truck service
+POL|Ącki Pomoc Drogowa Augustyn MIszta|http://drogowa-pomoc.pl/|D|truck|truck service
+DEU|Nissan Werkstatt - Autohaus Brömmler|http://broemmler.de/|D|truck|truck service
+USA|Hawk's Auto & Cycle Service Center|http://hawksautocycleservices.com/|D|truck|truck service
+DEU|Fahrzeugbau Schierling GmbH|http://truckxxgroup.de/|D|truck|truck service
+USA|Elite PowerStrokes|http://elitepowerstrokesdiesel.com/|D|truck|truck service
+TUR|Tıraşoğlu Rot Balans|http://tirasoglurotbalans.com/|D|truck|truck service
+FIN|Raskone Airport|https://www.openstreetmap.org/node/13849534635|D|truck|truck service
+NOR|Volvo Maskin Service|https://www.openstreetmap.org/node/13858517943|D|truck|truck service
+UKR|СТ Транс Дніпро|http://sttransdnipro.com.ua/|D|truck|truck service
+ITA|Auto Lazzaroni|http://autolazzaroni.it/|D|truck|truck service
+RUS|Комитрак|https://www.openstreetmap.org/node/13935303540|D|truck|truck service
+RUS|СтоГрузовиков|https://www.openstreetmap.org/node/13938319440|D|truck|truck service
+MEX|DG Automotriz|https://www.openstreetmap.org/node/13944130338|D|truck|truck service
+POL|PF Service|http://pfservice.pl/|D|truck|truck service
+CAN|Zack Auto & Trucks|http://zackautotrucks.com/|D|truck|truck service
+ITA|Crippa Auto S.R.L|http://crippaauto.com/|D|truck|truck service
+AUT|DPF Retter|http://dpf-retter.at/|D|truck|truck service
+USA|Diesel Truck Repair|http://dieseltruckpro.com/|D|truck|truck service
+RUS|Алтай-Аско-Транс|http://altaiaskotrans.ru/|D|truck|truck service
+UGA|007 Auto Spares|https://www.openstreetmap.org/node/14068698176|D|truck|truck service
+USA|Molle Toyota of Kansas City|http://molletoyota.com/|D|truck|truck service
+GBR|Brickfields Vehicle Services|http://brickfieldsvehicleservices.co.uk/|D|truck|truck service
+GBR|North West Trucks|http://northwesttrucks.co.uk/|D|truck|truck service
+GBR|JS Bodyworx Express|http://jsbodyworx.co.uk/|D|truck|truck service
+GBR|ETL Commercials|http://etlcommercials.co.uk/|D|truck|truck service
+USA|Universal Steering Hydraulic & Repair|http://universalsteeringrepair.com/|D|truck|truck service
+NOR|Teknisk Bureau last & buss|https://www.openstreetmap.org/node/14104935939|D|truck|truck service
+POL|Deel Serwis|http://deelserwis.pl/|D|truck|truck service
+ITA|Azzolatrucks S.R.L|http://azzolatrucks.it/|D|truck|truck service
+ITA|Iperauto|http://iperauto.it/|D|truck|truck service
+USA|HDR Services|http://hdrservicesva.net/|D|truck|truck service
+TUR|Baymer Teknik Ağır Vasıta / Kamyon & Tır Tamir Servisi|http://baymerteknik.com/|D|truck|truck service
+FIN|Velikone|http://velikone.fi/|D|truck|truck service
+ESP|Automotor Alt Camp S.A|http://automotoraltcamp.com/|D|truck|truck service
+ITA|S.E.R.V.I|http://servisrl.it/|D|truck|truck service
+PHL|Petron Car Care Center|https://www.openstreetmap.org/node/14188356119|D|truck|truck service
+USA|Portillo Automotive|http://portilloautomotive.com/|D|truck|truck service
+GBR|Almar Garage|http://almar-garage.co.uk/|D|truck|truck service
+USA|Six2Six Garage|http://six2sixgarage.com/|D|truck|truck service
+PER|Automotriz San Borja|http://automotrizsanborja.com/|D|truck|truck service
+POL|Auto naprawa Marcin Stankiewicz|http://panoramafirm.pl/|D|truck|truck service
+USA|McKinnon's Service Station|http://mckinnonservicestation.com/|D|truck|truck service
+USA|Vertex Diesel|http://vertex-diesel.com/|D|truck|truck service
+CAN|Five Star Truck Collision|http://frontlinett.com/|D|truck|truck service
+USA|Khalsa Truck Repair Shop|http://khalsatruckrepairshop.com/|D|truck|truck service
+FRA|Mercedes-Benz|http://mercedes-huillier.fr/|D|truck|truck service
+BEL|Autobedrijf D'Haene|http://dhaenezulte.be/|D|truck|truck service
+CAN|Integrity Heavy Repair Inc|http://ihri.ca/|D|truck|truck service
+HUN|Kapos Járműgyártó és javító Zrt|http://jarmugyarto.hu/|D|truck|truck service
+USA|American & Import Auto Repair Hopper Road|http://americanandimportautorepair.com/|D|truck|truck service
+USA|Bawa's Truck & Trailer Repair|http://bawastruckrepair.com/|D|truck|truck service
+USA|Shoey's Diesel Repair|http://shoeysdieselrepair.com/|D|truck|truck service
+DEU|Burger Schloz Automobile GmbH & Co. KG|http://burgerschloz.de/|D|truck|truck service
+BLR|Элефант і Ко|http://busremont.ru/|D|truck|truck service
+DEU|Gewa. - Fahrzeugbau|http://gewa-fahrzeugbau.de/|D|truck|truck service
+DEU|MR Fahrzeugtechnik Asmissen GmbH & Co. KG|http://auto-asmissen.de/|D|truck|truck service
+DEU|Mercedes Autohaus Bruno Widmann|http://widmannbewegt.de/|D|truck|truck service
+USA|Kennan's Auto Repair|http://kennansautorepair.net/|D|truck|truck service
+CZE|Josef Michl - MOTORSPORT|http://michl-motorsport.cz/|D|truck|truck service
+ITA|Autofficina Sacchetto S.A.S|http://autofficinasacchetto.it/|D|truck|truck service
+USA|Cincinnati Cadillac|http://cincinnaticadillac.com/|D|truck|truck service
+USA|Ford of Latham|http://lathamfordmotors.com/|D|truck|truck service
+CAN|Bayfield Ford Lincoln|http://bayfieldford.com/|D|truck|truck service
+DEU|Auto Löffler Ford, Kia & Peugeot|http://auto-loeffler.de/|D|truck|truck service
+USA|Koch Trucking Tractor Shop|http://kochtrucking.com/|D|truck|truck service
+DEU|Meyer|http://meyer-nutzfahrzeugtechnik.de/|D|truck|truck service
+DEU|Anders Kraftfahrzeuge Oyten|http://auto-anders.de/|D|truck|truck service
+DEU|Hans-Peter Möller - Abschlepp- & Bergungsdienst|http://hape-moeller.de/|D|truck|truck service
+DEU|Autohaus Schmid|http://autohaus-schmid-rimbach.de/|D|truck|truck service
+DEU|Autohaus Härtel|http://autohaus-haertel.de/|D|truck|truck service
+AUS|Autoplus WA|http://autopluswa.com.au/|D|truck|truck service
+FRA|Hiab|http://josset-menguy.fr/|D|truck|truck service
+DEU|WH Autozentrum Witten/Hattingen|http://wh-autozentrum.de/|D|truck|truck service
+FRA|Berroyer Paris Ile de France|http://berroyer.com/|D|truck|truck service
+FRA|First Stop|http://centres.firststop.fr/|D|truck|truck service
+DEU|KFZ Service Siebold GmbH|http://kfz-service-siebold.de/|D|truck|truck service
+DEU|Bosch Service Mezger|http://mezger.de/|D|truck|truck service
+AUT|Auto Bidmon|http://bidmon.at/|D|truck|truck service
+USA|Rocky Mountain Truck Centers|http://247breakdown.com/|D|truck|truck service
+USA|J and Y Auto Service|http://jandyauto.com/|D|truck|truck service
+BIH|Lašva-Komerc doo|https://www.openstreetmap.org/way/172563649|D|truck|truck service
+POL|MARX Pomoc drogowa -serwis - tir - autokary|http://marx-serwis.pl/|D|truck|truck service
+FIN|Marjahaan Raskashuolto|http://marjahaanraskashuolto.fi/|D|truck|truck service
+ITA|Officine Collini|http://officinecollini.it/|D|truck|truck service
+DEU|Kaufmann|http://kaufmann-kfz.de/|D|truck|truck service
+CAN|Fort Motors|http://fortmotors.ca/|D|truck|truck service
+USA|Central Chevrolet|http://centralchevyauto.com/|D|truck|truck service
+USA|Serra Honda O'Fallon|http://serrahondaofallon.com/|D|truck|truck service
+USA|Garber Automotive|http://garberautomotiveinc.com/|D|truck|truck service
+ITA|Van Truck Service|http://vantruckservice.it/|D|truck|truck service
+DEU|DAF Magdeburg|http://daf-magdeburg.de/|D|truck|truck service
+USA|Western Peterbilt|http://westernpeterbilt.com/|D|truck|truck service
+USA|SoCo Customs & Complete Auto Repair|http://sococustoms.com/|D|truck|truck service
+DEU|DAF Truck Port Hamburg Hannover GmbH|http://daf-truckport.de/|D|truck|truck service
+ROU|Holleman Service Camioane|http://servicecamioane.ro/|D|truck|truck service
+DEU|Charly's KFZ Hobbywerkstatt|http://charlys-hobbywerkstatt.de/|D|truck|truck service
+BLR|БелТракЦентр|http://beltrakcentr.by/|D|truck|truck service
+FRA|Sarevi|http://sarevi.com/|D|truck|truck service
+POL|Kolizyjne Podlasie|http://kolizyjnepodlasie.pl/|D|truck|truck service
+DEU|D. Bardtke Nutzfahrzeuge GmbH|http://db-nutzfahrzeuge.de/|D|truck|truck service
+DEU|H. Schärling|http://schaerling-nfz.de/|D|truck|truck service
+USA|Cool Valley Cycles LLC|http://coolvalleycycles.com/|D|truck|truck service
+DEU|MAN Truck and Bus|http://heinrich-heiden.de/|D|truck|truck service
+ESP|Auto Ruedas Riestra|http://autoruedasriestra.net/|D|truck|truck service
+NLD|Westerhof Truckschadebedrijf|http://westerhoftruckschade.nl/|D|truck|truck service
+SVN|Vrenjak Danilo Avtomehanika s.p|https://www.openstreetmap.org/way/274823887|D|truck|truck service
+DEU|Bertram Fahrzeugbau|http://bertram-fahrzeugbau.de/|D|truck|truck service
+USA|Roberts Truck Center|http://robertstruck.com/|D|truck|truck service
+BEL|Volvo Truck Service Sebastian|http://truckservicesebastian.be/|D|truck|truck service
+CAN|Bill Spencer Chevrolet|http://billspencerchevrolet.com/|D|truck|truck service
+USA|Christian Brothers Automotive|http://cbac.com/|D|truck|truck service
+GBR|MTC Northwest|http://mtcnorthwest.co.uk/|D|truck|truck service
+POL|Makro-TECH|http://makro-tech.com.pl/|D|truck|truck service
+ESP|Sancisa Mercedes|http://sancisa.mercedes-benz.es/|D|truck|truck service
+DEU|Auto Nagler|http://auto-nagler.de/|D|truck|truck service
+USA|Larry Green Ford|http://larrygreenford.com/|D|truck|truck service
+POL|Warsztat Samochodowy - Orlov Auto Service – Orlov Complex|http://orlovautoservice.com/|D|truck|truck service
+USA|Serra Chevrolet Saginaw|http://serrachevroletsaginaw.com/|D|truck|truck service
+CUW|Carteam Autobedrijf Willemstad|http://autobedrijfwillemstad.com/|D|truck|truck service
+USA|Davis Tire & Automotive|http://davistireauto.com/|D|truck|truck service
+USA|Chloe's Auto Repair and Tire|http://chloesautorepair.com/|D|truck|truck service
+FRA|GVI|http://garage-gvi.fr/|D|truck|truck service
+DEU|Klaus Klein KFZ Meisterbetrieb|http://pannendienst-klein.de/|D|truck|truck service
+USA|Duddie Automotive|http://duddieautomotive.com/|D|truck|truck service
+USA|Goodyear|http://crestviewservice.com/|D|car,truck|truck service, tyres
+ECU|Metal Modz Garage|https://www.openstreetmap.org/way/430631372|D|truck|truck service
+SVN|Vitox Hočevar – Truck Assistance|http://vitox.si/|D|truck|truck service
+USA|Livermore Ford|http://livermoreford.net/|D|truck|truck service
+BLR|СТА на вуліцы Барысенкі|http://stoborisenko.by/|D|truck|truck service
+POL|Serwis Samochodowy / Okręgowa Stacja Kontroli Pojazdów CEL|http://stacjakontrolicel.pl/|D|truck|truck service
+USA|National Service Systems LLC|http://nationalservicesystemsllc.com/|D|truck|truck service
+USA|Manders Diesel Repair|http://mandersdiesel.com/|D|truck|truck service
+DNK|MAN Odense A/S|http://man-fyn.dk/|D|truck|truck service
+USA|Skarlupka Service|http://skarlupkaservice.com/|D|truck|truck service
+DEU|RTC Sinningen GmbH|http://rtc-weener.de/|D|truck|truck service
+PRY|Mecânica e Autopeças Bom Jesus|https://www.openstreetmap.org/way/554478531|D|truck|truck service
+BEL|Dufeys|http://dufeys.be/|D|truck|truck service
+USA|Barnard Tire & Automotive|https://www.openstreetmap.org/way/578829983|D|truck|truck service
+ITA|Officine Perini Srl|http://officineperini.com/|D|truck|truck service
+USA|Ryan Chrysler Dodge Jeep Ram of Monticello|http://ryancdjrofmonticello.com/|D|truck|truck service
+FIN|Autokorjaamo Lintunen|https://www.openstreetmap.org/way/596605956|D|truck|truck service
+BIH|Scania servis|https://www.openstreetmap.org/way/604041189|D|truck|truck service
+EST|E20 Service|http://e20.ee/|D|truck|truck service
+DEU|Autolackiererei Schweikert GmbH|http://lackiererei-schweikert.de/|D|truck|truck service
+CHL|Comercial AVS|https://www.openstreetmap.org/way/628618379|D|truck|truck service
+DEU|1a autoservice|http://h-moeller.1aautoservice.de/|D|truck|truck service
+JPN|サンキョウ重機|http://sankyou.mlcmitsuhashi.co.jp/|D|truck|truck service
+PHL|H&K Car Repair Shop|https://www.openstreetmap.org/way/677147850|D|truck|truck service
+USA|Largo Frame and Alignment|http://largoframe.com/|D|truck|truck service
+GEO|Gela's Car Repair Shop|https://www.openstreetmap.org/way/682397033|D|truck|truck service
+USA|Pure Auto Performance|http://pureautoperformance.godaddysites.com/|D|truck|truck service
+USA|Lonestar Collision and Towing|http://cleburnewrecker.com/|D|truck|truck service
+USA|O.T.R.A. Roadside Services|http://otraroadside.com/|D|truck|truck service
+USA|CK Customs|http://ckcustomsllc.com/|D|truck|truck service
+USA|Harapat Auto|http://harapatauto.com/|D|truck|truck service
+BGR|Truck service|https://www.openstreetmap.org/way/734161792|D|truck|truck service
+IRQ|Ali Shop Connect|https://www.openstreetmap.org/way/739943853|D|truck|truck service
+CAN|Windsor Ford|http://windsorford.com/|D|truck|truck service
+USA|Peach State Ford|http://peachstatefordcedartown.com/|D|truck|truck service
+USA|Whitesboro Spring & Alignment|http://whitesborospringservice.com/|D|truck|truck service
+CAN|Jerry Pfeil Chrysler Dodge Jeep Ram|http://jerrypfeilchryslerdodgejeepram.com/|D|truck|truck service
+CAN|Grey Motors Mazda|http://greymotors.com/|D|truck|truck service
+POL|Widar|http://widar.com.pl/|D|truck|truck service
+CAN|Ellice Automotive Ltd|http://elliceauto.com/|D|truck|truck service
+PRT|Ascendum Camiões|http://ascendumcamioes.pt/|D|truck|truck service
+USA|Buckskin Towing & Repair|http://buckskintowing.com/|D|truck|truck service
+IRL|Transpart|http://transpart.ie/|D|truck|truck service
+UKR|RB-Ukraine|https://www.openstreetmap.org/way/797890049|D|truck|truck service
+USA|Green Mountain Diesel|http://greendieselengineering.com/|D|truck|truck service
+BRA|Vemafre Chevrolet|http://vemafrechevrolet.com.br/|D|truck|truck service
+FRA|Méca 3D Lempdes-sur-Allagnon|http://faurie-trucks.fr/|D|truck|truck service
+BEL|Garage Govaerts|http://govaertslinter.be/|D|truck|truck service
+USA|Wilhelm|http://wilhelmautomotive.com/|D|truck|truck service
+AUS|Hyundai Trucks Perth|http://hyundaitrucksperth.com.au/|D|truck|truck service
+XKX|Autoelektricist SELA|https://www.openstreetmap.org/way/860058427|D|truck|truck service
+CAN|Steve Marshall Ford|http://stevemarshallfordcampbellriver.com/|D|truck|truck service
+DEU|Völcker + Peters GmbH|http://voelcker-peters.de/|D|truck|truck service
+UZB|Шарашкина контора "Мамбо|https://www.openstreetmap.org/way/878804191|D|truck|truck service
+USA|TruckPitStop Truck & Trailer Repair|http://truckpitstop.com/|D|truck|truck service
+USA|Rod Eddleblute's Garage, Inc|http://eddieblutes.com/|D|truck|truck service
+USA|Clean Diesel Specialists|http://cleandieselspecialists.com/|D|truck|truck service
+USA|Baker's Collision Repair Experts/Glass Service Centers|http://bakerscollision.com/|D|truck|truck service
+PAN|Auto Dynamics|https://www.openstreetmap.org/way/906372511|D|truck|truck service
+GBR|T J Parry & Sons|http://tjparry.weebly.com/|D|truck|truck service
+USA|Oakes Truck and Trailer|http://oakestruckandtrailer.com/|D|truck|truck service
+PER|Automotriz Poncharello|http://poncharello.pe/|D|truck|truck service
+USA|Faber's Garage|http://fabersgarage.com/|D|truck|truck service
+USA|Alan's Automotive|http://alan-s-automotive.cms.webnode.com/|D|truck|truck service
+USA|Pro Auto Body, Inc|http://proautooh.com/|D|truck|truck service
+USA|Sam's 4x4|http://sams4x4.com/|D|truck|truck service
+USA|Ron's Automotive Center, Inc|http://rons-auto.com/|D|truck|truck service
+NIC|Taller del Panadero|https://www.openstreetmap.org/way/990139023|D|truck|truck service
+USA|Total Appearance - Truck Painting & Graphics|http://totalappear.com/|D|truck|truck service
+UKR|TIR Service|https://www.openstreetmap.org/way/1012873341|D|truck|truck service
+DEU|Vemes GmbH|http://vemes.de/|D|truck|truck service
+USA|Minnesota Truck Headquarters|http://yourmth.com/|D|truck|truck service
+USA|Harmon 4 Wheel Drive|http://harmon4wheeldrive.com/|D|truck|truck service
+USA|Nathan's Automotive & Diesel Repair|http://nathansautomotive.com/|D|truck|truck service
+DEU|Werkstattzentrum Erxleben|http://werkstattzentrum-erxleben.de/|D|truck|truck service
+USA|Nola Truck Service|http://nolatruckservice.com/|D|truck|truck service
+USA|Lakeside Automotive Repair|http://lakesideautoconroe.com/|D|truck|truck service
+SRB|Пироћанац 015|https://www.openstreetmap.org/way/1079647263|D|truck|truck service
+USA|Windy City Diesel|http://windycitydieselinc.com/|D|truck|truck service
+USA|Lake City Auto Care|http://lakecityautocare.com/|D|truck|truck service
+ZAF|Bosch Car Service Cornubia|http://rmsbosch.co.za/|D|truck|truck service
+USA|Tom's Car Care|http://tomscarcare.com/|D|truck|truck service
+GBR|Johnson's MOT Servicing & Repairs|http://johnsonsauto.co.uk/|D|truck|truck service
+USA|Wise Automotive|http://wiseautoshop.com/|D|truck|truck service
+USA|Dimartino Motorsports|http://dimartinomotorsports.com/|D|truck|truck service
+CAN|Euromart|http://euromart.org/|D|truck|truck service
+USA|Covert Cadillac Bee Cave|http://covertbeecavecadillac.com/|D|truck|truck service
+USA|Covert Buick GMC Bee Cave|http://covertbuickgmcbeecave.com/|D|truck|truck service
+USA|Covert CDJR Bee Cave|http://covertbeecavecdjr.com/|D|truck|truck service
+USA|Ryan Chevrolet Cadillac|http://ryanchevroletbuffalo.com/|D|truck|truck service
+USA|Ryan Chrysler Dodge Jeep Ram of Buffalo|http://ryancdjrofbuffalo.com/|D|truck|truck service
+USA|Fremont Ford Lander|http://fremontfordlander.com/|D|truck|truck service
+GBR|John Shaw & Son (Commercial)|http://johnshaws.co.uk/|D|truck|truck service
+USA|Graff Ford|http://bosakford.com/|D|truck|truck service
+SRB|Prestige Plus|http://prestigeplus.rs/|D|truck|truck service
+USA|JR's Auto Care|http://jrsautocare.net/|D|truck|truck service
+IRN|Iran Diesel Truck Repairs|https://www.openstreetmap.org/way/1221092199|D|truck|truck service
+AUS|Thackers Trucks & Engineering|http://thackerstrucks.com.au/|D|truck|truck service
+NZL|O'Dwyer Diesel|http://odwyerdiesel.co.nz/|D|truck|truck service
+USA|Platt's Garage|http://callplatts.com/|D|truck|truck service
+USA|SSF Repair|http://ssfrepair.com/|D|truck|truck service
+IRN|تعمیرگاه تخصصی گیربکس اتوماتیک تورج اخوان|https://www.openstreetmap.org/way/1263700707|D|truck|truck service
+BLR|Энергия ГмБХ|http://mbbelarus.by/|D|truck|truck service
+GBR|Ray Goudy Trailer Repairs|http://rgtr.co.uk/|D|truck|truck service
+USA|Lehigh Truck Center|http://lehightruckcenter.com/|D|truck|truck service
+USA|Assured Auto Repair|http://assured-auto.com/|D|truck|truck service
+ITA|Officine Acchione S.R.L. Ford Service|http://fordofficineacchione.it/|D|truck|truck service
+BRA|Maggi Caminhões|http://maggicaminhoes.com.br/|D|truck|truck service
+PAN|AutoMed: Motors & Dents|https://www.openstreetmap.org/way/1328697043|D|truck|truck service
+DNK|Sandholdt Biler|http://sandholdtbiler.dk/|D|truck|truck service
+CAN|Ace Truck Repairs|http://acetruckandequipment.ca/|D|truck|truck service
+USA|First Round Truck Repair|http://firstroundtruckrepair.com/|D|truck|truck service
+USA|Werley's Truck Service & Sales|http://werleystruckservice.com/|D|truck|truck service
+USA|Champion Chevrolet|http://chevyofavon.com/|D|truck|truck service
+USA|Muffler Brothers|http://mufflerbrothersoh.com/|D|truck|truck service
+ITA|Rinaldo|http://rinaldo.it/|D|truck|truck service
+AUS|All Torque Diesel|http://alltorquediesel.com.au/|D|truck|truck service
+AUS|Desert Sands Mechanical|http://desertsandsmechanical.com/|D|truck|truck service
+AUS|Komatsu Geraldton|http://komatsu.com.au/|D|truck|truck service
+USA|Western Truck & Trailer Maintenance|https://www.openstreetmap.org/way/1389748991|D|truck|truck service
+DEU|Bosch Car Service - MAN - Scania|http://bosch-service-goslar.de/|D|truck|truck service
+TWN|MAN至懋鹿草服務中心|https://www.openstreetmap.org/way/1413067885|D|truck|truck service
+USA|Pomp's Tire Service|http://locations.pompstire.com/|D|truck|truck service
+USA|Nelson Truck & Equipment|http://nelsontruck.net/|D|truck|truck service
+BRA|Truck Line|http://trucklinevix.com.br/|D|truck|truck service
+GBR|Fix Auto UK Oldbury|http://fixauto.com/|D|truck|truck service
+GBR|MAX Fleet Support Car & Van Centre|http://maxfleetcarandvan.co.uk/|D|truck|truck service
+VNM|Xưởng Ô Tô Đức Hiếu|https://www.openstreetmap.org/way/1447170306|D|truck|truck service
+GBR|MAX Fleet Support|http://maxfleetsupport.co.uk/|D|truck|truck service
+USA|TFN Truck and Trailer Repair|http://a1-tfn.com/|D|truck|truck service
+ECU|AUSTRAL CIA LTDA Matriz Cuenca|https://www.openstreetmap.org/way/1471082141|D|truck|truck service
+USA|Dynamic Automotive|http://dynamicautomotive.net/|D|truck|truck service
+BRA|MTC Trucker Center|http://serpneus.com.br/|D|truck|truck service
+USA|Todd's ​Southtown Auto Repair|http://toddssouthtown.com/|D|truck|truck service
+USA|Harrison Diesel Solutions|http://hds413.com/|D|truck|truck service
+CAN|Dale's Automotive|http://dalesautofsj.com/|D|truck|truck service
+CAN|Station Service J.V.F. Inc|http://napaautopro.com/|D|truck|truck service
+USA|Ray's Auto Clinic|http://rainmanraysrepairs.com/|D|truck|truck service
+COL|Turbo Diesel - Centro Avanzado Diesel|https://www.openstreetmap.org/way/1526894300|D|truck|truck service
+RUS|Автоферум|https://www.openstreetmap.org/way/1545181815|D|truck|truck service
+USA|Excel Truck Group|http://exceltruckgroup.com/|D|truck|truck service
+CAN|SS Automotive|http://ssautomotive.ca/|D|truck|truck service
+IRQ|SAS Automotive Trade and Services CO. LTD|http://sasiraq.com/|D|truck|truck service
+DEU|FHO Niko Hansen Fahrzeugcenter GmbH|http://fho-gmbh.de/|D|truck|truck service
+ESP|Confortauto Neumáticos Soledad Zona Franca|http://confortauto.com/|D|truck|truck service
+USA|Stevenson's Automotive|http://stevensonsautomotive.com/|D|truck|truck service
+MEX|Mantenimiento Express|https://www.openstreetmap.org/way/1593501238|D|truck|truck service
+MEX|servicio “GARA THERMO KING”|https://www.openstreetmap.org/way/1593726403|D|truck|truck service
+DEU|Autohaus Hillenberg GmbH|http://hillenberg.de/|D|truck|truck service
+MYS|MAN Truck & Bus Service|http://maralinergroup.my/|D|truck|truck service
+UKR|Горислав Авто|http://gorislav.com/|D|truck|truck service
+BGR|Стибис|https://www.openstreetmap.org/relation/21861469|D|truck|truck service
+USA|Collision Auto Parts - Hayward, CA|https://www.openstreetmap.org/node/13701836303|D|car,truck|vehicle parts
+DEU|Logistikpark Stollberg GmbH, Carfit GmbH|https://www.openstreetmap.org/way/180238055|D|car,truck|vehicle parts
+NZL|The Car Warehouse|https://www.openstreetmap.org/node/5415889988|D|car,truck|vehicle parts
+DEU|Das Auto 24 GmbH|http://das-auto24.de/|D|car,truck|vehicle parts
+BEL|Borifa|https://www.openstreetmap.org/node/9097913448|D|car,truck|vehicle parts
+USA|Manheim Auto Wholesale|http://publish.manheim.com/|D|car,truck|vehicle parts
+USA|Prime Auto Parts|https://www.openstreetmap.org/node/2561668329|D|car,truck|vehicle parts
+USA|New Generation Auto Parts Warehouse|https://www.openstreetmap.org/node/2561668330|D|car,truck|vehicle parts
+NLD|BRUTE Jeeps|http://brutejeeps.com/|D|car,truck|vehicle parts
+POL|Octopus Auto-części|http://octopus.pl/|D|car,truck|vehicle parts
+ITA|Set up Parma - Ricambi|https://www.openstreetmap.org/node/4690726360|D|car,truck|vehicle parts
+NLD|Jari Techniek|http://jaritechniek.nl/|D|car,truck|vehicle parts
+EST|Sinitta|https://www.openstreetmap.org/node/7567035531|D|car,truck|vehicle parts
+DEU|Rüdiger Dageförde|http://dagefoerde-gmbh.de/|D|car,truck|vehicle parts
+NLD|B & M Inkoopcombinatie|https://www.openstreetmap.org/node/11310043587|D|car,truck|vehicle parts
+GRC|TT Solutions Warehouse|https://www.openstreetmap.org/node/11602036221|D|car,truck|vehicle parts
+IRN|carrox|https://www.openstreetmap.org/node/11610176623|D|car,truck|vehicle parts
+NLD|Total Car Projects|http://totalcarprojects.nl/|D|car,truck|vehicle parts
+IRN|بادسان|https://www.openstreetmap.org/node/12279533391|D|car,truck|vehicle parts
+DNK|Retec|https://www.openstreetmap.org/node/12396251693|D|car,truck|vehicle parts
+USA|Batteries & Things|https://www.openstreetmap.org/node/13283279701|D|car,truck|vehicle parts
+ESP|indauto Subministres Industrials S.L|https://www.openstreetmap.org/node/13805860803|D|car,truck|vehicle parts
+DEU|Germanex Trade & Services GmbH|https://www.openstreetmap.org/way/49837853|D|car,truck|vehicle parts
+DEU|Pang Reinheimer|http://rei-pa.com/|D|car,truck|vehicle parts
+CAN|ARG Wholesale|https://www.openstreetmap.org/way/436567495|D|car,truck|vehicle parts
+CHN|安华三元里汽配城|https://www.openstreetmap.org/way/441796049|D|car,truck|vehicle parts
+ITA|Tuttoricambi Srl|https://www.openstreetmap.org/way/746320245|D|car,truck|vehicle parts
+POL|F.H.U. Mini-Max S.C|http://amura.pl/|D|car,truck|vehicle parts
+TUR|Metin Dörtkol Otomotiv|https://www.openstreetmap.org/way/1443695146|D|car,truck|vehicle parts
+USA|Eastern Motorcycle Parts|http://easternmotorcycleparts.com/|D|car,truck|vehicle parts
+NLD|Scooter Selex BV|http://scooterselex.nl/|D|car,truck|vehicle parts
+NLD|EasyParts.nl|http://easyparts.nl/|D|car,truck|vehicle parts
+GBR|EuroTruck|http://eurotruckmidlands.co.uk/|D|car,truck|vehicle parts
+NLD|Holland Tyre|http://hollandtyre.eu/|D|car,truck|vehicle parts
+NLD|Tyrenet Nooteboom|https://www.openstreetmap.org/node/2782291049|D|car,truck|vehicle parts
 SVK|Kia Motors Slovakia|https://www.openstreetmap.org/node/492868937|V|car|vehicles
 AUT|Lenhardt-Mossier Fahrzeugbau|https://www.openstreetmap.org/node/1943467641|V|car|vehicles
 DEU|STEMA Metalleichtbau GmbH|http://stema.de/|B|trailer|trailers
@@ -37262,7 +38860,6 @@ KOR|덕영정밀|https://www.openstreetmap.org/way/1456270966|V|car|vehicles
 PRT|Ficocables, Lda|https://www.openstreetmap.org/way/1461318502|P|car,truck|vehicle parts
 USA|General Motors Parma Plant|https://www.openstreetmap.org/way/1462849890|V|car|vehicles
 USA|General Motors Powertrain|https://www.openstreetmap.org/way/1463021669|V|car|vehicles
-USA|Goodyear|https://www.openstreetmap.org/way/1467822570|P|car,truck|tyres
 ESP|Tafalla Iron Foundry, S. Coop|http://tifcoop.com/|P|car,truck|vehicle parts
 MYS|Syarikat Farmaseutikal Pharmaniaga Logistics Sdn Bhd|https://www.openstreetmap.org/way/1495868942|P|car,truck|vehicle parts
 GBR|Regal Manufacturing|https://www.openstreetmap.org/way/1495910358|P|car,truck|vehicle parts
