@@ -2866,3 +2866,77 @@ POL|FCA Poland|https://fcagroup.pl/|O|car|
 POL|Opel Manufacturing Poland|https://www.opel.pl/o-oplu/fabryka-opla/|O|car|
 IDN|Nissan Motor Indonesia|http://www.nissan.co.id|O|car|
 ITA|Askoll|https://www.askollelectric.com|V|car|vehicles
+VNM|Anh Nghĩa Ancl|https://ancl.vn/|P|car,moto|vehicle parts
+VNM|APVN Sealing|https://www.angst-pfister.com/|P|car,moto|vehicle parts
+VNM|Vanvina|https://www.vanvina.vn|P|car|vehicle parts
+VNM|Việt Chuẩn|https://www.vietchuan.vn|P|car,moto|vehicle parts
+VNM|điện tử Phenikaa|https://www.phenikaa.com/|P|car,moto|vehicle parts
+VNM|Cao Su Giải Phóng|https://giaiphongrubber.com/|P|car,moto|vehicle parts
+VNM|Cổ Phần HITTA|https://hitta.vn|P|car|vehicle parts
+VNM|Thiện Mỹ Vĩnh Phúc|http://thienmy.com.vn/|P|car,moto|vehicle parts
+VNM|dụng cụ cơ khí xuất khẩu - EMTC|https://emtc.com.vn/|P|car,moto|vehicle parts
+VNM|Sản xuất và Thương mại Tùng Lâm|https://www.tunglamgroup.com|P|car|vehicle parts
+VNM|Shogo Viet Nam ( Shogo Viet Nam.,Jsc )|https://shogovn.com/|P|car,moto|vehicle parts
+VNM|Công Nghệ Laser Việt Nam|https://lasertech.vn|P|car,moto|vehicle parts
+VNM|Thép đặc biệt Phương Trang|https://thepphuongtrang.com|P|car,moto|vehicle parts
+VNM|Sản xuất và Thương Mại Hikari Việt Nam|https://hikarivn.com/|P|car|vehicle parts
+VNM|Công Nghệ QCM Việt Nam|https://www.qcmvietnam.vn|P|car|vehicle parts
+VNM|Điện – Điện tử Mê Trần Bình Xuyên|https://metranbx.vn|P|car,moto|vehicle parts
+VNM|Nhựa An Phú Việt|https://www.anphuviet.com.vn|P|car,moto|vehicle parts
+VNM|Oerlikon Balzers Coating Việt Nam|https://www.oerlikon.com/balzers/vn|P|car,moto|vehicle parts
+VNM|Dụng cụ An Mi|https://anmitools.com|P|car,moto|vehicle parts
+VNM|Công nghệ COSMOS |http://www.cosmos.com.vn|P|car,moto|vehicle parts
+VNM|Sản xuất, Thương mại, Dịch vụ Đại Thành|https://dathaco.vn|P|car|vehicle parts
+VNM|Fischer Asia|https://www.fischer-asia.com/|P|car|vehicle parts
+VNM|nhựa Hà Nội|https://www.hanoiplastics.com.vn/|P|car,moto|vehicle parts
+VNM|Hùng Dũng|https://www.hungdunghd.com|P|car,moto|vehicle parts
+VNM|Công nghiệp KIMSEN|https://kimsenglobal.com/|P|car,moto|vehicle parts
+VNM|Thông tin M|http://m3complex.vn|P|car,moto|vehicle parts
+VNM|điện tử Makipos|https://makipos.com|P|car|vehicle parts
+VNM|SX TM in Minh Mẫn|http://www.mmlabel.com.vn/|P|car|vehicle parts
+VNM|Thương Mại và Công Nghiệp Minh Quang|http://mqc.com.vn|P|car|vehicle parts
+VNM|Oristar|https://oristar.vn/|P|car|vehicle parts
+VNM|Phong Nam – Sihirose|https://www.folin.vn|P|car,moto|vehicle parts
+VNM|Psh|https://pshdesign.com/|P|car,moto|vehicle parts
+VNM|SSP Moulding|https://ssp-moulding.vn|P|car,moto|vehicle parts
+VNM|Cơ điện và tự động hóa Tâm Phát|https://tamphatjsc.com/|P|car,moto|vehicle parts
+VNM|Sản xuất – Dịch vụ Thương mại Tiến Thịnh|https://tienthinhwire.com.vn|P|car|vehicle parts
+VNM|Thương mại và Phát triển Kỹ thuật cao ViHoth|https://www.vihoth.com|P|car|vehicle parts
+VNM|công nghiệp AMT VINA|https://amtvina.com|P|car,moto|vehicle parts
+VNM|Công nghiệp TCI|https://tci.vn/|P|car|vehicle parts
+VNM|Sản Xuất Thiết Bị Điện Công Nghiệp Cát Vạn Lợi|https://www.catvanloi.com/|P|car|vehicle parts
+VNM|Dhu|http://dhu.com.vn|P|car|vehicle parts
+VNM|Cơ khí chính xác và chuyển giao công nghệ|https://pmtt.com.vn|P|car|vehicle parts
+VNM|Công Nghệ Cao Micro One|https://phaycnc.com|P|car,moto|vehicle parts
+VNM|Mai Văn Đáng|http://www.madavn.com;https://www.fac...|P|car|vehicle parts
+VNM|Cơ khí Mạnh Quang|http://manhquang.vn/|P|car,moto|vehicle parts
+VNM|Công Nghiệp Jk Việt Nam|https://jkvn.com.vn|P|car,moto|vehicle parts
+VNM|Mktp|https://mktp.vn;diecast.vn|P|car|vehicle parts
+VNM|Công Nghiệp Toyotaki|https://toyotaki.vn/|P|car|vehicle parts
+VNM|Thép Ngũ Phúc|https://nguphucsteel.com.vn|P|car|vehicle parts
+VNM|sản xuất phụ tùng ô tô và thiết bị công nghiệp JAT|https://www.jatautopart.com|P|car,moto|vehicle parts
+VNM|Nhựa Nhị Bình|https://nibiplastic.com/|P|car,moto|vehicle parts
+VNM|Endo Việt Nam|https://endovietnam-m.com|P|car|vehicle parts
+VNM|Thép Nhật Quang|https://www.nhatquangsteel.com.vn|P|car,moto|vehicle parts
+VNM|phát triển phụ gia và sản phẩm dầu mỏ|https://www.app.com.vn|P|car,moto|vehicle parts
+VNM|Sản Xuất Hiệp Phước Thành|https://pte.vn/|P|car,moto|vehicle parts
+VNM|Xây dựng, Cơ khí và Thương mại Bình Minh|https://Binhminhtmc.com|P|car|vehicle parts
+VNM|Long Thành GMT|https://longthanhgmt.com.vn/|P|car,moto|vehicle parts
+VNM|Technokom|https://www.technokom.com.vn|P|car|vehicle parts
+VNM|Kỹ Thuật Trí Việt|https://trivietmachinery.com|P|car|vehicle parts
+VNM|Công nghiệp Weldcom|https://weldcom.vn|P|car|vehicle parts
+VNM|Công nghiệp Smart Việt Nam|http://smartpm.com.vn|P|car,moto|vehicle parts
+VNM|CTCP Công Nghiệp Việt Nhật HTVJ|https://htvj.com.vn/|P|car|vehicle parts
+VNM|Cơ Khí Chính Xác Việt Nhật Tân|https://vietnhattan.com|P|car|vehicle parts
+VNM|Sunpla|https://www.sunpla.com.vn|P|car,moto|vehicle parts
+VNM|Cơ khí và Tự động hoá Công nghiệp|https://www.idmea.com|P|car|vehicle parts
+VNM|Pavico Việt Nam|https://pavicovietnam.vn|P|car,moto|vehicle parts
+VNM|Think Next|https://www.thinknextco.com|P|car|vehicle parts
+VNM|Kỹ Thuật Nhật Phát|http://thietbi247.vn/|P|car,moto|vehicle parts
+VNM|Công Nghệ Cao Htvg|https://www.htvg.vn/|P|car,moto|vehicle parts
+VNM|Vân Long|https://vanlongplastic.com.vn|P|car|vehicle parts
+VNM|Nhựa Kỹ Thuật Vân Long|https://vanlongtechplas.com.vn|P|car|vehicle parts
+VNM|Việt An|https://viet-an.vn|P|car,moto|vehicle parts
+VNM|Cơ điện và Xuất nhập khẩu Toàn Cầu|https://tomexco.com/|P|car|vehicle parts
+VNM|công nghệ cao Vitech|https://vitech39.vn|P|car,moto|vehicle parts
+VNM|cơ điện và vật liệu nổ |https://www.eme31.com.vn|P|car,moto|vehicle parts
