@@ -23,7 +23,7 @@ def save(cc,code,rows,label,lic,url,date):
     I['r'][cc]=[[code,label,lic,url,date]]+[r for r in I['r'].get(cc,[]) if r[0]!=code]
     A=[o for f in [cc]+['r/'+r[0] for r in I['r'][cc]] for o in json.load(open(D+f+'.json'))['w']]
     I['c'][cc]=[len(A),[sum(i in o[3] for o in A) for i in range(len(I['v']))],[sum(i in o[4] for o in A) for i in range(len(I['t']))]]; print(cc,len(rows),len(W),I['c'][cc][0])
-save('ARG','ARG-RG',[(TC(cut(n)),TC(loc) if loc!='CAPITAL FEDERAL' else 'Buenos Aires',[7] if c==['454020'] else [0],[AT[x] for x in c]) for n,loc,prov,c,_ in AR],'National Register of Companies','Creative Commons Attribution 4.0','https://datos.jus.gob.ar/dataset/registro-nacional-de-sociedades','December 2026')
+save('ARG','ARG-RG',[(TC(cut(n)),TC(loc) if loc!='CAPITAL FEDERAL' else 'Buenos Aires',[7] if c==['454020'] else [0],[AT[x] for x in c]) for n,loc,prov,c,_ in AR if not re.search(r'(?i)alarma|segurid|secur|vigilan|investigacion',n)],'National Register of Companies','Creative Commons Attribution 4.0','https://datos.jus.gob.ar/dataset/registro-nacional-de-sociedades','December 2026')
 save('DOM','DOM-RG',[(TC(n),'',[0],t) for n,t in DO],'Taxpayer register (DGII)','Open data','https://dgii.gov.do/','December 2026')
 U=[]; X=pd.read_excel(sys.argv[2],header=None,sheet_name=None)
 for s,z in X.items():

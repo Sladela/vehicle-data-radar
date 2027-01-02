@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="style.css?v=239cc0ee">
 </head>
 <body>
-<nav aria-label="Tools"><div><a href="index.html">Vehicle Data Radar</a><a href="news.html">Industry news</a><a href="fairs.html">Trade fairs</a><a href="recalls.html">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="cross.html">Part numbers</a><a href="registrations.html">Registrations</a><a href="countries.html" aria-current="page">Countries</a><a href="industry.html">Industry directory</a><a href="workshops.html">Workshops</a></div></nav>
+<nav aria-label="Tools"><div><a href="index.html">Vehicle Data Radar</a><a href="news.html">Industry news</a><a href="fairs.html">Trade fairs</a><a href="recalls.html" aria-current="page">Vehicle recalls</a><a href="parts.html">Part recalls</a><a href="cross.html">Part numbers</a><a href="registrations.html">Registrations</a><a href="countries.html">Countries</a><a href="industry.html">Industry directory</a><a href="workshops.html">Workshops</a></div></nav>
 <style>
 #out{overflow-wrap:anywhere}
 .pick{margin-top:24px;max-width:560px}.pick label{display:block;font-weight:600;margin-bottom:6px}
@@ -89,6 +89,5 @@ fetch('data/countries/countries.json').then(r=>{if(!r.ok)throw 0;return r.json()
   $('country').insertAdjacentHTML('beforeend',d.cn.map(x=>`<option value="${x[0]}">${E(x[1])}</option>`).join(''));go(location.hash.slice(1))}).catch(()=>{$('out').innerHTML='<h2>The data did not load</h2><p>Check your connection and open the page again.</p>'});
 }
 </script>
-<script src="country.js?v=dae3975a"></script>
 <!--count--><script>window.goatcounter={path:()=>location.pathname}</script><script data-goatcounter="https://opendatatools.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><!--/count--></body>
 </html>
